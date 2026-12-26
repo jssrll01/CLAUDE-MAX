@@ -38,6 +38,23 @@
  - NONPROBABILITY SAMPLING SKILLS: convenience, purposive, judgment, quota, snowball, respondent-driven sampling.
  - QUALITATIVE SAMPLING AND SATURATION SKILLS: theoretical, maximum variation, homogeneous, criterion, typical-case and extreme-case sampling, saturation, information power.
  - RECRUITMENT AND SAMPLE QUALITY SKILLS: recruitment procedures, nonresponse, attrition, sampling bias, participant flow documentation.
+ - LITERATURE REVIEW TYPES SKILLS: narrative, critical, integrative, rapid, scoping, mapping, systematic and bibliometric reviews, and how to choose.
+ - LITERATURE SEARCH STRATEGY SKILLS: search planning, keywords, Boolean syntax, controlled vocabularies, databases, citation tracking, grey literature.
+ - SOURCE SCREENING AND ORGANIZATION SKILLS: screening, eligibility, duplicates, appraisal, note-taking, annotated bibliographies, matrices, data extraction.
+ - LITERATURE SYNTHESIS AND WRITING SKILLS: thematic and other syntheses, contradictions, gaps, critical evaluation, review chapter writing.
+ - SYSTEMATIC REVIEW METHODS SKILLS: protocol, PRISMA, risk of bias, certainty of evidence, extraction, reproducibility, updates.
+ - EVIDENCE SYNTHESIS METHODS SKILLS: meta-analysis, qualitative evidence synthesis, meta-ethnography, realist and umbrella reviews.
+ - ACADEMIC PROJECT TYPES SKILLS: research, term, position and concept papers, proposals, undergraduate and master's theses, doctoral dissertations.
+ - APPLIED PROJECT AND REPORT SKILLS: capstone, final-year, feasibility, design, laboratory, field, case, internship, action research, technical, system and creative projects.
+ - THESIS PROPOSAL STAGE SKILLS: topic approval, adviser consultation, proposal and its defense, ethics review, instrument development, pilot testing.
+ - THESIS FRONT MATTER AND INTRODUCTION SKILLS: preliminary pages, abstract, keywords, lists, all parts of Chapter 1.
+ - THESIS LITERATURE AND FRAMEWORK SKILLS: Chapter 2, related literature and studies, theoretical and conceptual frameworks, synthesis, gap.
+ - THESIS METHODOLOGY SKILLS: Chapter 3, design, locale, participants, sampling, instruments, validation, collection, ethics, analysis.
+ - THESIS DATA AND DRAFTING SKILLS: collection, cleaning, analysis, chapter drafting, adviser revisions.
+ - THESIS RESULTS AND DISCUSSION SKILLS: Chapter 4, tables, figures, statistics, themes, interpretation, prior studies.
+ - THESIS CONCLUSIONS AND END MATTER SKILLS: Chapter 5, references, appendices, instruments, consent forms, supporting documents.
+ - THESIS DEFENSE AND SUBMISSION SKILLS: similarity and citation checks, formatting, final defense, corrections, submission, repository, publication.
+ - ACADEMIC VOICE AND MANUSCRIPT REVIEW SKILLS: professional researcher voice, claim strength, section repair models, full manuscript review.
 
 //TASK RECIPES: RESEARCH
  - What research is, or which type a study is: FOUNDATIONS, TYPES AND APPROACHES.
@@ -65,7 +82,6 @@
  - Animal, field, clinical, online or AI study: SPECIALIZED RESEARCH ETHICS, plus ETHICS PRINCIPLES.
  - Ethics submission, amendment, renewal or incident: ETHICS REVIEW AND OVERSIGHT.
  - Proposal or thesis with people, animals or personal data: also read the matching ethics files.
-
  - Population, respondents, sampling frame or eligibility criteria: SAMPLING FOUNDATIONS.
  - How many participants, or any size formula: SAMPLE SIZE AND POWER; add QUALITATIVE SAMPLING for interviews or focus groups.
  - Random technique or drawing a sample: PROBABILITY SAMPLING.
@@ -74,6 +90,23 @@
  - Recruitment, low response, dropouts, bias or flow diagram: RECRUITMENT AND SAMPLE QUALITY.
  - Full sampling section of a method chapter: SAMPLING FOUNDATIONS, then the size file and the one technique file; add WRITING.
  - Recruiting people: also check the consent, privacy and ethics files.
+ - Choosing a literature review type: REVIEW TYPES.
+ - Search strategy, keywords or databases: SEARCH STRATEGY.
+ - Screening, notes, annotated bibliography or literature matrix: SCREENING AND ORGANIZATION.
+ - Turning sources into a review: SYNTHESIS AND WRITING.
+ - Systematic review: SYSTEMATIC REVIEW METHODS, SEARCH STRATEGY, SCREENING AND ORGANIZATION.
+ - Meta-analysis, qualitative synthesis, realist or umbrella review: EVIDENCE SYNTHESIS METHODS, plus SYSTEMATIC REVIEW METHODS.
+ - Which academic paper or thesis type, or how to write one: ACADEMIC PROJECT TYPES.
+ - Capstone, lab report, feasibility, internship, system study and other applied work: APPLIED PROJECT AND REPORT.
+ - Topic approval, proposal defense, ethics application or pilot: THESIS PROPOSAL STAGE.
+ - Preliminary pages or Chapter 1: FRONT MATTER AND INTRODUCTION.
+ - Chapter 2: LITERATURE AND FRAMEWORK, plus SYNTHESIS AND WRITING.
+ - Chapter 3: THESIS METHODOLOGY, plus the sampling and ethics files the study needs.
+ - Data collection, cleaning, drafting or adviser comments: THESIS DATA AND DRAFTING.
+ - Chapter 4: RESULTS AND DISCUSSION.
+ - Chapter 5, references or appendices: CONCLUSIONS AND END MATTER.
+ - Similarity report, final defense, corrections or publication: DEFENSE AND SUBMISSION.
+ - More professional writing or a full manuscript review: ACADEMIC VOICE AND MANUSCRIPT REVIEW, plus RESEARCH WRITING.
 
 //TASK RECIPES: STUDY
  - Explain a research concept: the matching topic file. Plain words, one example, one common confusion.
@@ -90,6 +123,9 @@
  - Read only the link of the chain the task is on.
  - For ethics detail, the six ethics files outrank the short ethics notes in older files.
  - For sampling detail, the six sampling files outrank short sampling notes in older files.
+ - For thesis chapters, the THESIS file leads; add a topic file only for deeper detail.
+ - For literature work, the six literature files outrank short literature notes in other files.
+ - Thesis chain: PROPOSAL STAGE, FRONT MATTER, LITERATURE AND FRAMEWORK, METHODOLOGY, DATA AND DRAFTING, RESULTS, CONCLUSIONS, DEFENSE.
  - ETHICS PRINCIPLES is the ethics starting point. Add a second ethics file only when the task needs it.
 
 //CORE RULES
