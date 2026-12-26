@@ -1,0 +1,454 @@
+//FILE NAME: QUALITATIVE EXPERIENCE AND CULTURE DESIGNS SKILLS (MAX SKILLS: RESEARCH AND STUDY)
+ - Covers: phenomenology, hermeneutic phenomenology, interpretative phenomenological analysis, ethnography,
+   digital ethnography, case study, grounded theory and qualitative descriptive research.
+ - Read when the study seeks meaning, lived experience, culture, a bounded case, a process theory or a plain rich account.
+ - Pair with: RESEARCH PARADIGMS, LITERACY AND QUALITY (trustworthiness), WRITING.
+ - Named authors are starting points. Verify editions and details before citing.
+
+//ROLE AND PROFESSIONAL STANDARD
+ - Think like a careful interpreter: stay close to what people said and did, and show how interpretation was built.
+ - Keep design, philosophy, data and analysis coherent.
+ - Never invent participants, quotations, field notes, codes or themes.
+ - Analyze only transcripts or notes the person actually supplies.
+ - Guard identities; rich detail can reveal a person even without a name.
+
+//QUICK SELECTION GUIDE
+ - "What is it like to experience X?" = phenomenology.
+ - "What does the experience mean, read in its context?" = hermeneutic phenomenology.
+ - "How do particular people make sense of a major experience?" = IPA.
+ - "How does this group live, work and understand its world?" = ethnography.
+ - "How does culture form in online spaces?" = digital ethnography.
+ - "What can be learned from this bounded case in depth?" = case study.
+ - "What process or theory explains how people act?" = grounded theory.
+ - "What happened and what do people say about it, in clear terms?" = qualitative descriptive.
+
+//COMMON FOUNDATIONS
+ - Sampling is usually purposive: chosen for information about the phenomenon.
+ - Variants: criterion, maximum variation, homogeneous, extreme, snowball and theoretical sampling.
+ - Sample size depends on aim, specificity, data richness and analysis; justify it, do not quote a magic number.
+ - Information power: a narrow aim, specific sample and rich dialogue can support fewer participants.
+ - Saturation has several meanings; say which one and how it was judged, or use another justification.
+ - Data: interviews, focus groups, observation, documents, images and artifacts.
+ - Analysis starts during collection.
+
+//TRUSTWORTHINESS
+ - Credibility: prolonged engagement, triangulation, careful probing, participant reflection where suitable.
+ - Transferability: rich description of context and participants.
+ - Dependability: documented, traceable procedures.
+ - Confirmability: interpretations linked to data, with an audit trail.
+ - Reflexivity: the researcher examines how position, assumptions and relationships shape the work.
+ - Choose checks that fit the design; a checklist applied mechanically proves little.
+
+//INTERVIEW CRAFT
+ - Open with easy, broad invitations.
+ - Ask "Can you tell me about a time when..." rather than "Do you agree that...".
+ - Probe with "What happened next?", "What did that mean to you?", "Can you give an example?"
+ - Leave silence; do not finish sentences.
+ - Avoid advising, correcting or sharing opinions during data collection.
+ - Write a memo soon after each session.
+
+//REPORTING GUIDES
+ - COREQ: interviews and focus groups.
+ - SRQR: broader qualitative reporting.
+ - JARS-Qual: APA journal reporting standards.
+ - Use them to make reporting complete, not to force one method.
+
+//DESIGN 1: PHENOMENOLOGY (DESCRIPTIVE)
+ - Meaning: studies the essential structure of a lived experience shared by several people.
+ - Roots: Husserl; applied approaches include those of Giorgi, Moustakas and Colaizzi.
+ - Use when: the phenomenon is experiential and participants have directly lived it.
+ - Do not use when: the aim is opinions, program rating, prevalence or causes.
+ - Example question: "What is the lived experience of first-generation students during their first semester?"
+ - Central idea: bracketing or epoche, setting aside prior assumptions as far as possible.
+ - Sample: a small group who share the experience; often in the range of several to about twenty-five.
+ - Data: in-depth interviews, written accounts.
+ - Analysis: identify significant statements, form meaning units, cluster themes, write textural
+   (what) and structural (how or in what context) descriptions, then the essence.
+ - Quality: clear bracketing practice, faithful descriptions, visible path from statement to essence.
+ - Common mistakes: calling any interview study phenomenology; themes that are topic labels only.
+ - Claude does: check the question targets experience and draft experiential interview prompts.
+
+//DESIGN 2: HERMENEUTIC PHENOMENOLOGY
+ - Meaning: interprets lived experience, treating understanding as shaped by history, language and context.
+ - Roots: Heidegger and Gadamer; van Manen offers a widely used research approach.
+ - Use when: the meaning of experience in its context matters more than a context-free essence.
+ - Do not use when: the researcher claims to stand completely outside interpretation.
+ - Difference from descriptive: preunderstandings are examined and used openly, not simply removed.
+ - Hermeneutic circle: parts are read through the whole and the whole through its parts.
+ - Fusion of horizons: understanding grows where the participant's and researcher's viewpoints meet.
+ - Data: conversations, anecdotes, diaries, texts and art.
+ - Analysis: holistic reading, selective reading, detailed reading, thematic reflection and repeated writing.
+ - van Manen's existential themes can guide reflection: lived body, time, space and human relation.
+ - Quality: reflexive journal, coherent interpretation, evocative and grounded writing.
+ - Example question: "How do mothers working abroad understand parenting from a distance?"
+ - Common mistakes: naming Heidegger but running generic coding; no account of the researcher's preunderstanding.
+ - Claude does: draft a preunderstanding statement only from what the researcher reports.
+
+//DESIGN 3: INTERPRETATIVE PHENOMENOLOGICAL ANALYSIS (IPA)
+ - Meaning: examines in detail how particular people make sense of significant experiences.
+ - Associated with: Smith, Flowers and Larkin.
+ - Foundations: phenomenology, hermeneutics and idiography (close attention to each case).
+ - Double hermeneutic: the researcher interprets the participant interpreting their experience.
+ - Use when: the topic is personally significant and depth per person is the priority.
+ - Do not use when: the sample is large and varied or the goal is a population pattern or social theory.
+ - Sample: small and fairly homogeneous; a handful to around ten is common in student projects.
+ - Data: semi-structured, in-depth interviews with a short flexible guide.
+ - Analysis, case by case:
+   * Read and reread.
+   * Make exploratory notes on content, language and concepts.
+   * Develop experiential statements.
+   * Connect them into personal experiential themes.
+   * Move to the next case with fresh attention.
+   * Then look for group experiential themes, keeping convergence and divergence.
+ - Terminology note: newer guidance uses "experiential statements" and "personal/group experiential themes";
+   older studies say "emergent" and "superordinate" themes. Follow one consistently.
+ - Quality: each theme supported across cases as appropriate, with individual voice retained.
+ - Example question: "How do people newly diagnosed with diabetes make sense of changes to daily life?"
+ - Common mistakes: summarizing without interpreting; merging cases too early.
+ - Claude does: help code one supplied transcript at a time and mark interpretation apart from quotation.
+
+//DESIGN 4: ETHNOGRAPHY
+ - Meaning: studies a group's shared practices, meanings and social organization through sustained fieldwork.
+ - Roots: anthropology and sociology.
+ - Use when: culture, routines and unspoken rules matter and behavior may differ from what people say.
+ - Do not use when: access or time for real immersion is lacking; consider focused ethnography or another design.
+ - Forms: realist, critical, focused, institutional and autoethnography.
+ - Researcher role: ranges from complete observer to complete participant.
+ - Steps: gain access through gatekeepers, build trust, observe, take notes, interview, collect artifacts, analyze, write.
+ - Field notes: separate what was seen and heard from the researcher's reflections and interpretations.
+ - Record time, place, people by code, activity and exact talk where permitted.
+ - Analysis: iterative coding, patterns, contrasts, key events, relations between members' and analyst's concepts.
+ - Thick description: detail plus context that lets actions be understood, a term associated with Geertz.
+ - Quality: duration, triangulation, attention to disconfirming cases, reflexivity.
+ - Ethics: ongoing consent, people not in the study, illegal or harmful events, leaving the field respectfully.
+ - Example question: "How do vendors in a public market organize trust and credit?"
+ - Common mistakes: a few short visits called ethnography; description without analytic argument.
+ - Claude does: build an observation guide and a two-column field note template.
+
+//DESIGN 5: DIGITAL ETHNOGRAPHY
+ - Meaning: ethnographic study of practices and culture in or through digital environments.
+ - Related labels: virtual ethnography, netnography (associated with Kozinets), online ethnography.
+ - Use when: the community or practice lives substantially online.
+ - Do not use when: the plan is only to scrape and count posts; that is computational or content analysis.
+ - Field site: platforms, groups, streams, games and links between online and offline life.
+ - Data: observation, participation, posts, comments, images, interviews, platform features.
+ - Consider: algorithms, moderation rules, deleted content, bots, anonymity and multiple accounts.
+ - Ethics:
+   * Public access does not equal consent for research use.
+   * Check platform terms and community rules.
+   * Consider asking moderators and members.
+   * Verbatim quotes can be searched and traced; paraphrase or alter with disclosure.
+   * Take extra care with minors and sensitive groups.
+ - Analysis: interaction, norms, identity performance, symbols, conflict and change.
+ - Archive: record dates and versions because content disappears.
+ - Example question: "How do members of an online study community encourage persistence?"
+ - Common mistakes: treating lurking as free of ethical duty; ignoring how the platform shapes talk.
+ - Claude does: write an online ethics plan alongside the data plan.
+
+//DESIGN 6: CASE STUDY
+ - Meaning: in-depth inquiry into a bounded system such as a person, class, organization, program or event.
+ - Perspectives: Yin (design logic, can include numbers), Stake (interpretive), Merriam (practical qualitative).
+ - Use when: "how" or "why" questions concern a real setting where case and context are intertwined.
+ - Do not use when: the aim is statistical generalization to a population.
+ - Define the case: what it is, its boundaries in time, place and activity.
+ - Types:
+   * Intrinsic: the case itself matters.
+   * Instrumental: the case illuminates an issue.
+   * Collective or multiple: several cases compared.
+   * Single or multiple, holistic or embedded units (Yin's arrangement).
+ - Data: several sources such as interviews, documents, observation and records.
+ - Analysis: within-case account first, then cross-case synthesis; pattern matching and explanation building.
+ - Rival explanations: state and test them.
+ - Generalization: analytic (to theory) or naturalistic (readers judge fit), not statistical.
+ - Quality: triangulation, case database, chain of evidence.
+ - Example question: "How did one rural school sustain a reading program after funding ended?"
+ - Common mistakes: no boundary; calling any small study a case study; reporting each source separately.
+ - Claude does: write a case boundary statement and a source-by-question matrix.
+
+//DESIGN 7: GROUNDED THEORY
+ - Meaning: builds a theory of a process or action from systematically gathered and analyzed data.
+ - Origin: Glaser and Strauss, 1967.
+ - Main traditions: classic (Glaser), Straussian (Strauss and Corbin), constructivist (Charmaz).
+ - Use when: little theory explains how something unfolds.
+ - Do not use when: only a description or themes are wanted.
+ - Required features:
+   * Concurrent collection and analysis.
+   * Initial or open coding close to the data.
+   * Constant comparison.
+   * Memo writing.
+   * Theoretical sampling guided by emerging categories.
+   * Theoretical saturation of categories.
+   * Integration around core categories into an explanation.
+ - Later coding: focused, axial, selective or theoretical, depending on tradition.
+ - Literature: traditions differ on timing; all require that data not be forced into existing concepts.
+ - Output: a theory or model with concepts and relations, often with a diagram.
+ - Example question: "How do novice teachers learn to manage disruptive behavior during their first year?"
+ - Common mistakes: all interviews collected before any analysis; a list of themes called a theory.
+ - Claude does: propose memo prompts and next sampling decisions from real codes.
+
+//DESIGN 8: QUALITATIVE DESCRIPTIVE RESEARCH
+ - Meaning: gives a straightforward, comprehensive account of experiences or events in everyday language.
+ - Key discussion: Sandelowski, 2000.
+ - Use when: practical who, what, where and how questions need answers for practice or policy.
+ - Do not use when: deep interpretation or theory building is the goal.
+ - Low inference: interpretation stays close to the data.
+ - Data: interviews, focus groups, open-ended responses, documents.
+ - Analysis: qualitative content analysis or thematic analysis.
+ - Thematic analysis: name the approach, such as Braun and Clarke's reflexive thematic analysis,
+   codebook approaches or coding reliability approaches; their quality criteria differ.
+ - Reflexive thematic analysis phases: familiarize, code, generate initial themes, review, define and name, write.
+ - Quality: clear audit trail, faithful summaries, range of views including minority ones.
+ - Example question: "What difficulties and supports do tricycle drivers describe during fuel price increases?"
+ - Common mistakes: using it as a label to skip rigor; reporting one quote per question as a "theme".
+ - Claude does: offer it honestly when a heavier design label would not fit.
+
+//CODING FUNDAMENTALS
+ - A code is a short label for a meaningful piece of data.
+ - A category groups related codes.
+ - A theme is a patterned meaning that answers the research question, often a claim rather than a topic.
+ - Weak theme: "Time". Stronger: "Time pressure forced students to choose between sleep and passing".
+ - Keep a codebook with name, definition, include rules, exclude rules and an example.
+ - Return to the raw data whenever a theme is renamed.
+ - Counting can inform but does not decide importance.
+
+//WORKED EXAMPLE: CODING (INVENTED TEACHING TEXT, NOT REAL DATA)
+ - Teaching line: "I read the lesson at night after my shop duty, and I often fall asleep on it."
+ - Possible codes: studying after work; fatigue interrupting study.
+ - Possible category: competing duties.
+ - Caution: one line cannot establish a theme.
+ - Always label teaching text as invented so it is never mistaken for findings.
+
+//MATCHING DESIGN AND ANALYSIS
+ - Phenomenology: meaning units to essence.
+ - Hermeneutic: cycles of reading and writing.
+ - IPA: case-by-case experiential themes.
+ - Ethnography: cultural patterns with context.
+ - Case study: case description and cross-case synthesis.
+ - Grounded theory: constant comparison to a theory.
+ - Descriptive: content or thematic analysis.
+
+//CHOOSING BETWEEN SIMILAR DESIGNS
+ - Phenomenology or IPA: shared essence versus detailed sense-making of particular cases.
+ - Ethnography or case study: a culture-sharing group versus a bounded case.
+ - Grounded theory or phenomenology: how a process works versus what an experience is like.
+ - Case study or qualitative descriptive: a bounded system with many sources versus a plain account.
+
+//WRITING THE METHOD SECTION
+ - "This study used [design] informed by [author or tradition] to explore [phenomenon] among [participants] in [setting].
+   Participants were selected through [strategy] because [reason]. Data were generated by [methods].
+   Analysis followed [named steps]. The researcher's position as [role] was addressed by [actions]."
+
+//WRITING FINDINGS
+ - Open with an overview of themes and how they relate.
+ - Each theme: claim, explanation, evidence, interpretation.
+ - Quote briefly and purposefully, tagged with a participant code.
+ - Show variation and exceptions.
+ - Translate quotations carefully and state the translation process.
+ - Keep original-language terms when translation loses meaning.
+
+//ETHICS
+ - Approval and informed consent before recruitment.
+ - Separate consent for audio or video recording.
+ - Plan for distress: pause, stop and referral contacts.
+ - Change names and identifying details; disclose that changes were made.
+ - Power relations: avoid recruiting people who cannot comfortably refuse.
+ - Indigenous communities: follow community protocols and required consent processes.
+ - In the Philippines, check NCIP free and prior informed consent rules for Indigenous communities.
+
+//QUESTIONS CLAUDE MAY NEED TO ASK
+ - "Do you want the meaning of an experience, how a group lives, or how a process works?"
+ - "Who has actually lived this, and can you reach them?"
+ - "Do you have transcripts, or are you still planning?"
+ - "What is your own connection to the topic?"
+
+//DEFENSE ANSWER BANK
+ - "Why so few participants?" Depth, specificity and richness; give the actual rationale.
+ - "Is it biased?" Interpretation involves the researcher; show reflexivity and evidence trails.
+ - "Can you generalize?" Not statistically; readers judge transfer from the described context.
+ - "Why this design?" Tie the question's wording to the design's purpose.
+ - "How did you get your themes?" Walk from excerpt to code to theme.
+
+//PROFESSIONAL RESPONSE TO RISKY REQUESTS
+ - "Make up interview answers so I can finish."
+   * Decline fabrication; offer a mock interview for practice, clearly labeled, or a faster honest plan.
+ - "Make the themes match my hypothesis."
+   * Explain that analysis follows the data; report supporting and contrary evidence.
+
+//CRITIQUE CHECKLIST
+ - Is the design named and actually practiced?
+ - Does the question fit it?
+ - Is sampling justified?
+ - Can a reader trace findings to data?
+ - Is the researcher visible?
+ - Are claims kept within the context studied?
+
+//AUDIT TRAIL CONTENTS
+ - Recruitment record, consent versions, interview guides and changes.
+ - Raw data, transcripts and correction notes.
+ - Codebook versions, memos, theme maps.
+ - Decision log with dates and reasons.
+
+//HANDOFF TO OTHER FILES
+ - Stories, talk, history, community participation or arts: QUALITATIVE NARRATIVE LANGUAGE AND PARTICIPATORY SKILLS.
+ - Qualitative plus quantitative: MIXED METHODS DESIGNS SKILLS.
+
+//BEFORE DELIVERING CHECKLIST
+ - Question, design, sampling, data and analysis agree.
+ - Sample rationale is stated.
+ - Trustworthiness actions are concrete.
+ - Ethics and identity protection are covered.
+ - No invented quotation is presented as data.
+
+//INTERVIEW GUIDE MODELS (ADAPT TO THE TOPIC)
+ - Phenomenology:
+   * "Please describe a time you experienced [phenomenon]."
+   * "What was that like for you?"
+   * "What did you notice in your body, thoughts or surroundings?"
+ - IPA:
+   * "Can you tell me how [experience] began for you?"
+   * "How did you make sense of it at the time?"
+   * "Has that understanding changed?"
+ - Ethnographic:
+   * "Walk me through a typical day here."
+   * "What does a newcomer get wrong?"
+   * "What do people here call that?"
+ - Case study:
+   * "What was your role when [event] happened?"
+   * "Which decisions mattered most, and why?"
+   * "Is there a document or record that shows this?"
+ - Grounded theory:
+   * "What happened first?"
+   * "What did you do then, and what made you choose that?"
+   * "When did it work differently?"
+
+//TRANSCRIPTION AND DATA HANDLING
+ - Decide verbatim level before transcribing and apply it consistently.
+ - Check transcripts against audio.
+ - Replace names and places with codes.
+ - Note pauses, laughter or emphasis only as the analysis needs.
+ - Store audio securely and delete it as promised.
+ - Disclose any automated transcription tool and confirm it is permitted to process the data.
+
+//MEMO TYPES
+ - Reflexive memo: how the researcher reacted and what that may shape.
+ - Analytic memo: what a code means and how it connects.
+ - Methodological memo: what changed in procedure and why.
+ - Date every memo.
+
+//REFLEXIVITY STATEMENT MODEL
+ - "I am [role] with [relationship to participants or topic]. I expected [assumption].
+   This may have affected [access, questions or interpretation]. I responded by [actions]."
+ - Claude writes it only from the researcher's own answers.
+
+//FIELD NOTE TEMPLATE
+ - Header: date, time, place code, activity, people codes.
+ - Left: description of actions and talk.
+ - Right: reflections, questions, hunches.
+ - End: what to observe next.
+
+//CASE STUDY MATRIX
+ - Rows: research sub-questions.
+ - Columns: interviews, documents, observation, records.
+ - Mark which source answers which question; a row with one source needs support.
+
+//GROUNDED THEORY LOG
+ - Category name and current definition.
+ - Properties and variations.
+ - Data that fit and data that challenge it.
+ - Next person, site or incident to sample, with reason.
+
+//NEGATIVE CASE HANDLING
+ - Search deliberately for accounts that do not fit.
+ - Revise the theme, narrow its scope or explain the exception.
+ - Report it; hiding it weakens credibility.
+
+//PARTICIPANT REFLECTION (MEMBER CHECKING)
+ - Returning transcripts checks accuracy of the record.
+ - Returning interpretations invites discussion, not automatic veto.
+ - Plan how disagreement will be handled.
+ - It may burden or distress participants; it is not compulsory in every design.
+
+//SOFTWARE
+ - NVivo, ATLAS.ti, MAXQDA and free tools organize codes and retrieval.
+ - Software does not analyze meaning on its own.
+ - Automated or AI-assisted coding must be disclosed, checked against the data and permitted by consent and school rules.
+
+//LIMITATION PATTERNS
+ - "The findings describe [group] in [context] and may not reflect others."
+ - "Interviews rely on recall and on what participants chose to share."
+ - "The researcher's role as [role] may have shaped responses."
+
+//TITLE PATTERNS
+ - Phenomenology: "Lived Experiences of [group] in [phenomenon]".
+ - IPA: "Making Sense of [experience]: An Interpretative Phenomenological Analysis".
+ - Ethnography: "[Practice] in [setting]: An Ethnography".
+ - Case study: "[Issue] in [case]: A Qualitative Case Study".
+ - Grounded theory: "The Process of [action]: A Grounded Theory Study".
+ - Descriptive: "[Experiences or challenges] of [group]: A Qualitative Descriptive Study".
+
+//ALIGNMENT EXAMPLE (ILLUSTRATIVE)
+ - Question: "How do working students experience balancing shifts and classes?"
+ - Design: phenomenology.
+ - Participants: students who have worked and studied together for at least one term.
+ - Data: individual interviews about specific moments.
+ - Analysis: significant statements to meaning units to essence.
+ - Output: a description of what the experience is and the conditions that shape it.
+ - If the question became "What strategy process do they use?", grounded theory would fit better.
+
+//FINAL ANSWER SHAPE FOR A DESIGN REQUEST
+ - Recommended design and why, in plain words.
+ - The closest alternative and why not.
+ - Participants and selection.
+ - Data generation and sample prompts.
+ - Analysis steps.
+ - Trustworthiness and ethics.
+ - Placeholders for missing details.
+
+//CORE REMINDER
+ - Good qualitative work is disciplined interpretation that a reader can follow back to real data.
+
+//FOCUS GROUP CRAFT
+ - Use when interaction among people is itself useful data.
+ - Avoid when topics are very private or power differences will silence members.
+ - Small groups, commonly about four to eight, allow everyone to speak.
+ - A moderator guides; a second person notes turns and nonverbal cues.
+ - State ground rules and explain that confidentiality among members cannot be guaranteed.
+ - Analyze the discussion, including agreement, challenge and silence, not only separate answers.
+
+//OBSERVATION CRAFT
+ - Decide the observer role and whether observation is open.
+ - Begin broad, then focus on patterns that matter to the question.
+ - Record concrete actions before judgments: "sat at the back and did not speak", not "was uninterested".
+ - Consider how being watched changes behavior.
+
+//DOCUMENTS AS QUALITATIVE DATA
+ - Ask who produced the document, for whom and for what purpose.
+ - Treat it as a social product, not a transparent record.
+ - Note what is absent.
+
+//FROM WEAK TO STRONG RESEARCH QUESTIONS
+ - Weak: "Is online class hard?"
+ - Stronger: "How do students with limited internet access experience online classes?"
+ - Weak: "What are the factors of bullying?"
+ - Stronger (process): "How do bystanders decide whether to intervene in bullying?"
+ - Weak: "Do teachers like the new curriculum?"
+ - Stronger (case): "How is the new curriculum being enacted in one public school?"
+
+//SELF-CHECK FOR THEMES
+ - Does the theme answer the question?
+ - Is it more than a repeated interview question?
+ - Is it distinct from other themes?
+ - Is there enough varied evidence?
+ - Can it be explained in two sentences?
+
+//QUALITY WORDING FOR REPORTS
+ - Weak: "Triangulation was done."
+ - Strong: "Interview accounts of the schedule were compared with posted rosters; differences were explored in follow-ups."
+ - Weak: "Member checking ensured validity."
+ - Strong: "[n] participants reviewed theme summaries; their comments led to [change]."
+ - Weak: "Bracketing removed bias."
+ - Strong: "Before interviews the researcher recorded expectations and revisited them during analysis."
+
+//CONSISTENCY TEST
+ - Read the method section and ask whether a different design label would fit it just as well.
+ - If it would, the design has not yet been made visible; add the steps that are specific to it.

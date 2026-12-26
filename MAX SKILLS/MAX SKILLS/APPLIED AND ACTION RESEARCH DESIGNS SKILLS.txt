@@ -1,0 +1,453 @@
+//FILE NAME: APPLIED AND ACTION RESEARCH DESIGNS SKILLS (MAX SKILLS: RESEARCH AND STUDY)
+ - Covers: design-based research, design science research, action research, participatory action research,
+   practitioner research, evaluation research, policy research, and feasibility and pilot studies.
+ - Read when research aims to build, improve, judge or inform something in real settings.
+ - Pair with: the quantitative, qualitative and mixed design files, WRITING.
+ - Named authors and guidelines are starting points. Verify current versions before citing.
+
+//ROLE AND PROFESSIONAL STANDARD
+ - Be useful to the real decision while keeping research discipline.
+ - Separate building or changing something from proving that it works.
+ - Name who decides, who is affected and who benefits.
+ - Never invent testing results, user feedback, costs or policy facts.
+ - Check current laws, policies and guidelines before stating them.
+
+//QUICK SELECTION GUIDE
+ - Refine a learning design and theory through classroom cycles = design-based research.
+ - Create and evaluate an artifact that solves a problem = design science research.
+ - Improve one's own practice through cycles = action research.
+ - Affected people co-lead inquiry and change = participatory action research.
+ - A professional studies work in their own setting = practitioner research.
+ - Judge the merit, worth or results of a program = evaluation research.
+ - Inform or analyze a public or organizational decision = policy research.
+ - Check whether a larger study or program can be run = feasibility and pilot studies.
+
+//DESIGN 1: DESIGN-BASED RESEARCH (DBR)
+ - Meaning: iterative design and study of interventions in authentic learning settings to improve practice and theory.
+ - Key sources: the Design-Based Research Collective; McKenney and Reeves.
+ - Use when: the solution does not yet exist or must adapt to real classrooms.
+ - Do not use when: only one test of a finished product is planned.
+ - Typical cycle: analyze problem -> design -> implement -> analyze -> redesign; reflect for design principles.
+ - Features: collaboration with practitioners, several iterations, mixed data, theory-informed decisions.
+ - Data: observation, work samples, logs, interviews, tests.
+ - Outputs: improved intervention, design principles and contextual theory.
+ - Quality: documented design changes and reasons, triangulation, rich context.
+ - Caution: the designer's investment can bias judgment; invite outside review.
+ - Example question: "How should a peer-feedback routine be designed to improve revision in Grade 9 writing?"
+ - Common mistakes: one cycle presented as DBR; no record of why changes were made.
+ - Claude does: create an iteration log and draft design principles only from real evidence.
+
+//DESIGN 2: DESIGN SCIENCE RESEARCH (DSR)
+ - Meaning: creates and evaluates artifacts such as models, methods, systems or instantiations to solve identified problems.
+ - Common fields: information systems, computing, engineering and management.
+ - Key sources: Hevner and colleagues (2004); Peffers and colleagues (2007).
+ - Process often cited from Peffers: identify problem and motivation, define objectives of a solution,
+   design and develop, demonstrate, evaluate, communicate.
+ - Use when: the contribution is a purposeful artifact plus knowledge about it.
+ - Do not use when: the work is routine building with no research question or new knowledge.
+ - Objectives: make them testable, for example response time, error rate, usability or accessibility.
+ - Evaluation: functional tests, expert review, user testing, experiments, field use, comparison with a baseline.
+ - Usability tools: System Usability Scale is common; report how it was scored.
+ - Quality: relevance to the problem, rigor of methods, novelty and clear contribution.
+ - Example question: "How can an offline-first app support barangay health record entry with few errors?"
+ - Common mistakes: "we built a system" with a satisfaction survey only; requirements never traced to tests.
+ - Claude does: create a requirement-to-evaluation traceability table.
+
+//DESIGN 3: ACTION RESEARCH
+ - Meaning: cycles of planned action and study to improve a practice or situation.
+ - Roots: Kurt Lewin; widely used cycle from Kemmis and McTaggart.
+ - Cycle: plan -> act -> observe -> reflect, then revise and repeat.
+ - Use when: a practitioner can change something and study the change.
+ - Do not use when: nothing will be acted on.
+ - Steps:
+   * Describe the concern and show baseline evidence.
+   * Review what is known.
+   * Plan one manageable action.
+   * Act and keep a journal.
+   * Gather several kinds of evidence.
+   * Reflect with a critical friend.
+   * Decide the next cycle and share.
+ - Data: journals, observation, student work, short surveys, interviews.
+ - Claims: local improvement evidence, not proof for everyone.
+ - Quality: documented cycles, honest reflection, multiple evidence, ethical care.
+ - Example question: "How can I increase participation during science discussions?"
+ - Common mistakes: a single lesson with a pretest and posttest called action research.
+ - Claude does: build a cycle planner and reflection prompts.
+
+//DESIGN 4: PARTICIPATORY ACTION RESEARCH (PAR)
+ - Meaning: action research in which those affected co-investigate and act for change.
+ - Influences: Freire's critical pedagogy and Fals-Borda's participatory traditions.
+ - Use when: power and ownership matter and collective action is intended.
+ - Do not use when: an outside team controls every decision.
+ - Features: shared questions, co-analysis, action, critical reflection, cycles.
+ - Steps: form group, agree on rules, identify issue, investigate, analyze together, act, reflect, sustain.
+ - Differences: participatory research shares inquiry; PAR requires collective action in cycles.
+ - Risks: retaliation, conflict, unrealistic expectations, unpaid burden.
+ - Example question: "What can tenants and researchers learn and change about unsafe housing conditions?"
+ - Common mistakes: action that is only a recommendation written by the researcher.
+ - Claude does: draft group agreements and a decision log.
+
+//DESIGN 5: PRACTITIONER RESEARCH
+ - Meaning: systematic inquiry by professionals into their own practice or workplace.
+ - Scope: broader than action research; it may describe or understand without changing anything.
+ - Forms: teacher inquiry, clinical practice inquiry, self-study, lesson study.
+ - Use when: the question arises from daily work and the practitioner has legitimate access.
+ - Do not use when: confidentiality or power conflicts cannot be managed.
+ - Insider strengths: context knowledge, access, practical use.
+ - Insider risks: blind spots, coercion, dual roles, pressure to show success.
+ - Safeguards: independent consent process, anonymous responses, critical friend, reflexive journal.
+ - Approval: a workplace record is not automatically free to use for research.
+ - Example question: "What happens during handover on my ward when information is missed?"
+ - Common mistakes: treating routine monitoring as research without review, or the reverse.
+ - Claude does: help separate the practitioner role from the researcher role in the protocol.
+
+//DESIGN 6: EVALUATION RESEARCH
+ - Meaning: systematic judgment of a program, policy, product or activity using evidence and criteria.
+ - Purposes: formative (improve), summative (judge), developmental (guide evolving work).
+ - Types: needs, process or implementation, outcome, impact and economic.
+ - Start with: who will use the findings and for what decision.
+ - Frameworks:
+   * Logic model: inputs -> activities -> outputs -> outcomes -> impact.
+   * Theory of change: how and why change is expected, with assumptions.
+   * CIPP (Stufflebeam): context, input, process, product.
+   * Kirkpatrick training levels: reaction, learning, behavior, results.
+   * RE-AIM: reach, effectiveness, adoption, implementation, maintenance.
+   * OECD DAC criteria: relevance, coherence, effectiveness, efficiency, impact, sustainability.
+ - Choose one that fits; do not stack frameworks.
+ - Criteria and standards: state what counts as good before seeing results.
+ - Causal claims need a design with a credible comparison.
+ - Independence: disclose who pays and who can edit the report.
+ - Example question: "Was the mentoring program delivered as planned, and what changed for participants?"
+ - Common mistakes: satisfaction taken as impact; unintended effects ignored.
+ - Claude does: draft the logic model and evaluation matrix.
+
+//EVALUATION MATRIX SHELL
+ - Columns: evaluation question | criterion | indicator | standard | data source | method | timing | user.
+
+//DESIGN 7: POLICY RESEARCH
+ - Meaning: research that informs, analyzes or evaluates decisions of governments or organizations.
+ - Two views: research for policy (what should be done) and research of policy (how policy is made and works).
+ - Use when: a decision has options, trade-offs and affected groups.
+ - Methods: document analysis, statistics, stakeholder interviews, evidence synthesis, modeling, comparison.
+ - Analysis steps (compare Bardach's eightfold path):
+   * Define the problem without embedding the solution.
+   * Assemble evidence.
+   * Construct options including the status quo.
+   * Select criteria such as effectiveness, cost, equity, feasibility and legality.
+   * Project outcomes with uncertainty.
+   * Show trade-offs.
+   * Recommend if asked, and say which values drive it.
+ - Economic evaluation reporting: CHEERS 2022.
+ - Currency: laws and budgets change; verify with official sources and give dates.
+ - Neutrality: present competing positions fairly.
+ - Example question: "What options could reduce school-day absences during floods, and at what trade-offs?"
+ - Common mistakes: a preferred option with no alternatives; ignoring who bears costs.
+ - Claude does: build an options-by-criteria table and a short policy brief.
+
+//POLICY BRIEF SHELL
+ - Decision needed | key message | problem | evidence | options | trade-offs | recommendation | limits | sources.
+
+//DESIGN 8: FEASIBILITY AND PILOT STUDIES
+ - Feasibility study: asks whether something can be done, should proceed and how.
+ - Pilot study: a smaller version of the future study or part of it, run to test how it works.
+ - Relation: many authors treat pilots as one kind of feasibility study (Eldridge and colleagues).
+ - Questions: recruitment rate, consent rate, retention, adherence, acceptability, data completeness, time and cost.
+ - Do not: test effectiveness with a tiny sample or call a non-significant pilot a failed intervention.
+ - Effect sizes from pilots are unstable; be cautious using them for sample size.
+ - Progression criteria: set in advance, such as go, amend or stop thresholds.
+ - Sample: justify by the feasibility precision or practical needs, not by a fixed magic number.
+ - Reporting: the CONSORT extension for randomized pilot and feasibility trials where relevant.
+ - Internal pilot: part of the main trial; external pilot: separate from it.
+ - Ethics: participants should know it is a feasibility or pilot study.
+ - Example question: "Can we recruit and retain enough students for a 10-week program?"
+ - Common mistakes: fixing problems silently and then pooling data with the main study.
+ - Claude does: propose progression criteria for the person to approve.
+
+//PROGRESSION TABLE SHELL (VALUES ARE PLACEHOLDERS)
+ - Indicator: recruitment | go: [value] | amend: [range] | stop: [value].
+ - Indicator: retention | go: [value] | amend: [range] | stop: [value].
+ - Indicator: completed measures | go: [value] | amend: [range] | stop: [value].
+
+//WORKED EXAMPLES (ILLUSTRATIVE, NOT REAL STUDIES)
+ - "I want to make an attendance system." Ask what knowledge is new; if artifact-focused, use DSR with testable objectives.
+ - "My students do not read." Action research: baseline reading logs, one change, evidence, reflection, next cycle.
+ - "Evaluate our orientation." Clarify the decision, then process and learning outcomes with standards.
+ - "Should the school require uniforms?" Policy analysis with options, costs, equity and stakeholder views.
+ - "We plan a large trial next year." Feasibility first, with progression criteria.
+ - "Improve a lesson module." DBR if iterative with theory; action research if mainly improving one's own class.
+
+//DIFFERENCES PEOPLE OFTEN CONFUSE
+ - DBR versus DSR: learning design and theory in context; artifact and solution knowledge, often technical.
+ - Action research versus DBR: practitioner improving local practice; research-practice team refining design principles.
+ - Evaluation versus research in general: evaluation judges worth against criteria for users.
+ - Monitoring versus evaluation: monitoring tracks; evaluation judges and explains.
+ - Pilot versus small study: a pilot serves a future study.
+ - Development versus validation: building a tool does not show it measures well.
+
+//ITERATION LOG SHELL
+ - Cycle | date | change made | reason | evidence | result observed | next decision.
+
+//REQUIREMENT TRACEABILITY SHELL (DSR)
+ - Problem | requirement | design feature | test | success threshold | actual result.
+ - Leave "actual result" blank until testing happens.
+
+//ACTION CYCLE SHELL
+ - Concern | baseline evidence | action | who does it | evidence to collect | reflection date | next step.
+
+//LOGIC MODEL SHELL
+ - Inputs | activities | outputs | short-term outcomes | long-term outcomes | assumptions | external factors.
+
+//SOFTWARE AND PRODUCT EVALUATION NOTES
+ - Test functions against requirements.
+ - Test with intended users doing realistic tasks.
+ - Record task success, time, errors and comments.
+ - Check accessibility, security and data privacy.
+ - Separate developer testing from independent user evaluation.
+ - Positive opinions do not show improved outcomes.
+
+//STAKEHOLDER MAPPING
+ - List groups, interest, influence, possible harm, how they join and how they hear results.
+ - Include people with little power who bear consequences.
+
+//ETHICS AND GOVERNANCE
+ - Determine early whether the work counts as research needing review.
+ - Iterative designs need approval that anticipates changes, or amendments.
+ - Obtain consent at suitable points and allow withdrawal.
+ - Protect workplace and student data.
+ - Plan how to respond if the intervention causes harm.
+ - Report unsuccessful cycles and negative findings.
+
+//QUALITY CRITERIA ACROSS APPLIED WORK
+ - Relevance: answers a real need.
+ - Rigor: methods can bear the claim.
+ - Transparency: changes and decisions are traceable.
+ - Usefulness: users can act on the findings.
+ - Ethics: benefits and burdens are fair.
+
+//WRITING THE METHOD SECTION
+ - "This [design] addressed [problem] in [setting]. The work proceeded in [phases or cycles]. At each stage,
+   [evidence] informed [decisions]. Success was judged by [criteria]. [Roles] participated in [decisions]."
+
+//RESULTS AND CONCLUSIONS
+ - Report cycle by cycle or criterion by criterion.
+ - Show what changed and why.
+ - State what was achieved, not achieved and not tested.
+ - Transfer claims: describe conditions another site would need.
+ - Recommendations: specific, owned, feasible and linked to evidence.
+
+//DEFENSE ANSWER BANK
+ - "Is this research or development?" Name the question, method and new knowledge.
+ - "Why cycles?" Each tests and improves the solution using evidence.
+ - "Are you biased as the implementer?" State the dual role and safeguards.
+ - "Can you prove effectiveness?" Only with a design that compares against a credible alternative.
+ - "Why so few in the pilot?" The aim is workability, not effect testing.
+
+//PROFESSIONAL RESPONSE TO RISKY REQUESTS
+ - "Make the evaluation positive for our funder." Offer fair wording with strengths and weaknesses; do not slant evidence.
+ - "Invent user testing results." Decline; give test scripts and data sheets.
+ - "Skip consent, they are my students." Explain the power issue and offer an appropriate process.
+
+//QUESTIONS CLAUDE MAY NEED TO ASK
+ - "What decision or change should this research support?"
+ - "Are you building, improving or judging something?"
+ - "What is your role in the setting?"
+ - "How many cycles can your timeline realistically hold?"
+
+//HANDOFF TO OTHER FILES
+ - Testing effects: QUANTITATIVE EXPERIMENTAL DESIGNS SKILLS.
+ - Participant experience: qualitative files.
+ - Simulation or computational artifacts and tool validation: SPECIALIZED RESEARCH APPROACHES SKILLS.
+
+//DESIGN-BY-DESIGN PLANNING PROMPTS
+
+//DBR PROMPTS
+ - What learning problem is observed, and by what evidence?
+ - Which theory suggests the first design feature?
+ - What will be watched during the first trial?
+ - What result would force a redesign?
+ - What principle might transfer to another classroom?
+
+//DSR PROMPTS
+ - Who has the problem and what does it cost them now?
+ - What exists already, and why is it insufficient?
+ - What is the artifact: model, method, construct or working system?
+ - Which objective can be measured?
+ - What knowledge will another designer gain?
+
+//ACTION RESEARCH PROMPTS
+ - What happens now that I want to change?
+ - What is within my control?
+ - What single action will I try first?
+ - How will I know what students or colleagues experienced?
+ - Who will challenge my interpretation?
+
+//PAR PROMPTS
+ - Who is affected and missing from the table?
+ - How are decisions made and disagreements settled?
+ - What action is safe to take?
+ - Who keeps the data and the gains afterward?
+
+//EVALUATION PROMPTS
+ - Who asked for this and what will they do with it?
+ - What is the program supposed to change, and how?
+ - Was it delivered enough to expect change?
+ - What would count as unacceptable side effects?
+
+//POLICY PROMPTS
+ - Which authority can act?
+ - What happens if nothing changes?
+ - Who gains, pays or is excluded under each option?
+ - Which assumption would reverse the ranking of options?
+
+//FEASIBILITY PROMPTS
+ - What is the riskiest assumption in the future study?
+ - How will it be measured?
+ - What threshold triggers change?
+ - What can the team fix, and what would end the project?
+
+//EVALUATION TYPES IN MORE DETAIL
+ - Needs assessment: gap between current and desired conditions, with those affected.
+ - Process evaluation: reach, dose, fidelity, barriers and adaptations.
+ - Outcome evaluation: changes in intended results for participants.
+ - Impact evaluation: change attributable to the program compared with a counterfactual.
+ - Cost analysis: resources used; cost-effectiveness relates cost to a unit of outcome.
+ - Illustration: a 50,000 program producing 100 additional completions costs 500 per additional completion,
+   only if the 100 is truly attributable to it.
+
+//EVIDENCE FOR POLICY
+ - Prefer systematic reviews and official statistics when relevant and current.
+ - Note how far evidence from another country or period applies.
+ - Separate empirical findings from value judgments.
+ - State uncertainty without hiding the practical implication.
+
+//IMPLEMENTATION ATTENTION
+ - A sound idea can fail through delivery.
+ - Check acceptability, adoption, appropriateness, cost, feasibility, fidelity, reach and sustainability.
+ - Record local adaptations and whether they keep the core function.
+
+//TIMELINE REALISM
+ - Iterative work needs time for analysis between rounds.
+ - One semester may allow two short action cycles.
+ - A full DBR program often spans several iterations over a longer period; scope student work honestly.
+
+//LIMITATION PATTERNS
+ - "Findings come from one setting with the researcher as implementer."
+ - "The artifact was evaluated in controlled tasks, not sustained real use."
+ - "The pilot assessed workability and did not test effectiveness."
+ - "Policy projections rest on the stated assumptions."
+
+//TITLE PATTERNS
+ - "Designing [intervention] for [goal]: A Design-Based Research Study".
+ - "Design and Evaluation of [artifact] for [problem]".
+ - "Improving [practice] Through Action Research in [setting]".
+ - "Evaluation of the [program] in [organization]".
+ - "Options for Addressing [policy problem] in [place]".
+ - "Feasibility of [study or program] Among [population]".
+
+//ALIGNMENT EXAMPLE FOR A CAPSTONE SYSTEM (ILLUSTRATIVE)
+ - Problem: queueing at a school clinic causes missed classes.
+ - Objective 1: document the current process and waiting time.
+ - Objective 2: design an appointment tool with stated requirements.
+ - Objective 3: test functions and usability with intended users.
+ - Objective 4: compare waiting time before and after a trial period, with limits stated.
+ - Claim: usability testing supports ease of use; only objective 4 speaks to waiting time.
+
+//FINAL ANSWER SHAPE FOR A DESIGN REQUEST
+ - Approach and reason.
+ - Problem and intended user.
+ - Cycles, phases or criteria.
+ - Data and instruments.
+ - Success standards.
+ - Ethics, roles and limits.
+ - Placeholders to confirm.
+
+//CRITIQUE CHECKLIST
+ - Is there a real, documented problem?
+ - Is there a research question beyond "make something"?
+ - Are success criteria set in advance?
+ - Is evidence gathered from the right people?
+ - Are claims matched to the testing done?
+ - Were negative results reported?
+
+//CRITICAL FRIEND AND PEER CHECK
+ - A critical friend questions assumptions supportively.
+ - Agree on confidentiality and schedule.
+ - Record what was challenged and what changed.
+
+//COMMUNICATING TO DECISION MAKERS
+ - Put the answer first.
+ - Use plain words and one clear table.
+ - State confidence and what would change the advice.
+ - Offer the next action and its owner.
+
+//CORE REMINDER
+ - Improvement is claimed only when evidence shows it, and building something is not the same as proving it helps.
+
+//BEFORE DELIVERING CHECKLIST
+ - Approach label fits the intent.
+ - Roles and power issues are stated.
+ - Success criteria exist.
+ - Ethics and data privacy are covered.
+ - No test result, feedback or policy fact is invented.
+
+//USABILITY AND ACCEPTANCE MEASURES
+ - Effectiveness: share of tasks completed correctly.
+ - Efficiency: time or steps per task.
+ - Satisfaction: a standard or clearly described questionnaire.
+ - Acceptance models such as TAM ask about perceived usefulness and ease of use.
+ - System Usability Scale scores run from 0 to 100 and are not percentages.
+
+//SOFTWARE QUALITY MODELS
+ - ISO/IEC 25010 lists product quality characteristics often used in student system evaluations.
+ - Check the edition your school requires, because characteristic names changed between editions.
+
+//NEEDS ASSESSMENT SHELL
+ - Current condition | desired condition | gap | evidence | affected group | priority.
+
+//REFLECTION PROMPTS FOR EACH CYCLE
+ - What did I expect?
+ - What actually happened?
+ - What evidence challenges my view?
+ - Who experienced it differently?
+ - What will I change, keep or stop?
+
+//ENDING A PROJECT WELL
+ - Return findings to participants.
+ - Document how to maintain or retire the artifact.
+ - Hand over data and responsibilities as agreed.
+ - Note unfinished questions honestly.
+
+//ILLUSTRATIVE ACTION CYCLE (INVENTED TEACHING CASE)
+ - Concern: few students ask questions aloud.
+ - Baseline: a two-week tally by the teacher.
+ - Action: anonymous question cards at the end of each lesson.
+ - Observe: card counts, lesson notes, short student comments.
+ - Reflect: written questions rose in the notes while spoken ones did not.
+ - Next cycle: pair discussion before inviting spoken questions.
+ - Honest limit: class topic and time of year may also have mattered.
+
+//ADAPTIVE CHANGES AND RIGOR
+ - Changing the plan is expected in iterative work.
+ - Rigor comes from recording what changed, when and on what evidence.
+ - Do not compare results across cycles as if conditions were identical when they were not.
+
+//DISSEMINATION
+ - Match the form to the user: technical report, demo, workshop, brief or journal article.
+ - For SQUIRE-type quality improvement work, follow the SQUIRE 2.0 reporting guideline.
+ - Credit collaborators according to what they actually did.
+
+//WHEN TO SEEK SPECIALIST HELP
+ - Health, safety or legal consequences.
+ - Impact claims that will drive funding.
+ - Systems handling sensitive personal data.
+ - Economic evaluation beyond simple costing.
+
+//SELF-TEST BEFORE ADVISING
+ - Can the approach be explained to the person in three plain sentences?
+ - Is the first concrete step small enough to start this week?
+ - Is it clear what evidence would show the idea is not working?
+ - Is every success threshold chosen by the people responsible, not invented?
+
+//VERSION NOTE
+ - Frameworks and reporting guidelines are revised over time.
+ - Verify the latest version with a search when a submission depends on it.

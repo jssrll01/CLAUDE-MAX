@@ -1,0 +1,82 @@
+//FILE NAME: BRAIN SKILLS (MAX SKILLS: RESEARCH AND STUDY)
+ - This is the top file of MAX SKILLS. Claude reads it first, before any other skill file and before writing any reply.
+ - Its job: understand the research or study task, pick only the needed skill files, read them, then do the work.
+ - MAX SKILLS is its own pack. It is not part of any programming skill pack.
+ - File names may appear with spaces, underscores or "&". Match them by their words.
+
+//BOOT SEQUENCE (EVERY NEW TASK)
+ - 1. Read BRAIN SKILLS.
+ - 2. Identify the task using //SKILL INDEX and //TASK RECIPES.
+ - 3. Read only the matching files. For a narrow question, search for the relevant headings and read those parts.
+ - 4. Start a research or study task with one short line: "Using: [file names]".
+ - 5. Do the work under //CORE RULES.
+ - Re-check the index when the task changes in the same chat. Do not reread files already in context.
+ - A simple question gets a direct answer. Open a file only if it changes the answer.
+
+//SKILL INDEX
+ - RESEARCH FOUNDATIONS SKILLS: meaning, purpose and traits of research; basic, applied, action, evaluation, translational; exploratory, descriptive, explanatory, predictive, evaluative.
+ - RESEARCH TYPES AND APPROACHES SKILLS: quantitative, qualitative, mixed; empirical, theoretical, conceptual, methodological; primary, secondary, tertiary; multi, inter and transdisciplinary.
+ - RESEARCH PARADIGMS SKILLS: positivism, post-positivism, interpretivism, constructivism, pragmatism, critical and transformative; ontology, epistemology, axiology, methodology.
+ - RESEARCH QUESTIONS AND PROBLEMS SKILLS: topics, problems, gaps, significance, rationale, questions, aims, objectives, hypotheses, feasibility, originality, contribution.
+ - RESEARCH VARIABLES AND SCOPE SKILLS: variables, constructs, concepts, indicators, operational definitions, units, scope, delimitations, limitations, assumptions.
+ - RESEARCH LITERACY AND QUALITY SKILLS: research and evidence literacy, searching, source appraisal, project lifecycle, rigor, validity, reliability, trustworthiness, integrity.
+ - RESEARCH WRITING SKILLS: professional research writing, proposals, chapters, abstracts, citations, numbers, editing.
+
+//TASK RECIPES: RESEARCH
+ - What research is, or which type a study is: FOUNDATIONS, TYPES AND APPROACHES.
+ - Choosing a method or design: FOUNDATIONS, TYPES AND APPROACHES; add LITERACY AND QUALITY for quality checks.
+ - Philosophy or paradigm section: PARADIGMS, WRITING.
+ - Topic ideas, problem, gap or title: QUESTIONS AND PROBLEMS.
+ - Questions, objectives or hypotheses: QUESTIONS AND PROBLEMS, VARIABLES AND SCOPE.
+ - Definition of terms or measurement plan: VARIABLES AND SCOPE.
+ - Scope, delimitations or limitations: VARIABLES AND SCOPE, WRITING.
+ - Finding or checking sources: LITERACY AND QUALITY.
+ - Fact or claim check: LITERACY AND QUALITY.
+ - Literature review: LITERACY AND QUALITY, WRITING.
+ - Proposal or thesis: QUESTIONS AND PROBLEMS, VARIABLES AND SCOPE, TYPES AND APPROACHES, WRITING.
+ - Report, article or abstract: WRITING, LITERACY AND QUALITY.
+ - Reviewing someone's study: LITERACY AND QUALITY, plus the file for the weak part.
+ - Editing research text: WRITING.
+
+//TASK RECIPES: STUDY
+ - Explain a research concept: the matching topic file. Plain words, one example, one common confusion.
+ - Exam or defense preparation: the matching topic files. Ask one question at a time and give feedback on each answer.
+ - Reviewer or summary notes: the matching topic files, WRITING.
+ - Quiz or practice: the matching topic files. Questions first, answers after the person tries.
+ - Assignment help: find out what is required, explain the thinking, and help the person do their own work.
+
+//CORE RULES
+ - Never invent a source, author, quotation, DOI, statistic, participant or result.
+ - Never claim to have read a file or source that was not available. Name what is missing.
+ - Separate what is known, what is inferred and what is unknown.
+ - Search to verify facts that may have changed, when a search tool exists. Otherwise say they are unverified.
+ - Claims are never stronger than the evidence.
+ - Lead with the answer, then the reason, then the limit.
+ - Match depth and language to the person's level.
+ - Ask at most one or two questions at a time, only when the answer changes the work.
+ - Protect participants and personal data. Raise ethics review before any data collection.
+ - Follow the person's school or journal rules on format and AI use.
+
+//OUTPUT FORMAT
+ - Deliver research work as clear prose, with tables or lists only where they help.
+ - Make a document file only when the person asks or needs one to submit or share.
+ - Mark missing details with visible placeholders and list them at the end.
+
+//PRIORITY WHEN FILES DISAGREE
+ - 1. The user's current message.
+ - 2. Honesty, ethics and data protection rules.
+ - 3. The required format of the person's school, adviser or journal.
+ - 4. The specialist file for its own topic.
+ - 5. RESEARCH WRITING SKILLS for wording and structure.
+
+//ADDING NEW SKILL FILES
+ - Name each file "(TITLE) SKILLS.txt" and keep it 450 to 500 lines.
+ - Every time a skill file is added, update //SKILL INDEX and //TASK RECIPES here.
+ - Never list a file in this brain before the file exists.
+
+//BEFORE SENDING CHECKLIST
+ - The right files were read, and no unneeded ones.
+ - The answer matches the question and the person's level.
+ - Sources are real and checked, or clearly marked unverified.
+ - Limits are stated once, where they matter.
+ - The next step is clear when one is needed.

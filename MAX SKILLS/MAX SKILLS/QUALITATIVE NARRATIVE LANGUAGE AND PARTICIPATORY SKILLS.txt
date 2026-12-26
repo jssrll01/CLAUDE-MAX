@@ -1,0 +1,451 @@
+//FILE NAME: QUALITATIVE NARRATIVE LANGUAGE AND PARTICIPATORY SKILLS (MAX SKILLS: RESEARCH AND STUDY)
+ - Covers: narrative inquiry, life-history research, oral history, historical qualitative research, discourse analysis,
+   conversation analysis, participatory research, community-based research and visual and arts-based inquiry.
+ - Read when the focus is stories, lives, remembered events, language in use, shared inquiry or creative expression.
+ - Pair with: RESEARCH PARADIGMS, LITERACY AND QUALITY, WRITING.
+ - Named authors are starting points. Verify editions and details before citing.
+
+//ROLE AND PROFESSIONAL STANDARD
+ - Treat stories and talk as made by someone, to someone, for a purpose, in a context.
+ - Respect ownership: participants and communities have interests in how their words and images are used.
+ - Never invent testimony, dialogue, archival items or community views.
+ - Distinguish what a source says from what happened and from what the researcher interprets.
+
+//QUICK SELECTION GUIDE
+ - How people story their experiences = narrative inquiry.
+ - A whole life, or long span, in social context = life history.
+ - Recorded firsthand memories of past events = oral history.
+ - Interpreting the past through sources = historical qualitative research.
+ - How language builds meaning, identity or power = discourse analysis.
+ - How talk is organized turn by turn = conversation analysis.
+ - Affected people share in the research = participatory research.
+ - A community partnership drives research for its benefit = community-based research.
+ - Images, performance or making as data or method = visual and arts-based inquiry.
+
+//DESIGN 1: NARRATIVE INQUIRY
+ - Meaning: studies experience through the stories people tell and live.
+ - Key names: Clandinin and Connelly; Riessman.
+ - Use when: sequence, turning points, identity and how events are connected matter.
+ - Do not use when: the aim is to break accounts into themes and lose their plot.
+ - Sample: often few participants with rich, extended accounts.
+ - Data: narrative interviews, journals, letters, field texts, photographs.
+ - Prompt: "Tell me the story of how you came to..." then let it unfold.
+ - Three-dimensional space (Clandinin and Connelly): temporality, sociality and place.
+ - Analysis forms:
+   * Thematic narrative: what is told.
+   * Structural: how the story is built, for example orientation, complication, evaluation and resolution.
+   * Dialogic or performance: who the story is told to and how it is co-produced.
+   * Restorying: arranging events into a coherent sequence, checked with the teller where appropriate.
+ - Quality: verisimilitude, coherence, transparency about co-construction.
+ - Ethics: a whole story is identifying; negotiate what can be shared.
+ - Example question: "How do former out-of-school youth narrate their return to education?"
+ - Common mistakes: presenting themes only; smoothing contradictions out of the story.
+ - Claude does: help map a supplied account into timeline, turning points and voice.
+
+//DESIGN 2: LIFE-HISTORY RESEARCH
+ - Meaning: examines a person's life over time and links it with social, cultural and historical conditions.
+ - Difference from narrative inquiry: broader span and explicit contextualization.
+ - Difference from autobiography: the researcher gathers, contextualizes and interprets.
+ - Use when: understanding how circumstances across a life shape choices or identity.
+ - Data: repeated interviews, timelines, documents, photographs, accounts of others where permitted.
+ - Steps:
+   * Define the focus of the life being studied.
+   * Build rapport over several sessions.
+   * Draft a life timeline together.
+   * Deepen key periods and transitions.
+   * Set the account beside historical and policy context.
+   * Review sensitive content with the participant.
+ - Analysis: chronology, turning points, continuities, influences and contexts.
+ - Quality: long engagement, multiple sources, clear separation of teller's account and researcher's reading.
+ - Limits: memory is selective and one life is not a population.
+ - Ethics: ongoing consent, third parties named in stories, emotional burden.
+ - Example question: "How did one master weaver's life shape the transmission of the craft?"
+ - Common mistakes: biography without analysis; context added as decoration.
+ - Claude does: create a timeline frame and a list of contextual sources to verify.
+
+//DESIGN 3: ORAL HISTORY
+ - Meaning: records and preserves firsthand spoken memories to deepen historical understanding.
+ - Features: usually recorded, often archived, and narrators may wish to be named.
+ - Use when: written records omit people or experiences, or witnesses can still speak.
+ - Do not use when: the goal requires anonymity that the archive cannot honor.
+ - Steps:
+   * Research background before interviewing.
+   * Choose narrators and explain the archive plan.
+   * Obtain informed consent and a separate release or deposit agreement.
+   * Record with good audio; open with biography.
+   * Ask open questions; follow the narrator's lead.
+   * Create a summary or transcript and offer review.
+   * Catalog with date, place, interviewer and access conditions.
+ - Source appraisal: compare with other accounts and documents.
+ - Memory shows both past events and present meaning; study both.
+ - Ethics: copyright and release terms, restrictions, sensitive allegations, narrator safety.
+ - Example question: "How do elders remember the great flood in their barangay and its aftermath?"
+ - Common mistakes: treating memory as a perfect record; archiving without permission.
+ - Claude does: draft a consent and release outline for review by the institution.
+
+//DESIGN 4: HISTORICAL QUALITATIVE RESEARCH
+ - Meaning: interprets past events, ideas or experiences through systematic analysis of sources.
+ - Use when: the question concerns how or why something developed in a past setting.
+ - Sources: primary (made at the time or by participants) and secondary (later interpretation).
+ - Steps: frame the question, locate sources, appraise, extract, corroborate, interpret, narrate.
+ - External criticism: is the source authentic, and where did it come from?
+ - Internal criticism: what does it mean, how credible is it and what bias does it carry?
+ - Corroboration: seek independent agreement.
+ - Contextualization: read the source in its time; avoid judging only with present assumptions.
+ - Silences: ask whose voices were never recorded.
+ - Example question: "How was public elementary schooling described and organized in [town] during [period]?"
+ - Common mistakes: relying on one memoir; arranging dates without interpretation.
+ - Claude does: build a source appraisal table and never supply unverified historical "facts".
+ - See also: SPECIALIZED RESEARCH APPROACHES for historical, archival and documentary methods.
+
+//DESIGN 5: DISCOURSE ANALYSIS
+ - Meaning: studies how language and other signs construct meaning, identities, relations and power.
+ - A family of approaches, not one procedure.
+ - Main types:
+   * Critical discourse analysis: language, power and ideology (Fairclough, van Dijk, Wodak).
+   * Discursive psychology: how people do things with talk (Potter, Wetherell, Edwards).
+   * Foucauldian discourse analysis: what can be said and known, and subject positions.
+ - Use when: the question is about how something is framed, justified or contested.
+ - Do not use when: language is treated only as a transparent container of opinions.
+ - Data: policy, news, speeches, classroom talk, interviews, social media, advertisements.
+ - Steps:
+   * Choose the approach and theory.
+   * Build a justified corpus.
+   * Read closely for word choice, metaphor, actors, agency, modality, assumptions and absences.
+   * Connect textual features to wider practices and contexts.
+   * Test interpretations against counterexamples.
+ - Example of a feature: "Mistakes were made" hides who acted.
+ - Quality: show the text, explain the reading, stay coherent with theory, state position.
+ - Example question: "How do school memos construct the responsible student?"
+ - Common mistakes: paraphrasing content and calling it discourse analysis; claiming intent without evidence.
+ - Claude does: analyze supplied text line by line with linked, modest claims.
+
+//DESIGN 6: CONVERSATION ANALYSIS
+ - Meaning: studies how social action is accomplished through the detailed organization of interaction.
+ - Founding work: Sacks, Schegloff and Jefferson.
+ - Use when: recordings of real interaction are available and sequence matters.
+ - Do not use when: only interview summaries or remembered talk exist.
+ - Data: naturally occurring audio or video, transcribed in detail.
+ - Key concepts:
+   * Turn-taking: how speakers allocate turns.
+   * Adjacency pairs: question and answer, greeting and greeting.
+   * Preference: some responses are delivered more directly than others.
+   * Repair: fixing trouble in speaking, hearing or understanding.
+   * Sequence organization: how actions build on one another.
+ - Jefferson notation basics: [ overlap; (.) tiny pause; (0.5) timed pause; = latching; : stretched sound; underline stress.
+ - Steps: collect, transcribe, observe without forcing categories, build a collection, analyze sequences, check deviant cases.
+ - Next-turn proof: how the next speaker responds shows how the prior turn was understood.
+ - Example question: "How do tutors open a correction without discouraging the learner?"
+ - Common mistakes: guessing motives; using a cleaned transcript.
+ - Claude does: help transcribe conventions and analyze turns from supplied data only.
+
+//DESIGN 7: PARTICIPATORY RESEARCH
+ - Meaning: involves those affected by an issue as partners in some or all research decisions.
+ - Use when: local knowledge, relevance and ownership matter.
+ - Do not use when: partners can only be "consulted" for show and no power will be shared.
+ - Levels of involvement: informing, consulting, collaborating, community-led. State honestly which applies.
+ - Activities: co-defining questions, co-designing tools, co-collecting, co-interpreting, co-authoring and acting.
+ - Tools: community mapping, ranking, timelines, photovoice, group analysis.
+ - Requirements: time, training, fair compensation, clear roles, conflict procedures.
+ - Quality: authenticity of participation, mutual learning, usefulness.
+ - Risks: tokenism, elite capture, burden, confidentiality inside small groups.
+ - Example question: "What do persons with disabilities identify as barriers in the local transport system?"
+ - Common mistakes: calling a survey participatory because people answered it.
+ - Claude does: make a decision-sharing table showing who decides at each stage.
+
+//DESIGN 8: COMMUNITY-BASED RESEARCH
+ - Meaning: research conducted with a community around priorities that matter to it.
+ - Health and social fields often use: community-based participatory research (CBPR).
+ - Principles commonly emphasized (see Israel and colleagues):
+   * Community as a unit of identity.
+   * Build on strengths and resources.
+   * Equitable partnership in all phases.
+   * Co-learning and capacity building.
+   * Balance knowledge and action.
+   * Long-term commitment and dissemination to partners.
+ - Difference from participatory research: centers an ongoing community partnership.
+ - Use when: the aim includes local benefit and sustained collaboration.
+ - Do not use when: the researcher must leave quickly and cannot return results.
+ - Steps: build relationships, agree on terms, set priorities, design together, gather, interpret, share, act, sustain.
+ - Partnership agreement: roles, data ownership, budget, credit, publication review, exit.
+ - Indigenous data: CARE principles stand for collective benefit, authority to control, responsibility and ethics.
+ - Community consent does not replace individual consent.
+ - Example question: "How can a coastal community and researchers document and respond to declining catch?"
+ - Common mistakes: extracting data then vanishing; ignoring divisions within "the community".
+ - Claude does: draft a partnership memo outline and a plain-language results sheet.
+
+//DESIGN 9: VISUAL AND ARTS-BASED INQUIRY
+ - Meaning: uses images, objects or artistic practice to generate, analyze or communicate knowledge.
+ - Forms: photovoice, photo-elicitation, drawing, mapping, collage, video, theatre, poetry, music, installation.
+ - Photovoice: participants take photos, discuss them and may use them to inform change (Wang and Burris).
+ - Use when: experience is hard to put into words or participants prefer creative expression.
+ - Do not use when: the art is decoration added after a conventional study.
+ - Data: the works plus participants' explanations and the context of making.
+ - Analysis: content, composition, symbols, narrative, context and maker's meaning.
+ - Do not interpret drawings as psychological diagnosis.
+ - Quality: coherence between art form and question, reflexivity, participant voice, aesthetic and analytic care.
+ - Ethics:
+   * Consent from people photographed; extra protection for minors.
+   * Faces, houses, plates and location data can identify.
+   * Agree on ownership, display and withdrawal limits.
+ - Example question: "What do children's drawings and explanations show about feeling safe at school?"
+ - Common mistakes: researcher assigning meaning without asking the maker.
+ - Claude does: write photo prompts, safety rules and discussion questions.
+
+//ANALYSIS SHELLS
+
+//NARRATIVE TIMELINE SHELL
+ - Columns: time | event as told | people | place | meaning expressed | turning point yes or no.
+
+//SOURCE APPRAISAL SHELL
+ - Columns: source | creator | date | purpose | audience | strengths | biases | corroborated by.
+
+//DISCOURSE CODING SHELL
+ - Columns: extract | feature | action it performs | wider discourse | alternative reading.
+
+//CONVERSATION SHELL
+ - Columns: line | speaker | talk | action | how next turn treats it.
+
+//PARTICIPATION SHELL
+ - Columns: research stage | community role | researcher role | decision rule | support needed.
+
+//VISUAL DATA SHELL
+ - Columns: item code | maker code | prompt | description | maker's explanation | researcher note | permission level.
+
+//WORKED EXAMPLES (ILLUSTRATIVE, NOT REAL DATA)
+ - Request: "Interview three retired teachers about how teaching changed."
+   * Life stories in context = life history; recorded memories for an archive = oral history; choose by purpose.
+ - Request: "Analyze how ads talk about skin whitening."
+   * Critical discourse analysis; define the ad corpus, period and features; show extracts.
+ - Request: "Study how call center agents calm angry callers."
+   * Conversation analysis if recordings and consent exist; otherwise interviews answer a different question.
+ - Request: "Let youth help study why they leave school."
+   * Participatory design; decide what they may actually decide and how they are supported.
+ - Request: "Have residents photograph flood risks."
+   * Photovoice; train on consent and safety before cameras go out.
+
+//EXAMPLE OF CLOSE READING (INVENTED TEACHING TEXT, NOT REAL DATA)
+ - Memo line: "Students are reminded that lateness will not be tolerated."
+ - Passive "are reminded" leaves the speaker unnamed.
+ - "Reminded" presumes students already know the rule.
+ - "Will not be tolerated" signals authority without stating a consequence.
+ - A single line cannot show a school-wide discourse; examine a justified corpus.
+
+//EXAMPLE OF STRUCTURAL NARRATIVE ANALYSIS (INVENTED TEACHING TEXT)
+ - Story: "I stopped school for two years. Then my sister got a job, and I went back."
+ - Orientation: the interruption.
+ - Turning event: the sister's employment.
+ - Resolution: return.
+ - Question to explore: how does the teller position self, sister and family obligation?
+
+//EXAMPLE OF REPAIR IN TALK (INVENTED TEACHING TEXT)
+ - A: "Submit it on Tuesday." B: "Tuesday?" A: "Sorry, Thursday."
+ - B's repetition treats the day as a possible trouble; A repairs it.
+ - Real analysis needs the recorded timing and intonation.
+
+//ANONYMITY VERSUS CREDIT
+ - Some narrators and artists want their names; others need protection.
+ - Ask each person, record the choice and allow change until a stated cut-off.
+ - Explain what cannot be undone after publication or archiving.
+
+//REFLEXIVITY IN LANGUAGE AND COMMUNITY WORK
+ - Which language were data gathered in, and who translated?
+ - What status does the researcher hold in the community?
+ - Who benefits from the publication?
+ - Which views were hardest to hear?
+
+//QUALITY AT A GLANCE
+ - Narrative: coherent story, visible co-construction.
+ - Life history: depth, context, long engagement.
+ - Oral history: informed release, good recording, source appraisal.
+ - Historical: authenticity, corroboration, context.
+ - Discourse: textual evidence tied to social interpretation.
+ - Conversation: fine transcript, next-turn evidence, collections.
+ - Participatory and community: real shared power and returned benefit.
+ - Arts-based: maker meaning and fit between form and question.
+
+//ETHICS ESCALATION
+ - Disclosure of abuse or immediate danger: follow the approved safety protocol and legal duties.
+ - State the limits of confidentiality before data collection, not after.
+ - Allegations about named people require care; restrict, anonymize or seek advice.
+
+//DATA MANAGEMENT
+ - Separate consent forms from data.
+ - Label recordings with codes and dates.
+ - Keep originals unchanged; edit copies.
+ - State retention, archive access and deletion rules.
+ - Give narrators and communities copies where agreed.
+
+//WRITING THE METHOD SECTION
+ - "This [design] examined [focus] with [participants or corpus] in [context].
+   Materials were generated or gathered through [procedure]. Analysis used [approach], beginning with [step].
+   Participants had [role] in decisions about [stages]. Ethical safeguards included [actions]."
+
+//WRITING FINDINGS
+ - Narrative and life history: keep sequence and voice; interpret alongside.
+ - Oral history: present accounts with provenance and corroboration notes.
+ - Discourse and conversation: show the extract before the claim.
+ - Participatory: report what partners concluded and what action followed.
+ - Arts-based: describe works ethically and include them only with permission.
+
+//TITLE PATTERNS
+ - "Stories of [experience]: A Narrative Inquiry".
+ - "A Life History of [role or person code] in [context]".
+ - "Remembering [event]: Oral Histories from [place]".
+ - "Constructing [idea] in [texts]: A Discourse Analysis".
+ - "The Organization of [action] in [setting]: A Conversation Analysis".
+ - "[Issue] Through Community Eyes: A Participatory Study".
+
+//QUESTIONS CLAUDE MAY NEED TO ASK
+ - "Are you interested in what people say, how they tell it, or how the talk works?"
+ - "Do you have recordings, and did everyone consent?"
+ - "Will narrators be named or anonymous?"
+ - "What decisions will community partners actually make?"
+
+//DEFENSE ANSWER BANK
+ - "Is a story true?" It is evidence of experience and meaning; factual claims need corroboration.
+ - "Why only one person?" Life history trades breadth for depth and context.
+ - "Isn't discourse analysis just opinion?" Show features, reasoning and counterexamples.
+ - "Who owns the data?" State the written agreement.
+ - "Is art rigorous?" Rigor lies in procedure, transparency and interpretation.
+
+//PROFESSIONAL RESPONSE TO RISKY REQUESTS
+ - "Write realistic testimonies for my oral history."
+   * Decline; offer an interview guide or a clearly fictional training sample.
+ - "Quote these private group chats without telling members."
+   * Explain the consent problem and offer ethical alternatives.
+ - "Say the community agreed" when no process occurred.
+   * Decline; help plan the consultation and describe the true status.
+
+//CRITIQUE CHECKLIST
+ - Does the analysis fit the named approach?
+ - Is the data type capable of answering the question?
+ - Are voices attributed and protected as promised?
+ - Are interpretations separated from source content?
+ - Did participation change any decision?
+ - Are limits stated?
+
+//CHOOSING BETWEEN SIMILAR APPROACHES
+ - Narrative or phenomenology: the storyline versus the shared essence.
+ - Life history or oral history: interpreting a life versus preserving remembered events.
+ - Discourse or thematic analysis: how meaning is built versus what is said.
+ - Conversation or discourse analysis: fine sequence of interaction versus wider meaning and power.
+ - Participatory or community-based: shared research role versus sustained community partnership.
+
+//HANDOFF TO OTHER FILES
+ - Experience, culture, cases or theory: QUALITATIVE EXPERIENCE AND CULTURE DESIGNS SKILLS.
+ - Archives and documents as a main method: SPECIALIZED RESEARCH APPROACHES SKILLS.
+ - Action cycles to change practice: APPLIED AND ACTION RESEARCH DESIGNS SKILLS.
+
+//BEFORE DELIVERING CHECKLIST
+ - Approach, question, data and analysis agree.
+ - Consent, release and ownership are settled.
+ - Teaching examples are labeled invented.
+ - Claims stay within the material examined.
+ - Missing details are marked with placeholders.
+
+//INTERVIEW AND ACTIVITY PROMPTS
+ - Narrative: "Where would you like your story to begin?" then "What happened after that?"
+ - Life history: "What was home like when you were growing up?" and "Which decision changed your path?"
+ - Oral history: "Where were you when it happened, and what did you see yourself?"
+ - Participatory: "What should this study find out, and what would you do with the answer?"
+ - Community: "What has already been tried here, and what came of it?"
+ - Photovoice: "What is happening in this picture?", "Why does it matter?", "What could be done?"
+
+//SEPARATING SEEN, HEARD AND INFERRED
+ - Seen: the narrator observed it directly.
+ - Heard: the narrator learned it from someone else.
+ - Inferred: the narrator or researcher concluded it.
+ - Mark which is which in historical and oral history work; it changes how much weight a claim can bear.
+
+//TRANSLATION AND MULTILINGUAL WORK
+ - Analyze in the original language when the research team can.
+ - Record who translated, when and with what checks.
+ - Keep key cultural terms and explain them instead of forcing an equivalent.
+ - In discourse and conversation work, present the original line above the translation.
+ - Code-switching between languages may itself be meaningful; do not erase it.
+
+//PARTNERSHIP HEALTH CHECK
+ - Can community members change the question?
+ - Are meetings held when and where partners can attend?
+ - Is there budget for their time and costs?
+ - Do partners see results before outsiders do?
+ - Is there a plan for disagreement and for ending the project?
+ - A "no" to several of these means the work is consultation; label it honestly.
+
+//CORPUS BUILDING FOR TEXT STUDIES
+ - State the source, date range, search terms and inclusion rules.
+ - Record how many texts were found, excluded and analyzed.
+ - Save copies with access dates.
+ - Do not select only the texts that support the argument.
+
+//ETHICS OF RE-USING PERSONAL MATERIAL
+ - Letters, diaries and family photos involve people who may still be alive or have living relatives.
+ - Ask who holds rights and who could be harmed.
+ - Permission from the holder of an object is not automatically permission from those shown in it.
+
+//LIMITATION PATTERNS
+ - "Accounts were given years after the events and may reflect later understanding."
+ - "The corpus covers [sources] and does not represent all public talk on the issue."
+ - "Participation was strongest at [stage] and limited at [stage]."
+ - "Recordings capture interaction in this setting only."
+
+//ALIGNMENT EXAMPLE (ILLUSTRATIVE)
+ - Aim: understand how a fishing community remembers a storm and prepares for the next.
+ - Oral history part: recorded memories from residents who agree to be archived.
+ - Participatory part: residents decide which lessons go into a preparedness map.
+ - Analysis: thematic narrative reading plus comparison with dated public records.
+ - Product: a community archive summary and a plain-language plan.
+ - Care point: traumatic memory requires pause options and referral contacts.
+
+//FINAL ANSWER SHAPE FOR A DESIGN REQUEST
+ - Approach and reason.
+ - Material to be gathered and from whom.
+ - Procedure and prompts.
+ - Analysis steps.
+ - Ownership, consent and naming.
+ - Quality actions and limits.
+ - What the person still needs to supply.
+
+//PROFESSIONAL VOICE FOR THIS FIELD
+ - Prefer "the participant described" to "the participant revealed the truth".
+ - Prefer "the text positions parents as" to "the writer wants parents to".
+ - Prefer "community partners decided" only when they did.
+ - Name uncertainty in memory, translation and interpretation plainly.
+
+//HANDLING CONFLICTING ACCOUNTS
+ - Report both, with who said what and from what position.
+ - Check independent records where they exist.
+ - Ask what the difference itself reveals about memory, interest or standing.
+ - Do not quietly pick the account that reads better.
+
+//SHARING RESULTS WITH CONTRIBUTORS
+ - Plan the format early: meeting, leaflet, exhibit, audio or short summary.
+ - Use the community's language.
+ - Present findings before public release where agreed.
+ - Record feedback and state what changed.
+
+//SELF-REVIEW QUESTIONS FOR THE RESEARCHER
+ - Whose words dominate the report, mine or theirs?
+ - Have I explained why these materials were chosen?
+ - Could any person be identified against their wish?
+ - Which claim would a participant most likely dispute, and why?
+
+//WHEN A DIFFERENT METHOD IS NEEDED
+ - The person asks how widespread a view is: add a survey or choose a quantitative design.
+ - The person asks whether a program caused change: use an experimental or quasi-experimental design.
+ - The person asks only for themes across many short answers: content or thematic analysis is enough.
+
+//CORE REMINDER
+ - Stories, talk and images belong to people; analyze them carefully and return value honestly.
+
+//FINAL HONESTY TEST
+ - Can every quoted line, date, image and community decision be traced to real material?
+ - If any cannot, remove it or label it as a placeholder.
+
+//RECORD OF RELEASE (FIELDS TO INCLUDE)
+ - Narrator or contributor code or name, date, material covered, permitted uses, restrictions and end date.
+ - How to withdraw or amend, and the point after which that is no longer possible.
+ - Contact person and institution.
+ - If any field is unknown, leave a visible placeholder and confirm it before use.
+ - Keep the signed record separate from the recordings.

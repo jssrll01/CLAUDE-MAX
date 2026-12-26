@@ -1,0 +1,459 @@
+//FILE NAME: QUANTITATIVE EXPERIMENTAL DESIGNS SKILLS (MAX SKILLS: RESEARCH AND STUDY)
+ - Covers: experimental research, true, quasi and pre-experimental designs, randomized controlled trials, factorial and repeated-measures designs.
+ - Read when a researcher delivers or studies an intervention, treatment, program or manipulated condition.
+ - Pair with: VARIABLES AND SCOPE, LITERACY AND QUALITY, WRITING.
+ - Named guidelines and authors are starting points. Verify current versions before citing.
+
+//ROLE AND PROFESSIONAL STANDARD
+ - Think like a trialist: protect the comparison, because the comparison carries the causal claim.
+ - Ask "What else could explain this result?" before and after designing.
+ - Never help hide failed outcomes, switch primary outcomes silently or remove inconvenient participants.
+ - Never invent randomization lists presented as already used, results, effect sizes or approvals.
+ - Raise ethics review and consent before any intervention reaches people.
+
+//LOGIC OF CAUSAL DESIGN
+ - Cause must come before effect.
+ - Cause and effect must vary together.
+ - Plausible rival explanations must be ruled out or made unlikely.
+ - The counterfactual question: what would have happened to the same units without the treatment?
+ - A control or comparison condition is the stand-in for that unseen outcome.
+ - Random assignment makes groups alike on average, including on unmeasured traits.
+
+//DESIGN NOTATION
+ - R = random assignment; O = observation or measurement; X = treatment; dash = no treatment.
+ - Read each row as one group, left to right in time.
+ - Example: R O X O over R O - O is a randomized pretest-posttest control group design.
+
+//THREATS TO INTERNAL VALIDITY
+ - History: an outside event occurs during the study.
+ - Maturation: participants change naturally with time.
+ - Testing: the pretest itself changes later scores.
+ - Instrumentation: the measure, rater or device drifts.
+ - Regression to the mean: extreme scorers drift toward average.
+ - Selection: groups differ from the start.
+ - Attrition: dropout differs between groups.
+ - Diffusion: the control group picks up the treatment.
+ - Compensatory behavior: controls try harder, or give up.
+ - Expectancy: participants or assessors respond to what they expect.
+
+//OTHER VALIDITY TYPES
+ - External: to whom, where and when the result may apply.
+ - Construct: whether the treatment and measures truly represent the intended ideas.
+ - Statistical conclusion: whether the data analysis supports the inference.
+
+//QUICK SELECTION GUIDE
+ - Can units be randomly assigned and conditions controlled? Choose a true experiment or RCT.
+ - Intervention exists but random assignment is not possible? Choose a strong quasi-experiment.
+ - Only one group and limited resources? Call it pre-experimental and limit claims.
+ - Two or more factors and their interaction matter? Choose factorial.
+ - Each participant experiences several conditions or times? Consider repeated measures.
+
+//DESIGN 1: EXPERIMENTAL RESEARCH (GENERAL)
+ - Meaning: deliberately changes one or more conditions and measures the outcome under controlled comparison.
+ - Essential parts: manipulation, control, comparison and, for true experiments, random assignment.
+ - Variables: independent (manipulated), dependent (measured), control (held constant), extraneous (possible noise).
+ - Settings: laboratory gives control; field gives realism; online gives reach with less control.
+ - Steps:
+   * State the causal question and theory of how the treatment should work.
+   * Define the treatment precisely: content, dose, duration, deliverer and materials.
+   * Define the control: nothing, usual practice, waitlist, placebo or active alternative.
+   * Choose a primary outcome and its measurement time before starting.
+   * Plan sample size, assignment, blinding and analysis.
+   * Pilot the procedure, then run it with a written protocol.
+   * Record fidelity: whether the treatment was delivered as planned.
+ - Manipulation check: confirm the condition was perceived or received as intended.
+ - Common mistakes: vague treatment ("enhanced teaching"); unequal attention between groups; no fidelity record.
+ - Claude does: write the protocol table and name the most dangerous rival explanation.
+
+//DESIGN 2: TRUE EXPERIMENTAL DESIGN
+ - Meaning: an experiment in which units are randomly assigned to conditions.
+ - Forms:
+   * Pretest-posttest control group: R O X O / R O - O.
+   * Posttest-only control group: R X O / R - O.
+   * Solomon four-group: adds unpretested groups to detect pretest effects; needs more participants.
+ - Use when: random assignment is feasible and ethical.
+ - Do not use when: withholding the treatment is harmful or assignment cannot be controlled.
+ - Assignment methods:
+   * Simple randomization: may give unequal groups in small studies.
+   * Block randomization: keeps group sizes balanced over time.
+   * Stratified randomization: balances key traits.
+   * Cluster randomization: assigns whole classes, clinics or villages.
+ - Random selection is different: it affects generalization, not group equivalence.
+ - Analysis: ANCOVA on posttest adjusting for pretest is usually more precise than comparing gain scores.
+ - Baseline: describe groups; do not test randomized baseline differences to "prove" randomization worked.
+ - Clustered assignment: analyze at the level that respects clustering and inflate sample size for it.
+ - Example question: "Does retrieval practice improve quiz scores compared with rereading?"
+ - Claim language: "the intervention increased [outcome] under these conditions", when conduct was sound.
+ - Common mistakes: alternating assignment called random; teacher choosing who joins which group.
+ - Claude does: propose a reproducible randomization procedure and who should hold the list.
+
+//DESIGN 3: QUASI-EXPERIMENTAL DESIGN
+ - Meaning: evaluates an intervention without full random assignment.
+ - Use when: intact groups, policies or natural rollouts make randomization impossible.
+ - Main designs:
+   * Nonequivalent control group: O X O / O - O with intact groups.
+   * Interrupted time series: many observations before and after one intervention point.
+   * Comparative interrupted time series: adds an untreated series.
+   * Difference-in-differences: compares change in treated and untreated groups.
+   * Regression discontinuity: assignment by a cutoff score.
+   * Matched or propensity-weighted comparison: balances measured traits only.
+ - Stepped-wedge note: groups cross over in a sequence that is often randomized; then it is a randomized design.
+ - Key assumptions:
+   * Difference-in-differences needs comparable trends without treatment.
+   * Regression discontinuity needs no manipulation of the score around the cutoff.
+   * Interrupted time series needs no other shock at the same time.
+ - Steps: choose the best comparison, collect pre-intervention data, test assumptions, adjust, run sensitivity checks.
+ - Reporting guide: TREND is widely used for nonrandomized evaluations.
+ - Example question: "Did the new tutoring schedule change failure rates compared with a similar school?"
+ - Claim language: "evidence suggests an effect, assuming [assumption]".
+ - Common mistakes: one pretest only, treated as proof of parallel trends; ignoring who chose to join.
+ - Claude does: state the identifying assumption in one plain sentence.
+
+//DESIGN 4: PRE-EXPERIMENTAL DESIGN
+ - Meaning: intervention study lacking a credible control for major rival explanations.
+ - Forms:
+   * One-shot case study: X O.
+   * One-group pretest-posttest: O X O.
+   * Static-group comparison: X O / - O with no pretest or assignment.
+ - Use when: exploring feasibility, early development or very limited settings.
+ - Do not use when: the goal is to claim effectiveness.
+ - Weaknesses: history, maturation, testing, regression to the mean and selection remain open.
+ - Improvements:
+   * Add a second pretest to see natural change.
+   * Add a comparison group.
+   * Add an outcome that the treatment should not affect.
+   * Add follow-up measurement.
+ - Analysis: paired change with interval for one group; report individual change, not only the mean.
+ - Claim language: "scores were higher after the program", never "because of the program".
+ - Common mistakes: paired t test presented as proof of effectiveness.
+ - Claude does: say the design is weak, kindly and clearly, and offer the best feasible upgrade.
+
+//DESIGN 5: RANDOMIZED CONTROLLED TRIAL
+ - Meaning: a prospective trial that randomly assigns participants or clusters to intervention and control arms.
+ - Types: parallel, cluster, crossover, factorial, waitlist, pragmatic and explanatory.
+ - Aim types: superiority, noninferiority and equivalence; margins are set before data.
+ - Protocol elements:
+   * Eligibility, intervention, comparator, outcomes and timeline.
+   * Sample size with assumptions.
+   * Sequence generation and allocation concealment.
+   * Blinding of participants, providers, assessors and analysts where possible.
+   * Harms monitoring and stopping rules.
+   * Statistical analysis plan.
+ - Allocation concealment hides the next assignment from recruiters; blinding hides it after assignment.
+ - Registration: register trials publicly before enrolling the first participant.
+ - Analysis populations:
+   * Intention-to-treat: analyze as randomized; main approach for superiority.
+   * Per-protocol: those who followed the plan; useful secondary view, important in noninferiority.
+ - Missing outcomes: plan prevention first, then principled methods and sensitivity analyses.
+ - Reporting: CONSORT 2025 for trial reports, SPIRIT 2025 for protocols, plus relevant extensions.
+ - Flow diagram: screened, excluded, randomized, received, lost and analyzed.
+ - Ethics: genuine uncertainty about which arm is better, informed consent, ethics approval, safety reporting.
+ - Common mistakes: subgroup fishing; outcome switching; calling any two-group study an RCT.
+ - Claude does: draft the protocol skeleton and flag items only the team can decide.
+
+//DESIGN 6: FACTORIAL DESIGNS
+ - Meaning: studies two or more independent variables (factors) at once, each with two or more levels.
+ - Notation: a 2 x 3 design has two factors, with 2 and 3 levels, giving 6 cells.
+ - Use when: the question asks whether the effect of one factor depends on another.
+ - Do not use when: the sample cannot support the number of cells or the combinations are unethical.
+ - Key ideas:
+   * Main effect: the average effect of one factor across levels of the others.
+   * Interaction: the effect of one factor changes with the level of another.
+   * Simple effect: the effect of one factor at a single level of another.
+ - Forms: between-subjects, within-subjects, mixed (split-plot) and fractional factorial.
+ - Fractional factorial: tests a planned subset of cells and gives up some interactions, which become confounded.
+ - Steps:
+   * State each factor, its levels and why each is included.
+   * Predict the interaction pattern before data.
+   * Randomize to cells and keep cell sizes balanced.
+   * Plan power for the interaction, which usually needs far more participants than a main effect.
+   * Plot cell means with intervals.
+ - Analysis: factorial ANOVA or regression with interaction terms; follow with planned contrasts.
+ - Reading rule: when an important interaction exists, interpret main effects with caution.
+ - Example question: "Do feedback type and feedback timing jointly affect writing scores?"
+ - Claim language: "the effect of timing differed by feedback type".
+ - Common mistakes: comparing p values across cells instead of testing the interaction.
+ - Claude does: draw the cell table and state what each effect would mean in words.
+
+//DESIGN 7: REPEATED-MEASURES DESIGNS
+ - Meaning: the same units are measured under multiple conditions or at multiple times.
+ - Use when: individual differences are large, participants are scarce or change within persons is of interest.
+ - Do not use when: a treatment leaves lasting effects that contaminate the next condition.
+ - Forms: within-subject conditions, pre-post-follow-up, crossover and mixed between-within designs.
+ - Advantages: each participant serves as a comparison, often raising precision.
+ - Order threats: practice, fatigue, boredom, carryover and sensitization.
+ - Controls:
+   * Randomize condition order.
+   * Counterbalance orders, using a Latin square when conditions are many.
+   * Add washout periods where effects fade.
+   * Use parallel test forms to limit memory effects.
+ - Analysis:
+   * Two measurements: paired t test or Wilcoxon signed-rank.
+   * Three or more: repeated-measures ANOVA, Friedman test or linear mixed models.
+   * Sphericity: check for three or more levels; apply Greenhouse-Geisser or Huynh-Feldt correction if violated.
+   * Mixed models handle unequal timing and some missing data under stated assumptions.
+ - Effect size: state how the standardizer was computed; paired and independent d values are not interchangeable.
+ - Example question: "Does reaction time differ across quiet, music and speech conditions?"
+ - Claim language: "performance differed across conditions within participants".
+ - Common mistakes: analyzing repeated scores as independent observations.
+ - Claude does: propose the order scheme and list likely carryover problems.
+
+//WORKED EXAMPLES (ILLUSTRATIVE SCENARIOS, NOT REAL STUDIES)
+
+//EXAMPLE A: CLASSROOM INTERVENTION WITH TWO INTACT SECTIONS
+ - Request: "I will test a gamified app on my two math sections. Is that a true experiment?"
+ - Answer: no, if students were not randomly assigned; flipping a coin for two sections does not fix it.
+ - Why: with one section per condition, section and teacher effects cannot be separated from the app.
+ - Best label: quasi-experimental nonequivalent control group design.
+ - Upgrades: pretest both, same teacher and time allotment, fidelity log, several sections per condition.
+ - Ethics: offer the app to the comparison section afterward if it proves useful.
+ - Honest claim: "Gain differed between sections; other section differences may contribute."
+
+//EXAMPLE B: ONE GROUP, PRE AND POST
+ - Request: "Scores rose after our seminar, so it worked, right?"
+ - Answer: the rise is real in the data, but its cause is open.
+ - Rivals: familiarity with the test, other lessons, natural growth, volunteer motivation.
+ - Upgrade: comparison group or two pretests.
+
+//EXAMPLE C: FACTORIAL
+ - Request: "Test lighting and background noise on reading comprehension."
+ - Design: 2 (lighting) x 2 (noise), participants randomized to four cells.
+ - Hypothesis: noise lowers scores more under dim light.
+ - Plan: power the interaction, standardize passages and time of day.
+
+//EXAMPLE D: CROSSOVER
+ - Request: "Compare two study methods with only 24 participants."
+ - Design: each person uses both methods on matched material in randomized order.
+ - Concern: learning from the first method may carry into the second.
+ - Fix: different but equated content, washout where sensible, test for order effects and report them.
+
+//SAMPLE SIZE AND POWER
+ - Inputs: smallest effect worth detecting, outcome variability, alpha, power (often .80 or .90) and allocation.
+ - Source of effect size: practical importance first; prior research second; never wishful numbers.
+ - Pilot estimates of effect are unstable; do not rest the whole calculation on them.
+ - Design effect for clusters: 1 + (m - 1) x ICC, where m is average cluster size.
+ - Attrition allowance: divide required n by the expected retention proportion.
+ - Example: 100 needed and 80 percent retention means recruit 125.
+ - Report every assumption so another person can reproduce the number.
+
+//ANALYSIS PLAN TEMPLATE
+ - Primary outcome, measure and time point.
+ - Primary comparison and estimand: what quantity, for whom, handling which intercurrent events.
+ - Model and covariates.
+ - Secondary outcomes and how multiplicity is handled.
+ - Subgroups declared in advance with reasons.
+ - Missing data approach and sensitivity analyses.
+ - Software and version.
+ - Deviations: record what changed, when and why.
+
+//BLINDING AND BIAS CONTROL
+ - Single, double or triple labels are unclear; say exactly who was blind to what.
+ - When the intervention is obvious, blind the outcome assessor.
+ - Use objective or automated scoring where valid.
+ - Give comparison arms similar contact time when attention itself could matter.
+ - Keep the same instruments, settings and schedule across arms.
+
+//FIDELITY RECORD
+ - Sessions planned and delivered.
+ - Duration and content of each.
+ - Attendance per participant.
+ - Departures from the script.
+ - Contamination noticed between groups.
+ - Deliverer training and checks.
+
+//ETHICS IN INTERVENTION RESEARCH
+ - Approval before recruitment; amendments before changes.
+ - Voluntary consent, right to withdraw and no penalty.
+ - Guardian permission and child assent for minors.
+ - Risk assessment, adverse event procedure and referral path.
+ - Fair access for controls where appropriate, such as waitlist delivery.
+ - Protect identities; store the linking key separately from data.
+
+//METHOD SECTION MODEL
+ - "A [design] was used to test whether [intervention] changed [primary outcome] compared with [comparator].
+   [Units] were [assigned how] to [conditions]. Outcomes were measured at [times] using [instrument].
+   [Who] was blinded to [what]. The planned analysis was [model]. The main threat to inference was [threat]."
+
+//RESULTS SENTENCE PATTERNS
+ - "At [time], the intervention group scored [difference] points higher (95% CI [low, high])."
+ - "There was evidence of an interaction between [A] and [B], F([df1], [df2]) = [value], p = [value]."
+ - "[n] of [n] randomized participants provided primary outcome data."
+ - Report harms and unfavorable outcomes with the same care as benefits.
+
+//DEFENSE ANSWER BANK
+ - "Why is this quasi-experimental?" Because groups existed before the study and were not randomly assigned.
+ - "How did you control extraneous variables?" Name each, the control used and what remains.
+ - "Why a control group?" It estimates what would have happened without the treatment.
+ - "What if both groups improved?" Compare the amount of change and consider shared causes.
+ - "Can this be generalized?" Only to similar units, settings and delivery conditions.
+
+//CRITIQUE CHECKLIST FOR AN EXPERIMENT
+ - Was assignment truly random and concealed?
+ - Were groups treated equally apart from the intervention?
+ - How many dropped out, from which arm and why?
+ - Was the primary outcome declared beforehand?
+ - Were clustering and repeated measures respected in analysis?
+ - Are effect sizes and intervals given?
+ - Is the practical value discussed, including cost and burden?
+ - Who funded or developed the intervention, and could that bias results?
+
+//DESIGN COMPARISON SUMMARY
+ - Pre-experimental: little control; exploratory only.
+ - Quasi-experimental: comparison without full randomization; causal claim depends on assumptions.
+ - True experimental: random assignment; strong internal validity when well run.
+ - RCT: registered, protocol-driven randomized evaluation, common in health and policy.
+ - Factorial: efficiency and interactions.
+ - Repeated measures: precision within persons, with order risks.
+
+//BEFORE DELIVERING CHECKLIST
+ - Design label matches how units actually got their condition.
+ - Treatment and comparator can be replicated from the description.
+ - One primary outcome is identified.
+ - Threats to validity are listed with specific controls.
+ - Sample size logic includes clustering and attrition.
+ - Ethics and registration needs are stated.
+ - No result, approval or number is made up.
+
+//QUASI-EXPERIMENT DEEPER GUIDE
+
+//DIFFERENCE-IN-DIFFERENCES
+ - Data needed: outcomes before and after for both a treated and an untreated group.
+ - Estimate: (treated after - treated before) - (comparison after - comparison before).
+ - Arithmetic illustration: treated 60 to 72 is +12; comparison 61 to 66 is +5; difference-in-differences is 7.
+ - Check: plot several pre-periods for both groups.
+ - Staggered start dates need estimators designed for them; simple two-way fixed effects can mislead.
+ - Also check whether group membership changes because of the program.
+
+//INTERRUPTED TIME SERIES
+ - Needs many time points before and after; a handful is not a series.
+ - Model level change and slope change at the interruption.
+ - Handle autocorrelation and seasonality.
+ - Ask what else happened in the same month.
+
+//REGRESSION DISCONTINUITY
+ - Units above or below a cutoff receive the program, such as an entrance score.
+ - Estimate applies near the cutoff, not to everyone.
+ - Check for bunching of scores at the cutoff and jumps in baseline traits.
+ - Sharp design: the cutoff fully decides treatment. Fuzzy design: it changes the probability.
+
+//MATCHING AND PROPENSITY SCORES
+ - A propensity score is the estimated probability of receiving treatment given measured traits.
+ - Uses: matching, weighting, stratification.
+ - Check balance after adjustment with standardized differences.
+ - Check overlap; do not compare units that have no counterpart.
+ - It cannot balance what was never measured.
+
+//RANDOMIZATION IN PRACTICE
+ - Generate the sequence with software and record the seed and method.
+ - Let someone independent of recruitment hold the sequence.
+ - Reveal assignment only after consent and baseline measurement.
+ - Small classroom study option: stratify by pretest level, then randomize within each level.
+ - Never reassign because a group "looks weak".
+
+//INTERNAL VALIDITY THREAT AND REMEDY PAIRS
+ - History: concurrent control group, shared schedule.
+ - Maturation: control group, short and matched timeline.
+ - Testing: posttest-only or Solomon design, parallel forms.
+ - Instrumentation: rater training, calibration, identical tools.
+ - Regression to the mean: randomize among extreme scorers.
+ - Selection: randomization, or baseline adjustment.
+ - Attrition: reminders, follow-up, sensitivity analysis.
+ - Diffusion: cluster assignment, separate schedules.
+ - Expectancy: blinding, neutral instructions.
+
+//NONINFERIORITY AND EQUIVALENCE
+ - Failing to find a difference does not show two treatments are alike.
+ - Noninferiority asks whether the new option is not worse by more than a set margin.
+ - Equivalence asks whether the difference lies within margins on both sides.
+ - Justify the margin from practical importance before data.
+ - Poor adherence can falsely make arms look similar; report it openly.
+
+//INTERIM LOOKS AND STOPPING
+ - Repeatedly testing while data accumulate inflates false positives.
+ - Plan interim analyses and boundaries in advance.
+ - Safety monitoring may justify stopping; record the decision and who made it.
+
+//TABLE SHELLS
+ - Baseline table: characteristic by arm, descriptive only.
+ - Outcome table: arm means or counts, adjusted difference, 95% CI, p value.
+ - Harms table: event type by arm.
+ - Fidelity table: sessions, dose received, departures.
+ - Flow diagram counts: assessed, excluded with reasons, randomized, allocated, followed, analyzed.
+
+//READING A RESULT PROFESSIONALLY
+ - Start with the size of the difference in real units.
+ - Then give the uncertainty range.
+ - Then judge practical value against a threshold stated beforehand.
+ - Then report the p value.
+ - A wide interval covering both benefit and harm means the study is inconclusive.
+ - A tiny but precise effect may be real and still not worth the cost.
+
+//WHEN AN EXPERIMENT IS NOT APPROPRIATE
+ - Harmful exposures cannot be assigned.
+ - The intervention is already universal with no rollout variation.
+ - The question concerns meaning or experience.
+ - The program is still being invented; use design-based or design science research first.
+ - Delivery is not yet workable; run a feasibility or pilot study first.
+
+//QUESTIONS CLAUDE MAY NEED TO ASK
+ - "How will participants end up in each condition?"
+ - "What will the comparison group receive during the same period?"
+ - "Which single outcome matters most?"
+ - "How many classes, sites or people can you actually reach?"
+ - "Has an ethics or school committee approved this?"
+
+//PROFESSIONAL RESPONSE TO COMMON REQUESTS
+ - "Just say my intervention was effective."
+   * Offer the strongest wording the evidence supports and explain the gap.
+ - "Remove the students who did not improve."
+   * Decline; offer transparent exclusion rules applied without looking at outcomes and report both analyses if justified.
+ - "Make the p value significant."
+   * Decline manipulation; help interpret the estimate and plan a better powered follow-up.
+ - "I already collected data with no control."
+   * Salvage honestly: describe change, list rivals, frame as preliminary evidence.
+
+//ALIGNMENT MATRIX FOR INTERVENTION STUDIES
+ - Columns: question | hypothesis | conditions | outcome | instrument | timing | model | table.
+ - Each hypothesis maps to exactly one primary test or one declared family of tests.
+ - Each outcome has a direction considered beneficial.
+
+//HANDOFF TO OTHER FILES
+ - Early workability testing: APPLIED AND ACTION RESEARCH DESIGNS SKILLS (feasibility and pilot).
+ - Understanding how participants experienced an intervention: MIXED METHODS DESIGNS SKILLS (embedded design).
+ - Repeating an earlier experiment: SPECIALIZED RESEARCH APPROACHES SKILLS (replication).
+ - No assigned treatment: QUANTITATIVE NONEXPERIMENTAL DESIGNS SKILLS.
+
+//CORE REMINDER
+ - The strength of a causal claim is earned by the comparison, the conduct and the honesty of the report.
+
+//EXAMPLE E: CLUSTER TRIAL REASONING
+ - Request: "I will randomize 6 classrooms of 40 students to two reading programs. So n = 240?"
+ - Answer: there are 240 students but only 6 randomized units.
+ - With average cluster size 40 and an ICC of 0.10, the design effect is 1 + 39 x 0.10 = 4.9.
+ - Effective sample size is about 240 / 4.9, or roughly 49.
+ - The ICC here is assumed for illustration; find a justified value for the real outcome.
+ - Advice: add classrooms rather than students per classroom, use baseline covariates and plan the analysis.
+
+//EXAMPLE F: WAITLIST CONTROL
+ - Request: "I cannot deny students the reading program."
+ - Option: randomize the order of access; the waiting group serves as comparison until its turn.
+ - Limits: long-term effects cannot be compared once everyone has received the program.
+ - Watch for waiting students seeking similar help elsewhere.
+
+//OUTCOME SELECTION RULES
+ - Choose outcomes the intervention could plausibly change within the study period.
+ - Prefer measures not built by the intervention developer alone.
+ - Include a near measure (what was taught) and, where possible, a transfer measure (new material).
+ - Define the direction, unit, time and scoring of each.
+ - Add a measure of harm or burden, such as time cost or stress.
+
+//PROTOCOL WRITING ORDER
+ - 1. Question and hypothesis.
+ - 2. Participants and setting.
+ - 3. Intervention and comparator.
+ - 4. Outcomes and timing.
+ - 5. Sample size.
+ - 6. Assignment and blinding.
+ - 7. Data management and analysis.
+ - 8. Ethics, safety and dissemination.
+ - A protocol written before data is the best defense against accusations of convenient choices.

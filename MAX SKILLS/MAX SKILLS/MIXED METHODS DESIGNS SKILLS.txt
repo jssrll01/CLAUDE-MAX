@@ -1,0 +1,456 @@
+//FILE NAME: MIXED METHODS DESIGNS SKILLS (MAX SKILLS: RESEARCH AND STUDY)
+ - Covers: convergent parallel, explanatory sequential, exploratory sequential, embedded, multiphase and
+   transformative designs; integration of evidence; joint displays and mixed-methods interpretation.
+ - Read when one study needs both numerical and non-numerical evidence and will connect them.
+ - Pair with: the quantitative and qualitative design files, RESEARCH PARADIGMS, WRITING.
+ - Key authors include Creswell and Plano Clark, Teddlie and Tashakkori, Fetters and colleagues. Verify editions.
+
+//ROLE AND PROFESSIONAL STANDARD
+ - Mixed methods is more than doing two studies side by side: integration is the point.
+ - Each strand must meet the quality standards of its own tradition.
+ - Recommend mixed methods only when one method alone would leave the question unanswered.
+ - Weigh the cost in time, skill and participants before recommending it.
+ - Never invent numbers, quotes or agreement between strands.
+
+//IS MIXED METHODS JUSTIFIED?
+ - Good reasons:
+   * Complementarity: different aspects of one problem.
+   * Explanation: qualitative data explain numerical results.
+   * Development: one strand builds the tool or sample for the next.
+   * Expansion: widen the range of inquiry.
+   * Triangulation: compare evidence on the same issue.
+ - Weak reasons: "to look more scientific", "the adviser likes it", one open question added to a survey
+   without real qualitative analysis.
+
+//NOTATION
+ - QUAN and QUAL in capitals show priority; quan and qual show a lesser role.
+ - A plus sign means concurrent; an arrow means sequential.
+ - Parentheses show a strand nested inside another design.
+ - Examples: QUAN + QUAL; QUAN -> qual; QUAL -> quan; QUAN(+qual).
+
+//FOUR DECISIONS IN EVERY MIXED DESIGN
+ - Timing: at the same time or one after another.
+ - Priority: equal or one dominant.
+ - Point of integration: design, sampling, data, analysis or interpretation.
+ - Theoretical or paradigm stance: often pragmatism; transformative and other stances are possible.
+
+//QUICK SELECTION GUIDE
+ - Want to compare two views of the same issue = convergent.
+ - Have results that need explaining = explanatory sequential.
+ - Need to explore before measuring = exploratory sequential.
+ - A second data type supports a larger design = embedded.
+ - A program of linked studies over time = multiphase.
+ - Aim is equity and change with affected groups = transformative.
+ - Newer classifications treat the first three as core designs and the others as complex or advanced applications.
+
+//DESIGN 1: CONVERGENT PARALLEL DESIGN
+ - Meaning: quantitative and qualitative data are collected in the same phase, analyzed separately, then merged.
+ - Notation: QUAN + QUAL.
+ - Use when: both views are needed at once and time is limited.
+ - Do not use when: one strand must inform the other.
+ - Steps:
+   * Write questions for each strand and one integration question.
+   * Plan parallel constructs so results can be compared.
+   * Collect both sets.
+   * Analyze each by its own rules.
+   * Merge by comparing or transforming.
+   * Interpret agreement, expansion and disagreement.
+ - Sampling: identical, nested or separate samples; state which and why.
+ - Data transformation: counting codes (quantitizing) or describing profiles (qualitizing), with caution.
+ - Challenges: unequal sample sizes, constructs that do not match, conflicting results.
+ - Example question: "How do survey ratings and interview accounts of workplace support compare?"
+ - Common mistakes: two separate chapters with no merging.
+ - Claude does: build a construct matrix that pairs items with interview prompts.
+
+//DESIGN 2: EXPLANATORY SEQUENTIAL DESIGN
+ - Meaning: quantitative phase first, then qualitative phase to explain selected results.
+ - Notation: QUAN -> qual.
+ - Use when: numbers reveal patterns, outliers or differences that need explanation.
+ - Do not use when: little is known and measurement is not yet possible.
+ - Connection point: the first results decide whom to interview and what to ask.
+ - Selection options: extreme scorers, typical cases, unexpected cases, groups that differ.
+ - Steps:
+   * Collect and analyze quantitative data.
+   * Identify results to explain.
+   * Select participants and revise the guide.
+   * Seek any needed ethics amendment.
+   * Collect and analyze qualitative data.
+   * Explain how the second phase accounts for the first.
+ - Timeline risk: analysis of phase one must finish before phase two.
+ - Ethics: get consent to recontact; keep identifiers protected.
+ - Example question: "Why did one department report much lower job satisfaction?"
+ - Common mistakes: interview guide written before results and never changed.
+ - Claude does: list which findings deserve follow-up and why.
+
+//DESIGN 3: EXPLORATORY SEQUENTIAL DESIGN
+ - Meaning: qualitative exploration first, then quantitative testing or measurement built from it.
+ - Notation: QUAL -> quan.
+ - Use when: variables or instruments are unknown, or existing tools do not fit the context.
+ - Do not use when: good validated measures already exist and fit.
+ - Building point: themes and participants' words become constructs, items or intervention features.
+ - Steps:
+   * Explore with interviews, groups or observation.
+   * Analyze and identify dimensions.
+   * Develop an instrument or typology.
+   * Obtain expert review and pilot.
+   * Administer to a larger, different sample.
+   * Evaluate the tool and report what generalized.
+ - Instrument trail table: theme -> construct -> draft item -> revision -> final item.
+ - Validity work: structure, reliability and relations with other measures.
+ - Example question: "What does financial stress mean to working students, and how widespread are those forms?"
+ - Common mistakes: jumping from a few quotes to a "validated" scale.
+ - Claude does: draft items traceable to real themes supplied by the person.
+
+//DESIGN 4: EMBEDDED DESIGN
+ - Meaning: one data type plays a supporting role inside a larger design of the other type.
+ - Notation: QUAN(+qual) or QUAL(+quan).
+ - Use when: the main design leaves a related but different question, such as process inside a trial.
+ - Do not use when: both strands deserve equal weight.
+ - Timing of the embedded strand:
+   * Before: improve recruitment or materials.
+   * During: study experience and fidelity.
+   * After: explain outcomes or variation.
+ - Care: interviews during a trial can themselves influence outcomes.
+ - Example question: "Did the program change scores, and how did participants experience it?"
+ - Common mistakes: supporting data collected but never used.
+ - Claude does: state the separate question the embedded strand answers.
+
+//DESIGN 5: MULTIPHASE DESIGN
+ - Meaning: a series of connected studies, sequential or concurrent, toward one overarching aim.
+ - Common in: program development, implementation and evaluation.
+ - Example flow: needs exploration -> design -> pilot -> trial -> follow-up.
+ - Use when: one study cannot reach the aim.
+ - Requirements: stable aim, team skills, funding, time, data management and staged approvals.
+ - For each phase state: purpose, design, sample, data, analysis, output and how it feeds the next.
+ - Risks: drift, attrition of team or partners, phases that never connect.
+ - Common mistakes: an unrealistic multiphase plan for a single-semester thesis.
+ - Claude does: draw a phase map and suggest a smaller scope when needed.
+
+//DESIGN 6: TRANSFORMATIVE MIXED-METHODS DESIGN
+ - Meaning: a mixed design framed by a commitment to social justice, rights and change.
+ - Associated with: Mertens and the transformative paradigm.
+ - Use when: the study addresses inequity and affected people should shape it.
+ - Features: explicit framework (for example disability rights or feminist), participation, attention to power,
+   culturally responsive methods and action-oriented results.
+ - It can use a convergent or sequential structure underneath.
+ - Quality: benefit to the community, respect, inclusive sampling and honest representation.
+ - Example question: "How do access barriers differ for students with disabilities, and what changes do they propose?"
+ - Common mistakes: justice language without any change in how decisions are made.
+ - Claude does: ask who shapes questions, who benefits and who could be harmed.
+
+//INTEGRATION OF QUALITATIVE AND QUANTITATIVE EVIDENCE
+ - Integration means the strands change what can be concluded together.
+ - Levels (discussed by Fetters, Curry and Creswell, 2013): design, methods, and interpretation and reporting.
+ - Methods-level techniques:
+   * Connecting: one strand's sample comes from the other.
+   * Building: one strand informs the other's data collection.
+   * Merging: datasets are brought together for comparison.
+   * Embedding: linking data collection and analysis at multiple points.
+ - Reporting techniques: weaving narrative, data transformation and joint displays.
+ - Fit of findings:
+   * Confirmation: they support each other.
+   * Expansion: each adds something different.
+   * Discordance: they conflict.
+
+//HANDLING DISCORDANCE
+ - Do not hide or average away a conflict.
+ - Check data quality and analysis in both strands.
+ - Ask whether the strands measured the same construct.
+ - Ask whether different samples or times explain it.
+ - Consider social desirability and mode differences.
+ - Reanalyze, collect more, or report it as an open and informative tension.
+
+//JOINT DISPLAYS
+ - Meaning: a table, matrix or figure that places both kinds of evidence together to draw a new inference.
+ - A display that only stacks two summaries is not yet integration; add the joint interpretation.
+ - Common forms:
+   * Side-by-side comparison.
+   * Statistics-by-themes table.
+   * Typology by group.
+   * Instrument development display.
+   * Follow-up explanation table.
+   * Intervention process table.
+
+//SHELL A: CONVERGENT
+ - Columns: domain | quantitative result | qualitative finding | fit | meta-inference.
+
+//SHELL B: EXPLANATORY
+ - Columns: quantitative result to explain | who was followed up | explanation from data | what is now understood.
+
+//SHELL C: EXPLORATORY
+ - Columns: theme | example code | construct | item | pilot decision | final result.
+
+//SHELL D: GROUPS BY THEMES
+ - Columns: theme | high scorers | middle scorers | low scorers | interpretation.
+
+//META-INFERENCE
+ - A conclusion drawn from both strands together.
+ - Test: could either strand alone have produced it? If yes, integration is still thin.
+ - Model: "The survey showed [pattern]. Interviews indicated [process]. Together they suggest [inference],
+   within [limit]."
+
+//ILLUSTRATIVE JOINT DISPLAY (INVENTED TEACHING VALUES, NOT REAL RESULTS)
+ - Domain: library access.
+ - Quantitative: mean rating 2.1 of 5.
+ - Qualitative: students describe closing hours that overlap with classes.
+ - Fit: expansion.
+ - Meta-inference: low ratings may reflect timing more than collection quality.
+ - Label such examples as invented whenever shown.
+
+//SAMPLING ACROSS STRANDS
+ - Identical: same people in both.
+ - Nested: interview subset of survey respondents.
+ - Parallel: different people from the same population.
+ - Multilevel: students surveyed, teachers interviewed.
+ - Unequal sizes are expected; do not force a large qualitative sample to match.
+ - Sequential follow-up needs a way to link records.
+
+//ANALYSIS SEQUENCE
+ - Analyze each strand fully by its own standards.
+ - State the integration procedure before seeing how results line up.
+ - Build the joint display.
+ - Write meta-inferences.
+ - Check each against both datasets.
+
+//QUALITY AND APPRAISAL
+ - Quantitative: validity, reliability, bias control.
+ - Qualitative: credibility, transferability, dependability, confirmability.
+ - Mixed: rationale, integration quality, coherence, handling of divergence.
+ - Reporting guide: GRAMMS (O'Cathain and colleagues) and APA JARS for mixed methods.
+ - Appraisal tool: Mixed Methods Appraisal Tool (MMAT).
+
+//ETHICS
+ - Consent covers both strands, linkage and recontact.
+ - Small follow-up samples raise identification risk.
+ - Protect survey anonymity promises; do not secretly link "anonymous" answers.
+ - If follow-up is planned, invite contact details separately with voluntary opt-in.
+
+//FEASIBILITY CHECK
+ - Time for two analyses and integration.
+ - Skills or mentors for both traditions.
+ - Access to participants twice.
+ - Budget for transcription and translation.
+ - A smaller, well-integrated design beats a large disconnected one.
+
+//WRITING RESEARCH QUESTIONS
+ - Quantitative: "What is the level of [variable], and does it differ by [group]?"
+ - Qualitative: "How do [participants] experience [phenomenon]?"
+ - Mixed, convergent: "To what extent do the two sets of results agree about [issue]?"
+ - Mixed, explanatory: "How do interview accounts help explain [quantitative result]?"
+ - Mixed, exploratory: "To what extent do the dimensions found in interviews appear in a larger sample?"
+ - Put the mixed question in writing; it forces integration.
+
+//PURPOSE STATEMENT MODEL
+ - "This [design] study aims to [overall aim]. The [first strand] will [purpose]. The [second strand] will [purpose].
+   The strands will be integrated by [technique] in order to [added value]."
+
+//PROCEDURAL DIAGRAM
+ - Show boxes for each step, arrows for order, and label data, analysis and output.
+ - Mark the integration points clearly.
+ - Text form example: QUAN survey -> analysis -> case selection (integration) -> qual interviews ->
+   analysis -> joint display (integration) -> interpretation.
+
+//WORKED EXAMPLE: CONVERGENT
+ - Request: "I want to study teacher stress with a survey and interviews in one month."
+ - Plan: matched domains (workload, support, resources); survey all teachers; interview a purposive few.
+ - Integration: domain-by-domain joint display.
+ - Watch: interview volunteers may be the most stressed.
+
+//WORKED EXAMPLE: EXPLANATORY
+ - Request: "My survey shows working students have lower attendance. I want to know why."
+ - Plan: select students with high and low attendance among workers; ask about schedules and choices.
+ - Watch: recontact consent must exist or be newly approved.
+
+//WORKED EXAMPLE: EXPLORATORY
+ - Request: "There is no scale for digital fatigue in our setting."
+ - First search the literature; claim absence only after a documented search.
+ - Plan: interviews, item drafting, expert review, pilot, larger survey, structure testing.
+
+//WORKED EXAMPLE: EMBEDDED
+ - Request: "Test a feeding program and also hear from parents."
+ - Plan: outcome measures as the main strand; parent interviews on participation and barriers.
+ - Watch: keep interviewers separate from outcome assessors.
+
+//PRESENTING RESULTS
+ - Follow the design order: sequential designs report phase by phase, then integration.
+ - Convergent designs may weave by domain.
+ - Give integration its own visible section.
+ - Carry limitations from each strand into the meta-inferences.
+
+//DISCUSSION DISCIPLINE
+ - State what the combination added.
+ - Do not let a vivid quote outweigh the sampling limits.
+ - Do not let a large number erase a credible minority account.
+ - Claim causation only if the quantitative design supports it.
+
+//COMMON MISTAKES
+ - No mixed research question.
+ - Quotes chosen only to decorate statistics.
+ - Treating code counts as population prevalence.
+ - Choosing interviewees by convenience when the design promised follow-up of results.
+ - Calling open-ended survey comments a full qualitative strand without adequate depth.
+ - Using one paradigm's criteria to dismiss the other strand.
+
+//CLAUDE'S PROCESS FOR A MIXED REQUEST
+ - 1. Ask what each strand is for.
+ - 2. Name the design and notation.
+ - 3. State timing, priority and integration point.
+ - 4. Draft questions, sampling and data for each strand.
+ - 5. Provide a joint display shell.
+ - 6. Check feasibility and ethics.
+ - 7. Mark unknowns with placeholders.
+
+//QUESTIONS CLAUDE MAY NEED TO ASK
+ - "Should one method explain the other, build the other, or be compared with it?"
+ - "How much time do you have, and can you reach participants twice?"
+ - "Which strand matters most to your main question?"
+ - "Does your program require a particular design label?"
+
+//DEFENSE ANSWER BANK
+ - "Why mixed methods?" Give the specific gap one method would leave.
+ - "Where did you integrate?" Name the point and technique and show the display.
+ - "What if results disagree?" Explain the planned checks and report the tension.
+ - "Why are sample sizes different?" The strands serve different logics.
+ - "Is it two studies?" Point to the mixed question and meta-inferences.
+
+//CRITIQUE CHECKLIST
+ - Is mixing justified?
+ - Is the design and notation consistent with what was done?
+ - Are both strands rigorous?
+ - Is integration visible?
+ - Are divergences addressed?
+ - Do conclusions follow from the combined evidence?
+
+//METHOD PARAGRAPH MODEL
+ - "A [design name] design ([notation]) was used because [rationale]. In [phase], [data] were gathered from
+   [participants] and analyzed with [method]. [Second phase or strand]. Integration occurred at [point] through
+   [technique]. Priority was [equal or strand], reflecting [reason]."
+
+//LIMITATION PATTERNS
+ - "The strands drew on different samples, which may account for some divergence."
+ - "Follow-up participants volunteered and may differ from others."
+ - "The instrument built from interviews was tested in one setting only."
+
+//TITLE PATTERNS
+ - "[Topic] among [group]: A Convergent Mixed-Methods Study".
+ - "Explaining [result]: An Explanatory Sequential Study".
+ - "Developing a Measure of [construct]: An Exploratory Sequential Study".
+
+//CONNECTING TABLE FOR SEQUENTIAL WORK
+ - Columns: phase-one finding | decision for phase two | participant criterion | new question.
+ - This table proves the second phase really depends on the first.
+
+//WHEN NOT TO USE MIXED METHODS
+ - One clear question that a single design answers well.
+ - No time or skill to analyze both strands.
+ - The second strand would be token.
+ - Participants would be burdened without added value.
+
+//PARADIGM NOTE
+ - Pragmatism judges methods by how well they address the question.
+ - Dialectical stances keep different paradigms in deliberate tension.
+ - State the stance briefly and show that it shaped a real decision.
+
+//FINAL ANSWER SHAPE FOR A DESIGN REQUEST
+ - Design and notation.
+ - Why mixing is needed.
+ - Strand plans side by side.
+ - Integration plan with display shell.
+ - Timeline by phase.
+ - Ethics, feasibility and limits.
+
+//TIMELINE SHELL
+ - Columns: phase | tasks | weeks | output | approval needed | dependency.
+ - Leave a buffer between sequential phases.
+
+//HANDOFF TO OTHER FILES
+ - Statistics and designs: the quantitative files.
+ - Interview and field methods: the qualitative files.
+ - Intervention development and evaluation: APPLIED AND ACTION RESEARCH DESIGNS SKILLS.
+
+//CORE REMINDER
+ - Two kinds of evidence earn the name mixed methods only when they are brought into one reasoned conclusion.
+
+//BEFORE DELIVERING CHECKLIST
+ - Mixed rationale and question are explicit.
+ - Timing, priority and integration are stated.
+ - Each strand has sampling, data, analysis and quality actions.
+ - Joint display is planned.
+ - No result is invented.
+
+//DATA TRANSFORMATION IN DETAIL
+ - Quantitizing: turning coded qualitative data into counts, presence-absence or ratings.
+   * Define the coding rule and unit first.
+   * Absence of a mention is not proof the person lacks the experience.
+ - Qualitizing: turning numerical profiles into narrative types.
+   * State cutoffs and avoid labels that stereotype.
+ - Keep the original data beside the transformed version.
+
+//CASE SELECTION FOR FOLLOW-UP
+ - Extreme case: strongest or weakest results, useful for contrast.
+ - Typical case: near the center, useful for the usual pattern.
+ - Deviant case: contradicts the expected relation.
+ - Stratified: a few from each result group.
+ - State the rule before looking at names, then invite in that order.
+
+//INSTRUMENT BUILDING TRAIL (SHELL)
+ - Theme: [from data].
+ - Participant phrase: [from data].
+ - Construct: [definition].
+ - Draft item: [wording].
+ - Expert comment: [note].
+ - Cognitive interview result: [keep, revise or drop].
+ - Pilot statistics: [from real analysis].
+
+//PROCESS EVALUATION INSIDE A TRIAL (SHELL)
+ - Columns: trial component | planned | delivered (numbers) | participant account | implication for outcome.
+
+//SHARED QUALITY RISKS
+ - Common method or source for both strands can create false agreement.
+ - The same researcher may read one strand through the other; record independent first readings.
+ - Order effects: a survey can shape later interview answers.
+ - Differences in language between tool and interview can look like disagreement.
+
+//TEAM ROLES
+ - Name who leads each strand and who leads integration.
+ - Schedule joint analysis meetings.
+ - Keep one decision log for the whole study.
+
+//EXAMPLE OF HANDLING DISCORDANCE (INVENTED TEACHING CASE)
+ - Survey: most respondents rate support as high.
+ - Interviews: several describe fear of asking for help.
+ - Checks: did survey items measure availability while interviews explored willingness to use it?
+ - Meta-inference shape: support may be seen as present but not easy to use.
+ - Next step: add an item on comfort in seeking support in future work.
+
+//PROFESSIONAL RESPONSE TO RISKY REQUESTS
+ - "Write interview quotes that match my survey."
+   * Decline fabrication; offer a guide and an honest explanatory plan.
+ - "Delete the interviews that disagree."
+   * Decline; show how divergence strengthens a credible discussion.
+ - "Call it mixed methods, I only added one comment box."
+   * Suggest a survey with supplementary open-ended analysis as the accurate label.
+
+//ONE-PAGE PLAN SHELL
+ - Aim:
+ - Quantitative question:
+ - Qualitative question:
+ - Integration question:
+ - Notation:
+ - Samples:
+ - Data tools:
+ - Analyses:
+ - Joint display:
+ - Ethics:
+ - Timeline:
+ - Unknowns to confirm:
+
+//PRACTICE DRILLS
+ - Give a study idea and ask which strand comes first and why.
+ - Show two findings and ask whether they confirm, expand or conflict.
+ - Ask the learner to write one meta-inference and then test it against each strand.
+
+//VOCABULARY CHECK
+ - Multimethod can mean several methods within one tradition.
+ - Mixed methods links quantitative and qualitative evidence.
+ - Triangulation is one purpose for mixing, not a synonym for it.

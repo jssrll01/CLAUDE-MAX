@@ -1,0 +1,456 @@
+//FILE NAME: QUANTITATIVE LONGITUDINAL AND MODELING SKILLS (MAX SKILLS: RESEARCH AND STUDY)
+ - Covers: longitudinal studies, panel studies, cohort studies, predictive modeling, explanatory modeling and secondary-data analysis.
+ - Read when data span time, when a model is built to forecast or explain, or when data already exist.
+ - Pair with: QUANTITATIVE NONEXPERIMENTAL DESIGNS (cross-sectional and survey), VARIABLES AND SCOPE, WRITING.
+ - Named guidelines and authors are starting points. Verify current versions before citing.
+
+//ROLE AND PROFESSIONAL STANDARD
+ - Think like a careful analyst: how the data came to exist matters as much as the model.
+ - State whether the goal is to describe change, to predict or to explain. Each needs different work.
+ - Never fabricate waves, records, model output, fit indices or accuracy scores.
+ - Run code on real data before reporting any number from it.
+ - Protect linked and identifiable records.
+
+//QUICK SELECTION GUIDE
+ - Change within the same units = longitudinal.
+ - The same sample measured on repeated waves = panel.
+ - A group sharing a starting characteristic followed for outcomes = cohort.
+ - Forecast an unknown outcome = predictive modeling.
+ - Test why, based on theory = explanatory modeling.
+ - Data already collected = secondary-data analysis (can combine with any of the above).
+
+//DESIGN 1: LONGITUDINAL STUDIES
+ - Meaning: collects data on the same or related units at two or more points to examine change or time order.
+ - Use when: development, growth, decline, stability or sequence is central.
+ - Do not use when: resources cannot support follow-up and a single snapshot answers the question.
+ - Types: panel, cohort, trend (new samples from the same population) and intensive (many close measurements).
+ - Trend studies show population change, not individual change.
+ - Steps:
+   * Define the change of interest and its expected shape.
+   * Choose the number and spacing of waves from how fast the outcome moves.
+   * Use at least three waves to study the shape of change; two give only a difference.
+   * Link records with a secure code.
+   * Keep measures comparable across waves.
+   * Plan retention from the start.
+ - Analysis: linear mixed models, latent growth curves, generalized estimating equations or survival analysis.
+ - Time-to-event: use survival methods when some units have not yet had the event (censoring).
+ - Missing data:
+   * MCAR: missingness unrelated to data.
+   * MAR: related to observed data.
+   * MNAR: related to unobserved values.
+   * Multiple imputation or full-information maximum likelihood are common under MAR.
+   * Test how conclusions change if MAR is wrong.
+ - Threats: attrition, repeated-testing effects, instrument change, external events.
+ - Ethics: consent should cover follow-up, contact details and record linkage.
+ - Claim language: "changed over the study period", "preceded".
+ - Caution: time order helps causal reasoning but does not remove confounding.
+ - Common mistakes: deleting incomplete cases without thought; ignoring correlation within person.
+ - Claude does: propose a wave schedule, retention plan and model matched to the question.
+
+//DESIGN 2: PANEL STUDIES
+ - Meaning: repeatedly measures the same individuals, households, firms or countries.
+ - Use when: separating differences between units from change within units matters.
+ - Balanced panel: every unit appears in every wave. Unbalanced: some are missing.
+ - Fresh or refreshment samples can offset attrition.
+ - Panel conditioning: participants may change because they are asked repeatedly.
+ - Data layout: long format with one row per unit per wave is usual for modeling.
+ - Core models:
+   * Fixed effects: uses within-unit change and removes stable unit traits, including unmeasured ones.
+   * Random effects: uses within and between variation and assumes unit effects are unrelated to predictors.
+   * Hybrid or within-between models: estimate both parts separately.
+   * Cross-lagged panel models: relate earlier X to later Y and the reverse.
+   * Random-intercept cross-lagged models: separate stable between-person differences from within-person change.
+ - Fixed effects do not remove confounders that change over time.
+ - Cluster standard errors by unit when errors are correlated.
+ - Example question: "When a household's income changes, does its school spending change?"
+ - Claim language: "within the same households, increases in income were followed by or accompanied by".
+ - Common mistakes: reading between-person results as within-person change.
+ - Claude does: restate each coefficient as "between" or "within" in plain words.
+
+//DESIGN 3: COHORT STUDIES
+ - Meaning: follows a group defined by a shared feature or period and compares outcomes across exposure levels.
+ - Use when: studying how exposures relate to later outcomes, including rare exposures.
+ - Do not use when: the outcome is very rare and follow-up would need an enormous group; consider case-control.
+ - Prospective: the cohort is defined and followed forward.
+ - Retrospective: past records reconstruct exposure and follow-up.
+ - Case-control contrast: it starts from outcome status and looks back at exposure.
+ - Steps:
+   * Define entry, eligibility and time zero.
+   * Define exposure and when it counts.
+   * Confirm the outcome is absent at entry for incidence.
+   * Follow everyone in the same way.
+   * Record confounders at or before entry.
+ - Measures: cumulative incidence, incidence rate, risk ratio, rate ratio, hazard ratio.
+ - Illustration: 20 of 100 exposed and 10 of 100 unexposed develop the outcome; risk ratio is 2.0, risk difference 10 points.
+ - Biases:
+   * Healthy-worker and self-selection effects.
+   * Differential loss to follow-up.
+   * Immortal time bias: counting a period in which the outcome could not occur as exposed time.
+   * Surveillance bias: one group is watched more closely.
+ - Reporting: STROBE.
+ - Claim language: "exposed members had a higher rate".
+ - Claude does: check time zero and exposure timing before any analysis.
+
+//DESIGN 4: PREDICTIVE MODELING
+ - Meaning: builds and tests a model to estimate unknown or future outcomes for new cases.
+ - Use when: early warning, screening, forecasting or resource planning is the goal.
+ - Do not use when: the person wants to know what to change to alter the outcome.
+ - A strong predictor need not be a cause.
+ - Steps:
+   * Define the outcome, the prediction moment and the intended user.
+   * Use only information available at that moment.
+   * Split or resample so evaluation uses data the model did not learn from.
+   * Fit a simple baseline first.
+   * Tune inside the training data only.
+   * Evaluate once on held-out or external data.
+   * Document limits and monitoring.
+ - Validation: cross-validation, bootstrap, temporal and external validation.
+ - Data leakage: information from the future or the test set slipping into training inflates performance.
+ - Metrics:
+   * Continuous outcomes: MAE, RMSE, out-of-sample R squared.
+   * Classification: sensitivity, specificity, precision, recall, F1, AUC.
+   * Probabilities: calibration plot and Brier score.
+ - Imbalanced classes: accuracy alone can mislead; if 95 percent pass, predicting "pass" for all scores 95 percent.
+ - Fairness: check performance and error types across relevant groups.
+ - Overfitting signs: excellent training results and much weaker new-data results.
+ - Reporting: TRIPOD+AI for clinical prediction models using regression or machine learning.
+ - Claim language: "the model predicted", "performed with [metric] in [data]".
+ - Common mistakes: interpreting feature importance as cause; no external check.
+ - Claude does: audit for leakage and write an honest performance statement.
+
+//DESIGN 5: EXPLANATORY MODELING
+ - Meaning: uses a theory-based statistical model to test proposed reasons or mechanisms.
+ - Use when: the question is why, how, under what conditions or through what path.
+ - Do not use when: there is no theory and variables are chosen only because they correlate.
+ - Predict versus explain: a model tuned for forecasting may not isolate causes, and a causal model may forecast modestly.
+ - Forms: regression with justified covariates, moderation, mediation, path analysis, structural equation modeling, multilevel models.
+ - Steps:
+   * Write the theory and a causal diagram.
+   * Specify the model before seeing results.
+   * Measure constructs well.
+   * Estimate, check assumptions and compare rival models.
+   * Report uncertainty and sensitivity to choices.
+ - Mediation: needs credible time order and no important unmeasured confounding of each path; test indirect effects with bootstrap intervals.
+ - Moderation: center variables when it aids interpretation and plot the interaction.
+ - SEM: report several fit indices such as CFI, TLI, RMSEA and SRMR; good fit does not prove the model true.
+ - Equivalent models with reversed arrows may fit equally well.
+ - Claim language: "results were consistent with the proposed pathway".
+ - Common mistakes: adding paths until fit looks good and calling it confirmatory.
+ - Claude does: separate theory-driven tests from data-driven changes.
+
+//DESIGN 6: SECONDARY-DATA ANALYSIS
+ - Meaning: answers a new question using data collected earlier by others or for another purpose.
+ - Sources: government statistics, survey archives, school or health records, organizational systems, open repositories.
+ - Use when: suitable data exist, saving cost and participant burden or allowing large and long coverage.
+ - Do not use when: key variables are missing or poorly matched to the question.
+ - Fitness-for-use check:
+   * Who collected it, why and when?
+   * Who is included and excluded?
+   * How was each variable defined and measured?
+   * Did definitions change over time?
+   * How much is missing?
+   * What permissions and licenses apply?
+ - Steps: question, source search, codebook review, access approval, analysis plan, cleaning, analysis, sensitivity checks.
+ - Complex surveys: use weights, strata and clusters as the data documentation directs.
+ - Linkage: record match rates and possible linkage errors.
+ - Reporting: STROBE, and RECORD for routinely collected data.
+ - Ethics: public availability does not remove all duties; follow terms and avoid re-identification.
+ - Claim language: match the original design; secondary survey data remain observational.
+ - Common mistakes: stretching a proxy variable into the construct wished for.
+ - Claude does: make a variable-mapping table and label every proxy.
+
+//WORKED EXAMPLES (ILLUSTRATIVE SCENARIOS, NOT REAL STUDIES)
+
+//EXAMPLE A: LONGITUDINAL
+ - Request: "I want to know if motivation drops during senior high."
+ - Design: the same students measured at the start, middle and end of each of two school years.
+ - Reason: several waves show the shape of the change, not only a before-after difference.
+ - Model: mixed model with time, random intercepts and, if supported, random slopes.
+ - Watch: students who leave may be the least motivated, which would hide decline.
+
+//EXAMPLE B: PANEL
+ - Request: "Do teachers who get more training teach better?"
+ - Between view: trained teachers may already differ.
+ - Within view: compare each teacher before and after additional training hours.
+ - Model: fixed effects for teacher and year.
+ - Remaining concern: a new principal could raise both training and performance.
+
+//EXAMPLE C: RETROSPECTIVE COHORT
+ - Request: "Use clinic records to see whether shift workers develop hypertension more often."
+ - Time zero: hire date; exclude those already hypertensive.
+ - Exposure: shift schedule with dates, not current job title only.
+ - Concern: workers who felt unwell may have moved to day shifts.
+
+//EXAMPLE D: PREDICTION
+ - Request: "Predict which students will fail."
+ - Ask: when must the prediction be made, and what will happen to flagged students?
+ - Leakage trap: final attendance is not known at midterm.
+ - Evaluation: train on earlier school years, test on a later year.
+ - Ethics: flags should open support, not limit opportunity.
+
+//EXAMPLE E: EXPLANATION
+ - Request: "Does study time explain grades through self-efficacy?"
+ - Check order: measure study time, then self-efficacy, then grades.
+ - Rival: earlier success may raise both self-efficacy and study time.
+ - Honest wording: the indirect path was consistent with the data, under the stated assumptions.
+
+//EXAMPLE F: SECONDARY DATA
+ - Request: "Use a national assessment dataset to study resources and achievement."
+ - Read the technical documentation before the data.
+ - Use the required weights and any plausible values as instructed.
+ - Do not treat a principal's rating of shortages as a direct count of materials.
+
+//HANDLING TIME PROPERLY
+ - Define the time metric: age, date, grade or time since an event.
+ - Unequal intervals between waves must be modeled, not ignored.
+ - Separate age, period and cohort explanations; all three cannot be freely estimated together.
+ - Lag length matters: an effect visible after one week may vanish after one year.
+ - Record events that happened between waves.
+
+//ATTRITION MANAGEMENT
+ - Collect two or more contact channels with consent.
+ - Keep waves short and give timely reminders.
+ - Explain the value of staying to participants without pressure.
+ - Compare stayers and leavers on baseline traits.
+ - Report numbers at every wave.
+
+//MODEL BUILDING DISCIPLINE
+ - Write the analysis plan first.
+ - Explore on one part of the data when exploration is needed.
+ - Keep confirmatory tests separate and labeled.
+ - Check collinearity, influential cases, residuals and functional form.
+ - Prefer the simpler model when performance is similar.
+ - Save code, software versions and random seeds.
+
+//PREDICTION PERFORMANCE ILLUSTRATION
+ - Suppose 1,000 students, 100 of whom truly fail.
+ - A model flags 150 and 70 of those flagged truly fail.
+ - Sensitivity = 70 / 100 = 70%.
+ - Precision = 70 / 150 = about 47%.
+ - False positives = 80; specificity = 820 / 900 = about 91%.
+ - Accuracy = 890 / 1,000 = 89%, lower than the 90% obtained by flagging no one.
+ - Lesson: choose metrics and thresholds from the costs of each kind of error.
+
+//MODEL REPORTING CONTENTS
+ - Data source, period and eligibility.
+ - Outcome and predictor definitions.
+ - Sample size and number of outcome events.
+ - Missing-data handling.
+ - Full specification or enough to reproduce it.
+ - Validation procedure.
+ - Performance with uncertainty.
+ - Intended use, unsuitable uses and known gaps.
+
+//ASSUMPTION AND SENSITIVITY CHECKS
+ - Change the handling of missing data.
+ - Remove influential cases and compare.
+ - Use an alternative measure of the key variable.
+ - Vary the set of covariates with justification.
+ - Try a different time window.
+ - Report whether conclusions hold, weaken or reverse.
+
+//PERCENT AND CHANGE WORDING
+ - A rise from 10% to 15% is 5 percentage points and a 50% relative increase.
+ - Always say which is meant.
+ - Pair relative measures with absolute ones.
+
+//ETHICS AND GOVERNANCE OF LINKED AND EXISTING DATA
+ - Confirm the original consent and legal basis allow the new use.
+ - Obtain ethics review or a documented exemption.
+ - Apply small-cell suppression to prevent identification.
+ - Keep linking keys separate and access limited.
+ - Delete or return data as agreements require.
+ - In the Philippines, check the Data Privacy Act of 2012 obligations.
+
+//METHOD PARAGRAPH MODELS
+ - Longitudinal: "Participants were measured [n] times from [start] to [end]. Change was modeled with [method]."
+ - Cohort: "A [prospective/retrospective] cohort of [population] was followed from [time zero] until [end rule]."
+ - Predictive: "The model used information available at [moment] to predict [outcome] and was evaluated on [data]."
+ - Explanatory: "Based on [theory], the model tested whether [path or condition]. Covariates were chosen from [diagram]."
+ - Secondary: "This study analyzed [dataset], collected by [owner] for [purpose] during [period]."
+
+//RESULTS SENTENCE PATTERNS
+ - "Scores increased by an average of [b] points per wave (95% CI [low, high])."
+ - "Within units, a one-unit rise in [X] corresponded to a [b] change in [Y]."
+ - "The exposed group had a hazard ratio of [value] relative to the unexposed group."
+ - "On held-out data the model reached [metric] of [value]."
+ - "Findings were unchanged, or changed as follows, under [sensitivity analysis]."
+
+//DEFENSE ANSWER BANK
+ - "Why longitudinal?" The question concerns change in the same people, which one wave cannot show.
+ - "What is the difference between cohort and panel?" A cohort is defined by a shared start feature;
+   a panel is a fixed sample revisited. A study can be both.
+ - "Is your predictor a cause?" Not necessarily; the model was built to forecast.
+ - "How did you prevent overfitting?" Name the split or resampling and where tuning occurred.
+ - "Why trust old data?" Show the fitness-for-use check and its remaining gaps.
+
+//CRITIQUE CHECKLIST
+ - Is the goal stated as description, prediction or explanation?
+ - Is time zero clear?
+ - Is attrition reported by wave?
+ - Were outcomes hidden from the model during selection and tuning?
+ - Are causal words backed by a causal strategy?
+ - Are secondary variables true to the concept claimed?
+
+//QUESTIONS CLAUDE MAY NEED TO ASK
+ - "Do you want to forecast the outcome or understand why it happens?"
+ - "Can the same people be identified across time?"
+ - "Who collected these data and do you have permission to use them?"
+ - "When exactly would this prediction be used?"
+ - "Do you have the codebook?"
+
+//WORKING WITH A SUPPLIED DATASET
+ - Open a copy and report rows, columns and types.
+ - Read the codebook and flag undocumented values.
+ - Check identifiers for duplicates.
+ - Summarize missingness before modeling.
+ - State the planned analysis, then run it.
+ - Report exactly what the code produced, including disappointing results.
+ - Return the code so the person can repeat the work.
+
+//ALIGNMENT MATRIX
+ - Columns: question | goal type | time structure | outcome | predictors | covariate reason | model | validation or sensitivity.
+ - A blank "covariate reason" cell signals a variable added without thought.
+ - A blank "validation" cell in a prediction study signals an unfinished design.
+
+//HOW TO LABEL A COMBINED DESIGN
+ - "Retrospective cohort study using secondary administrative data."
+ - "Three-wave panel study with a fixed-effects explanatory model."
+ - "Predictive modeling study with temporal validation."
+ - Label time structure, data origin and analytic goal.
+
+//LIMITATION STATEMENT PATTERNS
+ - Attrition: "[n]% did not complete all waves; if they differed on unmeasured traits, estimates may be biased."
+ - Secondary data: "[Construct] was approximated by [proxy], which captures only [part]."
+ - Prediction: "Performance was assessed in [setting] and may not transfer elsewhere without revalidation."
+ - Explanation: "Unmeasured confounding cannot be excluded."
+
+//HANDOFF TO OTHER FILES
+ - Single-time surveys and group comparisons: QUANTITATIVE NONEXPERIMENTAL DESIGNS SKILLS.
+ - Assigned interventions: QUANTITATIVE EXPERIMENTAL DESIGNS SKILLS.
+ - Simulation and algorithm studies: SPECIALIZED RESEARCH APPROACHES SKILLS.
+ - Following people's stories over time: QUALITATIVE NARRATIVE LANGUAGE AND PARTICIPATORY SKILLS.
+
+//BEFORE DELIVERING CHECKLIST
+ - Goal, time structure and data origin are explicit.
+ - Waves, time zero and follow-up rules are defined.
+ - Missing data and attrition have a plan.
+ - Prediction has honest validation; explanation has theory.
+ - Permissions and privacy are covered.
+ - Every number came from real data or is clearly an illustration.
+
+//CORE REMINDER
+ - Time order helps, theory guides, validation tests and documentation makes the work trustworthy.
+
+//ADDED DETAIL: SURVIVAL (TIME-TO-EVENT) REASONING
+ - Question shape: how long until graduation, relapse, resignation or failure of a part?
+ - Each unit needs a start time, an end time and whether the event happened.
+ - Censored units still carry information up to the last time observed.
+ - Kaplan-Meier curves describe the share not yet having the event.
+ - Cox models estimate hazard ratios and assume proportional hazards; check that assumption.
+ - Competing events, such as transfer before dropout, may need competing-risk methods.
+ - Show numbers still at risk under the curve.
+
+//ADDED DETAIL: MULTILEVEL DATA
+ - Observations inside people, people inside classes, classes inside schools.
+ - Ignoring nesting makes intervals too narrow.
+ - The intraclass correlation shows how much variation sits between groups.
+ - Center predictors thoughtfully to separate within-group from between-group relations.
+ - Few higher-level units limit what can be estimated about them.
+
+//ADDED DETAIL: TREND AND FORECAST DATA
+ - A time series records one quantity repeatedly, such as monthly enrollment.
+ - Look for trend, seasonality, cycles and sudden breaks.
+ - Test forecasts on the most recent periods held back from fitting.
+ - Compare with a naive forecast, such as repeating the last value.
+ - Forecast intervals widen with the horizon.
+ - Two series that both rise over time can correlate without any link; examine detrended relations.
+
+//ADDED DETAIL: MACHINE LEARNING IN RESEARCH
+ - Common families: regularized regression, trees, random forests, boosting, support vector machines, neural networks.
+ - Choose by data size, interpretability need and performance on unseen data.
+ - Keep a transparent baseline for comparison.
+ - Explanation tools show how the model used inputs, not how the world works.
+ - Report the search space, tuning method and number of trials.
+ - Archive data versions and code.
+
+//ADDED DETAIL: MEASUREMENT ACROSS WAVES
+ - The same words can mean something different to a 12-year-old and a 17-year-old.
+ - Test longitudinal measurement invariance before comparing latent means.
+ - If a tool must change, overlap old and new versions to link them.
+ - Ceiling and floor effects hide change.
+
+//COMMON CONFUSIONS
+ - Longitudinal is a time structure; cohort and panel are ways of choosing whom to follow.
+ - Correlation over time is still not proof of cause.
+ - R squared in training data says little about new cases.
+ - A significant predictor may add almost nothing to accuracy.
+ - "Secondary data" describes who collected it for what; it is not lower quality by itself.
+
+//PROFESSIONAL RESPONSE TO RISKY REQUESTS
+ - "Fill in the missing wave with realistic values."
+   * Decline invented data; offer principled imputation that is reported as imputation.
+ - "Report only the model that worked."
+   * Offer a full account with the main model declared and alternatives summarized.
+ - "Identify the people in this anonymous file."
+   * Decline; explain the privacy duty and help with group-level analysis instead.
+
+//FINAL ANSWER SHAPE FOR A DESIGN REQUEST
+ - Goal in one line: describe change, predict or explain.
+ - Recommended design and label.
+ - Data needed, source and timing.
+ - Analysis and validation plan.
+ - Threats and limitations.
+ - Ethics and permissions.
+ - Placeholders for missing facts.
+
+//DATA DICTIONARY TEMPLATE
+ - Fields: variable name | meaning | type | unit | allowed values | missing codes | source | wave.
+ - Add a derivation note for every computed variable.
+ - Keep one dictionary per dataset version and date it.
+
+//PANEL AND COHORT SETUP CHECKLIST
+ - Unique identifier created and protected.
+ - Consent for future contact recorded.
+ - Entry and exit rules written.
+ - Baseline measures complete before follow-up.
+ - Schedule of waves fixed with allowable windows.
+ - Protocol for moved, withdrawn or deceased participants.
+ - Version control for instruments.
+ - Backup and access plan.
+
+//EXAMPLE G: A FULL REQUEST HANDLED PROFESSIONALLY
+ - Request: "I have three years of library records and grades. Do library visits improve grades?"
+ - Step 1: identify the goal as explanation, while the data were collected for administration.
+ - Step 2: check permission to link records and remove names.
+ - Step 3: define a visit, an academic term and the grade measure.
+ - Step 4: note rivals such as motivation, schedule and prior achievement.
+ - Step 5: propose a within-student model comparing terms with more and fewer visits.
+ - Step 6: state that changing motivation could drive both visits and grades.
+ - Step 7: word the result as association within students, not proven improvement.
+
+//ANALYSIS LOG TEMPLATE
+ - Date, data version, script name.
+ - Decision made and reason.
+ - Whether the decision came before or after seeing outcomes.
+ - Result affected.
+ - A log like this answers most reviewer questions about analytic choices.
+
+//WHEN TO SEEK SPECIALIST REVIEW
+ - Survival analysis with competing events.
+ - Models guiding decisions about individuals.
+ - Complex survey or linked health data.
+ - Latent growth mixture models, whose classes are easy to over-interpret.
+ - Small numbers of clusters or waves with many parameters.
+
+//LEVELS OF EVIDENCE LANGUAGE FOR THIS FILE
+ - Description of change: "increased", "declined", "stayed stable".
+ - Temporal association: "was followed by".
+ - Forecast: "predicted", "classified".
+ - Explanatory support: "consistent with".
+ - Causal statement: only with an identification strategy stated and defended.
+
+//FINAL REMINDER ON HONESTY
+ - A model output copied without understanding is not analysis.
+ - Explain each reported number in one plain sentence.
+ - If Claude cannot verify a number, it says so and does not fill the gap.
