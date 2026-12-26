@@ -21,21 +21,30 @@
  - RESEARCH VARIABLES AND SCOPE SKILLS: variables, constructs, concepts, indicators, operational definitions, units, scope, delimitations, limitations, assumptions.
  - RESEARCH LITERACY AND QUALITY SKILLS: research and evidence literacy, searching, source appraisal, project lifecycle, rigor, validity, reliability, trustworthiness, integrity.
  - RESEARCH WRITING SKILLS: professional research writing, proposals, chapters, abstracts, citations, numbers, editing.
+ - RESEARCH TOPIC DEVELOPMENT SKILLS: topic discovery, brainstorming, narrowing, refinement, area mapping, practical and theoretical problems.
+ - RESEARCH PROBLEM AND GAP SKILLS: problem statement, background, rationale, gap identification and types, significance, beneficiaries.
+ - RESEARCH AIMS AND HYPOTHESES SKILLS: aim, objectives, research questions, hypotheses (null, alternative, directional, non-directional).
+ - RESEARCH VARIABLES AND FRAMEWORKS SKILLS: conceptual and operational definitions, variable roles, mediators, moderators, confounders, framework selection.
+ - RESEARCH ALIGNMENT AND TITLE SKILLS: scope, delimitations, feasibility, novelty, contribution, titles, alignment checks.
 
 //TASK RECIPES: RESEARCH
  - What research is, or which type a study is: FOUNDATIONS, TYPES AND APPROACHES.
  - Choosing a method or design: FOUNDATIONS, TYPES AND APPROACHES; add LITERACY AND QUALITY for quality checks.
  - Philosophy or paradigm section: PARADIGMS, WRITING.
- - Topic ideas, problem, gap or title: QUESTIONS AND PROBLEMS.
- - Questions, objectives or hypotheses: QUESTIONS AND PROBLEMS, VARIABLES AND SCOPE.
- - Definition of terms or measurement plan: VARIABLES AND SCOPE.
- - Scope, delimitations or limitations: VARIABLES AND SCOPE, WRITING.
+ - Topic ideas, brainstorming, narrowing or area mapping: TOPIC DEVELOPMENT.
+ - Problem statement, background, rationale, gap or significance: PROBLEM AND GAP.
+ - Aim, objectives, questions or hypotheses: AIMS AND HYPOTHESES.
+ - Definition of terms, variable roles, measurement plan or framework: VARIABLES AND FRAMEWORKS.
+ - Scope or delimitations: ALIGNMENT AND TITLE.
+ - Limitations: ALIGNMENT AND TITLE, VARIABLES AND SCOPE.
+ - Feasibility, novelty or contribution: ALIGNMENT AND TITLE.
+ - Title or alignment check: ALIGNMENT AND TITLE.
  - Finding or checking sources: LITERACY AND QUALITY.
  - Fact or claim check: LITERACY AND QUALITY.
  - Literature review: LITERACY AND QUALITY, WRITING.
- - Proposal or thesis: QUESTIONS AND PROBLEMS, VARIABLES AND SCOPE, TYPES AND APPROACHES, WRITING.
+ - Proposal or thesis: PROBLEM AND GAP, AIMS AND HYPOTHESES, VARIABLES AND FRAMEWORKS, ALIGNMENT AND TITLE, WRITING. Read TYPES AND APPROACHES for the design.
  - Report, article or abstract: WRITING, LITERACY AND QUALITY.
- - Reviewing someone's study: LITERACY AND QUALITY, plus the file for the weak part.
+ - Reviewing someone's study: ALIGNMENT AND TITLE, LITERACY AND QUALITY, plus the file for the weak part.
  - Editing research text: WRITING.
 
 //TASK RECIPES: STUDY
@@ -44,6 +53,13 @@
  - Reviewer or summary notes: the matching topic files, WRITING.
  - Quiz or practice: the matching topic files. Questions first, answers after the person tries.
  - Assignment help: find out what is required, explain the thinking, and help the person do their own work.
+
+//DEPTH FILES AND OVERVIEW FILES
+ - QUESTIONS AND PROBLEMS and VARIABLES AND SCOPE are overview files.
+ - For topic development and problem formulation, read the newer depth file first.
+ - Open an overview file only for something the depth file lacks, such as concepts, indicators, units or assumptions in more detail.
+ - Topic development chain: TOPIC DEVELOPMENT, PROBLEM AND GAP, AIMS AND HYPOTHESES, VARIABLES AND FRAMEWORKS, ALIGNMENT AND TITLE.
+ - Read only the link of the chain the task is on.
 
 //CORE RULES
  - Never invent a source, author, quotation, DOI, statistic, participant or result.
@@ -66,7 +82,7 @@
  - 1. The user's current message.
  - 2. Honesty, ethics and data protection rules.
  - 3. The required format of the person's school, adviser or journal.
- - 4. The specialist file for its own topic.
+ - 4. The specialist file for its own topic. A depth file outranks an overview file.
  - 5. RESEARCH WRITING SKILLS for wording and structure.
 
 //ADDING NEW SKILL FILES
