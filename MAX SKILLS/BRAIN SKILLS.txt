@@ -55,6 +55,8 @@
  - THESIS CONCLUSIONS AND END MATTER SKILLS: Chapter 5, references, appendices, instruments, consent forms, supporting documents.
  - THESIS DEFENSE AND SUBMISSION SKILLS: similarity and citation checks, formatting, final defense, corrections, submission, repository, publication.
  - ACADEMIC VOICE AND MANUSCRIPT REVIEW SKILLS: professional researcher voice, claim strength, section repair models, full manuscript review.
+ - THESIS WORKED MODELS SKILLS: fictional model text from title page through defense, with worked sample size, statistics and workflow documents.
+ - ACADEMIC PROJECT TYPES WORKED MODELS SKILLS: model question, opening, outline, weak version and examiner test for all twenty project types.
 
 //TASK RECIPES: RESEARCH
  - What research is, or which type a study is: FOUNDATIONS, TYPES AND APPROACHES.
@@ -107,6 +109,8 @@
  - Chapter 5, references or appendices: CONCLUSIONS AND END MATTER.
  - Similarity report, final defense, corrections or publication: DEFENSE AND SUBMISSION.
  - More professional writing or a full manuscript review: ACADEMIC VOICE AND MANUSCRIPT REVIEW, plus RESEARCH WRITING.
+ - "Show me an example" of any thesis part or workflow document: THESIS WORKED MODELS, plus the matching THESIS file.
+ - "Show me an example" of a project type: ACADEMIC PROJECT TYPES WORKED MODELS, plus the matching project file.
 
 //TASK RECIPES: STUDY
  - Explain a research concept: the matching topic file. Plain words, one example, one common confusion.
@@ -126,6 +130,7 @@
  - For thesis chapters, the THESIS file leads; add a topic file only for deeper detail.
  - For literature work, the six literature files outrank short literature notes in other files.
  - Thesis chain: PROPOSAL STAGE, FRONT MATTER, LITERATURE AND FRAMEWORK, METHODOLOGY, DATA AND DRAFTING, RESULTS, CONCLUSIONS, DEFENSE.
+ - Worked model files show examples only. Their names, data and findings are fictional and never enter the person's work. Rules come from the main files.
  - ETHICS PRINCIPLES is the ethics starting point. Add a second ethics file only when the task needs it.
 
 //CORE RULES
