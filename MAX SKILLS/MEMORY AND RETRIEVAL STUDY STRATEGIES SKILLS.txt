@@ -1,0 +1,459 @@
+//FILE NAME: MEMORY AND RETRIEVAL STUDY STRATEGIES SKILLS
+ - Teaches Claude to explain, design, research and write about active learning, retrieval, spacing, interleaving and retention with expert care.
+ - Covers: definitions, mechanisms, procedures, evidence, limits, measurement, study designs and worked examples.
+ - Companions: METACOGNITION AND SELF REGULATED STUDY for monitoring; MASTERY TRANSFER AND STUDY STRATEGY SELECTION for choosing.
+
+//CORE STANCE
+ - Judge a study method by delayed performance, not by how fluent it feels.
+ - State the learner, material, delay and comparison whenever claiming a method works.
+ - A strategy is not a guarantee; it changes the odds under conditions.
+ - Report findings as tendencies with their limits.
+ - Verify authors, years and figures before citing them in submitted work.
+
+//LEARNING VERSUS PERFORMANCE
+ - Performance is what can be done now, during or just after practice.
+ - Learning is the lasting change that shows later or in new settings.
+ - The two can move in opposite directions.
+ - Massed study often raises immediate scores and weakens later ones.
+ - Soderstrom and Bjork (2015) review this distinction.
+ - Research rule: include a delayed test or do not claim retention.
+
+//DESIRABLE DIFFICULTIES
+ - Bjork's term for conditions that slow practice but improve later learning.
+ - Examples: retrieval, spacing, interleaving, generation and varied practice.
+ - A difficulty helps only if the learner can overcome it with effort.
+ - Confusion without prior knowledge or feedback is not desirable.
+ - Tell learners that harder practice may feel less successful.
+
+//MEMORY PROCESSES
+ - Encoding: taking information in and linking it.
+ - Storage: keeping it over time.
+ - Retrieval: getting it back when needed.
+ - Failure can occur at any stage, so diagnose before prescribing.
+ - Cues at test work better when they match how material was learned.
+
+//ACTIVE LEARNING: CENTRAL IDEA
+ - Learners do something with the content and think about what they are doing.
+ - Bonwell and Eison (1991) popularized the term in higher education.
+ - Activity of the body is not the point; relevant mental processing is.
+ - Lecture and active tasks can work together.
+
+//ACTIVE LEARNING: FORMS
+ - Think, pair, share.
+ - Brief retrieval question every ten to twenty minutes.
+ - Problem solving in class with feedback.
+ - Muddiest point note at the end.
+ - Sorting, ranking and predicting tasks.
+ - Explaining a result to a partner.
+
+//ACTIVE LEARNING: EVIDENCE
+ - Freeman and colleagues (2014) pooled undergraduate STEM studies.
+ - Exam scores rose by about half a standard deviation under active learning.
+ - Failure was more likely under traditional lecturing.
+ - The pooled activities varied widely, so the result does not endorse every activity.
+ - Evidence outside STEM and higher education needs its own check.
+
+//THE FEELING OF LEARNING PROBLEM
+ - Deslauriers and colleagues (2019) studied physics classes.
+ - Students in active sessions learned more but felt they learned less.
+ - Smooth lectures can create an illusion of mastery.
+ - Explain the reason for activities early in a course.
+
+//DESIGNING AN ACTIVE SESSION
+ - Name one or two outcomes.
+ - Choose a task that forces the target thinking.
+ - Give individual think time before group talk.
+ - Collect answers from many learners.
+ - Close with an explanation of why the right answer is right.
+
+//ACTIVE RECALL: CENTRAL IDEA
+ - Producing an answer from memory without looking at it.
+ - A common study name for retrieval used on purpose.
+ - Looking first turns the task into rereading.
+ - Effort to recall is part of the benefit.
+
+//ACTIVE RECALL: PROCEDURES
+ - Blank page: write everything remembered, then check.
+ - Question list: turn headings into questions and answer closed book.
+ - Cover and recite: hide the definition and say it aloud.
+ - Draw from memory: rebuild a diagram or process.
+ - Teach an empty chair without notes.
+ - Always mark what was missed and return to it.
+
+//WRITING GOOD RECALL PROMPTS
+ - One idea per prompt.
+ - Ask why and how, not only what.
+ - Include application items with new examples.
+ - Avoid prompts answerable from wording alone.
+ - Weak: "Mitochondria?" Strong: "Why do muscle cells hold many mitochondria?"
+
+//RETRIEVAL PRACTICE: CENTRAL IDEA
+ - Recalling information strengthens later access to it.
+ - This is called the testing effect.
+ - Testing measures memory and also changes it.
+ - Low stakes is usually enough and lowers fear.
+
+//RETRIEVAL PRACTICE: KEY EVIDENCE
+ - Roediger and Karpicke (2006) compared rereading prose with recalling it.
+ - Rereading looked better after a few minutes.
+ - Recall was better after two days and after one week.
+ - Rowland (2014) meta-analysis found a moderate advantage over restudy.
+ - Benefits were larger with recall formats than recognition and with feedback in key conditions.
+
+//RETRIEVAL PRACTICE: FORMATS
+ - Free recall: broad and effortful.
+ - Cued recall: a prompt guides the search.
+ - Short answer: efficient to check.
+ - Multiple choice: useful when distractors are plausible and feedback follows.
+ - Oral questioning: good for reasoning and follow-up.
+
+//FEEDBACK IN RETRIEVAL
+ - Give the correct answer after an attempt, especially after errors.
+ - Delayed feedback can be as good as immediate, sometimes better, if it is actually read.
+ - Elaborated feedback helps when the error is conceptual.
+ - Lucky guesses also need confirmation.
+
+//RETRIEVAL: LIMITS AND CAUTIONS
+ - Very low initial success gives little to strengthen unless feedback is given.
+ - Effects on complex transfer depend on how similar the practice and target are.
+ - High stakes testing is not the same as retrieval practice.
+ - Wrong multiple-choice options can be remembered without correction.
+
+//PRACTICE TESTING
+ - Any self-given or low-stakes test used to learn.
+ - Dunlosky and colleagues (2013) rated it high utility.
+ - Sources: textbook questions, past papers, flashcards, self-made items.
+ - Take it closed book under honest conditions.
+ - Review errors, then retest after a gap.
+
+//BUILDING A PRACTICE TEST
+ - List outcomes and their weight.
+ - Write items across recall, understanding and application.
+ - Prepare an answer key with reasons.
+ - Set a time limit only if the real task has one.
+ - Record score by outcome, not only total.
+
+//EXAM WRAPPER
+ - After a test, ask how the learner prepared.
+ - Sort lost points: not studied, forgotten, misunderstood, misread, ran out of time.
+ - Choose one change for the next test.
+ - Revisit that change before studying again.
+
+//DISTRIBUTED PRACTICE: CENTRAL IDEA
+ - Spreading study episodes across time instead of massing them.
+ - Also called the spacing effect.
+ - Observed since Ebbinghaus in the 1880s.
+ - Dunlosky and colleagues rated it high utility.
+
+//DISTRIBUTED PRACTICE: EVIDENCE
+ - Cepeda and colleagues (2006) reviewed verbal recall studies.
+ - Spaced presentations generally beat massed ones.
+ - The best gap grows as the required retention interval grows.
+ - Cepeda and colleagues (2008) found the ideal gap fell as a share of longer delays.
+ - No single gap is best for every goal.
+
+//CHOOSING A GAP
+ - First ask when the knowledge must be available.
+ - For a test in one week, gaps of one or two days are sensible.
+ - For retention across months, use gaps of weeks.
+ - These are planning starting points, not exact laws.
+ - Shorten the gap after failure; lengthen it after easy success.
+
+//WHY SPACING MAY HELP
+ - Retrieving after some forgetting takes more effort.
+ - Varied context gives more cues.
+ - Attention is fresher than in a long single session.
+ - These accounts are not exclusive and remain debated.
+
+//SPACED REPETITION: CENTRAL IDEA
+ - A schedule that reviews items at intervals adjusted to performance.
+ - It combines spacing with retrieval.
+ - Best for facts, vocabulary, formulas, symbols and discrete links.
+ - It does not replace problem solving or extended writing.
+
+//LEITNER BOX SYSTEM
+ - Associated with Sebastian Leitner in the 1970s.
+ - Cards sit in boxes reviewed at different frequencies.
+ - A correct answer moves the card to a less frequent box.
+ - A miss returns it to the first box.
+
+//SOFTWARE SCHEDULERS
+ - Programs compute the next review from ratings and history.
+ - SM-2 and FSRS are two known algorithm families.
+ - Ratings must be honest or the schedule misleads.
+ - Cap new cards so reviews stay manageable.
+ - Check current app features before recommending one.
+
+//CARD DESIGN
+ - One fact or one link per card.
+ - Put context in the question so it is not ambiguous.
+ - Add a short why on the answer side.
+ - Avoid long lists; split them or use cloze parts.
+ - Understand before memorizing.
+ - Delete or rewrite cards that keep failing.
+
+//SAMPLE SPACED PLAN: ONE TOPIC
+ - Day 0: learn and self-test.
+ - Day 1: recall from blank page, check errors.
+ - Day 3 or 4: mixed questions.
+ - Day 7: practice test.
+ - Day 14 or later: short cumulative check.
+ - Adjust to the real exam date.
+
+//INTERLEAVING: CENTRAL IDEA
+ - Mixing different problem types or categories within practice.
+ - Blocked practice finishes one type before the next.
+ - Interleaving forces choosing a strategy, not only executing it.
+ - It usually spaces each type too, which studies should control.
+
+//INTERLEAVING: EVIDENCE
+ - Rohrer and Taylor (2007) found mixed math practice improved later tests.
+ - Kornell and Bjork (2008) found it helped learning painters' styles.
+ - Many learners still believed blocking was better.
+ - Brunmair and Richter (2019) meta-analysis found a moderate average benefit.
+ - Effects varied by material; some word-learning cases favored blocking.
+
+//WHEN TO INTERLEAVE
+ - Types are easily confused and belong to one family.
+ - Learners already know the basics of each type.
+ - The goal includes deciding which method applies.
+ - Examples: statistical tests, integration methods, grammatical forms, diagnoses.
+
+//WHEN NOT TO INTERLEAVE YET
+ - A procedure is brand new and unsteady.
+ - Topics are unrelated, such as random subjects shuffled for variety.
+ - Learners cannot get feedback.
+ - Start blocked briefly, then mix.
+
+//INTERLEAVED SET EXAMPLE: STATISTICS
+ - Problem 1: compare two independent means.
+ - Problem 2: relate two categorical variables.
+ - Problem 3: compare the same people before and after.
+ - Problem 4: predict a score from another.
+ - Require the learner to name the method and reason before calculating.
+
+//SUCCESSIVE RELEARNING
+ - Practice retrieval until correct, then relearn in later spaced sessions.
+ - Combines two of the strongest strategies.
+ - Rawson and Dunlosky studied it with course concepts.
+ - Set a criterion such as one correct recall per session.
+
+//KNOWLEDGE RETENTION: CENTRAL IDEA
+ - How much remains accessible after a delay.
+ - Depends on initial learning, meaning, practice, spacing and later use.
+ - Forgetting is typically rapid early and slower later.
+ - The exact curve depends on material and learner; do not quote one universal percentage.
+
+//MEASURES OF RETENTION
+ - Delayed free recall.
+ - Delayed cued recall or short answer.
+ - Recognition, which is usually easier.
+ - Relearning savings: less time needed to learn again.
+ - Application after delay.
+
+//IMPROVING RETENTION IN COURSES
+ - Cumulative quizzes across units.
+ - Revisit key ideas in later topics.
+ - Require use, not only mention.
+ - Give a brief refresher before dependent lessons.
+ - Plan review after the final unit when knowledge is needed later.
+
+//MYTHS TO REJECT
+ - A learning pyramid with fixed retention percentages lacks sound evidence.
+ - Rereading many times is not the strongest default.
+ - Highlighting alone rarely builds durable learning.
+ - Feeling familiar is not the same as being able to recall.
+
+//STUDYING THESE STRATEGIES: DESIGN
+ - Compare against a realistic alternative with equal study time.
+ - Randomize individuals or counterbalance materials.
+ - Include immediate and delayed tests.
+ - Test with new items when claiming transfer.
+ - Record actual strategy use, not only assignment.
+
+//WITHIN-SUBJECT COUNTERBALANCING
+ - Each learner uses both methods on different material sets.
+ - Rotate which set gets which method across groups.
+ - Reduces person differences.
+ - Watch for learners applying the better method to both sets.
+
+//THREATS TO VALIDITY
+ - Unequal time on task.
+ - Test items identical to practice items only.
+ - Attrition before the delayed test.
+ - Novelty and teacher enthusiasm.
+ - Contamination between classmates.
+ - Ceiling or floor scores.
+
+//ANALYSIS NOTES
+ - Report means, spread, sample sizes and effect size with interval.
+ - For two groups, a standardized mean difference is common.
+ - For repeated measures, use a paired or mixed model.
+ - For intact classes, account for clustering.
+ - Preregister the main delay and outcome when possible.
+
+//WRITING LIKE A RESEARCHER
+ - Weak: "Flashcards are proven to make students smarter."
+ - Strong: "Spaced retrieval has improved delayed recall in many studies, chiefly for factual material."
+ - Name the comparison: better than what.
+ - Name the delay: how long after.
+ - Separate evidence from your recommendation.
+
+//MODEL RESEARCH QUESTION
+ - Fictional example, for form only.
+ - Among first-year nursing students, does spaced quizzing raise four-week recall of drug terms compared with rereading?
+ - Independent variable: study condition.
+ - Dependent variable: delayed recall score.
+ - Controls: study time, prior knowledge, material difficulty.
+
+//HELPING A REAL LEARNER
+ - Ask the exam date and the kind of questions.
+ - List topics and mark confidence, then test it.
+ - Build a short spaced calendar.
+ - Use closed-book practice first, notes second.
+ - Keep sleep and breaks in the plan.
+
+//DIAGNOSING A STUDY PROBLEM
+ - "I knew it at home": likely recognition without recall.
+ - "I forgot it all after a week": likely massed study.
+ - "I could not tell which formula": likely only blocked practice.
+ - "I memorized but could not apply": practice lacked new cases.
+ - Test the guess with a short task before prescribing.
+
+//PRETESTING
+ - Attempting questions before studying the material.
+ - Errors are common and expected.
+ - Studies such as Richland, Kornell and Kao (2009) found later learning benefits.
+ - Follow with the correct information.
+ - Benefits may be strongest for the pretested content.
+
+//FORWARD TESTING EFFECT
+ - Testing on earlier material can improve learning of the next material.
+ - Possible reasons include better attention and less interference.
+ - Short checks between lecture segments use this idea.
+
+//GENERATION EFFECT
+ - Self-produced answers are often remembered better than read ones.
+ - Slamecka and Graf (1978) is a classic source.
+ - Give enough cues for success.
+ - Verify generated answers.
+
+//RETRIEVAL FOR COMPLEX MATERIAL
+ - Ask for explanations of causes, not only terms.
+ - Use short cases that require a concept.
+ - Reconstruct an argument from memory.
+ - Score idea units with a rubric.
+ - Some researchers debate the size of benefits for highly interconnected material.
+
+//RETRIEVAL IN MATHEMATICS AND SCIENCE
+ - Recall the conditions for a method.
+ - Solve without the example visible.
+ - State units and what the answer means.
+ - Redo missed problems after a delay, with changed numbers.
+
+//RETRIEVAL IN LANGUAGES
+ - Practice from meaning to word as well as word to meaning.
+ - Use words in sentences.
+ - Say answers aloud.
+ - Space older vocabulary among new items.
+
+//RETRIEVAL IN LAW, HISTORY AND SOCIAL STUDIES
+ - Recall the rule, event or concept.
+ - Add causes, exceptions and significance.
+ - Apply it to a new situation.
+ - Practice timed outlines for essays.
+
+//CUMULATIVE QUIZ DESIGN
+ - Most items from the current unit.
+ - Several from earlier units.
+ - Low grade weight.
+ - Feedback in the same or next class.
+ - Track which old ideas keep failing.
+
+//BRAIN DUMP PROTOCOL
+ - Close all materials.
+ - Write for five to ten minutes.
+ - Compare with notes in a second color.
+ - List three gaps.
+ - Study the gaps, then repeat on another day.
+
+//THREE PASS SELF-TEST
+ - Pass 1: answer what comes easily.
+ - Pass 2: work on the harder ones with effort.
+ - Pass 3: check and mark.
+ - Restudy only after marking.
+
+//DROPPING ITEMS
+ - Learners often drop a card after one success.
+ - One success can reflect a very fresh memory.
+ - Keep it in later review.
+ - Retire only after repeated spaced success if time is short.
+
+//REVIEW OVERLOAD
+ - Too many new cards create a large backlog.
+ - Reduce new items.
+ - Prioritize high-value content.
+ - Rewrite vague cards.
+ - Restart gently after a break; do not clear everything in one night.
+
+//CRAMMING
+ - Can raise performance on an immediate test.
+ - Forgetting is usually faster afterward.
+ - If it is the only option, use retrieval, not rereading.
+ - Keep some sleep.
+
+//CUMULATIVE EXAM PLAN
+ - List all units.
+ - Self-test each briefly to rank them.
+ - Rotate two or three units per day.
+ - Revisit weak units more often.
+ - Finish with mixed full-length practice.
+
+//TEACHER COMMUNICATION
+ - Say that quizzes are for learning.
+ - Explain why mistakes are expected.
+ - Show a short demonstration with the class itself.
+ - Keep questions aligned with course goals.
+
+//TEST ANXIETY AND LOW STAKES
+ - Frequent low-stakes practice can make testing familiar.
+ - Do not promise it removes anxiety.
+ - Severe anxiety deserves support from a counselor.
+
+//REPORTING AN INTERVENTION
+ - Number of sessions and their spacing.
+ - Item format and count.
+ - Feedback timing.
+ - Retention interval.
+ - Time on task per condition.
+
+//COMMON REVIEWER QUESTIONS
+ - Was restudy time equal?
+ - Were test items new or repeated?
+ - Did learners study between sessions?
+ - How many were lost before the delayed test?
+ - Would the effect matter in a real course?
+
+//ANSWERING "WHICH IS BEST?"
+ - Say best for what and when.
+ - Offer retrieval with spacing as a strong default for recall.
+ - Add interleaving for choosing among methods.
+ - Name what it does not cover, such as writing fluency.
+
+//RETENTION AFTER A COURSE ENDS
+ - Name what must still be usable later.
+ - Schedule a few short reviews after the final test.
+ - Link the ideas to the next course or job task.
+ - Measure with a delayed check if retention is claimed.
+
+//QUICK REPLY PATTERN FOR LEARNERS
+ - Give the strategy in one line.
+ - Give the first step to do today.
+ - Say when to check the result.
+
+//FINAL CHECK
+ - The claim names learner, material, delay and comparison.
+ - Retrieval is real, with no peeking.
+ - Feedback is planned.
+ - Gaps fit the date of use.
+ - Limits are stated once, clearly.

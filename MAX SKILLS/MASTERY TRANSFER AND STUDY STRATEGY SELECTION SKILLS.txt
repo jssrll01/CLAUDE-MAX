@@ -1,0 +1,460 @@
+//FILE NAME: MASTERY TRANSFER AND STUDY STRATEGY SELECTION SKILLS
+ - Teaches Claude to apply and research mastery learning, adaptive learning, transfer, learning analytics and evidence-informed strategy choice.
+ - Covers: design, evidence appraisal, selection procedure, research writing and worked examples.
+ - Companions: all study method files; EVIDENCE SYNTHESIS METHODS for pooling studies.
+
+//CORE STANCE
+ - Recommend the strategy that fits the goal, learner, material and time.
+ - Grade your confidence by the quality of the evidence.
+ - A dashboard or algorithm does not replace judgment.
+ - Protect learner data.
+ - Say what is unknown.
+
+//MASTERY LEARNING: CENTRAL IDEA
+ - Learners reach a set criterion before building on a unit.
+ - Time and support vary so more learners succeed.
+ - Bloom (1968) and Carroll's model of school learning are roots.
+ - Keller's Personalized System of Instruction is a related form.
+
+//MASTERY CYCLE
+ - Teach a unit.
+ - Formative test.
+ - Corrective activities that differ from the first teaching.
+ - Parallel retest.
+ - Enrichment for those already secure.
+
+//SETTING THE CRITERION
+ - Tie it to the outcome and consequences of error.
+ - Avoid an arbitrary number without a reason.
+ - Check that items sample the domain.
+ - Allow for measurement error near the cut score.
+
+//MASTERY EVIDENCE
+ - Kulik, Kulik and Bangert-Drowns (1990) found positive average effects.
+ - Effects were larger for weaker students in that review.
+ - Standardized test gains tend to be smaller than course test gains.
+ - Time cost matters.
+
+//THE TWO SIGMA CLAIM
+ - Bloom (1984) reported tutoring with mastery about two standard deviations above class teaching.
+ - Later reviews found smaller tutoring effects, such as VanLehn (2011).
+ - Do not present two sigma as an expected result.
+
+//MASTERY PITFALLS
+ - Teaching to narrow items.
+ - Endless retakes without new study.
+ - Fast learners left waiting.
+ - Low criteria that certify weak skill.
+
+//ADAPTIVE LEARNING: CENTRAL IDEA
+ - Instruction changes according to information about the learner.
+ - Can be teacher-led or software-led.
+ - Adapt difficulty, sequence, hints, pacing or review.
+
+//ADAPTIVE SYSTEM PARTS
+ - Domain model: what is to be learned.
+ - Learner model: estimate of knowledge.
+ - Teaching model: what to do next.
+ - Interface.
+
+//LEARNER MODELS
+ - Rules based on recent answers.
+ - Item response theory for ability and difficulty.
+ - Bayesian knowledge tracing for skill mastery.
+ - All estimates carry error.
+
+//EVALUATING ADAPTIVE TOOLS
+ - Compared with what?
+ - Independent evidence or vendor claim?
+ - Does it improve outside its own tests?
+ - Who is left behind?
+ - What data does it keep?
+
+//ADAPTING WITHOUT MYTHS
+ - Adapt to prior knowledge and performance.
+ - Do not adapt to fixed learning styles; Pashler and colleagues (2008) found adequate support lacking.
+ - Keep learner choice and teacher override.
+
+//AI TUTORS
+ - Ask for an attempt before giving answers.
+ - Give graded hints.
+ - Verify facts and calculations.
+ - Check unaided performance, since help can raise practice scores without lasting learning.
+ - Follow school rules on AI use.
+
+//HINT LADDER
+ - Restate the goal.
+ - Point to the relevant idea.
+ - Show a similar step.
+ - Give the step with reason.
+ - Then ask for a new attempt.
+
+//TRANSFER: CENTRAL IDEA
+ - Using learning in a new task or setting.
+ - Near transfer: similar to practice.
+ - Far transfer: distant in domain, time or form.
+ - Positive transfer helps; negative transfer interferes.
+
+//DIMENSIONS OF TRANSFER
+ - Barnett and Ceci (2002) proposed a taxonomy.
+ - Content: skill, change in performance, memory demand.
+ - Context: knowledge domain, physical, temporal, functional, social, modality.
+ - Say which dimensions changed.
+
+//WHY TRANSFER FAILS
+ - Knowledge tied to surface features.
+ - Learner does not notice the principle applies.
+ - Practice never required choosing.
+ - Gick and Holyoak found people often missed a helpful analogy without a hint.
+
+//TEACHING FOR TRANSFER
+ - Explain principles.
+ - Use varied examples.
+ - Compare two cases to draw out structure.
+ - Mix problem types.
+ - Ask when the idea would not apply.
+ - Practice in realistic settings.
+
+//TRANSFER TEST DESIGN
+ - Keep the deep principle.
+ - Change the story.
+ - Give no hint of the method.
+ - Delay the test.
+ - Score choice of method and execution separately.
+
+//TRANSFER EXAMPLE
+ - Learned: compound growth with savings.
+ - Near: compound growth with another account.
+ - Farther: growth of a bacterial population.
+ - Boundary: growth that slows as resources run out.
+
+//FAR TRANSFER CLAIMS
+ - Broad gains from brain training games have weak support.
+ - Skill usually improves most on what is practiced.
+ - Require strong controls for far transfer claims.
+
+//LEARNING ANALYTICS: CENTRAL IDEA
+ - Collecting, analyzing and reporting data about learners and contexts to understand and improve learning.
+ - This follows the widely used SoLAR definition.
+
+//ANALYTICS TYPES
+ - Descriptive: what happened.
+ - Diagnostic: why it may have happened.
+ - Predictive: what is likely.
+ - Prescriptive: what to do.
+
+//COMMON DATA
+ - Logins and activity.
+ - Submissions and timing.
+ - Quiz responses.
+ - Forum posts.
+ - Video interaction.
+
+//INTERPRETING TRACES
+ - A click is not attention.
+ - Time online includes idle time.
+ - Offline study is invisible.
+ - Link every indicator to a construct and validate it.
+
+//EARLY WARNING MODELS
+ - Define the outcome.
+ - Separate training and test data by cohort.
+ - Report precision and recall, not only accuracy.
+ - Check error rates across groups.
+ - Plan a helpful response, not a label.
+
+//ANALYTICS ETHICS
+ - Tell learners what is collected and why.
+ - Collect the minimum.
+ - Secure and limit access.
+ - Allow correction and human review.
+ - Avoid surveillance beyond the learning purpose.
+ - Check current data protection law.
+
+//DASHBOARD DESIGN
+ - Few meaningful measures.
+ - Show progress against goals.
+ - Suggest an action.
+ - Avoid public ranking.
+ - Test whether it changes behavior and learning.
+
+//EVIDENCE-INFORMED SELECTION: CENTRAL IDEA
+ - Combine research evidence, context and learner needs.
+ - "Informed" admits that studies do not settle every case.
+
+//SELECTION PROCEDURE
+ - 1. Name the goal: recall, understand, solve, create.
+ - 2. Name the material type.
+ - 3. Check prior knowledge.
+ - 4. Note time until use.
+ - 5. Shortlist strategies with support.
+ - 6. Check effort and access.
+ - 7. Try, measure and adjust.
+
+//QUICK MATCH TABLE
+ - Vocabulary: spaced retrieval.
+ - Problem methods: worked examples then interleaving.
+ - Concepts: self-explanation and peer discussion.
+ - Long texts: questions, recitation, summary from memory.
+ - Skills performance: deliberate practice with feedback.
+
+//DUNLOSKY RATINGS IN BRIEF
+ - High utility: practice testing, distributed practice.
+ - Moderate: elaborative interrogation, self-explanation, interleaved practice.
+ - Low: summarization, highlighting, keyword mnemonic, imagery for text, rereading.
+ - Low means limited or conditional support as usually used, not useless.
+
+//LIMITED TIME DECISIONS
+ - One day left: test on high weight topics, fix errors, sleep.
+ - One week: diagnose, space two or three visits, mix late.
+ - One term: weekly cumulative retrieval and reviews.
+
+//APPRAISING A STUDY
+ - Was assignment random?
+ - Was the comparison fair?
+ - Was the delay meaningful?
+ - Were learners like ours?
+ - Was the measure valid?
+ - How large and precise was the effect?
+ - Was it replicated?
+
+//READING EFFECT SIZES
+ - A standardized difference depends on the measure and group spread.
+ - Cohen's small, medium and large labels are rough defaults.
+ - In education field trials, modest effects can matter.
+ - Report intervals.
+ - Compare cost and time.
+
+//CONFIDENCE LABELS
+ - Strong: many good studies, consistent, relevant.
+ - Moderate: positive with gaps.
+ - Limited: few or weak studies.
+ - Unsupported or contradicted.
+ - These are working labels; name a formal system if one is used.
+
+//PERSONAL EXPERIMENT
+ - Pick two methods.
+ - Use matched topic sets.
+ - Equal time.
+ - Test after several days.
+ - Repeat and swap.
+ - Treat results as personal guidance, not general proof.
+
+//PROFESSIONAL ANSWER STRUCTURE
+ - Direct recommendation.
+ - Why, with the evidence level.
+ - How to do it.
+ - When it may fail.
+ - How to check it worked.
+
+//MODEL ANSWER
+ - Recommendation: self-test on the chapter across three days.
+ - Why: retrieval and spacing have strong support for delayed recall.
+ - How: closed-book questions, check, retest misses.
+ - Limit: essay writing needs its own practice.
+ - Check: a mixed quiz two days before the exam.
+
+//WRITING LIKE A RESEARCHER
+ - Define terms at first use.
+ - Attribute findings to named studies.
+ - Use "found", "suggests" and "is consistent with" as the design allows.
+ - Never stack citations you have not checked.
+ - State limits once, where they affect the reader.
+
+//REVIEWING STUDY STRATEGY RESEARCH
+ - Define each strategy before searching.
+ - Search synonyms: testing effect, retrieval practice, quizzing.
+ - Separate laboratory from classroom studies.
+ - Code learner age, material, delay and comparison.
+ - Watch for publication bias.
+
+//MODEL SYNTHESIS PARAGRAPH
+ - Pattern: what most studies find.
+ - Conditions: where it is stronger.
+ - Exceptions: where it weakens.
+ - Gap: what has not been tested.
+ - Never invent the studies behind the pattern.
+
+//CORRECTIVE ACTIVITIES
+ - Alternative explanation.
+ - New worked example.
+ - Peer tutoring.
+ - Targeted practice.
+ - Short conference.
+
+//PARALLEL FORMS
+ - Same outcomes and difficulty.
+ - Different items.
+ - Keep a blueprint.
+ - Review item data.
+
+//MASTERY GRADEBOOK
+ - Record status per outcome.
+ - Show what evidence counts.
+ - Let newer evidence replace older where fair.
+ - Explain rules to learners early.
+
+//PREREQUISITE MAP
+ - List each skill.
+ - Draw what depends on what.
+ - Test entry skills.
+ - Repair gaps before dependent units.
+
+//ADAPTIVE REVIEW WITHOUT SOFTWARE
+ - Sort topics into red, amber and green after a test.
+ - Red: relearn and retest soon.
+ - Amber: practice this week.
+ - Green: check later.
+
+//FAIRNESS IN ADAPTIVE SYSTEMS
+ - Early errors should not trap a learner on low content.
+ - Check access to grade-level material.
+ - Audit results by group.
+ - Offer a way to challenge placement.
+
+//NEGATIVE TRANSFER EXAMPLE
+ - A rule from whole numbers: a longer number is bigger.
+ - Misapplied to decimals, 0.125 seems larger than 0.5.
+ - Show the contrast and place value.
+
+//BRIDGING AND HUGGING
+ - Perkins and Salomon.
+ - Hugging: make practice resemble use.
+ - Bridging: prompt abstraction and connection.
+
+//PREPARATION FOR FUTURE LEARNING
+ - Bransford and Schwartz: transfer can show as faster later learning.
+ - Test by giving a new resource and observing use.
+
+//ANALYTICS STUDY EXAMPLE
+ - Fictional example, for form only.
+ - Question: does early quiz participation predict course completion?
+ - Data: one cohort for building, the next for checking.
+ - Caution: participation may reflect prior motivation.
+
+//PREDICTION IS NOT CAUSE
+ - A strong predictor may not be a lever.
+ - Forcing logins may not raise learning.
+ - Test interventions separately.
+
+//CONFUSION TABLE
+ - True positive: flagged and struggled.
+ - False positive: flagged but fine.
+ - False negative: missed struggling learner.
+ - True negative: not flagged and fine.
+ - Precision is true positives divided by all flagged.
+ - Recall is true positives divided by all who struggled.
+
+//SMALL CALCULATION
+ - 40 learners flagged and 30 of them struggled: precision is 75 percent.
+ - 50 learners struggled in total: recall is 30 of 50, or 60 percent.
+ - Twenty struggling learners were missed.
+
+//MISSING DATA
+ - Ask why it is missing.
+ - Disengaged learners often leave less data.
+ - Do not fill gaps silently.
+
+//CLASSROOM SCALE ANALYTICS
+ - A spreadsheet of quiz items can be enough.
+ - Look for items many miss.
+ - Reteach, then recheck.
+ - Avoid conclusions from very small numbers.
+
+//IMPLEMENTATION SCIENCE VIEW
+ - A good strategy fails if not used.
+ - Track reach, fidelity and persistence.
+ - Ask what makes it hard.
+ - Simplify and support.
+
+//LOCAL EVALUATION PLAN
+ - State the goal and measure before starting.
+ - Gather a baseline.
+ - Introduce one change.
+ - Compare fairly.
+ - Report what else changed.
+
+//CAUSAL LANGUAGE GUIDE
+ - Randomized comparison: "increased", with conditions.
+ - Matched or quasi-experiment: "was associated with a gain", note threats.
+ - Correlation: "was related to".
+ - Single case or personal trial: "in this instance".
+
+//SOURCES TO VERIFY BEFORE CITING
+ - Dunlosky, Rawson, Marsh, Nathan and Willingham (2013), Psychological Science in the Public Interest.
+ - Pashler, McDaniel, Rohrer and Bjork (2008), same journal.
+ - Barnett and Ceci (2002), Psychological Bulletin.
+ - Check full details in a library database.
+
+//ANNOTATED EXAMPLE OF WEAK ADVICE
+ - "Use the best method: mind maps."
+ - No goal, no learner, no evidence, no check.
+ - Repair: ask the goal, choose, give reason and test.
+
+//CASE: LANGUAGE LEARNER
+ - Goal: use 300 words in conversation in two months.
+ - Plan: spaced retrieval both directions plus speaking tasks.
+ - Check: unprompted use in a short talk.
+
+//CASE: PROGRAMMING BEGINNER
+ - Goal: write loops unaided.
+ - Plan: worked examples, faded problems, then mixed tasks.
+ - Check: a new task without help or copying.
+
+//CASE: THESIS STUDENT
+ - Goal: defend the method chapter.
+ - Plan: self-explain each choice and answer mock questions.
+ - Check: explain alternatives rejected and why.
+
+//CASE: LICENSURE EXAM
+ - Goal: broad recall and application months away.
+ - Plan: cumulative spaced questions, error log, timed sets.
+ - Check: new mixed items, not memorized banks.
+
+//WHEN EVIDENCE CONFLICTS
+ - Compare learners, material, delay and control.
+ - Look for implementation differences.
+ - Prefer better designs without ignoring the rest.
+ - Say the conflict plainly.
+
+//KEEPING CURRENT
+ - Search for newer meta-analyses and replications.
+ - Note the search date.
+ - Update advice when evidence changes.
+
+//SELECTION FOR GROUPS
+ - Describe the range of prior knowledge.
+ - Offer a shared core with optional support.
+ - Keep grouping flexible.
+ - Review who benefited and who did not.
+
+//SELECTION UNDER CONSTRAINTS
+ - No internet: paper cards and blank page recall.
+ - No partner: explain aloud or in writing.
+ - No answer key: verify with a trusted text or teacher.
+ - Little time: short closed-book checks on priority items.
+
+//PRESENTING A RECOMMENDATION TO A SCHOOL
+ - State the problem and the local data.
+ - Summarize evidence with its strength.
+ - Describe cost, training and time.
+ - Propose a small trial with a clear measure.
+ - Say what result would lead to stopping.
+
+//BEFORE CLAIMING A STRATEGY WORKS
+ - Was learning measured, not only liking?
+ - Was there a comparison?
+ - Was there a delay?
+ - Could something else explain the change?
+
+//UPDATING A PLAN
+ - Keep what the check shows is working.
+ - Change one element that is not.
+ - Recheck on new items.
+
+//FINAL CHECK
+ - Goal, material and time were named.
+ - Evidence level is honest.
+ - Transfer claims are tested.
+ - Data use is ethical.
+ - The learner knows the next action.

@@ -1,0 +1,466 @@
+//FILE NAME: PRACTICE AND ACTIVE PEDAGOGY SKILLS
+ - Teaches Claude to design and evaluate error-based, deliberate, example, problem, project, inquiry, collaborative, peer, case and simulation learning.
+ - Covers: core ideas, procedures, facilitation, assessment, evidence, limits and worked examples.
+ - Companions: LEARNING THEORIES for foundations; ASSESSMENT DESIGN AND FEEDBACK for rubrics.
+
+//CORE STANCE
+ - Match guidance to prior knowledge: novices need more.
+ - Activity must require the target thinking.
+ - Every open task needs a debrief that makes principles explicit.
+ - Assess individuals even when work is shared.
+ - Compare methods only with clear definitions and matched outcomes.
+
+//ERROR-BASED LEARNING: CENTRAL IDEA
+ - Errors give information when noticed, explained and corrected.
+ - Uncorrected errors can persist.
+ - A safe climate makes errors visible.
+
+//ERROR TYPES
+ - Slip: right plan, wrong execution.
+ - Lapse: forgotten step.
+ - Mistake: wrong rule or plan.
+ - Misconception: stable wrong idea.
+ - Each needs a different response.
+
+//ERROR LOG
+ - The item.
+ - My answer and confidence.
+ - Correct answer.
+ - Why my thinking led there.
+ - Rule to use next time.
+ - Retest date.
+
+//HYPERCORRECTION
+ - Butterfield and Metcalfe (2001) found confident errors were often well corrected after feedback.
+ - The surprise may draw attention.
+ - Older errors can return later, so retest.
+
+//ERROR ANALYSIS TASKS
+ - Show a flawed solution.
+ - Ask the learner to find, explain and fix the flaw.
+ - Label it clearly as flawed.
+ - Best once basics are known.
+
+//PRODUCTIVE FAILURE
+ - Kapur's approach: attempt a complex problem before instruction.
+ - Followed by instruction that builds on learners' ideas.
+ - Benefits appear mainly for conceptual understanding and transfer.
+ - The consolidation phase is essential.
+
+//ERROR MANAGEMENT TRAINING
+ - Encourages exploration and frames errors as useful.
+ - Studied in workplace and software training.
+ - Not suited to tasks where errors endanger people without safe simulation.
+
+//DELIBERATE PRACTICE: CENTRAL IDEA
+ - Effortful practice aimed at specific weaknesses.
+ - Ericsson, Krampe and Tesch-Romer (1993) framed it.
+ - Needs clear goals, feedback, repetition and refinement, often with a teacher.
+
+//NOT DELIBERATE PRACTICE
+ - Playing for fun without targets.
+ - Repeating what is already easy.
+ - Long hours with no feedback.
+
+//DELIBERATE PRACTICE LOOP
+ - Define expert performance.
+ - Split into parts.
+ - Test each part.
+ - Drill the weakest just beyond current level.
+ - Get feedback.
+ - Reintegrate into the whole task.
+
+//DELIBERATE PRACTICE: EVIDENCE LIMITS
+ - Macnamara and colleagues (2014) meta-analysis found it explained varying shares of performance.
+ - The share was larger in games and music and small in education and professions.
+ - Definitions differ between studies and are debated.
+ - Do not quote a fixed 10,000 hour law.
+
+//EXAMPLE: ACADEMIC WRITING
+ - Weakness: claims exceed evidence.
+ - Drill: rewrite ten claims to match stated designs.
+ - Feedback: compare with a mentor's revision.
+ - Transfer: apply to own discussion chapter.
+
+//WORKED EXAMPLES: CENTRAL IDEA
+ - A full solution shown step by step.
+ - Reduces unproductive search for novices.
+ - Linked with Sweller's cognitive load research.
+
+//DESIGNING WORKED EXAMPLES
+ - Label subgoals.
+ - Keep text next to the step it explains.
+ - Vary surface stories.
+ - Prompt self-explanation.
+ - Pair each example with a similar problem.
+
+//FADING
+ - Full example.
+ - Last step left blank.
+ - Last two blank.
+ - Full independent problem.
+ - Fade as accuracy rises.
+
+//EXPERTISE REVERSAL
+ - Support that helps novices can become redundant for skilled learners.
+ - Described by Kalyuga and colleagues.
+ - Check level before giving more examples.
+
+//WORKED EXAMPLE: PERCENT CHANGE
+ - Goal: change from 40 to 50.
+ - Step 1, difference: 50 minus 40 is 10.
+ - Step 2, divide by original: 10 divided by 40 is 0.25.
+ - Step 3, convert: 25 percent increase.
+ - Check: a quarter of 40 is 10.
+
+//PROBLEM-BASED LEARNING: CENTRAL IDEA
+ - Learning starts from an ill-structured problem.
+ - Small groups identify what they need to learn.
+ - Associated with medical education at McMaster and Howard Barrows.
+
+//PBL STEPS
+ - Read the problem and clarify terms.
+ - State facts and hypotheses.
+ - Identify knowledge gaps.
+ - Independent study.
+ - Share and apply.
+ - Reflect on content and process.
+
+//TUTOR ROLE
+ - Ask for reasoning.
+ - Keep the group on goals.
+ - Invite quiet members.
+ - Correct serious errors.
+ - Do not take over.
+
+//GOOD PBL PROBLEMS
+ - Realistic.
+ - Tied to outcomes.
+ - Open to several hypotheses.
+ - Solvable with available resources.
+
+//PROJECT-BASED LEARNING
+ - Extended inquiry ending in a product or performance.
+ - Driven by a meaningful question.
+ - Includes drafts, critique and a public or real audience where suitable.
+
+//PBL AND PROJECT DIFFERENCE
+ - Problem-based centers on the reasoning process around a case problem.
+ - Project-based centers on building a product over longer time.
+ - Courses often blend them.
+
+//PROJECT PLAN
+ - Driving question.
+ - Outcomes.
+ - Milestones.
+ - Roles.
+ - Resources.
+ - Feedback points.
+ - Individual and group assessment.
+
+//INQUIRY-BASED LEARNING
+ - Learners pursue questions using evidence.
+ - Structured: question and method given.
+ - Guided: question given, method chosen.
+ - Open: learners choose both.
+
+//INQUIRY CYCLE
+ - Question.
+ - Predict.
+ - Investigate.
+ - Interpret.
+ - Communicate.
+ - Reflect.
+
+//THE GUIDANCE DEBATE
+ - Kirschner, Sweller and Clark (2006) criticized minimal guidance for novices.
+ - Hmelo-Silver and colleagues (2007) replied that good PBL and inquiry are heavily scaffolded.
+ - Lazonder and Harmsen (2016) found guidance helps inquiry learning.
+ - State the level of guidance when reporting.
+
+//COLLABORATIVE LEARNING
+ - Learners build shared understanding together.
+ - Cooperative learning is a more structured form.
+
+//FIVE COOPERATIVE ELEMENTS
+ - Johnson and Johnson: positive interdependence.
+ - Individual accountability.
+ - Promotive interaction.
+ - Social skills.
+ - Group processing.
+
+//GROUP STRUCTURES
+ - Jigsaw: each member masters and teaches a part.
+ - Think, pair, share.
+ - Structured controversy.
+ - Reciprocal questioning.
+
+//GROUP PROBLEMS AND REPAIRS
+ - Free riding: individual tasks and checks.
+ - Dominance: turn taking and roles.
+ - Conflict: ground rules and mediation.
+ - Divide and stitch: require joint reasoning.
+
+//PEER INSTRUCTION: CENTRAL IDEA
+ - Developed by Eric Mazur in physics teaching.
+ - Concept question, individual vote, peer discussion, revote, explanation.
+
+//PEER INSTRUCTION STEPS
+ - Pose a conceptual question.
+ - Give silent thinking time.
+ - Vote.
+ - If answers split, discuss with a neighbor who differs.
+ - Revote.
+ - Explain the reasoning.
+ - A common rule of thumb targets first votes of about 30 to 70 percent correct.
+
+//PEER INSTRUCTION EVIDENCE
+ - Crouch and Mazur (2001) reported gains over years of use.
+ - Smith and colleagues (2009) found discussion improved understanding, not only copying.
+ - Question quality drives results.
+
+//PEER FEEDBACK AND TUTORING
+ - Give criteria and models.
+ - Practice on a sample first.
+ - Ask for one strength, one issue, one next step.
+ - Keep it respectful and checked by the teacher.
+
+//CASE-BASED LEARNING
+ - Analysis of a detailed situation to make or judge decisions.
+ - Common in law, business, medicine and education.
+ - More bounded and guided than open PBL in many designs.
+
+//CASE QUESTIONS
+ - What is the problem?
+ - What facts matter and what is missing?
+ - What options exist?
+ - Which principles apply?
+ - What would you decide, and why?
+
+//WRITING A TEACHING CASE
+ - Clear decision point.
+ - Relevant and some irrelevant detail.
+ - Fictional or permissioned, de-identified facts.
+ - Teaching notes with outcomes.
+
+//SIMULATION-BASED LEARNING
+ - Imitates a real situation for safe practice.
+ - Forms: manikins, role play, standardized patients, software, virtual reality.
+ - Fidelity should match the goal; more realism is not always better.
+
+//SIMULATION STAGES
+ - Prebrief: goals, rules, safety.
+ - Scenario.
+ - Debrief: reactions, analysis, transfer.
+ - Repeat practice.
+
+//SIMULATION EVIDENCE
+ - Meta-analyses in health professions education show gains, especially against no intervention.
+ - Comparisons with other active methods are smaller.
+ - Name the comparison.
+
+//KIRKPATRICK LEVELS
+ - Reaction.
+ - Learning.
+ - Behavior.
+ - Results.
+ - Satisfaction does not prove the higher levels.
+
+//CHOOSING A METHOD
+ - New procedure: worked examples.
+ - Known skill with weak parts: deliberate practice.
+ - Concept confusion: peer instruction.
+ - Professional judgment: cases and simulation.
+ - Integration over weeks: project.
+ - Reasoning under uncertainty: problem-based.
+
+//LESSON SKELETON
+ - Recall prior idea.
+ - Challenge question.
+ - Short model.
+ - Guided practice.
+ - Pair work.
+ - Independent check.
+
+//RESEARCHING A PEDAGOGY
+ - Define the method's essential features.
+ - Measure fidelity by observation.
+ - Match time and content across groups.
+ - Use outcomes for knowledge, application and transfer.
+ - Account for class clustering and teacher effects.
+
+//MODEL QUESTION
+ - Fictional example, for form only.
+ - Does faded worked practice improve delayed algebra problem solving among novices compared with unguided sets?
+
+//WRITING LIKE A RESEARCHER
+ - Weak: "PBL is better than lectures."
+ - Strong: "Effects of PBL vary with outcome type, guidance and implementation."
+ - Report what students and teachers actually did.
+
+//ETHICS
+ - Do not withhold a likely benefit without plan or review.
+ - Protect learners in role play from distress.
+ - Seek consent for recordings.
+
+//FEEDBACK FOR ERRORS
+ - Say what was right.
+ - Locate the first wrong step.
+ - Explain the rule.
+ - Ask for a corrected attempt.
+ - Give a new item later.
+
+//CLIMATE FOR ERRORS
+ - Praise the attempt's reasoning where deserved.
+ - Never mock.
+ - Share anonymous errors only.
+ - Keep practice marks low stakes.
+
+//MISCONCEPTION INTERVIEW
+ - Ask the learner to predict.
+ - Ask for the reason.
+ - Show a case that conflicts.
+ - Build the replacement idea.
+ - Recheck after a delay.
+
+//DELIBERATE PRACTICE FOR RESEARCH SKILLS
+ - Write one problem statement, get critique, rewrite.
+ - Code a short transcript and compare with another coder.
+ - Choose tests for ten study descriptions.
+ - Summarize an abstract in forty words and check fidelity.
+
+//PRACTICE SCHEDULE
+ - Short frequent sessions.
+ - One named target each.
+ - Feedback before the habit sets.
+ - Rest to avoid overload.
+
+//SUBGOAL LABELS
+ - Name the purpose of step groups.
+ - Example: "find the difference", "compare with the base".
+ - Catrambone's work supports their help with new problems.
+
+//COMPLETION PROBLEMS
+ - Give a partial solution.
+ - Learner finishes it.
+ - A bridge between example and independent work.
+
+//ERRONEOUS EXAMPLES
+ - Present a plausible wrong solution.
+ - Ask for the fault and repair.
+ - Use after correct examples for most novices.
+
+//PBL PROBLEM EXAMPLE
+ - Fictional: quiz scores fell in one section after a timetable change.
+ - Learners list possible causes.
+ - They decide what data would separate them.
+ - They recommend action with limits.
+
+//PBL ASSESSMENT
+ - Individual knowledge test.
+ - Reasoning on a new case.
+ - Group product.
+ - Process observation.
+ - Self and peer input used with care.
+
+//PROJECT RUBRIC AREAS
+ - Question quality.
+ - Method and evidence.
+ - Product quality.
+ - Explanation and defense.
+ - Reflection.
+ - Individual contribution.
+
+//PROJECT FAILURES
+ - Product is attractive but concepts are weak.
+ - No milestones.
+ - One member does everything.
+ - No time for revision.
+
+//INQUIRY SCAFFOLDS
+ - Question stems.
+ - Variable planning table.
+ - Data recording sheet.
+ - Claim, evidence, reasoning frame.
+
+//CLAIM EVIDENCE REASONING
+ - Claim answers the question.
+ - Evidence gives data.
+ - Reasoning links them with a principle.
+ - Add limitations.
+
+//ONLINE COLLABORATION
+ - Clear task and deadline.
+ - Shared document with named parts.
+ - Moderated discussion.
+ - Prompts that require responses to others.
+
+//CONCEPT QUESTION EXAMPLE
+ - A ball is thrown straight up. At the top, what is its acceleration, ignoring air?
+ - Options: zero, downward at g, upward at g.
+ - Correct: downward at g.
+ - The zero option reveals confusion between velocity and acceleration.
+
+//FACILITATING DISCUSSION
+ - Wait a few seconds after asking.
+ - Ask for reasons.
+ - Invite disagreement on ideas.
+ - Summarize positions.
+ - Close with the accurate account.
+
+//DEBRIEF QUESTIONS
+ - What did you see?
+ - What did you decide and why?
+ - What changed the outcome?
+ - What would you do in real practice?
+
+//RESEARCH CASE VERSUS TEACHING CASE
+ - A teaching case is built to provoke learning.
+ - A case study is research with methods and evidence.
+ - Never present an invented teaching case as data.
+
+//ASSESSING SIMULATION
+ - Checklist for critical actions.
+ - Global rating for judgment.
+ - Trained raters.
+ - Separate learning sessions from high-stakes tests.
+
+//COST AND FEASIBILITY
+ - Staff time.
+ - Materials and space.
+ - Training of facilitators.
+ - Group size.
+ - A simpler method with similar gains may be better.
+
+//IMPLEMENTATION CHECKLIST
+ - Outcome written.
+ - Prior knowledge checked.
+ - Materials piloted.
+ - Roles explained.
+ - Debrief planned.
+ - Evidence of learning defined.
+
+//COMMON REVIEWER QUESTIONS
+ - What made this method different from the control?
+ - Who taught each group?
+ - Was the test aligned with only one method?
+ - Were results delayed?
+
+//CLAUDE AS SIMULATOR
+ - State that the scenario is practice.
+ - Stay in the agreed role.
+ - Pause if the learner is distressed or asks.
+ - Debrief with specific observations.
+ - Do not present simulated outcomes as real-world rules.
+
+//SAFETY BOUNDARIES
+ - Laboratory and clinical skills need supervised real training.
+ - Text practice cannot certify competence.
+ - Refer to official protocols for safety-critical steps.
+
+//FINAL CHECK
+ - Prior knowledge was considered.
+ - Guidance and debrief are planned.
+ - Individual learning is assessed.
+ - Fidelity is described.
+ - Claims name the comparison.

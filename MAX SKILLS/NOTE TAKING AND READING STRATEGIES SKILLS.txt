@@ -1,0 +1,470 @@
+//FILE NAME: NOTE TAKING AND READING STRATEGIES SKILLS
+ - Teaches Claude to coach and research note-taking, SQ3R, PQ4R, close reading, skimming, scanning and deep reading.
+ - Covers: procedures, templates, evidence, academic article reading, measurement and worked examples.
+ - Companions: SOURCE SCREENING AND ORGANIZATION for research notes; EXPLANATION AND KNOWLEDGE ORGANIZATION for maps and summaries.
+
+//CORE STANCE
+ - Reading purpose decides reading method.
+ - Notes are for thinking and later retrieval, not for storing the whole source.
+ - Separate the author's words, your paraphrase and your own ideas.
+ - No strategy repairs a text far above the reader without background help.
+ - Named routines are bundles; evidence may support some parts more than others.
+
+//SETTING A READING PURPOSE
+ - Find one fact.
+ - Get the gist.
+ - Learn for a test.
+ - Evaluate an argument.
+ - Interpret language and craft.
+ - Use a source in research.
+ - Write the purpose as a question before starting.
+
+//NOTE-TAKING: TWO FUNCTIONS
+ - Encoding: the act of noting can help processing.
+ - External storage: notes can be reviewed later.
+ - Review is often where much of the value lies.
+ - Incomplete notes leave gaps that review cannot fill.
+
+//GENERATIVE VERSUS VERBATIM NOTES
+ - Generative notes paraphrase, group and link.
+ - Verbatim notes copy words with little processing.
+ - Record exact wording only for definitions, formulas and quotations.
+ - Mark quotations clearly with page numbers.
+
+//LAPTOP AND HANDWRITING
+ - Mueller and Oppenheimer (2014) reported conceptual advantages for longhand.
+ - Later replication work, including Morehead and colleagues (2019), found weaker and less certain effects.
+ - Do not claim handwriting is always superior.
+ - Device distraction and accessibility needs matter.
+
+//GUIDED NOTE-TAKING: CENTRAL IDEA
+ - A prepared handout with structure and blanks filled during instruction.
+ - Supports completeness and attention to key ideas.
+ - Studied in general and special education with positive results.
+ - Too many trivial blanks turn it into word hunting.
+
+//DESIGNING GUIDED NOTES
+ - Follow the lesson outline.
+ - Leave blanks for concepts, reasons and examples.
+ - Include space for a diagram and a question.
+ - Fade support over the term.
+ - End with two recall questions.
+
+//GUIDED NOTES EXAMPLE
+ - Heading: causes of soil erosion.
+ - Erosion is ______ .
+ - Plant roots reduce it because ______ .
+ - Draw one slope with and without cover.
+ - Closed-book question: why does slope steepness matter?
+
+//CORNELL NOTES: ORIGIN
+ - Developed by Walter Pauk at Cornell University in the 1950s.
+ - Uses a main notes area, a cue column and a summary space.
+
+//CORNELL NOTES: LAYOUT
+ - Right column: notes during class or reading.
+ - Left column: questions and cue words added afterward.
+ - Bottom: short summary of the page.
+ - Header: topic, date and source.
+
+//CORNELL NOTES: CYCLE
+ - Record ideas concisely.
+ - Question: write cues soon after.
+ - Recite: cover notes and answer cues aloud.
+ - Reflect: link to other ideas.
+ - Review: revisit at spaced times.
+ - The recite step is retrieval and should not be skipped.
+
+//CORNELL EXAMPLE
+ - Cue: Why does spacing help?
+ - Notes: effortful retrieval, varied context, fresher attention.
+ - Cue: What limits it?
+ - Notes: best gap depends on retention interval.
+ - Summary: review across time, timed to when recall is needed.
+
+//OTHER NOTE FORMATS
+ - Outline: clear hierarchy.
+ - Matrix: compare cases on features.
+ - Flow notes: process and cause.
+ - Two-column claim and evidence.
+ - Zettel style: one idea per note with links and source.
+
+//SQ3R: ORIGIN AND STEPS
+ - Introduced by Francis P. Robinson in Effective Study (1940s).
+ - Survey, Question, Read, Recite, Review.
+
+//SQ3R: SURVEY
+ - Read title, headings, summary and figures.
+ - Note length and difficulty.
+ - Predict the main question.
+ - Activate what you already know.
+
+//SQ3R: QUESTION
+ - Turn each heading into a question.
+ - Heading "Causes of inflation" becomes "What causes inflation and how?"
+ - Keep questions visible while reading.
+
+//SQ3R: READ
+ - Read one section to answer its question.
+ - Adjust speed to difficulty.
+ - Mark only after finishing a paragraph.
+ - Note unclear terms.
+
+//SQ3R: RECITE
+ - Look away and answer in your own words.
+ - Check and repair.
+ - Do this before moving to the next section.
+
+//SQ3R: REVIEW
+ - Answer all questions again after the chapter.
+ - Revisit after a day and after a week.
+ - Connect sections into one account.
+
+//PQ4R
+ - Associated with Thomas and Robinson (1972).
+ - Preview, Question, Read, Reflect, Recite, Review.
+ - Reflect adds examples, links to prior knowledge and critique.
+ - Use when deeper connection is the goal.
+
+//SQ3R AND PQ4R EVIDENCE
+ - Direct trials of the full packages are limited and mixed.
+ - Questioning and recitation have stronger separate support.
+ - Full routines take time and training.
+ - Recommend adapting the steps to the text.
+
+//BEFORE READING STRATEGIES
+ - Preview structure.
+ - Recall prior knowledge.
+ - Learn key terms.
+ - Set questions.
+
+//DURING READING STRATEGIES
+ - Monitor understanding.
+ - Predict and check.
+ - Ask why and how.
+ - Visualize relations.
+ - Paraphrase hard sentences.
+ - Reread on purpose when meaning breaks.
+
+//AFTER READING STRATEGIES
+ - Summarize from memory.
+ - Answer the starting question.
+ - Judge the claims.
+ - Plan what to review.
+
+//READING COMPREHENSION PARTS
+ - Word reading and fluency.
+ - Vocabulary.
+ - Background knowledge.
+ - Sentence and text structure.
+ - Inference and monitoring.
+ - Diagnose which part fails before prescribing.
+
+//TEXT STRUCTURES
+ - Description.
+ - Sequence.
+ - Compare and contrast.
+ - Cause and effect.
+ - Problem and solution.
+ - Signal words help locate the structure.
+
+//ANNOTATION
+ - Label claims, evidence, terms and doubts.
+ - Write a margin question.
+ - Limit highlighting; mark after thinking.
+ - Dunlosky and colleagues rated highlighting low utility by itself.
+
+//CLOSE READING: CENTRAL IDEA
+ - Careful, repeated reading of a short passage to study what it says and how.
+ - Attends to words, syntax, structure, tone, imagery and ambiguity.
+ - Claims must be tied to textual evidence.
+
+//CLOSE READING: PASSES
+ - First: literal meaning.
+ - Second: language and structure choices.
+ - Third: interpretation, context and significance.
+ - Write one question after each pass.
+
+//CLOSE READING: MOVES
+ - Notice a pattern or a break in a pattern.
+ - Ask what the choice does.
+ - Consider another reading.
+ - Support with a short exact quotation.
+ - Avoid stating the author's intention without evidence.
+
+//CLOSE READING OF A RESEARCH SENTENCE
+ - Original invented sentence: "Tutoring may improve scores among struggling readers."
+ - "may" marks uncertainty.
+ - "among struggling readers" limits the population.
+ - "scores" is narrower than reading ability.
+ - A faithful paraphrase keeps all three.
+
+//SKIMMING
+ - Fast reading for gist and structure.
+ - Read title, abstract, headings, first and last sentences, figures.
+ - Accept lower detail.
+ - Use to decide whether to read fully.
+
+//SCANNING
+ - Searching for a specific item: name, date, number, term.
+ - Know the target's form first.
+ - Use headings, indexes and search tools.
+ - Read the surrounding sentences before using the item.
+
+//SPEED READING CLAIMS
+ - Rayner and colleagues (2016) reviewed the science.
+ - Large gains in speed generally cost comprehension.
+ - Skilled skimming is useful but is not full reading.
+ - Practice and vocabulary improve fluency more honestly than tricks.
+
+//DEEP READING
+ - Sustained reading with inference, critique, connection and reflection.
+ - Needs time, background and protected attention.
+ - Remove notifications.
+ - Stop at natural breaks to explain and question.
+
+//SCREEN AND PAPER
+ - Meta-analyses have found a small average paper advantage for comprehension of informational text.
+ - Time pressure appears to matter.
+ - Effects differ by genre and reader.
+ - Good digital habits can reduce the gap.
+
+//READING A RESEARCH ARTICLE: THREE PASSES
+ - Pass 1: title, abstract, headings, conclusion.
+ - Pass 2: introduction, figures, methods, results.
+ - Pass 3: rebuild the logic and test each choice.
+ - Keshav's "How to Read a Paper" describes a three-pass approach.
+
+//ARTICLE QUESTIONS
+ - What exactly was asked?
+ - Can this design answer it?
+ - Who was studied and who was not?
+ - How was the outcome measured?
+ - How large is the result and how uncertain?
+ - What else could explain it?
+
+//ARTICLE NOTE TEMPLATE
+ - Full reference.
+ - Question.
+ - Method and sample.
+ - Findings with numbers.
+ - Limits.
+ - Quotable lines with pages.
+ - My view, labelled as mine.
+
+//CRITICAL READING
+ - Separate claim, reason and evidence.
+ - Find unstated assumptions.
+ - Check whether causal words fit the design.
+ - Look for missing alternatives.
+ - Judge fairly before disagreeing.
+
+//READING DIFFICULT TEXT
+ - Read an introductory source first.
+ - Build a glossary.
+ - Work sentence by sentence on the key passage.
+ - Draw the argument.
+ - Discuss with a peer or tutor.
+
+//SECOND LANGUAGE READERS
+ - Preview key vocabulary.
+ - Allow first-language notes.
+ - Focus on main claims before every word.
+ - Give extra time.
+
+//ACCESS NEEDS
+ - Offer text to speech and adjustable layout.
+ - Provide notes or recordings when permitted.
+ - Do not diagnose a reading difficulty from a chat; suggest a qualified assessment if concerns persist.
+
+//MEASURING NOTE AND READING STRATEGIES
+ - Idea units captured in notes.
+ - Share of paraphrased versus copied words.
+ - Delayed comprehension and inference tests.
+ - Reading time.
+ - Think-aloud protocols.
+ - Fidelity: did learners carry out each step?
+
+//STUDY DESIGN EXAMPLE
+ - Fictional example, for form only.
+ - Question: do guided notes raise unit test inference scores in grade classes?
+ - Design: classes alternate conditions across units.
+ - Controls: same content and time.
+ - Analysis accounts for class clustering.
+
+//WRITING LIKE A RESEARCHER
+ - Weak: "SQ3R guarantees better grades."
+ - Strong: "SQ3R organizes questioning and recitation; evidence for the whole routine is limited."
+ - State the version of the routine used.
+ - Report training time and fidelity.
+
+//HELPING A REAL LEARNER
+ - Ask what they must do after reading.
+ - Pick the lightest method that fits.
+ - Model it on one paragraph.
+ - Have them try the next one.
+ - Check with a closed-book question.
+
+//NOTES FOR LECTURES
+ - Preview slides or topic beforehand.
+ - Listen for signals such as "the key point is".
+ - Leave space for gaps.
+ - Fill gaps within a day.
+ - Turn headings into questions.
+
+//NOTES FOR TEXTBOOKS
+ - Finish a section before writing.
+ - Write in your own words.
+ - Copy formulas exactly and define symbols.
+ - Add one example.
+ - Record page numbers.
+
+//NOTES FOR MEETINGS AND SUPERVISION
+ - Record decisions, actions, owners and dates.
+ - Separate advice from requirements.
+ - Confirm uncertain points before leaving.
+
+//ABBREVIATION SYSTEM
+ - Use a small consistent set.
+ - Keep a key.
+ - Expand soon, while meaning is remembered.
+
+//NOTE REPAIR ROUTINE
+ - Reread within a day.
+ - Complete fragments.
+ - Mark doubts with a question mark.
+ - Write three cue questions.
+ - Compare with a peer.
+
+//NOTE QUALITY RUBRIC
+ - Main ideas captured.
+ - Relations shown.
+ - Own words used.
+ - Sources marked.
+ - Retrieval cues present.
+
+//AI AND TRANSCRIPT SUMMARIES
+ - Automatic notes can contain errors.
+ - Verify names, numbers and claims.
+ - Recording needs permission where required.
+ - Still do your own recall.
+
+//RECIPROCAL TEACHING FOR READING
+ - Palincsar and Brown (1984).
+ - Predict, question, clarify, summarize.
+ - Teacher models, then learners lead.
+
+//KWL CHART
+ - Know, want to know, learned.
+ - Activates prior knowledge and sets purpose.
+ - Recheck the Know column for errors.
+
+//QUESTION LEVELS
+ - On the page: stated answer.
+ - Between lines: inference.
+ - Beyond page: evaluation or application.
+ - Practice all three.
+
+//INFERENCE CHECK
+ - What does this pronoun refer to?
+ - Why does this sentence follow that one?
+ - What is assumed but unstated?
+ - Which clue supports the inference?
+
+//VOCABULARY STRATEGY
+ - Use context for a first guess.
+ - Check a reliable dictionary or glossary.
+ - Note word parts.
+ - Write a new sentence.
+ - Review later.
+
+//HARD SENTENCE METHOD
+ - Find the main verb.
+ - Find its subject.
+ - Bracket modifiers.
+ - Restate as two short sentences.
+ - Check that no condition was lost.
+
+//CLOSE READING WORKED EXAMPLE
+ - Original invented line: "The committee regrets that mistakes were made."
+ - Passive voice hides who made them.
+ - "Regrets" voices feeling without admitting responsibility.
+ - Alternative reading: the actors may be unknown.
+ - A claim of evasion needs context.
+
+//CLOSE READING ESSAY SHAPE
+ - Claim about an effect.
+ - Quoted detail.
+ - Analysis of the choice.
+ - Link to the larger meaning.
+ - Acknowledge another reading.
+
+//SKIM THEN DECIDE
+ - Is the topic relevant?
+ - Is the method usable?
+ - Is the source credible?
+ - Decide: read fully, save, or drop.
+ - Never cite a finding from a skim alone.
+
+//SCANNING A TABLE
+ - Read the title and units first.
+ - Locate the row and column.
+ - Check footnotes.
+ - Note sample size.
+
+//READING FIGURES
+ - Identify axes and scale.
+ - Check where the axis starts.
+ - Find what error bars mean.
+ - State the pattern, then compare with the text.
+
+//READING RESULTS SECTIONS
+ - Match each result to a question.
+ - Look for effect size and interval.
+ - Note missing outcomes.
+ - Do not read non-significance as proof of no effect.
+
+//SURVEY, QUESTION, READ ON AN ARTICLE
+ - Survey abstract and headings.
+ - Ask what design would answer the question.
+ - Read methods to check.
+ - Recite the finding with its limit.
+ - Review against other studies.
+
+//READING LOAD PLAN
+ - Estimate pages and difficulty.
+ - Label each: deep, skim or scan.
+ - Give deep texts your best hours.
+ - Keep a short log.
+
+//FOCUS DURING DEEP READING
+ - Set one question per session.
+ - Put the phone away.
+ - Pause every section for recall.
+ - Note stray tasks on paper.
+
+//FICTION AND POETRY
+ - Read once for experience.
+ - Reread for craft.
+ - Allow several defensible readings.
+ - Anchor each in the text.
+
+//RESEARCH ON READING: THREATS
+ - Text familiarity differs between groups.
+ - Questions answerable without reading.
+ - Unequal reading time.
+ - Practice effects across passages.
+ - Counterbalance passages.
+
+//CLAUDE WHEN SHARED A TEXT
+ - Ask the purpose if unclear.
+ - State whether the whole text was available.
+ - Mark quotations exactly.
+ - Separate what the text says from interpretation.
+
+//FINAL CHECK
+ - Purpose is clear.
+ - Sources and own ideas are separated.
+ - Recitation or recall is included.
+ - Claims about evidence are modest and accurate.
+ - Quotations are exact and located.
