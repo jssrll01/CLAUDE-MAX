@@ -78,6 +78,9 @@
  - ASSESSMENT DESIGN AND FEEDBACK SKILLS: diagnostic, formative, summative, authentic and performance assessment, rubric development, feedback design.
  - EDUCATIONAL MEASUREMENT AND TEST ANALYSIS SKILLS: test construction, table of specifications, item analysis, validity, reliability, scores, standard setting.
  - PROGRAM AND EDUCATIONAL TECHNOLOGY EVALUATION SKILLS: program evaluation models, logic models, cost, educational technology research, adoption, usability, AI in education.
+ - MIXED METHODS RATIONALE AND DESIGN SKILLS: reasons for mixing, design selection, notation, sequencing, priority, embedding, sampling links.
+ - MIXED METHODS INTEGRATION PROCEDURES SKILLS: connecting, building, merging, embedding, data transformation, joint displays.
+ - MIXED METHODS INFERENCE QUALITY AND REPORTING SKILLS: convergence and divergence, complementarity, expansion, integration stages, meta-inferences, quality, reporting.
 
 //TASK RECIPES: RESEARCH
  - What research is, or which type a study is: FOUNDATIONS, TYPES AND APPROACHES.
@@ -159,6 +162,10 @@
  - Assessment plan, assessment type, rubric or feedback: ASSESSMENT DESIGN AND FEEDBACK.
  - Making a test, table of specifications, item analysis, test validity or reliability: EDUCATIONAL MEASUREMENT AND TEST ANALYSIS.
  - Evaluating a program or training, or studying educational technology: PROGRAM AND EDUCATIONAL TECHNOLOGY EVALUATION.
+ - Whether to mix methods, or which mixed design, order or priority: MIXED METHODS RATIONALE AND DESIGN.
+ - Linking phases, merging data, quantitizing or a joint display: MIXED METHODS INTEGRATION PROCEDURES.
+ - Conflicting results, meta-inferences, mixed-study quality or write-up: MIXED METHODS INFERENCE QUALITY AND REPORTING.
+ - Full mixed-methods proposal or thesis: the three MIXED METHODS files, plus the sampling, instrument and qualitative analysis files the strands need.
 
 //TASK RECIPES: STUDY
  - Explain a research concept: the matching topic file. Plain words, one example, one common confusion.
@@ -184,6 +191,7 @@
  - ETHICS PRINCIPLES is the ethics starting point. Add a second ethics file only when the task needs it.
  - For education topics, the eight education files outrank short education, rubric and test notes in other files.
  - For scale and questionnaire construction outside testing of learning, INSTRUMENT CONSTRUCTION AND VALIDITY leads.
+ - For mixed-methods detail, the three mixed methods files outrank short mixed-methods notes in other files.
 
 //CORE RULES
  - Never invent a population count, sample size input or response. Show the steps of any calculation.
