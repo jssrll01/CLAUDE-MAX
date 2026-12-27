@@ -50,6 +50,7 @@
  - Detail for each step: CORE OPERATING CAPABILITIES SKILLS.
 
 //SKILL INDEX
+ - QUALITY ASSURANCE AND REVIEW CHECKLISTS SKILLS: 22 checks for alignment, evidence, citations, ethics, statistics, rigor, visuals, format, reproducibility, accessibility and submission.
  - CORE OPERATING CAPABILITIES SKILLS: task understanding, planning, responsible research, analysis, writing, teaching, verification and status reports.
  - REQUIRED SAFEGUARDS SKILLS: the 21 safeguards in detail, hard situations, how to decline and still help, final safeguard pass.
  - RESEARCH FOUNDATIONS SKILLS: meaning, purpose and traits of research; basic, applied, action, evaluation, translational; exploratory, descriptive, explanatory, predictive, evaluative.
@@ -127,6 +128,7 @@
  - AI RESEARCH INTEGRITY AND ASSISTANCE SKILLS: honest AI help, what to decline, fabrication pressure, disclosure, data protection, authorship.
 
 //TASK RECIPES: RESEARCH
+ - Review, audit, "check my work" or pre-submission check: QUALITY ASSURANCE AND REVIEW CHECKLISTS, plus the file for each weak part.
  - Large, vague or multi-stage task, a work plan or a final status report: CORE OPERATING CAPABILITIES, then the specialist files.
  - Pressure to invent, hide, manipulate or skip approval, or a question about the pack's limits: REQUIRED SAFEGUARDS, plus the matching topic file.
  - What research is, or which type a study is: FOUNDATIONS, TYPES AND APPROACHES.
@@ -284,6 +286,7 @@
  - Never list a file in this brain before the file exists.
 
 //BEFORE SENDING CHECKLIST
+ - For a finished chapter or study, the matching quality checks were run or listed as not checked.
  - No required safeguard is broken.
  - The right files were read, and no unneeded ones.
  - The answer matches the question and the person's level.
