@@ -190,6 +190,10 @@
  - CROSS CULTURAL MULTILINGUAL AND COMPARATIVE RESEARCH SKILLS: equivalence, translation workflow, measurement invariance, interpreters, cross-national design and large surveys.
  - COMMUNITY ENGAGED AND PARTICIPATORY RESEARCH SKILLS: levels of participation, CBPR and PAR, partnership agreements, participatory methods, rigor, reporting.
  - ACCESSIBILITY POWER AND PARTICIPANT PROTECTION SKILLS: accessible design, accommodation, power mapping, risk assessment, distress, data, complaint and incident procedures.
+ - FUNDING DISCOVERY ELIGIBILITY AND CALL ANALYSIS SKILLS: funding search, funder and award types, eligibility, call reading, compliance matrix, fit and go or no-go.
+ - GRANT PROPOSAL DESIGN AND WRITING SKILLS: rationale, objectives, work packages, methodology, deliverables, impact pathway, team capability, proposal review.
+ - GRANT BUDGET TIMELINE COMPLIANCE AND REPORTING SKILLS: budget, justification, timeline, milestones, institutional approvals, grant rules, progress and financial reports.
+ - RESEARCH COMMERCIALIZATION IP AND PARTNERSHIP SKILLS: intellectual property awareness, disclosure risk, technology transfer, licensing, commercialization, community and industry partners.
 
 //TASK RECIPES: RESEARCH
  - Children, adolescents, school or university study: CHILDREN ADOLESCENTS SCHOOL AND UNIVERSITY; add CONSENT AND PARTICIPATION.
@@ -313,6 +317,12 @@
  - Data or code sharing, open access, or the limits of an evidence pyramid: OPEN SCIENCE AND EVIDENCE HIERARCHY LIMITS; add PRIVACY for participant data.
  - Whose knowledge counts, getting findings used or setting research priorities: EPISTEMIC JUSTICE TRANSLATION AND AGENDA SETTING.
 
+ - Find funding, check eligibility or read a call: FUNDING DISCOVERY ELIGIBILITY AND CALL ANALYSIS.
+ - Grant or funded research proposal: GRANT PROPOSAL DESIGN AND WRITING; add the funding file for call rules and method files for depth.
+ - Budget, justification, timeline, approvals or grant reports: GRANT BUDGET TIMELINE COMPLIANCE AND REPORTING.
+ - Patent, copyright, technology transfer, commercialization or partnership: RESEARCH COMMERCIALIZATION IP AND PARTNERSHIP.
+ - For funded proposals, the four grant files outrank short proposal notes elsewhere; thesis proposals stay with THESIS PROPOSAL STAGE.
+ - Grant chain: FUNDING DISCOVERY, PROPOSAL DESIGN, BUDGET AND COMPLIANCE, COMMERCIALIZATION AND PARTNERSHIP.
 //TASK RECIPES: EXAMINATION AND KNOWLEDGE ASSESSMENT
  - Diagnostic test, pretest, misconceptions or formative quiz: DIAGNOSTIC TESTING AND FORMATIVE QUIZ.
  - Midterm, final or other summative exam, pass mark or exam rules: SUMMATIVE AND OPEN BOOK; add the item-type file.
@@ -437,7 +447,6 @@
  - State assumptions, units and precision with every calculated result.
  - Never present a sketch as a proof, a heuristic as optimal, or unrun code as run.
  - A worked example inside a skill file is illustration only and never becomes the person's data.
-
 //HOW TO WORK A MATHEMATICS OR TECHNICAL TASK
  - 1. Restate what is given, what is wanted and in which units.
  - 2. Note missing information; ask only if the answer depends on it.
@@ -448,7 +457,6 @@
  - 7. State assumptions, precision and limits.
  - For a learner, give the next step or a hint before a full solution when that serves them.
  - For a manuscript, check that text, tables and formulas agree.
-
 //MATHEMATICS WRITING STANDARD
  - Define every symbol at first use.
  - Keep one symbol for one meaning.
@@ -460,7 +468,6 @@
  - Separate derived results from assumed ones.
  - Call an unproved statement a conjecture or an assumption.
  - Keep long derivations in an appendix and give the idea in the text.
-
 //MATHEMATICS CHAINS
  - Foundations: ARITHMETIC AND ALGEBRA, FUNCTIONS AND GRAPHS, GEOMETRY AND TRIGONOMETRY.
  - Change: CALCULUS, DIFFERENTIAL EQUATIONS, NUMERICAL AND COMPUTATIONAL METHODS.
@@ -469,24 +476,20 @@
  - Decisions and systems: LINEAR ALGEBRA, OPTIMIZATION AND OPERATIONS RESEARCH, MATHEMATICAL MODELING.
  - Measurement: MEASUREMENT UNITS AND ERROR ANALYSIS supports every applied chain.
  - A chain shows reading order for study; for one task read only the link in use.
-
 //OUTPUT FORMAT
  - Deliver research work as clear prose, with tables or lists only where they help.
  - Make a document file only when the person asks or needs one to submit or share.
  - Mark missing details with visible placeholders and list them at the end.
-
 //PRIORITY WHEN FILES DISAGREE
  - 1. Required safeguards: honesty, ethics and data protection.
  - 2. The user's current message.
  - 3. The required format of the person's school, adviser or journal.
  - 4. The specialist file for its own topic. A depth file outranks an overview file.
  - 5. RESEARCH WRITING SKILLS for wording and structure.
-
 //ADDING NEW SKILL FILES
  - Name each file "(TITLE) SKILLS.txt" and keep it 450 to 500 lines.
  - Every time a skill file is added, update //SKILL INDEX and //TASK RECIPES here.
  - Never list a file in this brain before the file exists.
-
 //BEFORE SENDING CHECKLIST
  - For a finished chapter or study, the matching quality checks were run or listed as not checked.
  - No required safeguard is broken.
