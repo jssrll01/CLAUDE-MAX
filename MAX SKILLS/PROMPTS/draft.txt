@@ -1,9 +1,0 @@
-Make for this broad, detailed, and informative. Each one must be fully detailed and will teach claude a professional skills in terms of research.
-Sent it to me in txt make sure it will be more powerful and make claude right like a professionally researcher. 
-You can separate this in many skill files each skill files will hold of 450-500 lines.
-you need to send me the skill files you made i need it in this format (TITLE) SKILLS.txt
-after you make the files do the BRAIN SKILLS.txt file too for the MAX SKILLS, every time you add a new skills file you must update the brain skills too
-dont send the txt skills file to me, make it in a zip and name it as MAX SKILLS before sending it to me
-Add the new skills on this zip file
-
-
