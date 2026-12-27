@@ -81,16 +81,12 @@
  - MIXED METHODS RATIONALE AND DESIGN SKILLS: reasons for mixing, design selection, notation, sequencing, priority, embedding, sampling links.
  - MIXED METHODS INTEGRATION PROCEDURES SKILLS: connecting, building, merging, embedding, data transformation, joint displays.
  - MIXED METHODS INFERENCE QUALITY AND REPORTING SKILLS: convergence and divergence, complementarity, expansion, integration stages, meta-inferences, quality, reporting.
- - SCIENTIFIC METHOD AND HYPOTHESIS TESTING SKILLS: observation, question formation, hypothesis generation, rival hypotheses, falsifiability, prediction development, Bayesian updating, causal diagrams, scientific reasoning.
- - EXPERIMENTAL DESIGN AND CONTROLS SKILLS: factors, units, control and treatment groups, positive and negative controls, randomization, allocation concealment, blinding, blocking, factorial and other designs, validity threats.
- - FIELD AND NATURAL EXPERIMENTS SKILLS: field trials, site and plot design, pseudoreplication, BACI, cluster trials, natural experiments, difference-in-differences, regression discontinuity, instrumental variables, interrupted time series, field safety.
- - LABORATORY PROTOCOLS SAMPLE PREPARATION AND SAFETY SKILLS: protocol writing and documentation, solutions and dilutions, sample preparation, chain of custody, risk assessment, laboratory safety, biosafety, waste, notebooks, data integrity.
- - LABORATORY QUALITY CONTROL AND CALIBRATION SKILLS: measurement, calibration, traceability, calibration curves, detection limits, method validation, QC samples, control charts, proficiency testing, corrective action.
- - MEASUREMENT UNCERTAINTY AND ERROR ANALYSIS SKILLS: instrument uncertainty, systematic and random error, Type A and B evaluation, uncertainty budgets, propagation, significant figures, comparison with references, Monte Carlo methods.
- - SCIENTIFIC RESULTS INTERPRETATION AND IMAGING SKILLS: reading results, effect size and intervals, causation, alternative explanations, graphs, scientific imaging, image processing limits, image integrity, figure legends.
- - SCIENTIFIC REPORTING AND PEER REVIEW SKILLS: IMRaD and lab reports, reporting guidelines, journal choice, cover letters, peer review, referee reports, author responses, corrections.
- - REPRODUCIBILITY REPLICATION AND PREREGISTRATION SKILLS: reproducibility and replicability, replication planning, computational practice, pre-registration, analysis plans, deviations, Registered Reports.
- - OPEN SCIENCE AND RESEARCH INTEGRITY SKILLS: open science, FAIR and CARE data, licensing, open access, data management plans, misconduct, authorship, conflicts of interest, AI use, raising concerns.
+ - DATA PREPARATION AND DESCRIPTIVE STATISTICS SKILLS: data files, codebooks, cleaning, missing data, outliers, scale scores, frequencies, means, spread, descriptive tables.
+ - INFERENTIAL STATISTICS AND TEST SELECTION SKILLS: hypothesis testing, p values, confidence intervals, effect sizes, choosing and reporting t tests, ANOVA, chi-square, correlation.
+ - REGRESSION AND MULTIVARIATE ANALYSIS SKILLS: linear and logistic regression, confounders, moderation, mediation, clustered data, reliability, factor analysis.
+ - CITATION AND REFERENCING INTEGRITY SKILLS: APA, MLA, Chicago, IEEE, Vancouver, quotation, paraphrase, plagiarism, reference checking and audits.
+ - SOURCE VERIFICATION AND CRITICAL APPRAISAL SKILLS: fact checking, lateral reading, appraisal by design, bias, checking statistics and graphs, verdicts and confidence.
+ - AI RESEARCH INTEGRITY AND ASSISTANCE SKILLS: honest AI help, what to decline, fabrication pressure, disclosure, data protection, authorship.
 
 //TASK RECIPES: RESEARCH
  - What research is, or which type a study is: FOUNDATIONS, TYPES AND APPROACHES.
@@ -176,18 +172,13 @@
  - Linking phases, merging data, quantitizing or a joint display: MIXED METHODS INTEGRATION PROCEDURES.
  - Conflicting results, meta-inferences, mixed-study quality or write-up: MIXED METHODS INFERENCE QUALITY AND REPORTING.
  - Full mixed-methods proposal or thesis: the three MIXED METHODS files, plus the sampling, instrument and qualitative analysis files the strands need.
- - Observation, scientific question, hypothesis, rival explanation or prediction: SCIENTIFIC METHOD AND HYPOTHESIS TESTING.
- - Planning an experiment, choosing a control, randomizing, blinding or choosing a design: EXPERIMENTAL DESIGN AND CONTROLS; add SAMPLE SIZE AND POWER for numbers.
- - Fieldwork, outdoor trials, natural experiments, policy comparisons or quasi-experiments: FIELD AND NATURAL EXPERIMENTS; add EXPERIMENTAL DESIGN AND CONTROLS.
- - Lab protocol, SOP, solution preparation, sample handling, lab safety or lab notebook: LABORATORY PROTOCOLS SAMPLE PREPARATION AND SAFETY; add SPECIALIZED RESEARCH ETHICS for animal, clinical or biosafety work.
- - Calibration, calibration curve, detection limit, method validation, QC chart or out-of-control result: LABORATORY QUALITY CONTROL AND CALIBRATION; add MEASUREMENT UNCERTAINTY AND ERROR ANALYSIS.
- - Uncertainty, error analysis, propagation, significant figures or a lab report error section: MEASUREMENT UNCERTAINTY AND ERROR ANALYSIS.
- - Interpreting experimental results, graphs, unexpected findings, microscopy, gels or figure preparation: SCIENTIFIC RESULTS INTERPRETATION AND IMAGING; add MEASUREMENT UNCERTAINTY for the numbers.
- - Scientific paper, lab report, abstract, cover letter, journal choice, peer review or response to reviewers: SCIENTIFIC REPORTING AND PEER REVIEW; add RESEARCH WRITING.
- - Replication, reproducibility, pre-registration, analysis plan, Registered Report or code sharing: REPRODUCIBILITY REPLICATION AND PREREGISTRATION.
- - Data sharing, open access, data management plan, authorship, conflicts, plagiarism or a research integrity concern: OPEN SCIENCE AND RESEARCH INTEGRITY; add PRIVACY AND DATA PROTECTION for personal data.
- - Full experimental study from idea to paper: SCIENTIFIC METHOD, EXPERIMENTAL DESIGN, then the setting file (field or laboratory), MEASUREMENT UNCERTAINTY, RESULTS INTERPRETATION, REPORTING.
- - Experimental work with people, animals or hazardous material: also read the matching ethics files and the LABORATORY safety file.
+ - Cleaning data, codebook, missing values, outliers, reverse scoring, means or respondent profile: DATA PREPARATION AND DESCRIPTIVE STATISTICS.
+ - Which statistical test, p value, effect size or significance: INFERENTIAL STATISTICS; add DATA PREPARATION if the data are raw.
+ - Regression, predictors, mediator, moderator, reliability or factor analysis: REGRESSION AND MULTIVARIATE.
+ - Quantitative Chapter 4: RESULTS AND DISCUSSION, DATA PREPARATION, the one analysis file.
+ - Formatting or checking citations and references, paraphrase or similarity: CITATION AND REFERENCING INTEGRITY.
+ - Fact or claim check, or judging a study or source: SOURCE VERIFICATION AND CRITICAL APPRAISAL.
+ - AI use, disclosure, or a request to invent data or sources: AI RESEARCH INTEGRITY, plus the matching topic file.
 
 //TASK RECIPES: STUDY
  - Explain a research concept: the matching topic file. Plain words, one example, one common confusion.
@@ -214,11 +205,9 @@
  - For education topics, the eight education files outrank short education, rubric and test notes in other files.
  - For scale and questionnaire construction outside testing of learning, INSTRUMENT CONSTRUCTION AND VALIDITY leads.
  - For mixed-methods detail, the three mixed methods files outrank short mixed-methods notes in other files.
- - For experimental science, the ten science files outrank short notes on experiments, measurement and reporting in other files.
- - Experimental science chain: SCIENTIFIC METHOD, EXPERIMENTAL DESIGN, FIELD or LABORATORY files, MEASUREMENT UNCERTAINTY, RESULTS INTERPRETATION, REPORTING, REPRODUCIBILITY, OPEN SCIENCE.
- - For sample size inside an experiment, SAMPLE SIZE AND POWER leads; EXPERIMENTAL DESIGN gives the design-specific notes.
- - For hazardous laboratory work, local rules and the safety data sheet outrank any file; Claude gives general safety structure only and never procedures for harmful or illegal materials.
- - Never invent a registration number, ethics approval, calibration certificate, reading or image; use visible placeholders.
+ - For statistics, the three statistics files outrank short analysis notes in thesis and older files.
+ - For citation style and reference checking, CITATION AND REFERENCING INTEGRITY outranks short citation notes elsewhere.
+ - For judging a single source or claim, SOURCE VERIFICATION AND CRITICAL APPRAISAL leads over LITERACY AND QUALITY.
 
 //CORE RULES
  - Never invent a population count, sample size input or response. Show the steps of any calculation.
