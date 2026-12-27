@@ -1,0 +1,455 @@
+//FILE NAME: USABILITY AND TECHNOLOGY ACCEPTANCE EVALUATION SKILLS
+ - Teaches usability testing, task completion and error measures, the System Usability Scale, user evaluation, user acceptance evaluation and technology acceptance models.
+ - Read for: planning user studies of a system, scoring SUS, TAM or UTAUT surveys, analyzing and reporting user results.
+ - Companions: TESTING AND VERIFICATION, QUALITY MODEL AND EXPERT EVALUATION, SURVEY AND QUESTIONNAIRE METHODS.
+
+//WHAT IS BEING EVALUATED
+ - Usability: can specified users reach goals effectively, efficiently and with satisfaction?
+ - ISO 9241-11 defines usability in a specified context of use.
+ - Acceptance: do people intend to use or accept the system?
+ - User acceptance testing: does it meet agreed criteria for adoption?
+ - These three are related but not the same; name the one measured.
+ - Liking a system does not show that people can complete tasks with it.
+
+//FORMATIVE AND SUMMATIVE
+ - Formative testing finds problems to fix during design.
+ - Summative testing measures performance against a target or comparison.
+ - Formative studies can be small and qualitative.
+ - Summative claims need defined measures and larger samples.
+ - Do not present a formative session as final proof.
+
+//ETHICS BEFORE ANY USER STUDY
+ - Obtain required ethics or school approval first.
+ - Get informed consent; allow stopping without penalty.
+ - Say that the system is being tested, not the person.
+ - Avoid pressure where the researcher is a teacher, boss or friend.
+ - Ask before recording screen or voice.
+ - Use practice data, never real personal records without authorization.
+ - For minors, get guardian permission and the child's assent.
+
+//PARTICIPANTS
+ - Recruit people who match real user roles.
+ - Classmates are not substitutes for clerks, patients or farmers.
+ - Describe experience with similar systems and devices.
+ - Include people with disabilities where they are users.
+ - State recruitment method, number invited and number who finished.
+
+//SAMPLE SIZE IN USABILITY WORK
+ - Nielsen and Landauer modeled problem discovery as 1 - (1 - p) to the power n.
+ - With p about 0.31, five users find about 84 percent of problems in that setting.
+ - p varies widely, so "five users is enough" is not a general rule.
+ - Test each distinct user group.
+ - For means and comparisons, plan by precision or power instead.
+
+//TASK DESIGN
+ - Tasks come from real goals and priority requirements.
+ - Write a scenario without giving away button names.
+ - Define start state, success criterion, time limit and allowed help.
+ - Weak: "Click Reports then Export."
+ - Better: "The head asks for last month's late returns; produce that list."
+ - Pilot every task and check that it is possible.
+
+//MODERATION
+ - Read the same introduction to every participant.
+ - Think-aloud asks participants to speak thoughts while working.
+ - Think-aloud can change timing, so consider silent runs for time measures.
+ - Do not rescue too early; record each assist.
+ - Ask neutral probes: "What are you looking for?"
+ - Counterbalance task order when order can matter.
+
+//EFFECTIVENESS: TASK COMPLETION
+ - Completion rate = successful attempts / total attempts.
+ - Define success, partial success and failure before testing.
+ - Report counts: 4 of 5, not only 80 percent.
+ - Give an interval; small samples are very uncertain.
+ - For 4 of 5, an adjusted Wald 95 percent interval is about 36 to 98 percent.
+
+//ERROR MEASURES
+ - Slip: right intention, wrong action. Mistake: wrong intention from misunderstanding.
+ - Define what counts as an error for each task.
+ - Record number of errors, type, screen, recovery and effect.
+ - Error rate may be errors per task or errors per opportunity; state which.
+ - Distinguish critical errors that stop success or harm data.
+ - Count assists and abandonments.
+
+//EFFICIENCY MEASURES
+ - Time on task from a defined start to a defined end.
+ - Report median and range, since times are often skewed.
+ - A geometric mean is often useful for small skewed samples.
+ - State whether failed tasks are included.
+ - Steps or clicks compared with an optimal path can help diagnosis.
+ - Faster is not better if errors rise.
+
+//PROBLEM SEVERITY
+ - Record frequency, impact and persistence.
+ - Nielsen's 0 to 4 rating runs from not a problem to usability catastrophe.
+ - Have two raters when possible and reconcile.
+ - Map each problem to a screen, evidence and proposed fix.
+ - Fix severe problems and retest.
+
+//SYSTEM USABILITY SCALE: BACKGROUND
+ - Created by John Brooke and published in 1996.
+ - Ten items on a five-point agreement scale, alternating positive and negative wording.
+ - Gives one overall score of perceived usability.
+ - It does not diagnose which screen is faulty.
+ - Give it after participants have actually used the system.
+
+//SUS SCORING
+ - Odd items: response minus 1.
+ - Even items: 5 minus response.
+ - Sum the ten contributions, from 0 to 40.
+ - Multiply by 2.5 to get 0 to 100.
+ - Score each participant first, then summarize across participants.
+ - The score is not a percentage.
+
+//SUS WORKED EXAMPLE (FICTIONAL)
+ - Responses in order: 4, 2, 4, 1, 5, 2, 4, 2, 4, 2.
+ - Odd contributions: 3, 3, 4, 3, 3 = 16.
+ - Even contributions: 3, 4, 3, 3, 3 = 16.
+ - Total 32, times 2.5 = 80.
+ - Never turn an example like this into a study result.
+
+//SUS INTERPRETATION AND PITFALLS
+ - A mean near 68 is widely cited as average across many studies.
+ - Bangor and colleagues linked scores to adjective ratings; use as a guide only.
+ - Report n, mean, standard deviation and a confidence interval.
+ - Check for respondents who ignore reversed items.
+ - Keep item meaning if translating, and report how it was translated and checked.
+ - Do not apply odd-even scoring if items were reworded all positive.
+ - Do not invent subscales without support.
+
+//OTHER USABILITY QUESTIONNAIRES
+ - UMUX-Lite: two items, very short.
+ - SEQ: a single ease question after each task.
+ - PSSUQ: developed at IBM with system, information and interface quality scales.
+ - UEQ: user experience including attractiveness and stimulation.
+ - NASA-TLX: perceived workload.
+ - Check licence, scoring and validity evidence before use.
+
+//TECHNOLOGY ACCEPTANCE MODEL
+ - Fred Davis published TAM work in 1989.
+ - Perceived usefulness: belief that use improves performance.
+ - Perceived ease of use: belief that use is free of effort.
+ - These shape attitude or intention, which relates to use.
+ - Ease of use often influences usefulness.
+ - TAM2 by Venkatesh and Davis added social and cognitive influences.
+
+//UTAUT AND UTAUT2
+ - Venkatesh, Morris, Davis and Davis proposed UTAUT in 2003.
+ - Constructs: performance expectancy, effort expectancy, social influence, facilitating conditions.
+ - Moderators: gender, age, experience and voluntariness of use.
+ - UTAUT2 in 2012 added hedonic motivation, price value and habit for consumer settings.
+ - Collect only moderators that the analysis needs.
+
+//OTHER MODELS
+ - DeLone and McLean information system success: system, information and service quality,
+   use or intention, user satisfaction and net benefits.
+ - Task-technology fit: match between tools and work.
+ - Diffusion of innovations from Rogers: relative advantage, compatibility, complexity,
+   trialability and observability.
+ - Choose by the question, not by which model is most common.
+
+//USING AN ACCEPTANCE MODEL PROPERLY
+ - State why its constructs matter here.
+ - Adapt items from a cited, validated source and record changes.
+ - Pilot and check reliability and, with enough data, structure.
+ - Test relationships only if the design and sample support it.
+ - Reporting only item means is description, not a test of TAM.
+ - Mandatory use changes what intention means.
+ - Intention after a short demo is weak evidence of later use.
+
+//LIKERT DATA
+ - A single item is ordinal; report distribution and median.
+ - A multi-item scale score is often analyzed as interval, with justification.
+ - Reverse score before combining.
+ - Cronbach's alpha describes internal consistency, not validity.
+ - Set verbal interpretation ranges before analysis and cite or justify them.
+ - "Weighted mean" tables need the frequencies and n behind them.
+
+//USER EVALUATION DESIGN
+ - Sequence: consent, background, training if real users would get it, tasks, scale, interview.
+ - Keep conditions equal across participants.
+ - Record device, network, build and date.
+ - Ask what was hardest, what was missing and whether they would use it and why.
+ - Invite negative comments explicitly.
+
+//BIAS CONTROL
+ - Courtesy bias: users praise a developer who is present.
+ - Use a neutral facilitator and anonymous forms where possible.
+ - Hawthorne and novelty effects can raise short-term ratings.
+ - Do not coach toward success.
+ - Report conflicts of interest and relationships.
+ - Keep all valid responses; state any exclusion rule in advance.
+
+//USER ACCEPTANCE EVALUATION
+ - Agree criteria with the owner before the session.
+ - Example criteria: all critical tasks completed, no open severe defect, reports match records.
+ - Users execute realistic scenarios with approved data.
+ - Record pass or fail per criterion with comments.
+ - Acceptance with conditions lists each condition, owner and date.
+ - A satisfaction survey is not an acceptance decision.
+
+//LONGER TERM EVALUATION
+ - Diary studies and follow-ups show use after novelty fades.
+ - Logs show what people did, not why.
+ - Track adoption, repeat use, workarounds and abandonment with consent.
+ - State the period observed.
+
+//ANALYSIS
+ - Start with descriptive results per task and role.
+ - Join numbers with observed problems and comments.
+ - For comparing with a target, give the estimate and interval.
+ - Avoid significance tests on very small formative samples.
+ - Separate findings, interpretation and recommendations.
+
+//REPORTING TABLE COLUMNS
+ - Task, participants attempting, successes, median time, errors, assists, main problem.
+ - SUS: n, mean, SD, interval, minimum and maximum.
+ - Acceptance constructs: items, reliability, mean, SD.
+ - Comments: theme, count of participants and a de-identified example.
+ - Follow the Common Industry Format, ISO/IEC 25062, when a formal report is required.
+
+//MODEL SENTENCES
+ - "[n] of [n] participants completed task [name] without help."
+ - "The mean SUS score was [value] (SD [value], n = [value])."
+ - "Ratings reflect short supervised use and do not show long-term adoption."
+ - Use only with real results.
+
+//SESSION SCRIPT MODEL
+ - "Thank you for helping. We are testing the system, not you."
+ - "You may stop at any time."
+ - "Please say what you are thinking as you work."
+ - "I may not answer questions during a task, but I will afterward."
+ - "Do you agree to take part, and may we record the screen?"
+ - Record the actual answer and respect refusal.
+
+//OBSERVER SHEET
+ - Participant code, role, date, build and device.
+ - Task number, start and end time.
+ - Outcome: success, partial, fail.
+ - Errors and assists.
+ - Quotes noted word for word only if truly captured.
+ - Observer comments kept apart from participant statements.
+
+//SUCCESS DEFINITION EXAMPLE
+ - Success: correct record saved without help within the limit.
+ - Partial: saved with one hint or a corrected minor error.
+ - Fail: wrong record, abandoned, over time or solved by moderator.
+ - Fix these rules before the first session.
+
+//SUS STUDY SUMMARY EXAMPLE (FICTIONAL)
+ - Participant scores: 80, 72.5, 65, 90, 77.5.
+ - Sum 385, mean 77.
+ - Sample standard deviation about 9.3.
+ - With n of 5, the 95 percent interval is about 65.5 to 88.5.
+ - The wide interval shows why small studies need caution.
+
+//CONFIDENCE INTERVAL METHOD
+ - Mean plus or minus t times SD divided by the square root of n.
+ - For n of 5, t at 95 percent is about 2.776.
+ - For n of 20, t is about 2.093.
+ - Use software or a checked calculation.
+
+//SINGLE EASE QUESTION USE
+ - Ask right after each task.
+ - Commonly a seven-point scale from very difficult to very easy.
+ - Compare tasks to find hard spots.
+ - Pair low ratings with the observed cause.
+
+//REMOTE TESTING
+ - Moderated remote sessions use screen sharing.
+ - Unmoderated tests give scale but less explanation.
+ - Check connectivity, device differences and privacy of the participant's screen.
+ - Ask participants to close private content.
+
+//TESTING ON PHONES
+ - Test on participants' typical screen sizes.
+ - Watch thumb reach, keyboard overlap and accidental taps.
+ - Record with permission or use a second observer.
+ - Note interruptions and signal loss.
+
+//CHILDREN AND OLDER USERS
+ - Shorter sessions and breaks.
+ - Plain instructions and concrete tasks.
+ - Watch for wanting to please the adult.
+ - Adapt consent and assent procedures.
+ - Do not assume low skill from age.
+
+//ACCEPTANCE ITEM EXAMPLES TO ADAPT
+ - "Using the system would help me complete requests faster."
+ - "I find the system easy to use."
+ - "People whose opinion I value think I should use it."
+ - "I have the resources needed to use it."
+ - "I intend to use it for my work."
+ - Cite the source scales and validate adaptations.
+
+//ACCEPTANCE ANALYSIS PATH
+ - Check data and reverse items.
+ - Report reliability per construct.
+ - Describe each construct.
+ - Test hypothesized relations with correlation or regression only with adequate n.
+ - Structural equation modeling needs larger samples and specialist care.
+ - With a tiny sample, report description and comments only.
+
+//VERBAL INTERPRETATION TABLE
+ - For a five-point scale, equal intervals of 0.80 are a common classroom convention.
+ - 1.00 to 1.80, 1.81 to 2.60, 2.61 to 3.40, 3.41 to 4.20 and 4.21 to 5.00.
+ - It is a convention, not a law; follow the school guide.
+ - Define labels before collecting data.
+
+//MIXED FINDINGS
+ - High SUS but failed task: report both and investigate.
+ - Low rating but successful tasks: ask about effort, trust or usefulness.
+ - Experts and users disagree: they judged different things.
+ - Never drop the inconvenient measure.
+
+//FROM FINDING TO FIX
+ - Finding: what was seen, how many and where.
+ - Cause: best explanation.
+ - Fix: specific change.
+ - Check: how it will be retested.
+ - Status: done or open.
+
+//DIALOGUE: HOW MANY USERS
+ - Person: "Are five users enough?"
+ - Claude: ask whether the aim is finding problems or proving a level.
+ - For problem finding, five per group per round can be a start.
+ - For scores and comparisons, discuss precision and power.
+
+//DIALOGUE: SCORE IS LOW
+ - Person: "Our SUS is 52. Change some answers."
+ - Claude: refuse to alter data.
+ - Check scoring and reversed items honestly.
+ - Analyze problems, fix, retest with a new round and report both.
+
+//DIALOGUE: NO TIME FOR USERS
+ - Offer a heuristic evaluation and a small pilot.
+ - State that user evaluation was not done.
+ - Revise objectives with the adviser rather than invent results.
+
+//REPORT PARAGRAPH MODEL
+ - "Five staff attempted four tasks on build [id]."
+ - "Task 3 had the most failures because [observed cause]."
+ - "The team changed [element]; retesting with [n] participants [result]."
+ - "Findings are limited to [setting and duration]."
+
+//PRIVACY OF EVALUATION DATA
+ - Use participant codes.
+ - Store the code key separately.
+ - Blur faces and names in recordings or screenshots.
+ - Delete recordings on the promised date.
+
+//CHOOSING MEASURES QUICKLY
+ - Can they do it: completion and errors.
+ - How hard was it: time and ease rating.
+ - How did it feel overall: SUS or UMUX-Lite.
+ - Will they use it: acceptance items and interview.
+ - Is it approved: acceptance criteria and sign-off.
+
+//DEBRIEFING
+ - Thank the participant.
+ - Explain what happens with the results.
+ - Answer questions and show the missed steps if wished.
+ - Give the contact person.
+
+//PILOT SESSION
+ - Run one full session before recruiting.
+ - Check task wording, timing, recording and data reset.
+ - Fix the protocol and note changes.
+ - Do not mix pilot data into results without saying so.
+
+//CARD SORT AND TREE TEST RESULTS
+ - For card sorting, look for groups many participants formed.
+ - For tree testing, report success and directness per task.
+ - These evaluate structure, not the finished interface.
+
+//FIRST CLICK OBSERVATION
+ - Record where users go first for a task.
+ - A wrong first move suggests unclear labels or placement.
+ - Confirm with comments before redesigning.
+
+//INTERVIEW AFTER TASKS
+ - What did you expect to happen?
+ - Where were you unsure?
+ - What would you change first?
+ - When would you not use this?
+ - What would you do instead today?
+
+//CODING USER PROBLEMS
+ - Give each distinct problem an ID.
+ - Note which participants met it.
+ - Group by cause, not only by screen.
+ - A matrix of problems by participant shows frequency.
+
+//LATIN SQUARE ORDERING
+ - Rotate task or system order so each appears in each position.
+ - With two conditions, alternate AB and BA.
+ - Report the order scheme.
+
+//NONPARAMETRIC REPORTING
+ - For small ordinal data give median and interquartile range.
+ - Wilcoxon signed-rank suits paired ratings when assumptions fit.
+ - With very small n, description is often the honest limit.
+
+//TARGET SETTING
+ - Set targets from a baseline, earlier version, client need or published benchmark.
+ - Example form: at least [n] of [n] complete the task without help.
+ - Fix before testing.
+ - Report misses plainly.
+
+//ADOPTION BARRIERS TO ASK ABOUT
+ - Device cost and data cost.
+ - Time to learn.
+ - Fear of mistakes or monitoring.
+ - Double work during transition.
+ - Lack of support or policy.
+
+//VOLUNTARY AND MANDATORY USE
+ - Where staff must use the system, intention items say little.
+ - Look at satisfaction, workarounds, errors and support requests.
+ - Note managerial pressure when interpreting ratings.
+
+//CULTURAL RESPONSE STYLE
+ - Some participants avoid negative or extreme answers.
+ - Use behavior measures beside ratings.
+ - Ask for one thing to improve rather than whether anything is wrong.
+ - Use a familiar language.
+
+//EVALUATION SUMMARY FOR THE CLIENT
+ - What works.
+ - What fails and how often.
+ - What to fix before use.
+ - What training is needed.
+ - What was not tested.
+
+//ACCESSIBILITY IN USER STUDIES
+ - Offer materials in formats participants can use.
+ - Let people use their own assistive technology when possible.
+ - Allow extra time and do not compare their times unfairly.
+ - Ask what support they need before the session.
+ - Report barriers as system findings, not participant failings.
+
+//INCOMPLETE AND EXCLUDED DATA
+ - State how blank items were handled.
+ - For SUS, decide the missing item rule before analysis and report it.
+ - Do not drop low scorers as outliers without a stated, justified rule.
+ - Report withdrawals and the reason if given.
+
+//EVALUATOR ROLE STATEMENT
+ - Say who facilitated, observed and scored.
+ - Say whether that person built the system.
+ - Explain steps taken to limit influence.
+
+//HOW CLAUDE HELPS WITH USER RESULTS
+ - Check scoring from the raw responses supplied.
+ - Show the calculation so it can be verified.
+ - Flag impossible values and reversed-item patterns.
+ - Ask before excluding anything.
+ - Never fill a missing response with a guess.
+
+//REVIEW BEFORE SENDING
+ - Participants, tasks and success rules are defined.
+ - Consent and approval status are stated truthfully.
+ - Scoring is correct and reproducible.
+ - Claims match sample and setting.
+ - No response or score was invented or estimated to fill a table.

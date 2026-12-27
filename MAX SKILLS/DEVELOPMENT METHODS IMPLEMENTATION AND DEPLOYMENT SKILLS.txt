@@ -1,0 +1,452 @@
+//FILE NAME: DEVELOPMENT METHODS IMPLEMENTATION AND DEPLOYMENT SKILLS
+ - Teaches iterative, agile and plan-driven development, system implementation, deployment and maintenance.
+ - Read for: choosing a development model, describing how work was done, implementation chapters, release, handover and maintenance plans.
+ - Companions: REQUIREMENTS ENGINEERING, TESTING AND VERIFICATION, DOCUMENTATION LIMITATIONS AND DEFENSE.
+
+//DEVELOPMENT METHOD IS NOT RESEARCH METHOD
+ - A development model organizes building work.
+ - A research design organizes how a question is answered with evidence.
+ - "We used Agile" does not explain how claims were tested.
+ - A capstone paper normally needs both, described separately and linked.
+ - State the research design for need analysis and evaluation explicitly.
+
+//LIFE CYCLE ACTIVITIES
+ - Planning, requirements, design, construction, testing, deployment and maintenance.
+ - All models contain these activities; they differ in order, size and repetition.
+ - ISO/IEC/IEEE 12207 describes software life cycle processes.
+ - Name what each phase produced and how it was checked.
+
+//PLAN-DRIVEN METHODS
+ - Work is specified and planned in detail before building.
+ - Progress is measured against documents and milestones.
+ - Suit stable requirements, safety or contract demands and large coordination.
+ - Weakness: late discovery of wrong requirements.
+ - Changes pass through formal control.
+
+//WATERFALL
+ - Sequential stages with review between them.
+ - Winston Royce's 1970 paper is often cited, though it warned that a single pass is risky.
+ - Do not say Royce recommended pure waterfall.
+ - Fits small, well-known problems with fixed requirements.
+ - If stages were revisited, describe it as modified waterfall and show where.
+
+//V-MODEL
+ - Pairs each specification level with a test level.
+ - Requirements pair with acceptance testing.
+ - System design pairs with system testing.
+ - Component interfaces pair with integration testing.
+ - Detailed design pairs with unit testing.
+ - Its strength is planning tests early.
+
+//ITERATIVE AND INCREMENTAL
+ - Iterative: revisit and improve the same parts.
+ - Incremental: add working parts over time.
+ - Most modern projects do both.
+ - Each cycle needs a goal, a build, an evaluation and a decision.
+ - A cycle with no feedback is only a schedule slice.
+
+//SPIRAL MODEL
+ - Proposed by Barry Boehm in the 1980s.
+ - Each loop sets objectives, analyzes risk, builds and tests, then plans the next loop.
+ - Risk drives how much prototyping and documentation is done.
+ - Suits large or uncertain projects.
+ - Claim it only if risk analysis really happened each loop.
+
+//PROTOTYPING MODEL AND RAD
+ - Prototyping refines unclear requirements through visible versions.
+ - Rapid application development uses time boxes, reuse and close user involvement.
+ - Both can neglect structure and testing under pressure.
+ - Decide early whether prototype code will be kept.
+
+//AGILE VALUES
+ - The Manifesto for Agile Software Development dates from 2001.
+ - It values individuals and interactions, working software, customer collaboration and responding to change.
+ - It says items on the right, such as documentation and plans, still have value.
+ - Agile does not mean no planning and no documents.
+ - It depends on frequent feedback from someone who knows the need.
+
+//SCRUM
+ - The Scrum Guide by Schwaber and Sutherland defines it; the 2020 version is widely cited.
+ - Accountabilities: Product Owner, Scrum Master, Developers.
+ - Events: Sprint, Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective.
+ - Artifacts: Product Backlog, Sprint Backlog, Increment.
+ - A Sprint is one month or less.
+ - A student team may adapt it, but must say what was adapted rather than claim full Scrum.
+
+//KANBAN
+ - Visualize work and limit work in progress.
+ - Manage flow and make policies explicit.
+ - Cycle time and throughput show how work moves.
+ - Useful for maintenance and small teams with changing priorities.
+
+//EXTREME PROGRAMMING PRACTICES
+ - Associated with Kent Beck.
+ - Test-driven development, pair programming, continuous integration and refactoring.
+ - Test-driven cycle: failing test, minimal code to pass, refactor.
+ - Report a practice only if it was actually used.
+
+//CHOOSING A MODEL
+ - How stable and understood are requirements?
+ - How often can users give feedback?
+ - How severe is failure?
+ - How large and experienced is the team?
+ - Is there a fixed contract, template or school requirement?
+ - Boehm and Turner discuss balancing agility and discipline by risk.
+ - Hybrids are legitimate when the reason is stated.
+
+//ONE OR TWO PERSON TEAMS
+ - Ceremonies designed for teams may add no value.
+ - Keep a backlog, short cycles, a definition of done and a change log.
+ - Schedule a real user review at the end of each cycle.
+ - Call it an iterative incremental approach if that is what happened.
+
+//PLANNING AN ITERATION
+ - Pick a goal that a user could notice or a risk that must be reduced.
+ - Select small items with acceptance criteria.
+ - Estimate roughly and keep capacity realistic.
+ - End with a working build, tests run and feedback recorded.
+ - Carry unfinished work openly.
+
+//DEFINITION OF DONE
+ - Code meets acceptance criteria.
+ - Tests written or run and results recorded.
+ - Access rules and input validation checked.
+ - No known critical defect.
+ - Committed to version control with a clear message.
+ - Affected documents updated.
+
+//IMPLEMENTATION PREPARATION
+ - Set up development, test and production environments separately.
+ - Record language, framework, library and database versions.
+ - Keep secrets in protected settings, never in the repository.
+ - Agree on folder structure, naming and branching.
+ - Read official documentation for the version in use.
+
+//VERSION CONTROL AND INTEGRATION
+ - Commit small, coherent changes.
+ - Use branches and review for risky work.
+ - Tag releases that were tested or demonstrated.
+ - Continuous integration builds and tests automatically on change.
+ - Repository history can support claims about process; never fabricate it.
+
+//CODE QUALITY
+ - Clear names, small functions and consistent formatting.
+ - Handle errors where something useful can be done.
+ - Remove dead code and debugging output before release.
+ - Use linters and static analysis as aids, not proof of correctness.
+ - Cyclomatic complexity, from McCabe, counts independent paths.
+
+//THIRD PARTY AND AI ASSISTED CODE
+ - Check licence, maintenance and known vulnerabilities of dependencies.
+ - Lock versions so builds can be reproduced.
+ - Credit reused code, templates and tutorials.
+ - Verify generated code by reading and testing it.
+ - Follow the school's rules on AI assistance and disclosure.
+ - The student must be able to explain every important part at defense.
+
+//IMPLEMENTATION CHAPTER CONTENT
+ - Environment and tools with versions and reasons.
+ - Module by module: purpose, key logic and data used.
+ - Screens of the actual system with captions.
+ - Selected short code excerpts that show important decisions.
+ - Differences from the design and why.
+ - Problems met and how they were solved or left open.
+
+//DEPLOYMENT PLANNING
+ - Target environment, accounts, domain, devices and network.
+ - Data migration and verification.
+ - Training, user guides and help contact.
+ - Rollback plan and backup taken before release.
+ - Go or no-go criteria agreed with the owner.
+ - Privacy notice and access rights set before real data enters.
+
+//CUTOVER STRATEGIES
+ - Direct: switch at once; simple but risky.
+ - Parallel: run old and new together; safer but double work.
+ - Pilot: one group or site first.
+ - Phased: one module at a time.
+ - Choose by risk and staff capacity.
+
+//RELEASE CHECKLIST
+ - Tests for critical functions pass on the release build.
+ - Test accounts and sample data removed.
+ - Error logging on, sensitive values excluded from logs.
+ - Secure connection enforced.
+ - Backup and restore verified.
+ - Version number and release notes recorded.
+
+//MONITORING AFTER RELEASE
+ - Availability, errors, response time and storage use.
+ - User reports with date, severity and resolution.
+ - Usage counts only with a clear purpose and privacy safeguards.
+ - DORA measures such as lead time and change failure rate suit ongoing delivery teams; check current definitions.
+
+//MAINTENANCE TYPES
+ - Corrective: fix defects.
+ - Adaptive: respond to changed environment or rules.
+ - Perfective: improve functions or qualities on request.
+ - Preventive: reduce future failure, such as updating dependencies.
+ - ISO/IEC/IEEE 14764 addresses maintenance; newer editions refine these categories.
+ - Lehman observed that used software must keep changing or become less satisfactory.
+
+//MAINTENANCE PLAN
+ - Named owner and support contact.
+ - Update and patch schedule.
+ - Backup, restore test and account review.
+ - Cost of hosting and subscriptions, and who pays.
+ - How to request changes.
+ - Exit plan: export data and shut down safely.
+
+//HANDOVER
+ - Source code, setup steps and environment variables by name, not value.
+ - Database schema and migration scripts.
+ - Administrator and user manuals.
+ - Transfer account ownership to the organization through secure means.
+ - Known defects and limits.
+ - Signed acceptance only when the client truly signs.
+
+//HONEST PROCESS REPORTING
+ - Describe the process that happened, including delays and changes.
+ - Do not invent sprint dates, meetings or user reviews.
+ - If documentation was written afterward, do not present it as prior planning.
+ - Claude can help reconstruct a timeline from commits, messages and notes the student supplies.
+
+//MODEL METHOD SENTENCES
+ - "Development followed an iterative incremental approach in [n] cycles."
+ - "Each cycle ended with [review activity] involving [role]."
+ - "The planned design changed in cycle [n] because [evidence]."
+ - "Deployment was limited to [pilot site] for [period]."
+
+//COMMON ERRORS
+ - Naming Agile while working in one long phase.
+ - Copying a textbook life cycle figure with no project detail.
+ - No record of versions.
+ - Deployment claimed when the system only ran on a laptop.
+ - No plan for who maintains it.
+
+//WORKED PLAN: FOUR CYCLES (FICTIONAL)
+ - Cycle 1: process study, core requirements and clickable prototype.
+ - Cycle 2: accounts, roles and main record functions.
+ - Cycle 3: reports, error handling and offline behavior.
+ - Cycle 4: fixes, acceptance session and handover.
+ - Each ends with a user review and updated requirements.
+ - Dates are set from the real academic calendar.
+
+//CYCLE RECORD TEMPLATE
+ - Cycle number and dates.
+ - Goal.
+ - Items planned and completed.
+ - Tests run and results.
+ - Feedback received, from which role.
+ - Decisions and changes.
+ - Risks for the next cycle.
+
+//BACKLOG HYGIENE
+ - One list with priority order.
+ - Each item has a reason and acceptance criteria before work starts.
+ - Split items too big to finish in a cycle.
+ - Delete stale items openly.
+ - Defects and technical debt are visible, not hidden.
+
+//ESTIMATION
+ - Compare with similar finished tasks.
+ - Story points express relative size, not hours.
+ - Planning poker gathers independent estimates before discussion.
+ - Track actual against estimate to learn.
+ - Estimates are forecasts, not promises.
+
+//TECHNICAL DEBT
+ - Shortcuts that make later change more costly; the metaphor is Ward Cunningham's.
+ - Record what was skipped, why and what risk it carries.
+ - Repay items that touch security, data integrity or core functions first.
+ - Report significant debt as a limitation.
+
+//SPIKES
+ - A time-boxed investigation to answer a technical question.
+ - State the question and the decision it informs.
+ - Keep the result even when the answer is no.
+ - Spike code is not automatically production code.
+
+//BRANCHING AND COMMITS
+ - A simple main branch with short-lived feature branches suits small teams.
+ - Commit messages state what changed and why.
+ - Never commit secrets; a committed secret must be rotated, not only deleted.
+ - Keep a safe point before risky changes.
+
+//SAFE CHANGE PROCEDURE
+ - Read the relevant code and data structure before editing.
+ - Change only what the task needs.
+ - Test the change and one related path.
+ - Have a way to revert.
+ - Report what was changed and what was not checked.
+
+//DEBUGGING METHOD
+ - Reproduce the fault.
+ - Read the exact error.
+ - Form one hypothesis and test it.
+ - Change one thing at a time.
+ - Add a regression test or note after the fix.
+
+//ENVIRONMENT DIFFERENCES
+ - Versions, time zones, file paths, permissions and data volume differ across machines.
+ - Record the working setup.
+ - Test the release build, not only the development server.
+ - Phone-based development needs a check on target devices and browsers too.
+
+//CONFIGURATION AND SECRETS
+ - Read settings from the environment.
+ - Provide an example file with placeholders.
+ - Public client keys still require server or database access rules.
+ - Administrative keys never ship to the client.
+
+//DATABASE CHANGES DURING DEVELOPMENT
+ - Write migration scripts rather than editing production by hand.
+ - Test on a copy with synthetic data.
+ - Back up before destructive changes.
+ - Keep application and schema versions compatible.
+
+//TRAINING PLAN
+ - Audience, tasks, format and duration.
+ - Practice with fictional data.
+ - A one-page quick guide.
+ - Follow-up after first real use.
+ - Record attendance only if needed and permitted.
+
+//ROLLBACK TRIGGERS
+ - Data loss or wrong records.
+ - Critical task cannot be completed.
+ - Unauthorized access.
+ - Agreed before release with the person who decides.
+ - Rehearse how to return to the old process.
+
+//INCIDENT RECORD
+ - What happened and when.
+ - Who and what was affected.
+ - Immediate action.
+ - Cause as known.
+ - Prevention.
+ - Personal data breaches may carry legal notification duties; check them promptly.
+
+//VERSION NUMBERING
+ - Semantic versioning: major, minor and patch for compatible interfaces.
+ - Tie version numbers to tags and release notes.
+ - Cite the evaluated version in the paper.
+ - Do not evaluate one version and describe another.
+
+//FREEZING FOR EVALUATION
+ - Stop feature changes before user evaluation.
+ - Tag the build.
+ - If a critical fix is unavoidable, record it and note which participants used which build.
+ - Pooling results across different versions needs justification.
+
+//DIALOGUE: WHICH MODEL
+ - Person: "Our adviser wants an SDLC model. Which is best?"
+ - Claude: say none is best in general and ask about requirement stability and user access.
+ - Recommend one with reasons tied to their answers.
+ - Show how to describe each phase with real outputs.
+
+//DIALOGUE: FAKE SPRINTS
+ - Person: "Write sprint logs for the past four months."
+ - Claude: decline to invent dated records.
+ - Offer a retrospective summary built from commits and chats, labeled as reconstructed.
+ - Offer a log template for the remaining work.
+
+//DIALOGUE: DEPLOYMENT CLAIM
+ - Person: "Say it was deployed to the office."
+ - Claude: ask whether staff used it for real work and for how long.
+ - Use "demonstrated", "pilot tested" or "deployed" according to the answer.
+
+//STATUS REPORT MODEL
+ - Done: [items with evidence].
+ - In progress: [items].
+ - Blocked: [item, cause, who can unblock].
+ - Risks: [risk and response].
+ - Next: [items and date].
+
+//CLOSING A PROJECT
+ - Final tagged build.
+ - Handover or archive.
+ - Revoke student access to client data.
+ - Delete or return data as agreed.
+ - Record lessons for the next team.
+
+//DEFINITION OF READY
+ - Purpose understood.
+ - Acceptance criteria written.
+ - Data and access rules known.
+ - Dependencies available.
+ - Small enough for one cycle.
+
+//REVIEW MEETING WITH USERS
+ - Show working software on realistic tasks.
+ - Let the user drive where possible.
+ - Record requests apart from defects.
+ - Agree what changes next.
+ - Note who attended by role.
+
+//RETROSPECTIVE FOR STUDENTS
+ - What helped, what hindered and what to try.
+ - Pick one or two changes.
+ - Check next time whether they worked.
+ - Keep it about the process, not blame.
+
+//PAIRING AND REVIEW
+ - A second reader catches wrong assumptions.
+ - Review behavior, access, errors and naming.
+ - Small changes are reviewed better than large ones.
+ - Solo developers can review their own diff after a break.
+
+//DEPENDENCY UPDATES
+ - Read release notes before major upgrades.
+ - Update on a branch and run tests.
+ - Do not upgrade on the eve of evaluation without need.
+ - Record the versions that were evaluated.
+
+//HOSTING TERMS CHECK
+ - Storage, bandwidth and request limits.
+ - Sleep or pause on inactivity.
+ - Backup availability.
+ - Data location and export.
+ - Price after the free tier.
+ - Verify current terms; they change.
+
+//COMMUNICATING DOWNTIME
+ - Tell users before planned maintenance.
+ - State what is affected and for how long.
+ - Provide the manual fallback.
+ - Confirm when service returns.
+
+//DATA AT END OF SERVICE
+ - Export in an open format.
+ - Return to the owner.
+ - Delete copies on agreed dates, including test copies.
+ - Record the confirmation.
+
+//MEASURING DEVELOPMENT PROGRESS
+ - Working, tested items are the main sign.
+ - Lines of code are a poor measure.
+ - Track open defects by severity.
+ - Track requirements completed and verified.
+ - Show these honestly to the adviser.
+
+//LONE DEVELOPER BUS FACTOR
+ - Write setup steps as you go.
+ - Keep code in a shared repository.
+ - Ensure the client or school can recover accounts.
+
+//ADVISER CHECKPOINTS
+ - Agree what will be shown at each meeting.
+ - Bring a working build, open risks and decisions needed.
+ - Record the advice and what was done about it.
+
+//CHANGE OF METHOD MIDWAY
+ - It is allowed when conditions change.
+ - State when, why and what differed afterward.
+ - Get adviser agreement if the proposal is affected.
+
+//REVIEW BEFORE SENDING
+ - Model choice is justified by project conditions.
+ - Each iteration or phase has outputs and evidence.
+ - Implementation matches design or differences are explained.
+ - Deployment status is stated exactly: not deployed, piloted or in use.
+ - Maintenance owner and costs are identified or marked unresolved.

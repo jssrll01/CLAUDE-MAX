@@ -1,0 +1,456 @@
+//FILE NAME: SYSTEM PROPOSAL STAKEHOLDER AND FEASIBILITY SKILLS
+ - Teaches system proposals, stakeholder analysis, problem and needs assessment, and feasibility study work for IT and capstone research.
+ - Read for: proposing a system, finding who is affected, proving the need, judging technical, operational, economic, legal and schedule feasibility.
+ - Companions: REQUIREMENTS ENGINEERING (what to build), DESIGN SCIENCE AND CONTRIBUTION (research framing), PROBLEM AND GAP (problem statements).
+
+//RESEARCHER STANCE FOR PROPOSALS
+ - A proposal is an argument that a problem is real, worth solving and solvable by this team in this time.
+ - Start from the problem and the people, not from the technology the student wants to use.
+ - Separate what was observed, what was reported by people and what is assumed.
+ - Never invent a client, an interview, a baseline figure or a permission letter.
+ - Mark unknown values with a visible placeholder such as [current processing time].
+ - "Should this be built at all?" is a legitimate answer of a feasibility study.
+ - A cheaper non-software fix must be considered and reported honestly.
+
+//FIRST QUESTIONS TO ASK
+ - Who has the problem, and who asked for a system?
+ - What happens today, step by step?
+ - What goes wrong, how often and at what cost?
+ - What evidence of this exists: logs, forms, counts, complaints, observation?
+ - What must be true for the project to count as successful?
+ - What is the deadline, team size, budget and required format?
+ - Ask at most two of these at once, choosing the ones that change the draft.
+
+//PARTS OF A SYSTEM PROPOSAL
+ - Title naming the system, main function and setting.
+ - Background and context of the organization or user group.
+ - Statement of the problem with evidence.
+ - General and specific objectives.
+ - Scope, delimitations and assumptions.
+ - Significance and beneficiaries.
+ - Review of related systems and studies.
+ - Proposed solution and main functions.
+ - Method: development model, research design and evaluation plan.
+ - Feasibility, risks, schedule, resources and budget.
+ - Ethics, privacy and data handling.
+ - Always follow the school or client template first when one exists.
+
+//TITLE CRAFT
+ - Pattern: [system type] for [main task] of [users or setting].
+ - Add a distinguishing technique only if it is central and will be evaluated.
+ - Avoid empty words such as smart, advanced, revolutionary and next-generation.
+ - Do not name artificial intelligence or blockchain unless the system truly uses and tests it.
+ - Check that every word in the title is covered by an objective.
+
+//WRITING THE BACKGROUND
+ - Move from setting, to current process, to difficulty, to consequence, to opportunity.
+ - Keep global statistics short and only if verified and relevant.
+ - The local process description is the strongest part; make it concrete.
+ - Cite sources for claims about the wider field.
+ - Label client statements as reported by the client.
+ - End by leading naturally into the problem statement.
+
+//PROBLEM STATEMENT STRUCTURE
+ - Current state: what happens now.
+ - Desired state: what stakeholders need instead.
+ - Gap: the measurable difference.
+ - Cause: the likely reasons, marked as tested or untested.
+ - Consequence: who is harmed and how.
+ - Boundary: what this project will not address.
+ - Weak: "The office has no system."
+ - Better: "Requests are logged on paper, so staff search several notebooks to report status."
+ - The absence of the proposed product is never itself the problem.
+
+//ROOT CAUSE ANALYSIS
+ - Five whys: ask why repeatedly until a cause that can be acted on appears.
+ - Stop when answers become speculation and go collect evidence.
+ - Fishbone diagram: group causes under people, process, tools, data, policy and environment.
+ - Problem tree: causes as roots, the core problem as trunk, effects as branches.
+ - Many causes are not technical, such as unclear policy or missing training.
+ - Say which causes the system addresses and which remain.
+
+//NEEDS ASSESSMENT: MEANING
+ - A need is the gap between what is and what should be.
+ - A want is a preferred solution; a demand is what people will actually use or pay for.
+ - Bradshaw described normative, felt, expressed and comparative need.
+ - Normative need comes from a standard; felt need from people's views.
+ - Expressed need shows in behavior such as requests; comparative need from similar groups.
+ - Use more than one type so one voice does not define the need.
+
+//NEEDS ASSESSMENT: STEPS
+ - 1. Define the population and the process to study.
+ - 2. State the standard or desired performance.
+ - 3. Choose data sources: interviews, observation, records, survey.
+ - 4. Obtain permission and consent before collecting.
+ - 5. Collect the baseline.
+ - 6. Describe gaps with numbers where possible.
+ - 7. Rank needs by severity, frequency, reach and feasibility.
+ - 8. Confirm the ranked list with stakeholders.
+
+//BASELINE MEASURES
+ - Time to complete one transaction.
+ - Error or rework rate per period.
+ - Number of requests delayed or lost.
+ - Steps, handoffs and repeated data entry.
+ - Cost of materials and staff hours.
+ - User satisfaction with the current process.
+ - Record how, when and by whom each baseline was taken.
+ - Without a baseline, do not later claim that the system made things faster or better.
+
+//NEEDS PRIORITY MATRIX
+ - Score each need from 1 to 5 for severity, frequency, number affected and solvability.
+ - Show the scoring rule before the scores.
+ - Scores are judgments; report who gave them.
+ - Check whether a small change in weights changes the top needs.
+ - Keep low-ranked but serious safety or legal needs visible.
+
+//STAKEHOLDER: MEANING AND TYPES
+ - A stakeholder affects the system or is affected by it.
+ - Primary users operate it directly.
+ - Secondary users receive its outputs.
+ - Sponsors approve and pay.
+ - Maintainers keep it running.
+ - Regulators and data protection officers set constraints.
+ - Data subjects appear in the records even if they never log in.
+ - Negative stakeholders may lose work, power or privacy, or may misuse the system.
+
+//STAKEHOLDER IDENTIFICATION METHODS
+ - Follow one transaction from start to finish and list every person who touches it.
+ - Read the organization chart and then ask who does the work informally.
+ - Ask each person interviewed who else should be heard.
+ - Check who supplies input data and who reads reports.
+ - Ask who would complain if the system failed.
+ - Include people with limited digital access or with disabilities.
+
+//STAKEHOLDER ANALYSIS GRID
+ - Power and interest grid, often linked to Mendelow.
+ - High power, high interest: involve closely.
+ - High power, low interest: keep satisfied.
+ - Low power, high interest: keep informed and consult on daily use.
+ - Low power, low interest: monitor.
+ - The salience model of Mitchell, Agle and Wood uses power, legitimacy and urgency.
+ - Low power never means low importance for safety, fairness or usability.
+
+//STAKEHOLDER REGISTER COLUMNS
+ - Role, not personal name, unless naming is permitted.
+ - Goals and needs.
+ - Influence and interest level.
+ - Concerns or likely resistance.
+ - Involvement method and frequency.
+ - Approval rights.
+ - Source of the information and date.
+
+//HANDLING CONFLICTING STAKEHOLDERS
+ - Write each need separately before merging.
+ - Identify whether the conflict is about goals, process, priority or facts.
+ - Settle factual conflicts with observation or records.
+ - Take priority conflicts to the person with decision authority.
+ - Record the decision, reason and who was not satisfied.
+ - Never silently pick the view of the loudest person.
+
+//RACI FOR PROJECT ROLES
+ - Responsible does the work.
+ - Accountable answers for the result; assign exactly one per task.
+ - Consulted gives input before the decision.
+ - Informed is told afterward.
+ - Use it for approvals, testing, data entry and maintenance after handover.
+
+//REVIEW OF EXISTING SYSTEMS
+ - Compare at least the current process, similar systems and off-the-shelf tools.
+ - Use the same criteria for all: functions, cost, access, offline use, language, privacy, support.
+ - Say how you learned about each system: used it, read documentation or read a paper.
+ - Do not claim a system lacks a feature you did not check.
+ - Do not claim "no existing system" without a documented search.
+ - The gap should follow from the comparison table.
+
+//OBJECTIVE WRITING
+ - General objective: develop and evaluate a system that addresses the stated need.
+ - Specific objectives: analyze the process, design, develop, test and evaluate.
+ - Each objective needs an output and a way to show it was met.
+ - Weak: "To make the process efficient."
+ - Better: "To reduce median encoding time per record compared with the recorded baseline."
+ - State the target number only when stakeholders or evidence support it.
+
+//SCOPE AND DELIMITATIONS
+ - List included modules, user roles, platforms and data.
+ - List exclusions clearly, such as online payment or native mobile apps.
+ - Delimitations are choices; limitations are constraints you could not remove.
+ - State assumptions such as available internet or existing devices.
+ - Verify every assumption early, because a false one can sink the project.
+
+//FEASIBILITY STUDY: OVERVIEW
+ - A feasibility study judges whether a proposed solution can and should proceed.
+ - TELOS is a common memory aid: technical, economic, legal, operational, schedule.
+ - Give evidence, criteria, finding and condition for each area.
+ - Verdicts: feasible, feasible with conditions, or not feasible.
+ - A table of five "Yes" answers without evidence is not a feasibility study.
+ - Revisit the study when requirements or resources change.
+
+//TECHNICAL FEASIBILITY
+ - Can the required functions and quality levels be built with available technology?
+ - Check hardware, software, network, integration and data sources.
+ - Check the team's actual skills against the chosen stack.
+ - List licences, free-tier limits and service quotas, verified from current documentation.
+ - Identify the riskiest technical unknown and test it with a short proof of concept.
+ - Check device range: old phones, small screens and weak connections.
+ - State a fallback if a key technology fails.
+
+//TECHNICAL FEASIBILITY TABLE
+ - Columns: requirement, needed capability, available now, gap, action, risk level.
+ - Example row: offline entry; local storage and sync; storage yes, sync untested; prototype sync; high.
+ - A proof of concept shows possibility, not production readiness.
+
+//OPERATIONAL FEASIBILITY
+ - Will the organization and users actually use and sustain it?
+ - Check fit with current workflow, policies and staffing.
+ - Check user skills, attitudes, training time and support.
+ - Name who enters data, who checks it and who fixes problems.
+ - PIECES framework: performance, information, economics, control, efficiency, service.
+ - Ask what happens during power or internet loss.
+ - A named owner after the student team leaves is essential.
+
+//ECONOMIC FEASIBILITY: COSTS
+ - One-time: development tools, devices, setup, data conversion, training.
+ - Recurring: hosting, domain, subscriptions, connectivity, support, updates.
+ - Include labor even when students do not charge; state the assumed rate or mark it as not priced.
+ - Include replacement of devices over the study period.
+ - Free tiers can change; record the date checked.
+
+//ECONOMIC FEASIBILITY: BENEFITS
+ - Tangible: staff hours saved, less paper, fewer rework errors.
+ - Intangible: trust, clearer accountability, better service.
+ - Saved time is money only if the time is used for something of value.
+ - Do not put a number on an intangible without a stated method.
+ - Keep optimistic, expected and pessimistic cases.
+
+//COST AND BENEFIT CALCULATIONS
+ - Payback period = initial cost divided by annual net benefit, when benefit is even.
+ - Return on investment = (total benefit minus total cost) divided by total cost.
+ - Net present value discounts future net benefits back to today.
+ - Illustration only: initial 120000 pesos, annual benefit 60000, annual running cost 10000.
+ - Net benefit is 50000 per year, so simple payback is 2.4 years.
+ - At a 10 percent discount rate over 3 years, NPV is about 4343 pesos.
+ - A small positive NPV can turn negative with a small drop in benefit; show this.
+
+//SENSITIVITY CHECK
+ - Change one assumption at a time: benefit, cost, lifespan and discount rate.
+ - Find the break-even value where the verdict changes.
+ - In the illustration, a 10 percent lower gross benefit makes the 3 year NPV negative.
+ - Report this as a condition of feasibility rather than hiding it.
+
+//LEGAL FEASIBILITY
+ - Identify data protection, consumer, records, accessibility and intellectual property rules.
+ - In the Philippines, personal data falls under the Data Privacy Act of 2012 (Republic Act 10173).
+ - Check the National Privacy Commission guidance that applies, and verify current text.
+ - Check software licences, including copyleft duties, and third-party terms of service.
+ - Scraping or reusing content may be barred by terms even when technically easy.
+ - Claude is not a lawyer; advise confirmation with the institution or counsel.
+
+//ETHICAL FEASIBILITY
+ - Who could be harmed by errors, surveillance, exclusion or bias?
+ - Is all requested data necessary?
+ - Can users correct their records or refuse without losing an essential service?
+ - Is review by an ethics committee required before testing with people?
+ - State safeguards as part of feasibility, not as an appendix afterthought.
+
+//SCHEDULE FEASIBILITY
+ - Break work into tasks with estimates, dependencies and owners.
+ - Critical path: the longest chain of dependent tasks sets the earliest finish.
+ - Three-point estimate: (optimistic + 4 x likely + pessimistic) / 6.
+ - Include approvals, client availability, testing, revision and writing time.
+ - Reserve buffer; students commonly underestimate integration and testing.
+ - Cut scope early rather than cut testing late.
+
+//RISK REGISTER FOR THE PROPOSAL
+ - Columns: risk, cause, likelihood, impact, owner, prevention, response, trigger.
+ - Typical risks: client withdraws, data unavailable, key member absent, service limit reached.
+ - Also: scope growth, lost code, late approval, weak connectivity at the site.
+ - Use version control and backups as prevention, and say so only if practiced.
+
+//FEASIBILITY CONCLUSION MODEL
+ - "The project is assessed as feasible on the condition that [condition]."
+ - "The main technical risk is [risk], to be tested by [date] through [method]."
+ - "Economic figures rest on [assumptions] and should be revised if these change."
+ - "Legal requirements to be confirmed: [list]."
+
+//COMMON PROPOSAL ERRORS
+ - Solution written before the problem is shown.
+ - Objectives that list features instead of outcomes.
+ - Feasibility claimed with no evidence.
+ - Users named as "everyone".
+ - Evaluation plan added after development.
+ - Related systems listed but never compared.
+ - Scope too large for one academic term.
+
+//WORKED CASE: SITUATION (FICTIONAL)
+ - A barangay health station records clinic visits in paper logbooks.
+ - A student team wants to propose a records system.
+ - Nothing below is real data; it shows how to reason.
+ - Unknowns to collect: daily visits, search time, report preparation time, errors.
+ - Stakeholders: health workers, midwife, station head, patients, municipal health office.
+ - Sensitive point: health information needs strong safeguards.
+
+//WORKED CASE: PROBLEM STATEMENT
+ - "Visits at [station] are recorded in logbooks."
+ - "Staff report that finding a previous record requires checking several books."
+ - "Monthly reports are tallied by hand, taking about [hours]."
+ - "This study will analyze the process and develop a records system for [functions]."
+ - "It will not replace official reporting systems required by health authorities."
+ - Ask early whether an official system already exists that must be used instead.
+
+//WORKED CASE: OBJECTIVES
+ - Document the current recording and reporting process with time and error baselines.
+ - Design a records module with role-based access.
+ - Develop registration, visit entry, search and monthly summary functions.
+ - Test functions against requirements.
+ - Compare record retrieval and report preparation with the baseline.
+ - Evaluate usability with station staff.
+
+//WORKED CASE: FEASIBILITY FINDINGS
+ - Technical: confirm devices, power supply, connectivity and staff phone or computer use.
+ - Operational: confirm who encodes during busy hours and whether double recording is needed.
+ - Economic: compare hosting cost with a local offline installation.
+ - Legal: confirm authority to collect and store health data.
+ - Schedule: ethics and municipal approval may take longer than coding.
+ - Likely verdict: feasible only with written permission and a privacy plan.
+
+//SCORING FEASIBILITY HONESTLY
+ - A weighted score can summarize but must not hide a fatal failure.
+ - Define each rating level in words before scoring.
+ - Treat legal permission and data access as pass or fail gates.
+ - Then score remaining areas and alternatives.
+ - Report who scored and on what evidence.
+ - A high average cannot offset an unlawful or unusable design.
+
+//ALTERNATIVES ANALYSIS
+ - Alternative 1: keep the current process with better forms and filing rules.
+ - Alternative 2: use a spreadsheet with validation.
+ - Alternative 3: adopt an existing product or government system.
+ - Alternative 4: develop a custom system.
+ - Compare cost, fit, risk, skills and sustainability.
+ - State why the chosen option wins and when it would not.
+
+//BUILD OR BUY QUESTIONS
+ - Does an available tool cover the Must requirements?
+ - Can it be configured rather than recoded?
+ - Are its cost, language and offline support acceptable?
+ - Where is data stored and can it be exported?
+ - What research question remains if a product is adopted?
+ - A study may evaluate adoption instead of building.
+
+//GATHERING EVIDENCE WHEN ACCESS IS LIMITED
+ - Ask for blank forms instead of filled records.
+ - Ask staff to estimate and label figures as estimates.
+ - Time a role-played transaction and state that it was simulated.
+ - Use published reports for context only, not as the local baseline.
+ - If no access exists at all, narrow the study to a prototype with stated assumptions.
+
+//CLIENT PERMISSION LETTER POINTS
+ - Purpose of the project and school.
+ - Activities requested: interviews, observation, forms and testing.
+ - Data that will and will not be collected.
+ - Confidentiality and naming of the organization.
+ - Time required from staff.
+ - What the client receives and what is not promised.
+ - Signatory with authority.
+ - Claude may draft it; only the real official may sign.
+
+//PROMISES TO AVOID
+ - Guaranteed savings, zero errors or complete security.
+ - Free lifetime support from students.
+ - Features not yet designed or costed.
+ - Official endorsement or certification not granted.
+ - Replacement of staff judgment in health, finance or discipline decisions.
+
+//SIGNIFICANCE SECTION
+ - Name each beneficiary and the specific benefit.
+ - Use may, can or is intended to before evaluation.
+ - Include benefit to future researchers only if something reusable is produced.
+ - Avoid claiming benefit to the whole nation from a small project.
+ - Tie each benefit to an objective and a measure where possible.
+
+//CONCEPT PAPER VERSION
+ - One to three pages before the full proposal.
+ - Problem, users, proposed idea, objectives, scope and expected evaluation.
+ - Early risks and permissions needed.
+ - Its purpose is to get feedback before heavy work.
+ - Offer two or three scope sizes if the adviser may push either way.
+
+//SCOPE SIZING FOR ONE TERM
+ - Small: one process, two roles, five to eight core functions.
+ - Medium: two linked processes, three or four roles, one integration.
+ - Large: many modules and integrations; risky for a student team.
+ - These are planning rules of thumb, not standards.
+ - Count approval, testing and writing time before choosing.
+
+//TOPIC IS ONLY A TECHNOLOGY
+ - Person: "I want to do a blockchain capstone."
+ - Claude: ask which record or transaction lacks trust and among whom.
+ - If one organization controls the data, explain that a database may be enough.
+ - Offer problem-first options and keep the technology if the question truly needs it.
+
+//DIALOGUE: MAKE IT FEASIBLE
+ - Person: "Just write that it is feasible in all areas."
+ - Claude: explain that each verdict needs a reason.
+ - Offer a table with what is known, unknown and how to check it.
+ - Draft conditional verdicts until evidence arrives.
+
+//DIALOGUE: NO CLIENT
+ - Person: "We have no client. Invent one for the proposal."
+ - Claude: decline to invent a real-seeming organization or letter.
+ - Offer a clearly labeled hypothetical scenario if the course allows it.
+ - Or help list realistic offices to approach and draft the request.
+
+//ADVISER COMMENT: TOO BROAD
+ - Restate the comment as a decision: which user, process or function stays?
+ - Offer two narrowed versions with their objectives.
+ - Update scope, title, evaluation and schedule together.
+ - Log what was removed and why.
+
+//ADVISER COMMENT: NOT RESEARCHABLE
+ - Add a question that evidence can answer.
+ - Add a baseline or comparator.
+ - Explain the design decision under study.
+ - Open DESIGN SCIENCE AND CONTRIBUTION for framing.
+
+//PROPOSAL EVALUATION RUBRIC FOR SELF CHECK
+ - Problem evidence: none, reported, documented or measured.
+ - Stakeholders: listed, analyzed or consulted.
+ - Objectives: vague, specific or measurable.
+ - Feasibility: asserted, argued or evidenced.
+ - Evaluation: absent, planned or planned with criteria.
+ - Aim for the highest level that real evidence permits.
+
+//STAKEHOLDER ENGAGEMENT PLAN
+ - For each role state purpose, method, timing and person responsible.
+ - Early: interviews and observation.
+ - Middle: prototype reviews.
+ - Late: testing, training and acceptance.
+ - Tell people how their input was used.
+ - Plan a substitute contact in case a key person leaves.
+
+//ASSUMPTION LOG
+ - Columns: assumption, why it matters, how to check, owner, date and status.
+ - Example: staff have smartphones they are willing to use.
+ - Check the riskiest assumptions first.
+ - A false assumption triggers a scope or design change.
+
+//GO OR NO-GO MEETING
+ - Present need, options, feasibility findings and top risks.
+ - Decisions: proceed, proceed with conditions, redesign or stop.
+ - Record who decided and why.
+ - Stopping early on evidence is a sound result, not a failure.
+
+//WHAT THE PROPOSAL MUST NOT DO
+ - Present hoped-for benefits as findings.
+ - Quote a client who never said it.
+ - Attach unsigned letters as if approved.
+ - Copy another team's problem statement and change the organization name.
+
+//REVIEW BEFORE SENDING
+ - Problem, objectives, scope, functions and evaluation trace to each other.
+ - Every number has a source or a placeholder.
+ - Stakeholders include affected non-users.
+ - Each feasibility area has evidence and a verdict.
+ - Plans are written as plans, not as completed work.
+ - List what the student must still collect, confirm or get approved.

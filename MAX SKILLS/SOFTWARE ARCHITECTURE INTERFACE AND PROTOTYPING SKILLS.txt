@@ -1,0 +1,456 @@
+//FILE NAME: SOFTWARE ARCHITECTURE INTERFACE AND PROTOTYPING SKILLS
+ - Teaches software architecture, interface and interaction design and prototyping for system research.
+ - Read for: choosing and justifying architecture, describing components, designing screens and flows, building and testing prototypes.
+ - Companions: REQUIREMENTS ENGINEERING, PROCESS DATA AND DATABASE MODELING, USABILITY AND ACCEPTANCE EVALUATION.
+
+//ARCHITECTURE: MEANING
+ - Architecture is the set of main elements, their relationships and the principles guiding them.
+ - It holds the decisions that are costly to change later.
+ - ISO/IEC/IEEE 42010 addresses architecture description; check the current edition.
+ - Stakeholder concerns decide which views are needed.
+ - A technology list is not an architecture.
+
+//ARCHITECTURAL DRIVERS
+ - Key functional requirements.
+ - Quality attributes with measurable scenarios.
+ - Constraints: budget, skills, devices, network, law, existing systems.
+ - Expected load and data volume.
+ - Lifetime and who will maintain the system.
+ - Start design from the few drivers that matter most.
+
+//ARCHITECTURE VIEWS
+ - Kruchten's 4+1: logical, process, development, physical, plus scenarios.
+ - C4 model by Simon Brown: context, containers, components and code.
+ - Context view: the system, its users and outside systems.
+ - Container view: web app, mobile app, API, database and services.
+ - Deployment view: where each part runs.
+ - Label every arrow with what passes and by which protocol.
+
+//LAYERED ARCHITECTURE
+ - Common layers: presentation, application or business logic, data access, data.
+ - A layer depends on the one below through a defined interface.
+ - Keeps rules out of screens, which helps testing.
+ - Risk: empty pass-through layers and leaking database details upward.
+ - Layers are logical; tiers are separate physical deployments.
+
+//CLIENT SERVER AND SERVERLESS
+ - Client-server: clients request, a server holds shared logic and data.
+ - Backend as a service supplies database, login and storage.
+ - With direct client access to a hosted database, access rules in the database are essential.
+ - Serverless functions run on demand and suit uneven load.
+ - State vendor limits, cold starts and lock-in as trade-offs.
+ - Secrets never belong in client code.
+
+//OTHER COMMON STYLES
+ - MVC, MVP and MVVM separate interface from data and logic.
+ - Event-driven: parts react to published events; harder to trace.
+ - Microservices: independently deployed services; high operating cost.
+ - Modular monolith: one deployment with clear module boundaries.
+ - A small capstone rarely justifies microservices.
+
+//OFFLINE AND LOW CONNECTIVITY DESIGN
+ - Decide which tasks must work without internet.
+ - Store queued changes locally and show sync status.
+ - Define conflict handling when two devices change one record.
+ - Protect local data on shared or lost devices.
+ - Test by truly disconnecting, not only by assumption.
+ - A progressive web app can cache files, yet data sync still needs design.
+
+//INTERFACES BETWEEN PARTS
+ - Define inputs, outputs, errors and authentication for each API endpoint.
+ - Use status codes and error messages consistently.
+ - Validate on the server even if the client validates.
+ - Version interfaces that other systems use.
+ - Set timeouts and decide what happens when a third party is down.
+
+//DECIDING BETWEEN OPTIONS
+ - List options, including the simplest.
+ - Compare against drivers with evidence or a spike test.
+ - Record trade-offs and what would make you change the decision.
+ - SEI's Architecture Tradeoff Analysis Method formalizes this for larger systems.
+ - Popularity alone is not a criterion.
+
+//ARCHITECTURE DECISION RECORD
+ - Title and date.
+ - Context: the forces at work.
+ - Decision in one sentence.
+ - Alternatives considered.
+ - Consequences, good and bad.
+ - Status: proposed, accepted, replaced.
+
+//DESIGN PRINCIPLES
+ - High cohesion: a module does closely related work.
+ - Low coupling: modules depend little on each other's details.
+ - Separation of concerns and single responsibility.
+ - Do not repeat business rules in several places.
+ - Do not build for needs that no requirement states.
+ - Fail safely: deny access when a permission check cannot complete.
+
+//HUMAN CENTRED DESIGN
+ - ISO 9241-210 describes human-centred design for interactive systems.
+ - Activities: understand context of use, specify user requirements, produce solutions, evaluate.
+ - The cycle repeats until requirements are met.
+ - Users are involved throughout, not only at the final rating.
+ - Design for the whole range of users, including novices and older users.
+
+//USER UNDERSTANDING TOOLS
+ - Personas summarize real research about user groups.
+ - A persona invented without data must be labeled as an assumption.
+ - Task analysis breaks goals into steps and decisions.
+ - Journey maps show stages, actions, feelings and pain points.
+ - Context of use: device, place, light, noise, time pressure and interruptions.
+
+//INTERACTION DESIGN BASICS
+ - Affordance: what an object allows; signifier: the cue showing it.
+ - Feedback: the system shows what happened after an action.
+ - Mapping: controls relate clearly to effects.
+ - Constraints: prevent impossible actions.
+ - Consistency: same words and behavior for same things.
+ - These ideas are widely associated with Don Norman.
+
+//NIELSEN'S TEN HEURISTICS
+ - Visibility of system status.
+ - Match between system and the real world.
+ - User control and freedom.
+ - Consistency and standards.
+ - Error prevention.
+ - Recognition rather than recall.
+ - Flexibility and efficiency of use.
+ - Aesthetic and minimalist design.
+ - Help users recognize, diagnose and recover from errors.
+ - Help and documentation.
+
+//DESIGN LAWS TO USE WITH CARE
+ - Fitts's law: pointing time rises with distance and falls with target size.
+ - Hick-Hyman law: choice time grows with the number of equally likely options.
+ - Working memory is limited, so do not force users to carry codes between screens.
+ - Do not quote "seven plus or minus two" as a menu rule.
+ - A law guides a design; it does not replace testing.
+
+//INFORMATION ARCHITECTURE AND NAVIGATION
+ - Organize by user tasks and vocabulary, not internal department names.
+ - Use card sorting to learn how users group items.
+ - Use tree testing to check whether items can be found.
+ - Show current location and an easy way back.
+ - Keep primary tasks few taps or clicks away.
+
+//VISUAL DESIGN
+ - Hierarchy through size, weight, spacing and position.
+ - Proximity groups related items; alignment creates order.
+ - Keep a small type scale and a small color set with defined roles.
+ - Use real, consistent icons with text labels where meaning is unclear.
+ - Color is never the only carrier of meaning.
+
+//FORMS AND INPUT
+ - Ask only for data that a requirement uses.
+ - Put a visible label above or beside each field.
+ - Use suitable input types and keyboards on phones.
+ - Show format examples before errors happen.
+ - Validate near the field and keep what the user typed.
+ - Confirm or offer undo for destructive actions.
+
+//ERROR AND EMPTY STATES
+ - Say what happened, why if known and what to do next.
+ - Use plain words without blame or raw stack traces.
+ - Design loading, empty, offline, permission denied and success states.
+ - An empty list should explain how to add the first item.
+ - Prevent double submission while saving.
+
+//RESPONSIVE AND MOBILE DESIGN
+ - Begin from the smallest supported screen when phones are primary.
+ - Content reflows without sideways scrolling.
+ - Make touch targets large and spaced.
+ - Keep important actions within easy reach.
+ - Test on real devices, not only a resized window.
+
+//ACCESSIBILITY BY DESIGN
+ - WCAG 2.2 principles: perceivable, operable, understandable, robust.
+ - Text contrast at level AA is at least 4.5 to 1, or 3 to 1 for large text.
+ - All functions work by keyboard with visible focus.
+ - Images carry text alternatives; fields carry programmatic labels.
+ - Level AA sets a minimum target size of 24 by 24 CSS pixels, with stated exceptions.
+ - Accessibility added at the end costs more and is often incomplete.
+
+//PROTOTYPE: PURPOSE
+ - A prototype answers a question before full construction.
+ - State the question first: flow, wording, layout, feasibility or performance.
+ - Low fidelity: sketches and wireframes, cheap and easy to change.
+ - High fidelity: looks and behaves close to the product.
+ - Too polished too early invites comments on color instead of task flow.
+
+//PROTOTYPE TYPES
+ - Throwaway: used to learn, then discarded.
+ - Evolutionary: refined into the product.
+ - Horizontal: broad view with shallow function.
+ - Vertical: one function through all layers.
+ - Wizard of Oz: a hidden person simulates a system response.
+ - Disclose simulation afterward and follow ethics rules.
+
+//PROTOTYPE TESTING CYCLE
+ - 1. State the question and success criterion.
+ - 2. Build only what is needed to answer it.
+ - 3. Give users realistic tasks without coaching.
+ - 4. Record problems, errors and comments.
+ - 5. Rate severity and decide changes.
+ - 6. Retest the changed parts.
+ - Keep versions and reasons for the paper.
+
+//DESIGN ITERATION LOG
+ - Columns: version, date, finding, evidence, severity, change, retest result.
+ - Include ideas that were rejected and why.
+ - Never fill the log with feedback that was not received.
+ - The log shows that design followed evidence.
+
+//HEURISTIC EVALUATION OF A DESIGN
+ - A few evaluators inspect screens independently against principles.
+ - Combine findings and rate severity from 0 to 4 as Nielsen proposed.
+ - It finds many problems cheaply but does not replace user testing.
+ - Claude's own inspection of a screen is one opinion and must be labeled so.
+ - Claude cannot report how real users behaved.
+
+//DESCRIBING ARCHITECTURE IN THE PAPER
+ - State drivers, then the chosen style and why.
+ - Show context and container diagrams.
+ - Explain data flow for one key scenario.
+ - Explain security boundaries and roles.
+ - State trade-offs and known limits.
+ - Report only technologies actually used, with versions.
+
+//MODEL JUSTIFICATION SENTENCES
+ - "A layered client-server design was chosen because [driver]."
+ - "The main alternative, [option], was rejected because [reason]."
+ - "The design accepts [trade-off], which limits [quality or use]."
+ - "Screen designs were revised after [evidence] from [participants]."
+
+//COMMON ERRORS
+ - Architecture figure that is only logos of tools.
+ - No error states or permission design.
+ - Screens shown with no link to tasks or requirements.
+ - Accessibility claimed without any check.
+ - Prototype feedback reported as final user acceptance.
+ - Secrets or keys placed in client code or printed in appendices.
+
+//WORKED CASE: DRIVERS (FICTIONAL)
+ - Users: field workers on low-cost phones with weak signal.
+ - Function: record visits and view summaries.
+ - Qualities: offline entry, privacy of records, simple maintenance.
+ - Constraints: small budget, two student developers, one term.
+ - These drivers, not fashion, decide the design.
+
+//WORKED CASE: OPTIONS
+ - A: native mobile app; good device access, more build effort.
+ - B: progressive web app; one codebase, offline support with careful design.
+ - C: server-rendered site; simple, but weak offline behavior.
+ - Choose B if a spike shows reliable local storage and sync on target phones.
+ - Reject B if required device functions are unavailable in target browsers.
+
+//WORKED CASE: COMPONENTS
+ - Interface screens.
+ - Local store and pending queue.
+ - Sync service with conflict rule.
+ - Authentication and role checks.
+ - Database with access rules.
+ - Summary reports.
+
+//WORKED CASE: FAILURE SCENARIO
+ - Signal drops during sync.
+ - Each queued record carries a unique ID created on the device.
+ - The server ignores a repeat of the same ID.
+ - The queue item is removed only after confirmation.
+ - The screen shows pending, sent or failed.
+ - This is a design claim until tested by disconnecting.
+
+//SYNC CONFLICT STRATEGIES
+ - Last write wins: simple, can silently lose data.
+ - Version check: reject stale updates and ask the user.
+ - Field-level merge: more complex, still needs rules.
+ - Append-only events: keeps history, needs a way to compute current state.
+ - Choose by the cost of losing an edit.
+
+//AUTHENTICATION AND AUTHORIZATION
+ - Authentication establishes who; authorization decides what is allowed.
+ - Use a maintained library or provider rather than inventing one.
+ - Check permission on every protected request.
+ - Hiding a button is not access control.
+ - Plan lost password, disabled account and shared device cases.
+
+//CACHING
+ - Cache what changes rarely and is read often.
+ - Define when cached data expires or is cleared.
+ - Do not cache private responses where others can read them.
+ - App updates must not leave users on a broken old version.
+
+//LOGGING AND OBSERVABILITY
+ - Log events needed to diagnose faults and audit sensitive actions.
+ - Include time, request ID and outcome.
+ - Never log passwords, tokens or unnecessary personal data.
+ - Decide who reads logs and how long they are kept.
+
+//SCREEN INVENTORY
+ - List each screen, its role, purpose, data shown and actions.
+ - Note entry and exit points.
+ - Note states: loading, empty, error and denied.
+ - Link to the requirement it serves.
+ - A screen with no requirement needs a reason.
+
+//USER FLOW WRITING
+ - Start with the trigger and end with the goal reached.
+ - Mark decisions and error returns.
+ - Count inputs the user must type.
+ - Remove steps that only serve the system.
+ - Prefill what is already known and let it be corrected.
+
+//WIREFRAME AS TEXT
+ - When drawing is unavailable, describe top to bottom.
+ - Header: title and back control.
+ - Body: fields with labels in order.
+ - Footer: one primary action and one secondary.
+ - Note what appears on error.
+
+//MICROCOPY
+ - Buttons use verbs that name the result, such as "Save visit".
+ - Confirmation messages name what happened.
+ - Use the users' language and reading level.
+ - Test unfamiliar terms with users.
+ - Keep icons consistent and give icon-only controls an accessible name.
+
+//COLOR AND THEME
+ - Assign roles: background, text, primary, success, warning and danger.
+ - Check contrast for every text and background pair actually used.
+ - Test in bright outdoor light if users work outside.
+ - Dark mode needs its own checks.
+
+//LANGUAGE AND LOCALE
+ - Keep interface text separate from code if more than one language is planned.
+ - Allow longer translated text without clipping.
+ - Format dates, numbers and currency for the locale.
+ - Have a fluent user review translations.
+
+//COGNITIVE WALKTHROUGH OF A PROTOTYPE
+ - Pick a task and the user's starting knowledge.
+ - At each step ask whether the user will try the right thing.
+ - Will the control be noticed and understood?
+ - Will the feedback show progress?
+ - Record the failure story for each "no".
+
+//DARK PATTERNS TO AVOID
+ - Preselected consent.
+ - Hidden refusal or cancel paths.
+ - Guilt wording or false urgency.
+ - Collecting more data than the task needs.
+ - These harm users and weaken study ethics.
+
+//EMERGING FEATURE REVIEW
+ - Ask what user task improves and how it will be measured.
+ - Ask what happens when output is wrong.
+ - Ask what data leaves the system and with whose permission.
+ - Keep a non-automated path for important actions.
+
+//DIALOGUE: WHICH STACK
+ - Person: "What architecture should our capstone use?"
+ - Claude: ask users, devices, connectivity and team skills.
+ - Recommend the simplest design that meets the drivers.
+ - Name one alternative and what would favor it.
+ - Verify service limits before stating them.
+
+//DIALOGUE: MAKE IT LOOK ADVANCED
+ - Person: "Add microservices to the diagram so it looks impressive."
+ - Claude: explain that the figure must match the build.
+ - Offer a clearer diagram of what exists.
+ - Offer to discuss microservices as future work only with a real reason.
+
+//DIALOGUE: IS THE DESIGN GOOD
+ - Person: "Is this screen user friendly?"
+ - Claude: give a heuristic review with specific issues and severity.
+ - Label it as inspection, not user evidence.
+ - Propose a short task test with real users.
+
+//DESIGN REVIEW QUESTIONS
+ - What is the one primary task on each screen?
+ - What can the user undo?
+ - What happens on a slow network?
+ - Which component fails first under load, and how is it known?
+ - Who can reach each piece of personal data?
+ - What would be hardest to change next year?
+
+//DEPLOYMENT VIEW CHECKLIST
+ - Where the client runs.
+ - Where application and database run, and in which region if it matters.
+ - External services used.
+ - Encrypted links.
+ - Backup location.
+ - Single points of failure.
+
+//CAPACITY AND GROWTH
+ - State expected users and records now and later.
+ - Identify the first likely limit.
+ - Design for realistic load, with a path to grow.
+ - Do not engineer for millions when the site has twenty users.
+
+//MAINTAINABLE STRUCTURE
+ - Group code by feature or by layer consistently.
+ - Keep business rules in one testable place.
+ - Wrap outside services so they can be replaced.
+ - Write a short map of the folders.
+
+//SECURITY BOUNDARIES
+ - Treat everything from the client as untrusted.
+ - Mark where identity is checked and where data is validated.
+ - Separate public and private storage.
+ - Give each component only the access it needs.
+
+//ONBOARDING DESIGN
+ - Let users reach a first useful result quickly.
+ - Explain only what is needed at that moment.
+ - Offer sample data that is clearly labeled.
+ - Allow skipping tours and finding help later.
+
+//NOTIFICATIONS
+ - Send only what the user needs to act on.
+ - State what happened and the next step.
+ - Allow preferences where possible.
+ - Do not place sensitive details in lock screen previews.
+
+//TABLES AND LISTS ON SMALL SCREENS
+ - Show the few fields needed to choose a row.
+ - Open details on selection.
+ - Provide search and filters with visible active state.
+ - Page or load in parts for long lists.
+ - Keep headers meaningful to screen readers.
+
+//HANDOFF FROM PROTOTYPE TO BUILD
+ - List approved screens and states.
+ - Record spacing, type and color roles.
+ - Note validation rules and messages.
+ - Mark what is still undecided.
+ - Keep real icons and components consistent, not placeholder symbols.
+
+//ROLE BASED SCREENS
+ - Show each role the tasks it performs.
+ - Keep layout patterns shared across roles.
+ - Explain a denied action rather than failing silently.
+ - Enforce the same rules on the server.
+
+//SEARCH DESIGN
+ - Decide which fields are searched and how partial matches work.
+ - Show the number of results and active filters.
+ - Offer help when nothing matches.
+
+//PRINT AND EXPORT
+ - Some workplaces still need paper.
+ - Design a clean printed layout with date and source.
+ - Restrict exports that contain personal data.
+ - Log sensitive exports.
+
+//DESIGN HANDOVER NOTES IN PAPER
+ - Present the final screens beside the task each supports.
+ - Explain changes from the prototype.
+ - Use real captures of the build and label mockups as mockups.
+
+//REVIEW BEFORE SENDING
+ - Each major decision traces to a driver.
+ - Components, data and roles are consistent with other diagrams.
+ - Failure cases and offline behavior are addressed.
+ - Interface choices cite principles or user findings.
+ - Prototype claims are limited to what was tested.
+ - Unverified vendor limits and library features are flagged.

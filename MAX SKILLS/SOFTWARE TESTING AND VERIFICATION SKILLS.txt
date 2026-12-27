@@ -1,0 +1,452 @@
+//FILE NAME: SOFTWARE TESTING AND VERIFICATION SKILLS
+ - Teaches unit, integration, system, acceptance, accessibility, performance, security and reliability testing.
+ - Read for: test plans, test cases, defect reports, testing chapters and honest reporting of results.
+ - Companions: REQUIREMENTS ENGINEERING, QUALITY MODEL AND EXPERT EVALUATION, USABILITY AND ACCEPTANCE EVALUATION.
+
+//CORE PRINCIPLES
+ - Testing can show the presence of defects, not prove their absence, as Dijkstra observed.
+ - Exhaustive testing is usually impossible, so choose by risk.
+ - Expected results are written before the test is run.
+ - Verification asks if it was built to specification; validation asks if it meets the need.
+ - A failed test is useful information, not an embarrassment to hide.
+
+//HONESTY IN TEST REPORTING
+ - Never write "passed" for a test that was not run.
+ - Claude does not have test results unless it ran them or the person supplied them.
+ - A test plan is written in future tense with empty result columns.
+ - Keep failed runs, fixes and retests.
+ - Report build version, date, environment and tester.
+ - Code that was only read is not tested code.
+
+//TEST PLAN CONTENT
+ - Scope: features tested and not tested.
+ - Levels and types of testing.
+ - Environment, devices, browsers and data.
+ - Roles and schedule.
+ - Entry and exit criteria.
+ - Defect severity scale and handling.
+ - ISO/IEC/IEEE 29119 is a family of software testing standards.
+
+//TEST CASE TEMPLATE
+ - ID and linked requirement.
+ - Objective.
+ - Preconditions and test data.
+ - Numbered steps.
+ - Expected result.
+ - Actual result.
+ - Status: pass, fail, blocked or not run.
+ - Tester, date, build and defect ID.
+
+//BLACK BOX DESIGN TECHNIQUES
+ - Equivalence partitioning: one representative from each class of inputs.
+ - Boundary value analysis: test at, just below and just above limits.
+ - Decision table testing: combinations of conditions.
+ - State transition testing: valid and invalid moves.
+ - Use case testing: main, alternative and exception flows.
+ - Pairwise testing: cover every pair of option values with fewer cases.
+
+//BOUNDARY EXAMPLE
+ - Rule: a borrower may hold at most 3 items.
+ - Cases: holding 0, 2, 3 and an attempt to make 4.
+ - Expect success up to the third item and refusal of the fourth.
+ - Add invalid inputs: unknown ID, empty field and repeated click.
+
+//WHITE BOX AND EXPERIENCE TECHNIQUES
+ - Statement coverage: share of statements executed.
+ - Branch coverage: share of decision outcomes executed.
+ - Coverage shows what ran, not whether assertions were meaningful.
+ - Error guessing uses knowledge of common mistakes.
+ - Exploratory testing learns and tests together; keep session notes.
+
+//UNIT TESTING
+ - Tests a small piece in isolation.
+ - Arrange the input, act once, assert the outcome.
+ - Tests should be fast, repeatable and independent.
+ - Replace slow or external parts with stubs, fakes or mocks.
+ - Target business rules, calculations and validation first.
+ - Name tests by behavior, such as "rejects fourth active loan".
+
+//INTEGRATION TESTING
+ - Checks that parts work together: interface, service, database and third party.
+ - Incremental approaches: top-down, bottom-up or mixed.
+ - Big-bang integration makes faults hard to locate.
+ - Check data types, error replies, permissions, transactions and timeouts.
+ - Use a test database that can be reset.
+ - Contract tests check that provider and consumer agree on an interface.
+
+//SYSTEM TESTING
+ - Tests the whole system against requirements in a realistic environment.
+ - Run end-to-end scenarios for each user role.
+ - Include access control, reports, backup, restore and error handling.
+ - Test on the listed devices and browsers.
+ - The traceability matrix shows which requirements were covered.
+
+//SMOKE, REGRESSION AND RETESTING
+ - Smoke test: a short check that the build is worth testing further.
+ - Retest: confirm that a specific defect is fixed.
+ - Regression test: check that changes did not break other behavior.
+ - Automate frequent regression checks where worthwhile.
+ - Record which build each result belongs to.
+
+//AUTOMATION BALANCE
+ - The test pyramid, associated with Mike Cohn, favors many unit tests.
+ - Fewer integration tests and fewest end-to-end interface tests.
+ - Flaky tests reduce trust; fix or quarantine them openly.
+ - Manual testing remains useful for judgment and exploration.
+
+//ACCEPTANCE TESTING
+ - Determines whether the client or users accept the system for its purpose.
+ - Based on agreed acceptance criteria.
+ - Performed by real users or their representatives on realistic tasks.
+ - Alpha testing is at the development site; beta testing is in real use settings.
+ - Outcomes: accepted, accepted with conditions or rejected.
+ - Developers clicking through for the client is a demonstration, not acceptance.
+
+//DEFECT REPORT
+ - ID, title, build and environment.
+ - Steps to reproduce.
+ - Expected and actual behavior.
+ - Severity: effect on the system. Priority: urgency of fixing.
+ - Evidence such as log or screenshot without personal data.
+ - Status, owner, fix and retest date.
+
+//TEST SUMMARY NUMBERS
+ - Planned, run, passed, failed, blocked and not run.
+ - Pass rate is passed divided by run; always show both counts.
+ - Defects by severity and status.
+ - Defect density needs a stated size measure.
+ - A 100 percent pass rate on easy cases says little.
+
+//ACCESSIBILITY TESTING: APPROACH
+ - Choose the target, commonly WCAG 2.2 level AA, and the pages in scope.
+ - Combine automated checks, manual inspection, assistive technology and disabled users.
+ - Automated tools detect only part of the problems.
+ - A tool score of 100 does not mean the system conforms.
+ - WCAG-EM from W3C offers a method for evaluating conformance.
+
+//ACCESSIBILITY MANUAL CHECKS
+ - Complete key tasks with keyboard only.
+ - Focus is visible, ordered and not hidden.
+ - Screen reader announces names, roles, states and errors.
+ - Zoom to 200 percent and reflow at 320 CSS pixels width.
+ - Check contrast of text and interface components.
+ - Errors are described in text, not color alone.
+ - Sign-in does not depend only on a memory or puzzle test.
+
+//PERFORMANCE TESTING: TYPES
+ - Load: expected use.
+ - Stress: beyond capacity to see how it fails.
+ - Spike: sudden surges.
+ - Endurance or soak: long duration.
+ - Scalability: behavior as load or resources grow.
+ - Volume: large amounts of data.
+
+//PERFORMANCE MEASURES AND DESIGN
+ - Response time, throughput, error rate and resource use.
+ - Report percentiles such as 50th, 95th and 99th, not only the average.
+ - State concurrent users, request mix, think time, data volume, hardware and network.
+ - Repeat runs and report variation.
+ - Little's law: average number in system equals arrival rate times average time.
+ - For web pages, loading, responsiveness and layout stability are also measured.
+
+//PERFORMANCE TEST ETHICS
+ - Load only systems you own or have written permission to test.
+ - Shared and free hosting may forbid load testing; read the terms.
+ - Never load test a production service during real use without approval.
+ - Do not generalize laptop results to production.
+
+//SECURITY TESTING: SCOPE AND PERMISSION
+ - Test only the student's own system or with explicit written authorization.
+ - Define targets, time window, methods and contacts.
+ - Use test accounts and synthetic data.
+ - Unauthorized probing is illegal in many places, including under cybercrime law.
+ - Claude helps verify and harden the person's own system, not attack others.
+
+//SECURITY REFERENCES
+ - OWASP Top 10:2025 is an awareness list of major web application risks.
+ - Its first categories include broken access control and security misconfiguration.
+ - It also lists supply chain failures, cryptographic failures and injection.
+ - OWASP ASVS gives verifiable security requirements; check the current version.
+ - A Top 10 checklist is not a complete security assessment.
+
+//SECURITY CHECKS FOR A STUDENT SYSTEM
+ - Each role is denied actions it should not perform, tested on the server.
+ - A user cannot read another user's record by changing an identifier.
+ - Inputs cannot alter queries; output is encoded against script injection.
+ - Passwords are hashed; sessions expire; repeated sign-in attempts are limited.
+ - Secrets are absent from the repository and client bundle.
+ - Dependencies are scanned for known vulnerabilities.
+ - Error messages and logs do not leak sensitive details.
+
+//THREAT MODELING
+ - Ask what is being built, what can go wrong, what will be done and whether it was enough.
+ - STRIDE: spoofing, tampering, repudiation, information disclosure, denial of service, elevation of privilege.
+ - Draw data flows and mark trust boundaries.
+ - Record accepted risks with the owner.
+
+//RELIABILITY TESTING
+ - Reliability is performing required functions under stated conditions for a stated time.
+ - Measure failures over operating time or per number of operations.
+ - MTBF: mean time between failures. MTTR: mean time to repair or restore.
+ - Availability is often estimated as MTBF / (MTBF + MTTR).
+ - 99.9 percent monthly availability allows about 44 minutes of downtime.
+
+//FAULT AND RECOVERY TESTS
+ - Disconnect the network during a save and check for loss or duplication.
+ - Stop the database or third party and observe the message and recovery.
+ - Restore a backup into a clean environment and compare record counts.
+ - Restart the service and check sessions and queued work.
+ - Submit the same request twice.
+
+//ZERO FAILURES IS NOT PERFECTION
+ - If no failures occur in n independent trials, the rule of three applies.
+ - The approximate 95 percent upper bound on the failure rate is 3 divided by n.
+ - With 100 successful trials, a failure rate near 3 percent is still plausible.
+ - Short classroom testing cannot support long-term reliability claims.
+
+//REPORTING THE TESTING CHAPTER
+ - State the strategy and why these levels matter.
+ - Show the environment table.
+ - Summarize results with counts and give full cases in the appendix.
+ - Describe serious defects, fixes and retests.
+ - State what was not tested and the remaining risk.
+
+//MODEL SENTENCES
+ - "Of [n] planned cases, [n] were run, [n] passed and [n] failed on build [id]."
+ - "Failures concerned [area] and were retested on [date]."
+ - "Security testing was limited to [checks]; no penetration test was performed."
+ - "Performance results apply to [conditions] only."
+
+//COMMON ERRORS
+ - Test cases written after development to match behavior.
+ - Only successful inputs tested.
+ - Every result marked passed with no evidence.
+ - "The system is secure" after a few checks.
+ - Average response time with no conditions.
+ - Mixing usability ratings with functional test results.
+
+//WORKED TEST SET (FICTIONAL LOGIN FUNCTION)
+ - T1 valid account and password: signed in to the correct role page.
+ - T2 wrong password: refused with a general message.
+ - T3 unknown account: same general message as T2.
+ - T4 empty fields: field errors, no request sent.
+ - T5 repeated failures: further attempts limited as specified.
+ - T6 disabled account: refused.
+ - T7 signed out then back button: protected page not usable.
+ - All results are "not run" until executed.
+
+//WORKED TEST SET: FEE CALCULATION
+ - State the rule first with rounding.
+ - Test zero quantity, one, the discount threshold minus one, the threshold and above.
+ - Test negative and non-numeric input.
+ - Compute expected values by hand independently of the code.
+ - Recheck after any rule change.
+
+//ROLE PERMISSION MATRIX TESTS
+ - For every role and protected action, test allowed and denied.
+ - Test by direct request, not only through hidden menus.
+ - Test a user acting on another user's record.
+ - Test after a role is removed during a session.
+
+//TEST DATA DESIGN
+ - Synthetic names and numbers that cannot be mistaken for real people.
+ - Include long text, apostrophes, accented letters and emoji if users may type them.
+ - Include old, future and leap-day dates.
+ - Reset to a known state before runs.
+ - Never copy production personal data without authorization.
+
+//ENVIRONMENT TABLE
+ - Device model and operating system version.
+ - Browser and version.
+ - Network type.
+ - Server or hosting plan.
+ - Database version.
+ - Application build.
+
+//ENTRY AND EXIT CRITERIA
+ - Entry: build deploys, smoke test passes, test data ready.
+ - Exit: critical and major defects fixed or formally accepted, planned cases run.
+ - State who may accept a remaining risk.
+ - Running out of time is not an exit criterion; report it as a limit.
+
+//SEVERITY SCALE MODEL
+ - Critical: data loss, security breach or core task impossible.
+ - Major: important function wrong with no reasonable workaround.
+ - Minor: problem with a workaround.
+ - Cosmetic: appearance or wording.
+ - Define before testing so ratings are not bent later.
+
+//UNIT TEST QUALITY
+ - A test should fail if the behavior breaks.
+ - Avoid tests that only repeat the implementation.
+ - Keep one behavior per test.
+ - Cover error paths.
+ - Do not remove a failing test to make the suite green.
+
+//TEST DOUBLES
+ - Stub: returns set answers.
+ - Fake: working simplified version.
+ - Mock: verifies expected interactions.
+ - Too many mocks can hide integration faults.
+ - Keep some tests against the real database or service sandbox.
+
+//OFFLINE AND SYNC TESTS
+ - Create records offline, reconnect and verify each appears once.
+ - Close the app before reconnecting.
+ - Edit the same record on two devices.
+ - Lose the connection mid-upload.
+ - Check the status shown to the user at each point.
+
+//CONCURRENCY TESTS
+ - Two users claim the last item at the same time.
+ - Double-click a submit button.
+ - Repeat a payment or approval request.
+ - Verify database constraints, not only interface locks.
+
+//BACKUP RESTORE RECORD
+ - Backup date and method.
+ - Restore target.
+ - Time taken.
+ - Row counts before and after.
+ - Problems found.
+ - Result and tester.
+
+//LOAD TEST REPORT MODEL
+ - Scenario: [requests and mix].
+ - Users: [concurrent number] for [duration].
+ - Data: [records].
+ - Results: throughput, error rate, p50, p95 and p99.
+ - Bottleneck observed, if any.
+ - Conditions under which results do not apply.
+
+//VULNERABILITY FINDING RECORD
+ - Description and affected component.
+ - How it was verified on the owned system.
+ - Impact and likelihood.
+ - Fix and retest.
+ - Keep details private until fixed.
+ - CVSS is a common severity scoring system; state the version if used.
+
+//COVERAGE INTERPRETATION
+ - State tool, measure and excluded files.
+ - High coverage with weak assertions gives false comfort.
+ - Low coverage of risky code matters more than the total.
+ - Do not set a number as proof of quality.
+
+//CROSS DEVICE CHECKS
+ - Smallest and largest supported widths.
+ - Portrait and landscape.
+ - On-screen keyboard covering fields.
+ - Font size increased in device settings.
+ - Older browser versions in scope.
+
+//DIALOGUE: FILL MY TEST RESULTS
+ - Person: "Mark all test cases passed."
+ - Claude: ask whether they were run.
+ - Provide the table with blank results and a fast run order.
+ - Offer to analyze real outcomes when supplied.
+
+//DIALOGUE: CLAUDE RUNS TESTS
+ - Run only the person's code in a safe environment.
+ - Report the command, what passed, what failed and what could not run.
+ - Do not describe device or user behavior that was not observed.
+
+//DIALOGUE: LATE FAILURE
+ - Person: "A test fails the night before defense."
+ - Claude: assess severity, fix if small and safe, then retest.
+ - Otherwise record it as a known defect with a workaround.
+ - Do not hide it; a known and explained defect is defensible.
+
+//TRACEABILITY SUMMARY MODEL
+ - Requirement ID, test IDs, result and defect.
+ - List requirements with no test.
+ - List tests with no requirement.
+ - Resolve both before reporting coverage.
+
+//ORDER OF WORK WHEN TIME IS SHORT
+ - Data integrity and access control first.
+ - Core tasks end to end second.
+ - Calculations and reports third.
+ - Layout and wording last.
+ - State what was skipped.
+
+//DECISION TABLE TEST EXAMPLE
+ - Rule: discount needs membership and a minimum amount.
+ - Member and enough: discount.
+ - Member and not enough: none.
+ - Not member and enough: none.
+ - Not member and not enough: none.
+ - Add the exact threshold value as a boundary case.
+
+//STATE TRANSITION TEST EXAMPLE
+ - Valid: submitted to approved by head.
+ - Invalid: submitted to released.
+ - Invalid: approved by a clerk.
+ - Repeat: approving an already approved request.
+ - Each invalid move leaves the data unchanged.
+
+//API TESTS
+ - Valid request and expected response.
+ - Missing and wrong-type fields.
+ - No token, expired token and wrong role.
+ - Large payloads and repeated calls.
+ - Error bodies reveal no internal detail.
+
+//UPLOAD TESTS
+ - Allowed and disallowed types.
+ - Renamed extension.
+ - Oversized and empty files.
+ - Interrupted upload.
+ - Access to another user's file is refused.
+
+//DATE AND TIME TESTS
+ - Midnight and month end.
+ - Leap day.
+ - Different device time zone.
+ - Wrong device clock.
+ - Report boundaries match the stated rule.
+
+//INSTALLATION TESTS
+ - Follow the written steps on a clean environment.
+ - Note every missing step.
+ - Check upgrade from the previous version with data kept.
+ - Check uninstall or removal where relevant.
+
+//CODE REVIEW AS STATIC TESTING
+ - Finds defects without running the program.
+ - Use a checklist: validation, access, errors, secrets and resources.
+ - Static analysis tools add coverage.
+ - Confirm findings before fixing.
+
+//AI MODEL TESTING
+ - Keep test data separate from training data.
+ - Test hard and out-of-scope inputs.
+ - Compare performance across relevant groups.
+ - Record model version and settings.
+ - Outputs that vary need repeated runs.
+
+//EXPLORATORY SESSION CHARTER
+ - Area to explore.
+ - Risk in mind.
+ - Time box.
+ - Notes of actions, observations and questions.
+ - Defects raised.
+
+//DEFECT TRIAGE
+ - Review new defects on a fixed schedule.
+ - Confirm reproduction.
+ - Assign severity, priority and owner.
+ - Decide fix, defer or reject with reason.
+ - Retest and close only on evidence.
+
+//WHAT A PASSING SUITE MEANS
+ - The checked behaviors worked on that build in that environment.
+ - It says nothing about untested behaviors.
+ - Write conclusions in exactly that spirit.
+
+//REVIEW BEFORE SENDING
+ - Every Must requirement has at least one test.
+ - Negative and boundary cases exist.
+ - Plans and results are clearly separated.
+ - Permissions for security and load tests are confirmed.
+ - Claims match the depth of testing done.

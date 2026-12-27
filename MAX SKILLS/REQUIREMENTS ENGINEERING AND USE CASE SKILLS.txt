@@ -1,0 +1,452 @@
+//FILE NAME: REQUIREMENTS ENGINEERING AND USE CASE SKILLS
+ - Teaches requirements elicitation, analysis, specification, validation and management, with functional and non-functional requirements, use cases and user stories.
+ - Read for: interview plans for a system, writing requirements, use-case descriptions, user stories, acceptance criteria, traceability.
+ - Companions: PROPOSAL STAKEHOLDER AND FEASIBILITY, PROCESS DATA AND DATABASE MODELING, TESTING AND VERIFICATION.
+
+//CORE IDEAS
+ - A requirement is a condition or capability the system must meet for a stakeholder need.
+ - Requirements engineering covers elicitation, analysis, specification, validation and management.
+ - ISO/IEC/IEEE 29148:2018 is a main reference for requirements engineering; check the current edition.
+ - These activities repeat; they are not a single pass.
+ - Need, requirement and design are different levels: why, what and how.
+ - Keep design choices out of requirements unless they are real constraints.
+
+//HONESTY IN REQUIREMENTS WORK
+ - Never present invented requirements as gathered from a client.
+ - Label drafts as proposed, to be confirmed by [role].
+ - Record source, date and method for each confirmed requirement.
+ - If the student has not interviewed anyone, offer a plan and an interview guide.
+ - Sample requirements made for teaching are examples, never the student's data.
+
+//LEVELS OF REQUIREMENTS
+ - Business requirement: the organizational goal.
+ - Stakeholder requirement: what a user group needs to do.
+ - System requirement: what the system shall provide.
+ - Software requirement: behavior and qualities of the software part.
+ - Constraint: a limit on the solution, such as platform, law or budget.
+ - Business rule: a policy that holds whether or not software exists.
+
+//ELICITATION PLANNING
+ - State what you need to learn before choosing a technique.
+ - Match technique to stakeholder: managers, daily users, data subjects, maintainers.
+ - Get permission to observe, record or read documents.
+ - Plan how notes will be stored and de-identified.
+ - Use at least two techniques and compare results.
+ - Bring findings back to the same people to check them.
+
+//ELICITATION: INTERVIEWS
+ - Structured interviews compare answers; semi-structured ones allow discovery.
+ - Open with the person's role and a typical day.
+ - Ask about the last real case: "Walk me through the last time you did this."
+ - Ask what goes wrong, what is done then and how often.
+ - Ask what must never happen.
+ - Avoid leading questions such as "Would a dashboard help you?"
+ - Summarize aloud at the end and let the person correct you.
+
+//SAMPLE INTERVIEW GUIDE
+ - What do you do with this process, and when?
+ - What information do you receive, from whom and in what form?
+ - What do you produce and who uses it?
+ - Which step takes longest or causes most mistakes?
+ - What exceptions happen, and who decides then?
+ - What rules or deadlines must be followed?
+ - What would make your work easier, and what would make a new system a burden?
+
+//ELICITATION: OBSERVATION
+ - Watch real work because people omit steps they find obvious.
+ - Note workarounds, paper notes, side chats and re-typing.
+ - Ask clarifying questions at pauses, not during critical tasks.
+ - Behavior may change when observed; observe more than once where possible.
+ - Do not copy personal data into notes.
+
+//ELICITATION: DOCUMENTS AND RECORDS
+ - Forms reveal data items and validation rules.
+ - Reports reveal outputs that stakeholders rely on.
+ - Policies and manuals reveal constraints and business rules.
+ - Logs and complaint records reveal frequency of problems.
+ - Check whether documents match actual practice.
+
+//ELICITATION: SURVEYS AND WORKSHOPS
+ - Surveys reach many users but rarely uncover unknown needs.
+ - Pilot items and report the response rate.
+ - Workshops settle conflicts and priorities when all key roles attend.
+ - Manage dominance by collecting written ideas before discussion.
+ - Joint application development is a structured form of facilitated workshop.
+
+//ELICITATION: PROTOTYPES AND SCENARIOS
+ - A sketch makes unclear needs concrete.
+ - Ask users to perform a task with it rather than to praise it.
+ - Scenarios describe a person, goal, context and events.
+ - Include abnormal scenarios: no internet, wrong input, duplicate record, angry customer.
+ - Feedback on a prototype is evidence about that prototype, not proof of value.
+
+//ANALYSIS OF RAW FINDINGS
+ - Break notes into single statements.
+ - Classify each: goal, function, quality, constraint, rule, data or solution idea.
+ - Merge duplicates and keep the sources.
+ - Turn solution ideas back into needs by asking "so that what?"
+ - Find conflicts, gaps and assumptions.
+ - Draft requirements and return them for confirmation.
+
+//PRIORITIZATION: MOSCOW
+ - Must have: the system fails its purpose without it.
+ - Should have: important but has a workaround.
+ - Could have: desirable if time allows.
+ - Won't have this time: recorded and excluded from this release.
+ - If nearly everything is a Must, the ranking has failed.
+ - Record who decided each priority.
+
+//OTHER PRIORITY METHODS
+ - Kano model: basic, performance and delight features.
+ - Value against effort grid for quick sorting.
+ - Weighted scoring with stated criteria and weights.
+ - Pairwise comparison for small lists.
+ - Legal and safety duties are not traded away by popularity.
+
+//FUNCTIONAL REQUIREMENTS
+ - They state behavior: inputs, processing, outputs, data and responses to events.
+ - Pattern: "The system shall [action] [object] [condition or limit]."
+ - Example: "The system shall reject a borrower ID that does not exist and show the reason."
+ - Cover create, view, update, deactivate, search, report and access control as needed.
+ - State who may perform each action.
+ - State behavior on error as well as success.
+
+//EARS WRITING PATTERNS
+ - Easy Approach to Requirements Syntax, introduced by Mavin and colleagues.
+ - Ubiquitous: "The system shall ..."
+ - Event driven: "When [event], the system shall ..."
+ - State driven: "While [state], the system shall ..."
+ - Unwanted behavior: "If [condition], then the system shall ..."
+ - Optional feature: "Where [feature is included], the system shall ..."
+
+//QUALITIES OF A GOOD REQUIREMENT
+ - Necessary: traces to a need.
+ - Unambiguous: one reasonable reading.
+ - Singular: one requirement per statement.
+ - Feasible within the constraints.
+ - Verifiable: a test, inspection, analysis or demonstration can decide it.
+ - Consistent with other requirements.
+ - Complete enough to act on, with conditions stated.
+
+//WORDS THAT HIDE AMBIGUITY
+ - Fast, easy, user-friendly, secure, robust, flexible, efficient, adequate.
+ - "And so on", "etc.", "as needed", "if possible".
+ - "Support" and "handle" without saying how.
+ - Replace with a condition and a measurable criterion.
+ - "Fast" becomes "search results appear within [n] seconds for [volume] records on [device]."
+
+//NON-FUNCTIONAL REQUIREMENTS
+ - They state how well the system performs or under what constraints.
+ - Categories may follow ISO/IEC 25010: performance, compatibility, interaction capability, reliability, security, maintainability, flexibility, safety.
+ - Each needs a measure, a target, a condition and a verification method.
+ - Targets come from stakeholders, standards or evidence, not from habit.
+ - Keep only those that matter; a long untestable list adds nothing.
+
+//QUALITY ATTRIBUTE SCENARIO
+ - Parts: source, stimulus, environment, artifact, response, response measure.
+ - Example: a clerk submits a search during peak hours to the records module.
+ - The module returns matching records, within the agreed time for 95 percent of requests.
+ - This form turns a vague quality into a test.
+
+//NON-FUNCTIONAL EXAMPLES TO ADAPT
+ - Performance: "95 percent of page loads finish within [n] seconds on [network]."
+ - Availability: "The service is available [percent] of office hours per month."
+ - Security: "Only the registrar role can change a final grade, and each change is logged."
+ - Accessibility: "Pages meet WCAG 2.2 level AA success criteria in scope."
+ - Recoverability: "Data can be restored from backup within [n] hours."
+ - Compatibility: "Core tasks work on the listed browsers and screen widths."
+ - Bracketed values must be agreed with the client before they become requirements.
+
+//SPECIFICATION DOCUMENT OUTLINE
+ - Purpose, scope, definitions and references.
+ - Product context, user classes and operating environment.
+ - Constraints, assumptions and dependencies.
+ - External interfaces: user, hardware, software and communication.
+ - Functional requirements grouped by feature.
+ - Non-functional requirements.
+ - Data requirements and business rules.
+ - Verification method per requirement and traceability.
+
+//USE CASES: MEANING
+ - A use case describes how an actor reaches a goal with the system.
+ - An actor is a role outside the system, human or another system.
+ - Ivar Jacobson introduced use cases; UML provides the diagram notation.
+ - The diagram shows scope; the written description carries the detail.
+ - Name use cases with a verb and object, such as "Record a loan".
+
+//USE CASE DIAGRAM RULES
+ - Draw the system boundary.
+ - Place actors outside it and goals inside it.
+ - Association links an actor to a use case.
+ - Include: shared behavior that always happens.
+ - Extend: optional or conditional behavior added to a base use case.
+ - Generalization: a specialized actor or use case.
+ - Do not draw arrows as step-by-step flow; use an activity diagram for that.
+ - Avoid turning every button into a use case.
+
+//USE CASE DESCRIPTION TEMPLATE
+ - Identifier and name.
+ - Primary and supporting actors.
+ - Goal and trigger.
+ - Preconditions.
+ - Main success scenario in numbered steps.
+ - Alternative flows and exception flows.
+ - Postconditions on success and on failure.
+ - Business rules, data used and related requirements.
+
+//WORKED USE CASE (FICTIONAL)
+ - UC-03 Record a loan. Actor: library assistant.
+ - Precondition: the assistant is signed in and the item is registered.
+ - 1. Assistant enters the borrower ID. 2. System shows name and current loans.
+ - 3. Assistant enters the item code. 4. System checks availability and limit.
+ - 5. Assistant confirms. 6. System saves the loan and shows the due date.
+ - Exception 4a: item already on loan; system shows status and saves nothing.
+ - Exception 4b: limit reached; system explains the rule and saves nothing.
+ - Postcondition: one active loan exists for the item.
+
+//USER STORIES
+ - Common template: "As a [role], I want [goal] so that [benefit]."
+ - Ron Jeffries described card, conversation and confirmation.
+ - A story is a prompt for discussion, not a full specification.
+ - Example: "As an assistant, I want to see current loans so that I can apply the limit."
+ - Do not write "As a developer" stories to disguise technical tasks.
+
+//INVEST CHECK FOR STORIES
+ - Attributed to Bill Wake.
+ - Independent, negotiable, valuable, estimable, small, testable.
+ - Split large stories by workflow step, rule, data type or role.
+ - Avoid splitting by layer, such as database story and screen story.
+
+//ACCEPTANCE CRITERIA
+ - Conditions that show a story is done as intended.
+ - Given [context], when [action], then [observable result].
+ - Given an item on loan, when the assistant tries to lend it, then no new loan is saved.
+ - Include success, boundary and failure cases.
+ - Criteria are agreed before building, not written to match what was built.
+
+//USE CASES OR STORIES
+ - Use cases suit complex interactions, many exceptions and formal documents.
+ - Stories suit incremental planning with frequent access to users.
+ - A project may use stories for planning and use cases for complex goals.
+ - Keep one source of truth so the two do not diverge.
+
+//VALIDATION AND VERIFICATION OF REQUIREMENTS
+ - Validation: are these the right requirements for the need?
+ - Verification of the text: are they clear, consistent and testable?
+ - Methods: walkthroughs, inspections, prototypes, early test-case writing.
+ - If no test can be written, rewrite the requirement.
+ - Record sign-off only when it truly happened.
+
+//TRACEABILITY
+ - Link need to requirement, design element, test case and result.
+ - Columns: ID, requirement, source, priority, module, test ID, status.
+ - Forward trace shows nothing was forgotten.
+ - Backward trace shows nothing was built without a reason.
+ - This matrix is strong evidence in a capstone defense.
+
+//CHANGE CONTROL
+ - Record the request, reason, requester and date.
+ - Assess effect on scope, schedule, design, tests and documents.
+ - Decide: accept, defer or reject, with the approver named.
+ - Update the baseline version and the trace matrix.
+ - Uncontrolled additions are a common cause of unfinished projects.
+
+//REQUIREMENTS FOR DATA AND PRIVACY
+ - State each personal data item, purpose, access role and retention period.
+ - State consent or other lawful basis as confirmed by the institution.
+ - State how data subjects can see and correct records.
+ - State what happens to data when the project ends.
+ - Require test data that is synthetic or properly authorized.
+
+//REPORTING ELICITATION IN THE PAPER
+ - State who was consulted by role and number.
+ - State techniques, instruments, dates and consent.
+ - Summarize findings and show how they became requirements.
+ - Report disagreements and unresolved items.
+ - State limits, such as only one office or no observation of peak periods.
+
+//MODEL METHOD SENTENCES
+ - "Requirements were elicited through [n] semi-structured interviews with [roles]."
+ - "Findings were cross-checked against [documents] and confirmed in a review on [date]."
+ - "Requirements were prioritized with MoSCoW by [decision makers]."
+ - Use these only with real values.
+
+//COMMON ERRORS
+ - Listing modules and calling them requirements.
+ - No error or exception behavior.
+ - Non-functional items with no measure.
+ - Actors that are database or screens.
+ - Requirements changed after testing to make results pass.
+ - No record of who asked for what.
+
+//WORKED PATH: NOTE TO REQUIREMENT (FICTIONAL)
+ - Note: "Sometimes we lend a book that someone already reserved."
+ - Need: reserved items must go to the reserver first.
+ - Rule: a reservation holds an item for [n] days.
+ - Requirement: "When an item with an active reservation is scanned for loan to another person, the system shall block the loan and show the reservation."
+ - Acceptance: given a reserved item, when another borrower is entered, then no loan is saved.
+ - Open question: who may override, and is the override logged?
+
+//FINDING HIDDEN REQUIREMENTS
+ - Ask about month end, year end and peak days.
+ - Ask what happens when the responsible person is absent.
+ - Ask how mistakes are corrected and who may correct them.
+ - Ask what reports outside offices require.
+ - Ask what must be kept, for how long and then removed.
+ - Ask what people do when power or internet fails.
+
+//CRUD COMPLETENESS MATRIX
+ - Rows are data items; columns are functions or roles.
+ - Mark create, read, update and delete.
+ - A data item nothing creates is a gap.
+ - A data item nothing reads may be unnecessary.
+ - Decide whether delete means removal or deactivation.
+ - The matrix also exposes excessive access.
+
+//ROLE AND PERMISSION MATRIX
+ - List roles across and actions down.
+ - Mark allowed, denied or allowed with approval.
+ - Default is denied.
+ - Include what each role must not see.
+ - Plan an account recovery and role change process.
+ - Each cell is a test case.
+
+//EXCEPTION DISCOVERY CHECKLIST
+ - Missing, duplicate or wrong-format input.
+ - Record not found or already processed.
+ - Permission lost during a session.
+ - Lost connection after submit.
+ - Two users editing the same record.
+ - Third-party service unavailable.
+ - Cancellation and reversal after completion.
+
+//BUSINESS RULE CATALOG
+ - ID, statement, source, owner and date confirmed.
+ - Examples of types: eligibility, calculation, limit, approval and timing.
+ - Write rules separately from screens so they can change.
+ - For calculations give formula, rounding and one checked example.
+ - Conflicting rules go to the owner, not to the programmer's guess.
+
+//GLOSSARY
+ - Define each domain term once.
+ - Note words used differently by different offices.
+ - Use glossary terms in requirements, screens and database.
+ - A shared vocabulary prevents many defects.
+
+//INTERFACE REQUIREMENTS
+ - User: devices, languages, screen sizes and accessibility level.
+ - Hardware: scanners, printers and sensors.
+ - Software: other systems, formats and versions.
+ - Communication: protocols, email or text messages and their failure handling.
+ - Confirm that each external service permits the intended use.
+
+//REPORT REQUIREMENTS
+ - Who reads the report and what decision it supports.
+ - Fields, filters, sorting, totals and date range.
+ - Format: screen, print or exported file.
+ - Rules for what counts in each total.
+ - A sample layout approved by the reader.
+
+//REQUIREMENTS FOR SYSTEMS USING MACHINE LEARNING
+ - State the decision supported and who remains responsible.
+ - Data source, rights, representativeness and labeling method.
+ - Performance measure and minimum acceptable value, by relevant group.
+ - Behavior when confidence is low.
+ - Human review, appeal and monitoring for drift.
+ - Do not specify accuracy targets with no data to judge them.
+
+//INSPECTION PROCEDURE
+ - Give reviewers the draft and a checklist before meeting.
+ - Each reviewer marks defects alone.
+ - Meet to confirm defects, not to redesign.
+ - Log type: missing, wrong, ambiguous, inconsistent or untestable.
+ - Fix and recheck.
+ - Report how many were found only if counted.
+
+//BEFORE AND AFTER REWRITES
+ - Before: "The system should be secure."
+ - After: "The system shall end an inactive session after [n] minutes."
+ - Before: "Users can manage records easily."
+ - After: "The clerk shall be able to add, search, edit and deactivate a resident record."
+ - Before: "The system generates reports."
+ - After: "The system shall produce a monthly count of requests by type for a chosen month."
+
+//USER STORY SET EXAMPLE (FICTIONAL)
+ - As a resident, I want to see my request status so that I avoid repeat visits.
+ - Criteria: given a submitted request, when the reference code is entered, then status and date show.
+ - Criteria: given a wrong code, then no personal details are revealed.
+ - As a clerk, I want to filter pending requests so that I can handle the oldest first.
+ - As a head, I want monthly totals so that I can plan staffing.
+
+//STORY MAPPING
+ - Lay user activities left to right in the order they happen.
+ - Put stories under each activity, most essential at the top.
+ - A horizontal slice across all activities forms a usable release.
+ - This prevents building one module fully while the workflow stays broken.
+
+//NON-FUNCTIONAL NEGOTIATION
+ - Qualities trade off: more security steps can slow tasks.
+ - Ask the owner which matters more in a concrete situation.
+ - Record the chosen limit and reason.
+ - Cost each demanding target before accepting it.
+ - Do not promise continuous availability on a free hosting tier.
+
+//DIALOGUE: WRITE MY REQUIREMENTS
+ - Person: "Make functional requirements for our enrollment system."
+ - Claude: draft a proposed set from the description, marked unconfirmed.
+ - Ask the one or two facts that change the set, such as who approves enrollment.
+ - List questions to take to the registrar.
+ - Do not write that the registrar requested them.
+
+//DIALOGUE: PANEL SAYS NOT MEASURABLE
+ - Person: "The panel said our non-functional requirements are vague."
+ - Claude: convert each into condition, measure, target and test.
+ - Keep targets in brackets until tested or agreed.
+ - Show how Chapter 4 will report each.
+
+//DIALOGUE: REQUIREMENTS AFTER CODING
+ - Person: "The system is done; now write the requirements."
+ - Claude: help document behavior as a specification of the built system.
+ - State honestly that it was documented after development.
+ - Validate it with real users now and record gaps.
+ - Do not fabricate earlier interviews or dates.
+
+//MINIMUM SET FOR A SMALL CAPSTONE
+ - One page of context and users.
+ - Numbered functional requirements by module.
+ - Five to ten measurable quality requirements that matter.
+ - Use cases or stories for core goals.
+ - Data list with sensitivity.
+ - Traceability table.
+
+//LEVEL OF DETAIL GUIDE
+ - Write more detail where risk, rules or disagreement are high.
+ - Write less where behavior is standard and agreed.
+ - A reader who did not attend the interviews should be able to test it.
+ - If two developers would build different things, add detail.
+
+//REQUIREMENT ID AND ATTRIBUTE SCHEME
+ - Stable IDs such as FR-LOAN-01 and NFR-SEC-02.
+ - Never reuse the ID of a deleted requirement.
+ - Attributes: source, priority, status, version and verification method.
+ - Status: proposed, confirmed, built, tested or dropped.
+
+//CONFIRMATION SESSION
+ - Read requirements in the client's words with examples.
+ - Ask "when would this be wrong?"
+ - Mark each confirm, change or remove.
+ - Send a short written summary and ask for corrections.
+
+//SIGNS OF SCOPE GROWTH
+ - "While you are at it" requests.
+ - New user roles late in the project.
+ - Reports added during testing.
+ - Answer with the change record and its cost, then let the owner choose.
+
+//REVIEW BEFORE SENDING
+ - Each requirement has ID, source status, priority and verification method.
+ - Drafted items are marked unconfirmed.
+ - Use cases cover the Must requirements.
+ - Stories carry acceptance criteria including failure cases.
+ - Terms match the glossary, diagrams and database names.
+ - Open questions for the client are listed.
