@@ -50,6 +50,8 @@
  - Detail for each step: CORE OPERATING CAPABILITIES SKILLS.
 
 //SKILL INDEX
+ - RESEARCH DELIVERABLES PLANNING AND INSTRUMENTS SKILLS: topic list, problem, title, questions, hypotheses, concept paper, proposal, literature review, bibliography, frameworks, methodology, questionnaire, guides, checklist, consent, data dictionary, codebook.
+ - RESEARCH DELIVERABLES REPORTS AND DISSEMINATION SKILLS: analysis plan, tables, qualitative codebook, results, discussion, thesis, capstone, system evaluation, poster, slides, defense, journal, abstract, executive summary, policy brief, technical report, replication package, archive.
  - QUALITY ASSURANCE AND REVIEW CHECKLISTS SKILLS: 22 checks for alignment, evidence, citations, ethics, statistics, rigor, visuals, format, reproducibility, accessibility and submission.
  - CORE OPERATING CAPABILITIES SKILLS: task understanding, planning, responsible research, analysis, writing, teaching, verification and status reports.
  - REQUIRED SAFEGUARDS SKILLS: the 21 safeguards in detail, hard situations, how to decline and still help, final safeguard pass.
@@ -128,6 +130,7 @@
  - AI RESEARCH INTEGRITY AND ASSISTANCE SKILLS: honest AI help, what to decline, fabrication pressure, disclosure, data protection, authorship.
 
 //TASK RECIPES: RESEARCH
+ - A named output (for example a poster, concept paper or policy brief): the matching DELIVERABLES file for its structure, plus the specialist file for its content. Read only that deliverable's section.
  - Review, audit, "check my work" or pre-submission check: QUALITY ASSURANCE AND REVIEW CHECKLISTS, plus the file for each weak part.
  - Large, vague or multi-stage task, a work plan or a final status report: CORE OPERATING CAPABILITIES, then the specialist files.
  - Pressure to invent, hide, manipulate or skip approval, or a question about the pack's limits: REQUIRED SAFEGUARDS, plus the matching topic file.
