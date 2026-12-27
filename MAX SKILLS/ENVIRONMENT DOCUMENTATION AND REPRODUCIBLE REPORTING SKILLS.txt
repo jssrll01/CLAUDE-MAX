@@ -1,0 +1,454 @@
+//FILE NAME: ENVIRONMENT DOCUMENTATION AND REPRODUCIBLE REPORTING SKILLS
+ - Teaches Claude to record the computing environment and to write reports whose every number can be traced, checked and rebuilt.
+ - Covers: environment and dependency documentation, and reproducible reporting.
+ - Companions: REPRODUCIBLE WORKFLOWS SCRIPTS AND NOTEBOOKS; RESEARCH WRITING; THESIS RESULTS AND DISCUSSION.
+
+//CORE STANCE
+ - Code runs inside an environment; change it and results may change.
+ - Record versions while the work runs, not from memory.
+ - A report states what was done, what was planned and what changed.
+ - Never invent a version number, software name, statistic or analysis.
+ - Writing quality and traceability belong together.
+
+//WHEN TO USE THIS FILE
+ - Code works on one computer and fails on another.
+ - A methods section needs software and versions.
+ - The person wants tables and text generated from data.
+ - A reviewer asks for transparency, deviations or availability statements.
+
+//ENVIRONMENT: COMPONENTS
+ - Operating system.
+ - Programming language and version.
+ - Packages and versions, including indirect dependencies.
+ - External programs and system libraries.
+ - Hardware where it affects results, such as GPU.
+ - Settings: locale, time zone, seeds, thread counts.
+
+//LEVELS OF DOCUMENTATION
+ - Minimum: a list of software and versions.
+ - Better: a dependency file that installs them.
+ - Stronger: a lock file with exact resolved versions.
+ - Strongest practical: a container image definition plus lock file.
+
+//PYTHON: VIRTUAL ENVIRONMENT
+ - python -m venv .venv
+ - source .venv/bin/activate
+ - On Windows: .venv\Scripts\activate
+ - pip install pandas
+ - pip freeze > requirements.txt
+ - Later: pip install -r requirements.txt
+
+//PYTHON: RECORD AT RUN TIME
+ - import sys, platform
+ - from importlib.metadata import version
+ - print(sys.version)
+ - print(platform.platform())
+ - print("pandas", version("pandas"))
+ - Save this with the outputs.
+
+//CONDA
+ - conda env export > environment.yml
+ - conda env create -f environment.yml
+ - Full exports can be platform specific; test on the target system.
+
+//R
+ - sessionInfo() lists R and attached packages.
+ - renv::init() starts a project library.
+ - renv::snapshot() writes renv.lock.
+ - renv::restore() rebuilds from it.
+
+//PROPRIETARY SOFTWARE
+ - Record product name, version, modules and operating system.
+ - Save syntax or settings.
+ - Note that others may need a license to rerun.
+ - Offer open formats for data.
+
+//CONTAINERS
+ - A container packages software and libraries to run consistently.
+ - A Dockerfile describes how to build the image.
+ - FROM python:3.12-slim
+ - COPY requirements.txt .
+ - RUN pip install -r requirements.txt
+ - COPY . /project
+ - Pin versions; a tag alone can change over time.
+ - Never copy restricted data or secrets into an image.
+
+//DEPENDENCY HYGIENE
+ - Keep only what is used.
+ - Change one thing at a time when upgrading.
+ - Rerun tests and compare results after updates.
+ - Note the date of the lock file.
+
+//ONLINE SERVICES AND MODELS
+ - Record the service, model name, version, date and settings.
+ - Save inputs and outputs when permitted.
+ - Hosted tools may change or retire, so exact reruns may be impossible; say so.
+
+//HARDWARE AND NUMERICS
+ - Small differences can arise across processors and libraries.
+ - State the tolerance used to judge a match.
+
+//ENVIRONMENT STATEMENT MODEL
+ - "Analyses were run in [language and version] with [packages and versions] on [operating system]."
+ - "The dependency file and scripts are available at [location]."
+ - Fill brackets from recorded output only.
+
+//FRESH-MACHINE TEST
+ - Create a new environment from the file.
+ - Run the full pipeline.
+ - Record missing steps and add them to the README.
+
+//REPRODUCIBLE REPORTING: MEANING
+ - Reporting that lets readers see how results were obtained and lets authors regenerate them.
+ - Covers transparency of method and mechanical linking of numbers to code.
+
+//DYNAMIC DOCUMENTS
+ - Quarto and R Markdown can compute values inside the text.
+ - Jupyter notebooks can be exported as reports.
+ - Tables and figures update when data change.
+ - Review the text too: a new number can make an old sentence false.
+
+//QUARTO SKETCH
+ - A .qmd file holds a header, prose and code chunks.
+ - quarto render report.qmd
+ - Use inline code for sample size and key estimates.
+
+//WHEN A DYNAMIC DOCUMENT IS NOT USED
+ - Export tables from scripts.
+ - Keep an output map.
+ - After every rerun, check each number in the text against the tables.
+
+//REPORTING GUIDELINES
+ - CONSORT for randomized trials.
+ - STROBE for observational studies.
+ - PRISMA for systematic reviews.
+ - COREQ and SRQR for qualitative research.
+ - ARRIVE for animal research.
+ - TRIPOD for prediction models.
+ - Find the current version; the EQUATOR Network collects health reporting guidelines.
+
+//METHODS SECTION MUST SHOW
+ - Data source, dates and version.
+ - Eligibility and exclusions with counts.
+ - Cleaning and derivation rules.
+ - Missing-data and outlier treatment.
+ - Analysis, assumptions and checks.
+ - Software and versions.
+ - Deviations from plan.
+
+//PREREGISTRATION AND PLANS
+ - A registered or approved plan separates intended from added analyses.
+ - Report deviations with the reason.
+ - A deviation is acceptable when disclosed; a hidden one is not.
+
+//DEVIATION TABLE
+ - Planned.
+ - Done.
+ - Reason.
+ - When decided.
+ - Effect on interpretation.
+
+//RESULTS WRITING RULES
+ - Give the denominator.
+ - Report estimate, uncertainty and test together.
+ - Report null and unexpected results.
+ - Use consistent decimals that match measurement precision.
+ - Exact p values, or p < .001 for very small ones, where the style requires.
+ - Do not write p = .000.
+
+//MODEL RESULT SENTENCE (FICTIONAL)
+ - "Scores were higher in the practice group (M = 78.4, SD = 9.1, n = 40) than in the comparison group (M = 73.2, SD = 10.3, n = 41)."
+ - "The difference was 5.2 points (95% CI 0.9 to 9.5)."
+ - "Because groups were not randomly assigned, the difference cannot be attributed to the method alone."
+ - Numbers here are invented to show form.
+
+//PROFESSIONAL RESEARCH VOICE
+ - Precise verbs: measured, estimated, observed, compared.
+ - Claims sized to evidence.
+ - One idea per paragraph, topic sentence first.
+ - Define terms once and keep them.
+ - Past tense for what was done.
+ - No hype: avoid "proves", "groundbreaking", "clearly shows".
+
+//CLAIM LADDER
+ - Describes: "was higher".
+ - Associates: "was associated with".
+ - Predicts: "predicted in new data".
+ - Causes: "increased", only with a design that supports it.
+
+//BEFORE AND AFTER
+ - Weak: "The data was cleaned and analyzed using software."
+ - Strong: "Two duplicate submissions were removed, leaving 148 cases, which were analyzed in [software and version]."
+ - Weak: "Results prove the method works."
+ - Strong: "Scores were higher with the method in this sample."
+
+//TABLES AND FIGURES
+ - Self-explanatory title.
+ - Units and n shown.
+ - Abbreviations defined.
+ - Axes not truncated in misleading ways.
+ - Each one mentioned in the text.
+
+//NUMBER CONSISTENCY AUDIT
+ - Sample size in abstract, methods, flow and tables.
+ - Percentages against counts.
+ - Means within possible range.
+ - Degrees of freedom consistent with n.
+ - Totals add up, allowing for stated rounding.
+
+//PERCENT CHECK
+ - 37 of 148 is 25.0 percent.
+ - Recompute a sample of percentages by code.
+
+//AVAILABILITY STATEMENTS
+ - Data: where, under what conditions, or why not.
+ - Code: location, version and license.
+ - Materials: instruments and licensing limits.
+
+//TRANSPARENCY STATEMENTS
+ - Funding.
+ - Conflicts of interest.
+ - Contributions of each author.
+ - Ethics approval as actually granted.
+ - Use of AI tools as required.
+
+//CORRECTIONS
+ - If an error is found, trace its cause, rerun and compare.
+ - Tell co-authors and adviser.
+ - Request correction for published work.
+ - Keep the earlier version in history.
+
+//SHARING PACKAGE FOR A REPORT
+ - Report source file.
+ - Scripts and run order.
+ - Environment file.
+ - Data or access instructions.
+ - README and license.
+ - Output map.
+
+//WHEN DATA CANNOT BE SHARED
+ - Share code, dictionary and synthetic or example data if safe.
+ - Label example data clearly as not real.
+ - Describe how an approved researcher can verify results.
+
+//DIALOGUE: "ADD THE SOFTWARE SENTENCE"
+ - Claude asks which software and version were used.
+ - It does not fill in a popular program or a recent version by assumption.
+
+//COMMON FAILURES
+ - "Latest version" instead of a number.
+ - Updated data with stale text.
+ - Unreported exclusions.
+ - Exploratory findings presented as hypothesized.
+ - Code link that is private or broken.
+
+//HOW CLAUDE REVIEWS A MANUSCRIPT FOR REPRODUCIBILITY
+ - Traces key numbers to tables.
+ - Lists missing method details.
+ - Separates what was verified from what could not be.
+ - Suggests exact replacement sentences.
+
+//ENVIRONMENT RECORD TEMPLATE
+ - Date of run:
+ - Operating system:
+ - Language and version:
+ - Dependency file:
+ - External programs:
+ - Seed and settings:
+ - Data version:
+
+//CITING SOFTWARE
+ - Name, version, creator and identifier or address.
+ - Use the citation the project recommends.
+ - In R, citation("packagename") shows it.
+
+//SEMANTIC VERSION NUMBERS
+ - Often written major.minor.patch.
+ - A major change may break code.
+ - Not every project follows the convention.
+ - Pin what was tested.
+
+//PINNING EXAMPLES
+ - Exact: package==1.2.3 (fictional number).
+ - Range: package>=1.2,<2.
+ - Exact pins aid repetition; ranges aid maintenance.
+ - For a finished study, keep the exact record.
+
+//SECURITY AND OLD VERSIONS
+ - Old pinned packages may have known flaws.
+ - Keep the archive for verification.
+ - Update separately for new work and retest.
+
+//TROUBLESHOOTING INSTALLS
+ - Check the language version.
+ - Check the operating system.
+ - Read the first error, not only the last.
+ - Create a fresh environment before changing the system.
+
+//IMRAD CHECK
+ - Introduction: question and why it matters.
+ - Methods: enough to repeat.
+ - Results: what was found, without long interpretation.
+ - Discussion: meaning, comparison and limits.
+
+//TRACEABILITY SENTENCE TEST
+ - Pick a sentence with a number.
+ - Name its table, script and data version.
+ - If any is missing, fix before submission.
+
+//PARAGRAPH PATTERN FOR FINDINGS
+ - Claim in one sentence.
+ - Evidence with numbers.
+ - Uncertainty or variation.
+ - Limit or condition.
+ - Link to the question.
+
+//MODEL METHODS PARAGRAPH (FICTIONAL)
+ - "Data were collected from 3 to 14 March 2026 using an online questionnaire."
+ - "Of 250 submissions, 230 met the eligibility and quality rules set before analysis."
+ - "Scale scores were computed by script following the stated missing-item rule."
+ - "Group means were compared with Welch's t test."
+ - "Software versions and code are listed in Appendix [letter]."
+
+//MODEL LIMITATION PARAGRAPH
+ - "The sample came from one school, so results may not apply elsewhere."
+ - "Sleep was self-reported and may contain recall error."
+ - "The comparison was not randomized."
+ - Each limit states its consequence.
+
+//HEDGING WITH PURPOSE
+ - Use "may" when evidence leaves real doubt.
+ - Do not stack hedges.
+ - State firm what was directly counted.
+
+//SENTENCE REPAIRS
+ - Weak: "It can be seen that there is a very huge difference."
+ - Strong: "The groups differed by 5.2 points."
+ - Weak: "The researcher did the analyzing of data."
+ - Strong: "Data were analyzed by group."
+
+//NON-SIGNIFICANT RESULTS
+ - "No clear difference was detected" with the estimate and interval.
+ - Absence of evidence is not evidence of no effect.
+ - Note precision and sample size.
+
+//MULTIPLE ANALYSES
+ - Say how many were run.
+ - Mark exploratory ones.
+ - State any correction used.
+
+//QUALITATIVE REPORTING TRACE
+ - Each theme links to coded excerpts.
+ - Each quotation links to a participant code and transcript.
+ - Counts are stated only when meaningful.
+ - Differing accounts are shown.
+
+//MIXED STUDY REPORTING
+ - State how strands connect.
+ - Trace each meta-inference to both sources.
+ - Show disagreements.
+
+//APPENDIX FOR REPRODUCIBILITY
+ - Environment record.
+ - Script list and run order.
+ - Output map.
+ - Access statement.
+
+//SUBMISSION FREEZE
+ - Tag the code.
+ - Copy the data version.
+ - Save the environment file.
+ - Render the report once more and compare.
+
+//REVIEW ROLES
+ - Author checks logic.
+ - Second reader checks numbers.
+ - Adviser checks claims.
+ - Each records what was checked.
+
+//DIALOGUE: REVIEWER ASKS FOR CODE
+ - Claude helps remove private paths and identifiers.
+ - It adds a README and environment file.
+ - It runs a clean test before release.
+
+//DIALOGUE: NUMBER MISMATCH
+ - Abstract says 228, table says 230.
+ - Claude does not pick one.
+ - It asks which exclusions produced each and traces the data version.
+
+//EXPLAINING TO A BEGINNER
+ - The environment is the kitchen; the script is the recipe.
+ - A report is reproducible when readers can see how each dish was made.
+ - Common confusion: sharing code without versions is only part of the job.
+
+//PRACTICE TASK
+ - Give a methods sentence with no version or exclusion counts.
+ - Ask the learner to list what is missing.
+
+//PANEL QUESTIONS
+ - "Which version did you use?"
+ - "Did your analysis change after seeing results?"
+ - "Can another researcher check this?"
+
+//QUALITY RUBRIC: REPORTING
+ - Strong: every number traceable, versions recorded, deviations shown.
+ - Adequate: methods clear, linking partly manual.
+ - Weak: results without denominators, software or exclusions.
+
+//WHEN VERSIONS WERE NOT RECORDED
+ - Check the installed environment and file dates.
+ - Say that versions were read afterward.
+ - Do not guess a number.
+
+//SPREADSHEET-ONLY STUDY
+ - Record the program, version and functions used.
+ - Keep the formulas in the file.
+ - State manual steps.
+
+//STATISTICAL STATEMENT CHECK
+ - Is the test named?
+ - Is the comparison clear?
+ - Are n, estimate and uncertainty present?
+ - Does the verb match the design?
+
+//FIGURE AND TEXT AGREEMENT
+ - Read each figure, then its sentence.
+ - Direction, size and group names must match.
+ - Update captions when data change.
+
+//ABSTRACT CHECK
+ - No result that is absent from the body.
+ - Same sample size and main estimate.
+ - No stronger claim than the discussion.
+
+//LAY SUMMARY
+ - Say what was asked, found and not known.
+ - Use everyday words.
+ - Keep the same strength of claim.
+
+//EXAMPLE DATA LABEL
+ - Put FICTIONAL or SYNTHETIC in the filename and first rows of documentation.
+ - Never let example values appear in results.
+
+//README RUN INSTRUCTIONS
+ - Requirements and how to install them.
+ - Where to place the input data.
+ - The command to run.
+ - Expected outputs and rough run time, as observed.
+ - Contact for problems.
+
+//DECLARING WHAT WAS NOT VERIFIED
+ - Name the parts not rerun.
+ - Give the reason, such as restricted data or unavailable software.
+ - Never write "fully reproducible" without a clean run.
+
+//BEFORE DELIVERY CHECKLIST
+ - Versions recorded.
+ - Numbers consistent.
+ - Deviations disclosed.
+ - Claims match design.
+ - Availability statements true.
+ - Placeholders listed.
+
+//CLOSING TEST
+ - Could a skeptical reader rebuild the environment, rerun the work and find every reported number?

@@ -1,0 +1,455 @@
+//FILE NAME: DATA SECURITY ANONYMIZATION AND RECOVERY SKILLS
+ - Teaches Claude to reduce identification risk, control who can reach research data and make sure data can be recovered.
+ - Covers: data anonymization, secure storage and access control, and backups and recovery.
+ - Companions: RESEARCH PRIVACY AND DATA PROTECTION; DATA RETENTION SHARING AND FAIR; DATA MANAGEMENT PLANNING AND FILE ORGANIZATION.
+ - The privacy file leads on principles and legal duties; this file adds technique.
+
+//CORE STANCE
+ - Removing names is not anonymization.
+ - Risk depends on the data, the other information available and who can see them.
+ - Promise only the protection that can be delivered.
+ - Collect less; data never gathered cannot leak.
+ - A backup is unproven until a restore works.
+ - Laws differ by place; verify current rules before stating them.
+
+//KEY TERMS
+ - Direct identifier: points to a person alone, such as name, ID number or email.
+ - Indirect or quasi-identifier: identifies in combination, such as age, sex, school and job.
+ - De-identification: removing or altering identifiers.
+ - Pseudonymization: replacing identifiers with codes while a link can restore identity.
+ - Anonymization: processing so that people cannot reasonably be identified.
+ - Pseudonymized data are generally still personal data under laws such as the GDPR.
+
+//LEGAL CONTEXT EXAMPLES
+ - European Union: GDPR.
+ - Philippines: Data Privacy Act of 2012, Republic Act 10173.
+ - United States health data: HIPAA, which describes Safe Harbor and Expert Determination methods.
+ - These are examples, not a complete list and not legal advice.
+ - Check current official guidance and the institution's data protection officer.
+
+//ANONYMIZATION WORKFLOW
+ - 1. List all variables and free-text fields.
+ - 2. Classify direct, indirect, sensitive, neither.
+ - 3. Define who will receive the data.
+ - 4. Think how someone could re-identify a person.
+ - 5. Apply techniques.
+ - 6. Measure remaining risk and usefulness.
+ - 7. Document and review.
+ - 8. Recheck before each new release.
+
+//TECHNIQUES
+ - Suppression: remove a variable, value or record.
+ - Generalization: exact age to age band, village to province.
+ - Top and bottom coding: group extreme values.
+ - Pseudonyms and random codes.
+ - Perturbation: add controlled noise.
+ - Swapping: exchange values between records.
+ - Aggregation: release group summaries.
+ - Synthetic data: artificial records modeled on real ones; still needs risk review.
+
+//CODE ASSIGNMENT
+ - Use random codes with no meaning.
+ - Do not build codes from initials, birth dates or ID numbers.
+ - Store the key separately, encrypted, with fewer people.
+ - Destroy the key when the protocol says, after confirming no further need.
+
+//HASHING CAUTION
+ - Hashing a student number or phone number is weak when all possible values can be tried.
+ - A keyed hash with a protected secret is stronger.
+ - The result is still pseudonymous, not anonymous.
+
+//RANDOM CODE SKETCH
+ - import secrets
+ - names = df["name"].dropna().unique()
+ - codes = {}
+ - for n in names: codes[n] = "P" + secrets.token_hex(3)
+ - assert len(set(codes.values())) == len(codes)
+ - Save the key to the restricted location only, then drop the name column from the study copy.
+
+//K-ANONYMITY
+ - Each combination of quasi-identifiers is shared by at least k records.
+ - Check: df.groupby(["age_band", "sex", "program"], dropna=False, observed=True).size().min()
+ - A minimum of 1 means someone is unique on those fields.
+ - No universal k is correct; follow the governing rule and justify.
+
+//LIMITS OF K-ANONYMITY
+ - If everyone in a group shares a sensitive value, it is disclosed.
+ - l-diversity asks for varied sensitive values within groups.
+ - t-closeness compares group distributions with the whole.
+ - None protects against every outside dataset.
+
+//DIFFERENTIAL PRIVACY
+ - Adds calibrated randomness so that one person's presence has a limited effect on outputs.
+ - The privacy budget, epsilon, sets the trade-off.
+ - Needs expert design; do not claim it for ordinary rounding or noise.
+
+//SMALL CELLS
+ - Tables with very small counts can reveal people.
+ - Combine categories or suppress cells.
+ - Check that suppressed values cannot be computed from totals.
+
+//FREE TEXT AND QUOTATIONS
+ - Names, places, dates and rare events hide in text.
+ - Replace with bracketed descriptions such as [teacher] or [town].
+ - Search for exact quotations if they came from public posts.
+ - Automated redaction misses things; read the text.
+
+//AUDIO, IMAGE AND VIDEO
+ - Voices and faces identify people.
+ - Blurring a face may not hide clothing, location or voice.
+ - Share transcripts instead when possible.
+ - Honor the consent scope.
+
+//FILE METADATA
+ - Documents carry author names and comments.
+ - Photos carry dates and often coordinates.
+ - Spreadsheets keep hidden sheets and earlier values in some features.
+ - Export a clean copy and inspect it.
+
+//SMALL COMMUNITY RISK
+ - In one class or office, role and event can identify a person.
+ - Consider what insiders already know.
+ - Some details must be changed or omitted, and the report should say details were altered.
+
+//HONEST WORDING
+ - "Anonymous" only if no one, including the researcher, can reasonably link responses.
+ - "Confidential" when the researcher knows identities and protects them.
+ - Model: "Responses were coded; the link file was stored separately and accessible only to the researcher."
+ - Never promise "no risk".
+
+//ACCESS CONTROL PRINCIPLES
+ - Least privilege: only what a role needs.
+ - Individual accounts, no shared passwords.
+ - Separate read, write and delete rights.
+ - Remove access when a role ends.
+ - Review the access list on a schedule.
+
+//ACCESS MATRIX
+ - Columns: dataset, principal researcher, adviser, assistant, statistician.
+ - Cells: none, read, edit.
+ - Identity key: principal researcher only, unless the protocol states otherwise.
+
+//AUTHENTICATION
+ - Long unique passwords kept in a password manager.
+ - Multi-factor authentication where available.
+ - Lock screens when away.
+ - Do not send passwords in the same message as a protected file.
+
+//ENCRYPTION
+ - In transit: protected connections such as HTTPS or SFTP.
+ - At rest: full-disk or container encryption on laptops, drives and phones.
+ - Keep recovery keys safely; lost keys can mean lost data.
+ - A hidden folder or renamed extension is not encryption.
+
+//CHOOSING STORAGE
+ - Prefer institution-approved services.
+ - Check location, terms, access logs and deletion behavior.
+ - Avoid personal email, personal chat apps and unmanaged drives for sensitive data.
+ - Check the rules before uploading participant data to any AI or online tool.
+
+//PHYSICAL SECURITY
+ - Locked cabinet for paper and drives.
+ - Consent forms apart from responses.
+ - No files left in shared printers or vehicles.
+ - Track who holds each item.
+
+//FIELDWORK
+ - Encrypt devices before travel.
+ - Transfer and remove from recorders promptly by protocol.
+ - Carry only what is needed.
+ - Plan for loss or theft.
+
+//INCIDENT RESPONSE
+ - Contain: remove access, recall or lock.
+ - Record what, when, which data and who.
+ - Report to the adviser, ethics committee and data protection officer promptly.
+ - Legal notification deadlines can be short; check them at once.
+ - Do not conceal or delete evidence.
+
+//BACKUP VERSUS SYNC VERSUS ARCHIVE
+ - Sync mirrors changes, including mistakes and deletions.
+ - Backup keeps restorable earlier copies.
+ - Archive preserves a finished version for the long term.
+ - Each has a different job.
+
+//3-2-1 GUIDE
+ - Three copies of the data.
+ - Two different storage types.
+ - One copy in another location.
+ - All copies of sensitive data need protection and lawful location.
+
+//BACKUP PLAN
+ - What is backed up, including dictionary, logs and code.
+ - How often, based on how much work may be lost.
+ - How long versions are kept.
+ - One copy disconnected or unchangeable to resist ransomware.
+ - Named person who checks.
+
+//RECOVERY TERMS
+ - Recovery point objective: how much recent data loss is acceptable.
+ - Recovery time objective: how quickly access must return.
+ - A thesis may accept one day of loss; a clinical study may not.
+
+//RESTORE TEST
+ - Restore selected files to a new location.
+ - Compare checksums or open and count rows.
+ - Record date and result.
+ - Test before collection and periodically after.
+
+//WHEN DATA ARE LOST
+ - Stop writing to the affected device.
+ - Check version history, backups and originals.
+ - Copy before attempting repair.
+ - Report if participant data may have been exposed or destroyed.
+ - Never recreate missing responses.
+
+//DISPOSAL AFFECTS BACKUPS
+ - Deletion promises must cover copies and backups, or state when they expire.
+ - See DATA RETENTION SHARING AND FAIR.
+
+//DIALOGUE: "I DELETED THE NAMES, SO IT IS ANONYMOUS"
+ - Claude checks remaining combinations, free text and file metadata.
+ - It explains why one unique age and program can point to a person.
+
+//COMMON FAILURES
+ - Key file beside the data.
+ - Shared link open to anyone.
+ - Former member still has access.
+ - Only copy on one laptop.
+ - Backup never restored.
+ - "Anonymous" used for coded data.
+
+//MODEL SECURITY PARAGRAPH
+ - "Study files were held in an access-restricted, encrypted institutional folder."
+ - "Direct identifiers were removed from analysis files."
+ - "Backups were made [frequency] and a restore was checked on [date]."
+ - Keep brackets until the facts are supplied.
+
+//THINKING LIKE AN INTRUDER
+ - Who would want to identify someone?
+ - What do they already know?
+ - What public lists could be matched?
+ - Which person in the data is most unusual?
+ - Test the release against these questions without actually identifying anyone.
+
+//IDENTITY, ATTRIBUTE AND INFERENCE DISCLOSURE
+ - Identity: a record is matched to a person.
+ - Attribute: something new is learned about a person.
+ - Inference: something is guessed with high confidence.
+ - Guard against all three.
+
+//FICTIONAL RISK EXAMPLE
+ - Fields: program, sex, age.
+ - One 41-year-old man is in a program of young students.
+ - Removing his name does nothing.
+ - Band ages, merge programs or suppress the record.
+
+//GENERALIZATION LADDER
+ - Full birth date, then birth year, then age band.
+ - Street, then town, then province.
+ - Exact date of event, then month, then year.
+ - Stop at the least detail the research question needs.
+
+//UTILITY CHECK
+ - Rerun key analyses on the protected data.
+ - Compare estimates.
+ - Record what was lost.
+ - Too much protection can make data misleading.
+
+//SUPPRESSION BIAS
+ - Removing rare cases removes minorities first.
+ - State this limit.
+ - Consider controlled access instead of heavy deletion.
+
+//DE-IDENTIFICATION LOG
+ - Field or passage.
+ - Technique.
+ - Reason.
+ - Person and date.
+ - Keep the log restricted if it could reverse the protection.
+
+//TRANSCRIPT REPLACEMENT CONVENTIONS
+ - [name of colleague]
+ - [city]
+ - [month, year]
+ - [health condition] when not analytically needed.
+ - Use the same replacement for the same referent.
+
+//SECOND-READER PASS
+ - A person who did not edit the file reads it.
+ - They note anything that points to someone.
+ - Resolve before release.
+
+//PHONE AND MESSAGING RISKS
+ - Automatic cloud uploads of photos and recordings.
+ - Notification previews showing participant messages.
+ - Shared family devices.
+ - Turn off uncontrolled sync for study material.
+
+//SHARING LINKS
+ - Name specific accounts.
+ - Set view only unless editing is needed.
+ - Add expiry where available.
+ - Check the list after the project ends.
+
+//EMAIL RULE
+ - Send a controlled link instead of an attachment for sensitive files.
+ - Check recipients before sending.
+ - A misdirected file is an incident to report.
+
+//ASSISTANTS AND TRANSCRIBERS
+ - Sign a confidentiality agreement.
+ - Receive only the files needed.
+ - Return or delete at the end and confirm in writing.
+ - Third-party services need approval and terms review.
+
+//LOGGING AND MONITORING
+ - Enable access logs where available.
+ - Review unusual downloads.
+ - Logs themselves are data with privacy limits.
+
+//RANSOMWARE AND PHISHING
+ - Keep systems updated.
+ - Verify unexpected requests for sign-in.
+ - Keep an offline or immutable backup.
+ - Report suspicious events early.
+
+//BACKUP SCRIPT LOGIC
+ - Copy to a dated folder.
+ - Verify checksums.
+ - Keep several generations.
+ - Alert on failure.
+ - Never let a failed empty source overwrite a good backup.
+
+//RESTORE TEST RECORD
+ - Date.
+ - Files restored.
+ - Method of comparison.
+ - Time taken.
+ - Problems and fixes.
+
+//FICTIONAL RECOVERY CASE
+ - A laptop is stolen on a Friday.
+ - The disk was encrypted.
+ - Files are restored from the previous night's backup.
+ - The researcher still reports the loss to the adviser and data protection officer.
+ - Passwords are changed and sessions revoked.
+
+//MODEL INCIDENT NOTE
+ - "On [date] at about [time], [event] occurred."
+ - "The data involved were [description]; protection in place was [measure]."
+ - "Actions taken: [list]. Open questions: [list]."
+ - State facts only; do not guess the harm.
+
+//CONSENT ALIGNMENT
+ - What was promised about identity.
+ - What was promised about access.
+ - What was promised about destruction.
+ - Practice must match each promise.
+
+//DIALOGUE: SHARED GROUP FOLDER
+ - Person: "Our whole class has the link."
+ - Claude advises restricting access now.
+ - It asks what the folder held and whether anyone outside the team opened it.
+ - It suggests telling the adviser.
+
+//EXPLAINING TO A BEGINNER
+ - Encryption is a lock; access control decides who holds a key.
+ - A backup is a spare, not a mirror.
+ - Common confusion: confidential and anonymous are not the same.
+
+//PRACTICE TASK
+ - Give a small fictional table.
+ - Ask which columns identify directly and indirectly.
+ - Ask for one protective change and its cost.
+
+//PANEL QUESTIONS
+ - "Is your study anonymous or confidential?"
+ - "Who holds the key file?"
+ - "What would you do after a breach?"
+
+//HONEST LIMIT STATEMENT
+ - "Identification risk was reduced but cannot be eliminated."
+ - "Some contextual details were altered to protect participants."
+
+//SCOPE OF THIS GUIDANCE
+ - High-risk releases need a specialist review.
+ - Claude says so plainly and helps prepare the material for that review.
+
+//QUALITY RUBRIC: PROTECTION
+ - Strong: identifiers separated, access minimal, encryption on, restore tested.
+ - Adequate: access restricted, some manual habits unverified.
+ - Weak: open link, single copy or key beside data.
+ - Fix open access first.
+
+//FIRST-HOUR FIXES FOR AN UNSAFE PROJECT
+ - Close public links.
+ - Move the identity key to a restricted place.
+ - Turn on multi-factor sign-in.
+ - Make one verified backup.
+ - Tell the adviser what was exposed.
+
+//SURVEY TOOL SETTINGS
+ - Check whether the tool records addresses, emails or names automatically.
+ - Turn off what is not needed before launch.
+ - Test with a dummy response and read the export.
+
+//ANONYMOUS SURVEY WITH A PRIZE
+ - Collect prize contacts in a separate form.
+ - Do not link it to answers.
+ - Delete contacts after the draw as stated.
+
+//INTERVIEWS CANNOT BE ANONYMOUS TO THE INTERVIEWER
+ - Say confidential.
+ - Describe coding and who hears recordings.
+ - Explain limits such as duties to report serious risk, where they apply.
+
+//FOCUS GROUP LIMIT
+ - Other members hear what is said.
+ - The researcher cannot guarantee their silence.
+ - State this before the session.
+
+//RELEASE RECORD
+ - What was released.
+ - Version and checksum.
+ - Recipient and conditions.
+ - Risk review date and reviewer.
+
+//REASSESSING LATER
+ - New public data can raise risk.
+ - Review open releases when circumstances change.
+ - Restrict access if a route to identification appears.
+
+//CLAIM DISCIPLINE
+ - Say which measures were applied.
+ - Do not write "fully secure" or "military grade".
+ - Precise description earns more trust than slogans.
+
+//ACCOUNT RECOVERY
+ - Store recovery codes in a safe place.
+ - Make sure a second authorized person can reach essential study files.
+ - Do not depend on a student account that closes at graduation.
+ - Test access before the old account ends.
+
+//TRAVEL AND PUBLIC PLACES
+ - Avoid opening identifiable files where others can see.
+ - Use a trusted network.
+ - Keep devices with you.
+ - Check border and local rules before carrying sensitive data abroad.
+
+//END OF ASSISTANT ROLE
+ - Remove the account from folders and tools.
+ - Collect devices and paper.
+ - Confirm local copies are deleted.
+ - Note the date in the access record.
+
+//BEFORE DELIVERY CHECKLIST
+ - Identifiers classified.
+ - Release audience defined.
+ - Residual risk stated.
+ - Access list justified.
+ - Backup and restore described.
+ - No legal claim without a checked source.
+
+//CLOSING TEST
+ - Could a motivated insider name anyone, and could the project survive losing its main device today?

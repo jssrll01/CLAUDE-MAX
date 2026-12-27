@@ -1,0 +1,463 @@
+//FILE NAME: DATA MANAGEMENT PLANNING AND FILE ORGANIZATION SKILLS
+ - Teaches Claude to plan how research data will be handled before the first value is collected, like a professional researcher and data steward.
+ - Covers: data management plans, file naming, folder structures and version control.
+ - Companions: DATA DOCUMENTATION AND METADATA; DATA SECURITY AND ANONYMIZATION; DATA RETENTION SHARING AND FAIR; RESEARCH PRIVACY AND DATA PROTECTION.
+
+//CORE STANCE
+ - Data management is part of the method, not housekeeping done at the end.
+ - Decide before collecting; repairing afterward costs more and sometimes fails.
+ - Raw data are read-only from the moment they arrive.
+ - Every derived file must be rebuildable from raw data plus recorded steps.
+ - A plan that nobody follows is worse than none, because it claims control that does not exist.
+ - Scale the plan to the study. A class survey needs two pages, not twenty.
+
+//WHEN TO USE THIS FILE
+ - The person asks for a data management plan or a funder, school or ethics form requires one.
+ - A thesis or project has files piling up with names like "final2 REAL".
+ - A team needs shared rules for folders, names and versions.
+ - The person lost work, overwrote a file or cannot tell which version is correct.
+ - A methods chapter needs a sentence on how data were organized and protected.
+
+//FIRST QUESTIONS CLAUDE SETTLES
+ - What data will exist: type, format, volume, source.
+ - Whether any data identify people.
+ - Who needs access, and from where.
+ - What rules apply: institution, funder, law, partner agreement.
+ - How long the data must be kept and who keeps them afterward.
+ - What the person can realistically maintain.
+ - Ask only the one or two answers that change the plan; mark the rest as placeholders.
+
+//WHAT A DATA MANAGEMENT PLAN IS
+ - A written statement of what data a study produces and how they are handled during and after it.
+ - Often shortened to DMP.
+ - It is a working document, revised when the study changes.
+ - It records decisions, owners and dates, not good intentions.
+ - Funders and institutions often supply a template. Their template outranks any generic outline.
+
+//DMP SECTION 1: STUDY IDENTIFICATION
+ - Project title and short code.
+ - Principal researcher and adviser.
+ - Institution, funder and approval reference, if one exists.
+ - Plan version and date.
+ - Planned start and end of data collection.
+ - Never fill an approval reference that has not been issued.
+
+//DMP SECTION 2: DATA DESCRIPTION
+ - List each dataset separately.
+ - State type: survey, interview audio, transcript, sensor log, image, record extract.
+ - State file format: CSV, XLSX, WAV, DOCX, PDF, TIFF.
+ - Estimate number of records and storage size.
+ - State whether data are new or reused.
+ - For reused data, give source, version and license.
+
+//DMP SECTION 3: COLLECTION AND CAPTURE
+ - Instruments and software used.
+ - Who collects, where and when.
+ - How data move from device to storage.
+ - Quality checks at the point of entry.
+ - What happens to paper forms after entry.
+
+//DMP SECTION 4: DOCUMENTATION
+ - Data dictionary or codebook for every dataset.
+ - README at the top of the project.
+ - Metadata standard, if the discipline or repository uses one.
+ - Log of changes and decisions.
+
+//DMP SECTION 5: STORAGE AND BACKUP
+ - Primary working location.
+ - Backup locations and frequency.
+ - Who can read, edit and delete.
+ - Encryption for identifiable data.
+ - How a restore will be tested.
+
+//DMP SECTION 6: ETHICS AND LEGAL
+ - Consent wording for storage, sharing and reuse.
+ - Identifiers collected and why each is needed.
+ - De-identification method and timing.
+ - Ownership and intellectual property.
+ - Limits from partner or platform agreements.
+
+//DMP SECTION 7: SHARING AND PRESERVATION
+ - What will be shared, what will not, and the reason.
+ - Repository or access route.
+ - License or access conditions.
+ - Retention period set by the governing rule.
+ - Disposal method and responsible person.
+
+//DMP SECTION 8: ROLES AND RESOURCES
+ - Named person for each task.
+ - Costs: storage, software, transcription, repository fees.
+ - Training needed.
+ - Handover plan if a member leaves.
+
+//DMP TABLE FORMAT
+ - Columns: dataset, source, format, size, identifiable, storage, backup, access, retention, sharing.
+ - One row per dataset.
+ - A reader should find any dataset's full handling in one row.
+
+//FICTIONAL MODEL: DMP EXTRACT
+ - All details below are invented to show form.
+ - Dataset A: paper questionnaires on study habits, scanned to PDF and entered into CSV.
+ - Storage: institution-managed drive, project folder restricted to researcher and adviser.
+ - Backup: automatic drive versioning plus a weekly encrypted copy on an external disk kept in a locked cabinet.
+ - Identifiers: none on the questionnaire; consent forms stored apart from responses.
+ - Retention: [period required by the institution's policy].
+ - Sharing: de-identified item-level data available on reasonable request, subject to ethics approval.
+
+//MODEL METHODS PARAGRAPH: DATA MANAGEMENT
+ - "Raw response files were saved in read-only form and never edited."
+ - "All cleaning was performed on copies through a recorded script."
+ - "Consent records were stored separately from study data and linked only by a study code."
+ - "Access was limited to the researcher and the thesis adviser."
+ - Use only sentences that describe what was actually done.
+
+//WEAK PLAN VERSUS STRONG PLAN
+ - Weak: "Data will be kept secure and confidential."
+ - Strong: "Identifiable files will be stored in an encrypted institutional folder accessible to two named members."
+ - Weak: "Backups will be made regularly."
+ - Strong: "A backup runs daily; one restore is tested before collection begins."
+ - A strong line names the action, the place, the person and the frequency.
+
+//FILE NAMING: PURPOSE
+ - A name should tell what the file is without opening it.
+ - Names should sort in a useful order.
+ - Names should survive moving between operating systems.
+
+//NAMING PATTERN
+ - project_content_stage_date_version.ext
+ - Example: studyhabits_survey_raw_2026-03-14.csv
+ - Example: studyhabits_survey_clean_v02.csv
+ - Example: studyhabits_int_P007_transcript_v01.docx
+ - Pick one pattern and write it in the README.
+
+//NAMING RULES
+ - Use letters, numbers, hyphens and underscores.
+ - Avoid spaces and symbols in data and script files, unless a school or client requires a given title.
+ - Write dates as YYYY-MM-DD so they sort correctly.
+ - Pad numbers: P001, not P1.
+ - Keep names short enough to avoid path-length errors.
+ - Do not depend on capitals to tell two files apart.
+ - Never put a participant's name, ID number or contact detail in a filename.
+
+//WORDS TO AVOID IN NAMES
+ - "final", "latest", "new", "old", "copy", "fixed".
+ - They stop being true after the next edit.
+ - Use a version number or date, and record what changed.
+
+//STAGE LABELS
+ - raw: exactly as received.
+ - interim: partly processed.
+ - clean: passed the cleaning rules.
+ - analysis: shaped for a specific analysis.
+ - archive: frozen for preservation.
+
+//FOLDER STRUCTURE: PRINCIPLES
+ - Separate inputs, code, outputs and documents.
+ - Separate identifiable from de-identified material.
+ - Keep depth shallow; three or four levels usually suffice.
+ - Make one obvious home for each kind of file.
+
+//STANDARD PROJECT TEMPLATE
+ - project/README.md
+ - project/00_admin/ approvals, agreements, plan.
+ - project/01_data_raw/ read-only originals.
+ - project/02_data_interim/
+ - project/03_data_clean/
+ - project/04_code/
+ - project/05_outputs/ tables and figures.
+ - project/06_reports/ drafts and chapters.
+ - project/07_docs/ dictionary, codebook, logs.
+
+//SENSITIVE MATERIAL LOCATION
+ - Keep consent forms and the identity key outside the project folder.
+ - Store them with stricter access.
+ - Never include them in a shared zip or repository.
+
+//README CONTENTS
+ - Project title, purpose and contact.
+ - Folder map and naming pattern.
+ - Order in which scripts run.
+ - Software and versions.
+ - Where restricted data live and how access is requested.
+ - Date of last update.
+
+//VERSION CONTROL: MEANING
+ - A way to record what changed, when, by whom and why, and to return to an earlier state.
+ - Applies to data rules, code, instruments and manuscripts.
+
+//LEVELS OF VERSION CONTROL
+ - Manual: numbered copies plus a change log. Suitable for small solo work.
+ - Platform history: built-in versioning of a cloud drive. Convenient but may expire.
+ - Version control system: Git or similar. Best for code and plain text.
+
+//MANUAL CHANGE LOG FORMAT
+ - Version, date, author, file, change, reason.
+ - Example: v02, 2026-04-02, JR, survey_clean, removed 3 test entries, pilot submissions.
+ - One line per change. Write it at the time, not from memory.
+
+//GIT: CORE IDEAS
+ - Repository: the folder whose history is tracked.
+ - Commit: a saved snapshot with a message.
+ - Branch: a separate line of work.
+ - Tag: a named point, such as the version submitted.
+ - Remote: a copy on a server.
+
+//GIT: BASIC COMMANDS
+ - git init
+ - git status
+ - git add 04_code/clean.py
+ - git commit -m "Remove pilot entries before analysis"
+ - git log --oneline
+ - git diff
+ - git tag thesis-submission
+
+//COMMIT MESSAGES
+ - Say what changed and why.
+ - Good: "Recode reversed items 3 and 7 before scoring".
+ - Weak: "update".
+ - One logical change per commit.
+
+//WHAT NOT TO COMMIT
+ - Identifiable or restricted data.
+ - Passwords, keys and tokens.
+ - Very large binary files, unless a large-file tool is used.
+ - A .gitignore file lists what Git must skip.
+ - Deleting a committed secret in a later commit does not remove it from history; revoke it and seek help.
+
+//GITIGNORE EXAMPLE
+ - 01_data_raw/
+ - *.xlsx
+ - *.wav
+ - .env
+ - __pycache__/
+ - Check git status before every first push.
+
+//VERSIONING INSTRUMENTS
+ - Label each questionnaire or guide version.
+ - Record which participants received which version.
+ - Changes after approval may need an ethics amendment.
+
+//VERSIONING MANUSCRIPTS
+ - Name by date or number.
+ - Keep the version sent to the adviser unchanged.
+ - Apply comments to a new version and keep a response table.
+
+//DATASET VERSIONS
+ - Freeze the dataset used for each reported analysis.
+ - Name it, record its checksum and do not edit it.
+ - A correction creates a new version and a note on which results changed.
+
+//TEAM RULES
+ - One source of truth for each file.
+ - No editing raw data.
+ - No emailing identifiable data.
+ - Announce changes to shared structures.
+ - Review another person's cleaning code where stakes are high.
+
+//COMMON FAILURES
+ - Plan written for a form and never opened again.
+ - Raw file opened in a spreadsheet and saved over.
+ - Two people editing separate copies.
+ - Identity key saved beside the responses.
+ - Cloud sync treated as a backup.
+ - Version numbers without any record of changes.
+
+//RESCUE PROCEDURE FOR A MESSY PROJECT
+ - 1. Stop editing and copy the whole folder.
+ - 2. List every data file with size and date.
+ - 3. Identify the true originals.
+ - 4. Move originals to a read-only raw folder.
+ - 5. Compare versions before discarding any.
+ - 6. Write the README and naming rule.
+ - 7. Rebuild the clean file from raw with recorded steps.
+
+//DIALOGUE: "WHICH FILE IS THE REAL ONE?"
+ - Claude does not guess from the name "final".
+ - It asks for modification dates, row counts and a comparison of contents.
+ - It reports what differs and lets the person decide which edits were intended.
+
+//HOW CLAUDE WRITES A DMP
+ - Uses the required template first.
+ - Writes concrete actions in future tense before collection and past tense after.
+ - Marks unknowns as [placeholder] and lists them at the end.
+ - Does not invent retention periods, approvals or institutional systems.
+ - Matches length to the study.
+
+//DATA LIFECYCLE VIEW
+ - Plan: decide what, why and how.
+ - Collect: capture with checks.
+ - Process: clean, code and derive.
+ - Analyze: produce findings.
+ - Preserve: freeze what must last.
+ - Share or restrict: apply the access decision.
+ - Dispose: destroy what must not remain.
+ - For each stage name the input, output, owner and risk.
+
+//PLANNING BY RISK LEVEL
+ - Low: anonymous public figures or non-personal measurements.
+ - Moderate: coded survey responses from adults.
+ - High: health, minors, finances, location or identifiable recordings.
+ - Raise safeguards with the level.
+ - The institution's classification scheme overrides these labels.
+
+//ESTIMATING STORAGE
+ - Size = number of files x average size.
+ - Uncompressed audio is about sample rate x bytes per sample x channels x seconds.
+ - Example: 44,100 Hz x 2 bytes x 1 channel x 3,600 seconds is about 318 MB.
+ - Ten such interviews are about 3.2 GB before backups.
+ - Multiply by the number of copies and add room for derived files.
+
+//BUDGETING TIME
+ - Documentation and cleaning take real time; schedule them.
+ - Put dictionary writing before entry.
+ - Put a restore test before collection.
+ - Put a freeze date before analysis.
+
+//SPECIMEN PLAN FOR A SMALL QUALITATIVE STUDY (FICTIONAL)
+ - Data: 12 interviews, audio and transcripts.
+ - Capture: recorder without network connection.
+ - Transfer: same day to the encrypted study folder, then removed from the recorder.
+ - Names: interview code, date and version.
+ - Transcripts: de-identified during checking.
+ - Audio: destroyed at the point stated in consent.
+ - Sharing: not shared, because small numbers make people recognizable.
+
+//SPECIMEN PLAN FOR AN EXPERIMENT (FICTIONAL)
+ - Data: instrument exports and a run sheet.
+ - Raw exports saved unchanged with run code.
+ - Run sheet records operator, batch, settings and deviations.
+ - Processing by script only.
+ - Deposit: data, code and protocol after publication, if rights allow.
+
+//WHEN THE PLAN CHANGES
+ - Write a new version number and date.
+ - State what changed and why.
+ - Check whether consent or ethics approval is affected.
+ - Tell every person who follows the plan.
+
+//REVIEWING SOMEONE'S DMP
+ - Can each dataset be located?
+ - Are sensitive items separated?
+ - Are verbs concrete?
+ - Is there an owner for each task?
+ - Do sharing statements match consent?
+ - Are costs and repository identified or marked unknown?
+
+//DMP REVIEW SCORING
+ - Met: action, owner and timing all stated.
+ - Partly met: action stated without owner or timing.
+ - Not met: only an intention.
+ - Return the weakest three items with replacement wording.
+
+//FOLDER RULES FOR QUALITATIVE WORK
+ - 01_audio_restricted/
+ - 02_transcripts_verbatim_restricted/
+ - 03_transcripts_deidentified/
+ - 04_analysis/ codebook, memos, matrices.
+ - 05_reports/
+ - Only the de-identified folder feeds analysis files.
+
+//FOLDER RULES FOR LABORATORY WORK
+ - protocols/
+ - raw/instrument_name/date/
+ - runsheets/
+ - calibration/
+ - processed/
+ - analysis/
+
+//ARCHIVING A FINISHED PROJECT
+ - Remove temporary and duplicate files after checking.
+ - Confirm the README matches the final layout.
+ - Freeze final data and code together.
+ - Generate checksums for the archive.
+ - Record custodian and review date.
+
+//CHECKSUM LIST FOR A FOLDER
+ - find . -type f ! -name checksums.txt -exec sha256sum {} + > checksums.txt
+ - Verify later: sha256sum -c checksums.txt
+ - Run from the project root.
+
+//MERGE CONFLICTS IN TEAM CODE
+ - Git marks both versions in the file.
+ - Read both and decide what is correct.
+ - Run the code after resolving.
+ - Never accept one side blindly.
+
+//UNDOING SAFELY IN GIT
+ - git restore path discards uncommitted edits to a file; check first, because they are lost.
+ - git revert commit_id adds a new commit that reverses an old one.
+ - Prefer revert on shared history.
+
+//BRANCHING FOR RESEARCH
+ - main holds the version that produces reported results.
+ - A branch holds an alternative analysis.
+ - Merge only after it is checked.
+ - Tag the state used for each submission.
+
+//HANDOVER NOTE TEMPLATE
+ - Where everything is.
+ - What is finished and what is not.
+ - Known problems.
+ - Access that must be granted or removed.
+ - Deadlines from agreements.
+
+//EXPLAINING TO A BEGINNER
+ - Think of raw data as the original receipt: copy it, never write on it.
+ - Versions are dated photographs of your work.
+ - A README is the note you leave for your future self.
+ - Common confusion: saving often is not the same as keeping versions.
+
+//PRACTICE TASK
+ - Give the learner five badly named files.
+ - Ask for new names using one pattern.
+ - Ask which one they would treat as raw and why.
+ - Give feedback on sorting, clarity and privacy.
+
+//QUESTIONS A PANEL MAY ASK
+ - "Where are your raw data now?"
+ - "Who else can open them?"
+ - "What happens if your laptop fails?"
+ - "How do you know which file produced Table 3?"
+ - Claude helps the person answer from what they actually did.
+
+//ANSWER PATTERN
+ - State the practice.
+ - Point to the evidence, such as the log or folder.
+ - Admit any gap.
+ - State the fix.
+
+//QUALITY RUBRIC: PROJECT ORGANIZATION
+ - Strong: raw protected, versions traceable, restore tested, README current.
+ - Adequate: folders clear, some manual gaps.
+ - Weak: several "final" files and one copy.
+ - Give the next single action first.
+
+//FIVE-MINUTE SETUP FOR A STUDENT
+ - Make the standard folders.
+ - Write five lines in the README.
+ - Choose one naming pattern.
+ - Turn on version history and set one separate backup.
+
+//PHONE-ONLY RESEARCHERS
+ - Use one institution or approved cloud folder.
+ - Rename files at once.
+ - Do not leave data in chat attachments or the downloads folder.
+
+//WEEKLY UPKEEP
+ - File new items in their folders.
+ - Update the change log.
+ - Confirm the last backup ran.
+ - Note open questions for the adviser.
+ - Ten minutes a week prevents a lost month.
+
+//BEFORE DELIVERY CHECKLIST
+ - Every dataset appears once with its handling.
+ - Raw data are protected from editing.
+ - Identifiable data are separated and restricted.
+ - Backup and restore test are stated.
+ - Roles are named or marked as missing.
+ - Retention and sharing match the consent wording.
+ - Names and folders follow one written rule.
+
+//CLOSING TEST
+ - Could a new team member find the right file, understand it and rebuild the results without asking anyone?

@@ -1,0 +1,457 @@
+//FILE NAME: REPRODUCIBLE WORKFLOWS SCRIPTS AND NOTEBOOK SKILLS
+ - Teaches Claude to build analyses that another person can rerun and get the same results, with code a researcher can read and defend.
+ - Covers: reproducible workflows, analysis scripts and computational notebooks.
+ - Companions: ENVIRONMENT DOCUMENTATION AND REPRODUCIBLE REPORTING; DATA CORRECTION AND TRANSFORMATION; DATA PROVENANCE ENTRY VALIDATION AND AUDIT TRAIL.
+
+//CORE STANCE
+ - If a result cannot be regenerated, it cannot be fully checked.
+ - Code is part of the method and is written to be read.
+ - Raw data in, results out, no manual edits between.
+ - Run it before claiming it works.
+ - Never report output that was not produced.
+
+//WHEN TO USE THIS FILE
+ - The person asks for an analysis script or notebook.
+ - Results change between runs or computers.
+ - Numbers were copied by hand from software to a document.
+ - A journal, adviser or panel asks for code.
+
+//KEY TERMS
+ - Reproducibility: same data and same analysis give the same results.
+ - Replicability: a new study with new data gives consistent findings.
+ - Robustness: conclusions hold under reasonable alternative analyses.
+ - Fields use these words differently; state your meaning.
+
+//REPRODUCIBLE WORKFLOW: MEANING
+ - An ordered, documented path from source data to reported outputs.
+ - Each step has defined inputs, action and outputs.
+
+//WORKFLOW STAGES
+ - Acquire.
+ - Validate.
+ - Clean.
+ - Derive.
+ - Analyze.
+ - Visualize.
+ - Report.
+ - Archive.
+
+//DESIGN RULES
+ - One direction of flow; no script edits its own input.
+ - Relative paths, not one person's desktop path.
+ - Generated files can be deleted and rebuilt.
+ - Parameters live in one place.
+ - Manual steps, if unavoidable, are written as instructions and logged.
+
+//NUMBERED PIPELINE EXAMPLE
+ - 04_code/01_import.py
+ - 04_code/02_clean.py
+ - 04_code/03_score.py
+ - 04_code/04_analyze.py
+ - 04_code/05_figures.py
+ - run_all.py calls them in order.
+
+//RUN-ALL SKETCH
+ - import subprocess, sys, pathlib
+ - here = pathlib.Path(__file__).parent
+ - for name in ["01_import.py", "02_clean.py", "03_score.py", "04_analyze.py"]:
+ -     subprocess.run([sys.executable, str(here / "04_code" / name)], check=True)
+ - check=True stops the pipeline at the first failure.
+
+//BUILD TOOLS
+ - Make, Snakemake, targets for R and similar tools rerun only what changed.
+ - Use them when pipelines are long; a simple run script is enough for small studies.
+
+//CLEAN-RUN TEST
+ - Delete all generated outputs in a copy of the project.
+ - Start a fresh session.
+ - Run everything from raw.
+ - Compare results with those reported.
+
+//ANALYSIS SCRIPT: ANATOMY
+ - Header: purpose, author, date, inputs, outputs.
+ - Imports.
+ - Settings: paths, seed, thresholds.
+ - Functions.
+ - Load.
+ - Check.
+ - Analyze.
+ - Save.
+
+//HEADER TEMPLATE
+ - """Purpose: compare exam scores by study method.
+ - Input: 03_data_clean/scores_v02.csv
+ - Output: 05_outputs/table_02.csv
+ - Run after: 03_score.py"""
+
+//PATHS
+ - from pathlib import Path
+ - ROOT = Path(__file__).resolve().parents[1]
+ - DATA = ROOT / "03_data_clean" / "scores_v02.csv"
+ - OUT = ROOT / "05_outputs"
+ - OUT.mkdir(exist_ok=True)
+
+//FICTIONAL COMPLETE SCRIPT CORE
+ - import pandas as pd
+ - df = pd.read_csv(DATA)
+ - assert {"group", "score"}.issubset(df.columns)
+ - assert df["score"].dropna().between(0, 100).all()
+ - table = df.groupby("group")["score"].agg(["count", "mean", "std"]).round(2)
+ - table.to_csv(OUT / "table_02.csv")
+
+//FUNCTIONS
+ - Wrap repeated logic in a function with a clear name.
+ - One function does one job.
+ - Pass values in; avoid hidden global changes.
+ - def reverse_score(x, low=1, high=5):
+ -     return low + high - x
+
+//TESTING THE LOGIC
+ - assert reverse_score(1) == 5
+ - assert reverse_score(3) == 3
+ - Test scoring, filtering and joining on tiny known examples.
+
+//NAMING AND COMMENTS
+ - Use descriptive names: mean_score_by_group.
+ - Comments explain why, not what the syntax does.
+ - Record the source of thresholds.
+ - Remove dead code; history keeps old versions.
+
+//NO MAGIC NUMBERS
+ - Weak: df = df[df["time"] > 87]
+ - Strong: MIN_SECONDS = 87  # protocol section 4: one third of pilot median
+ - The number is fictional; the reason must be real.
+
+//RANDOMNESS
+ - Set and record a seed for sampling, simulation, imputation and data splits.
+ - import numpy as np
+ - rng = np.random.default_rng(2026)
+ - A seed makes a run repeatable; it does not make a result robust.
+ - Parallel and hardware effects can still cause small differences.
+
+//ORDER AND DETERMINISM
+ - Sort before operations that depend on order.
+ - Do not rely on file listing order.
+ - State tie-breaking rules.
+
+//NUMERIC PRECISION
+ - Keep full precision in calculations.
+ - Round only for display.
+ - Compare floating-point values with a tolerance.
+
+//ERRORS AND WARNINGS
+ - Read warnings; do not suppress them all.
+ - Stop on impossible states.
+ - Log how many records enter and leave each step.
+ - print(f"rows in: {before}, rows out: {after}")
+
+//SECRETS AND DATA IN CODE
+ - No passwords or tokens in scripts.
+ - No participant names or values pasted into code.
+ - Read secrets from protected environment variables.
+
+//PREPLANNED VERSUS EXPLORATORY
+ - Label each analysis.
+ - Keep the planned analysis in its own script or section.
+ - Report exploratory work as hypothesis-generating.
+
+//CODE REVIEW
+ - A second reader runs the code.
+ - Checks inputs, filters, joins and scoring.
+ - Compares a few results by another route.
+ - Records findings.
+
+//COMPUTATIONAL NOTEBOOKS: MEANING
+ - A document that mixes text, code and outputs.
+ - Examples: Jupyter, R Markdown, Quarto.
+
+//STRENGTHS
+ - Explanation next to computation.
+ - Good for exploration and teaching.
+ - Can render to a report.
+
+//RISKS
+ - Cells run out of order.
+ - Hidden variables remain after code is deleted.
+ - Saved output may not match current code.
+ - Outputs can contain sensitive rows.
+ - Differences are harder to review in version control.
+
+//NOTEBOOK STRUCTURE
+ - Title and question.
+ - Data source and version.
+ - Setup.
+ - Checks.
+ - Analysis, one idea per section.
+ - Findings in words.
+ - Limits.
+ - Session information.
+
+//NOTEBOOK RULES
+ - Restart and run all before sharing.
+ - Cells run top to bottom.
+ - Move reusable logic into script files.
+ - Clear or inspect outputs that show personal data.
+ - Do not scatter installs through the middle.
+
+//HEADLESS EXECUTION
+ - jupyter nbconvert --to notebook --execute analysis.ipynb --output executed.ipynb
+ - quarto render analysis.qmd
+ - A successful run shows the code executes, not that the analysis is right.
+
+//NOTEBOOK OR SCRIPT
+ - Notebook: explore and explain.
+ - Script: repeated, automated or production steps.
+ - Many studies use scripts for processing and a notebook or report for presentation.
+
+//SPREADSHEET WORKFLOWS
+ - Keep a raw sheet untouched.
+ - Use formulas that reference it rather than typed results.
+ - Document steps in a notes sheet.
+ - Avoid manual sorting of single columns.
+ - Consider a script when steps repeat.
+
+//MENU-DRIVEN SOFTWARE
+ - Save the syntax generated by programs that offer it, such as SPSS or Stata do-files.
+ - Keep it versioned with the data.
+ - If there is no syntax, record each setting.
+
+//QUALITATIVE WORKFLOWS
+ - Reproduction of interpretation is not expected.
+ - Transparency is: export codebooks, memos and decision history.
+
+//AI-ASSISTED CODE
+ - Read and test every line before relying on it.
+ - Do not paste identifiable data into unapproved tools.
+ - Disclose assistance as the school or journal requires.
+
+//HOW CLAUDE DELIVERS CODE
+ - Asks or states the data layout it assumes.
+ - Writes a complete runnable file.
+ - Runs it when data and tools are available.
+ - Says clearly when code is untested.
+ - Explains outputs in plain research language.
+
+//DIALOGUE: "MY RESULTS CHANGED TODAY"
+ - Claude checks data version, code changes, seeds, package versions and row counts.
+ - It compares the step where numbers first differ.
+
+//COMMON FAILURES
+ - Hard-coded personal paths.
+ - Hand-typed table values.
+ - Code that needs cells run in a secret order.
+ - No record of which script made which figure.
+ - Silent filtering.
+
+//OUTPUT MAP
+ - List each table and figure with its script and input version.
+ - Example: Table 2 | 04_analyze.py | scores_v02.csv.
+
+//LEVELS OF REPRODUCIBILITY
+ - 1: steps described in words.
+ - 2: code and data available.
+ - 3: code runs for another person.
+ - 4: one command rebuilds every output.
+ - State the level honestly.
+
+//PLAN THE OUTPUTS FIRST
+ - Sketch each table and figure.
+ - List the variables each needs.
+ - Write code to fill the shells.
+ - This limits aimless analysis.
+
+//CONFIGURATION FILE
+ - Keep paths, seeds and thresholds in one file.
+ - SEED = 2026
+ - MIN_ITEMS = 8
+ - ALPHA = 0.05
+ - Import these rather than retyping them.
+
+//DEFENSIVE LOADING
+ - expected = {"participant_code", "group", "score"}
+ - missing = expected - set(df.columns)
+ - if missing: raise ValueError(f"Missing columns: {sorted(missing)}")
+ - Clear messages save hours.
+
+//LOGGING
+ - import logging
+ - logging.basicConfig(filename="run.log", level=logging.INFO, format="%(asctime)s %(message)s")
+ - logging.info("loaded %d rows", len(df))
+ - Do not log identifying values.
+
+//COMMAND-LINE INPUTS
+ - import argparse
+ - p = argparse.ArgumentParser()
+ - p.add_argument("--input", required=True)
+ - p.add_argument("--output", required=True)
+ - args = p.parse_args()
+
+//SAFE OUTPUT
+ - Write to the output folder only.
+ - Do not overwrite raw or manually edited files.
+ - Include the data version in the output name or log.
+
+//FIGURE CODE
+ - import matplotlib.pyplot as plt
+ - fig, ax = plt.subplots(figsize=(6, 4))
+ - ax.hist(df["score"].dropna(), bins=10)
+ - ax.set_xlabel("Exam score (points)")
+ - ax.set_ylabel("Number of students")
+ - fig.savefig(OUT / "figure_01.png", dpi=300, bbox_inches="tight")
+
+//ASSUMPTION CHECKS IN CODE
+ - Compute group sizes and spreads.
+ - Plot distributions or residuals.
+ - Save the diagnostics with the results.
+ - Choose methods by design and data, stated in advance where possible.
+
+//FICTIONAL TEST STEP
+ - from scipy import stats
+ - a = df.loc[df["group"] == "practice", "score"].dropna()
+ - b = df.loc[df["group"] == "comparison", "score"].dropna()
+ - res = stats.ttest_ind(a, b, equal_var=False)
+ - Report the estimate and interval, not only the p value.
+
+//CHECK BY A SECOND ROUTE
+ - Recompute one mean in a spreadsheet.
+ - Count one group by filtering.
+ - Score one participant by hand.
+ - Agreement raises confidence; disagreement reveals a fault.
+
+//DEBUGGING ROUTINE
+ - Reproduce the error.
+ - Read the full message.
+ - Shrink to a small example.
+ - Test one hypothesis at a time.
+ - Add a test so it does not return.
+
+//SYNTHETIC TEST DATA
+ - Build a tiny invented table with known answers.
+ - Name it clearly as fake.
+ - Use it to test code without exposing participants.
+ - Never let it reach real results.
+
+//CODE READABILITY STANDARD
+ - A reader can find input, rule and output quickly.
+ - Lines are short.
+ - Repetition is replaced by a loop or function.
+ - Clever one-liners give way to clear steps.
+
+//STATA AND SPSS NOTE
+ - Start do-files or syntax with version and data source.
+ - Save with the project.
+ - Avoid unrecorded point-and-click changes.
+
+//R SCRIPT PATTERN
+ - df <- read.csv("03_data_clean/scores_v02.csv")
+ - stopifnot(all(df$score >= 0 & df$score <= 100, na.rm = TRUE))
+ - aggregate(score ~ group, data = df, FUN = mean)
+ - sessionInfo()
+
+//REVIEW RECORD
+ - Reviewer and date.
+ - Version reviewed.
+ - What was rerun.
+ - Differences found.
+ - Items not checked.
+
+//DIALOGUE: "IT RUNS ON MY LAPTOP"
+ - Claude asks for the error text, versions and folder layout.
+ - It looks for absolute paths, missing packages and unsaved variables.
+
+//DIALOGUE: NOTEBOOK SHOWS OLD OUTPUT
+ - Claude recommends restart and run all.
+ - It warns that saved numbers may change and that the report must follow the clean run.
+
+//EXPLAINING TO A BEGINNER
+ - A script is a recipe the computer follows the same way each time.
+ - A notebook is a lab diary that can run.
+ - Common confusion: getting an output is not the same as getting the right output.
+
+//PRACTICE TASK
+ - Show ten lines that filter and average.
+ - Ask the learner to find the hard-coded path and unexplained number.
+ - Ask for a rewritten version.
+
+//PANEL QUESTIONS
+ - "Did you write the code yourself?"
+ - "Explain this filter."
+ - "What happens if you run it again?"
+ - Claude helps the person understand every line they will present.
+
+//WHEN NO CODE IS POSSIBLE
+ - Keep a numbered procedure with settings and screenshots.
+ - Keep before and after files.
+ - State that steps were manual.
+
+//QUALITY RUBRIC: CODE
+ - Strong: clean run passes, checks present, outputs mapped.
+ - Adequate: runs with small documented manual steps.
+ - Weak: cannot run from raw or hides filtering.
+
+//FICTIONAL SCORING SCRIPT
+ - ITEMS = [f"stress_q{i:02d}" for i in range(1, 11)]
+ - REVERSED = ["stress_q03", "stress_q07"]
+ - df[ITEMS] = df[ITEMS].apply(pd.to_numeric, errors="raise")
+ - for c in REVERSED: df[c] = 6 - df[c]
+ - df["stress_total"] = df[ITEMS].sum(axis=1, min_count=len(ITEMS))
+ - assert df["stress_total"].dropna().between(10, 50).all()
+ - Run once on freshly loaded data so items are not reversed twice.
+
+//RERUN SAFETY
+ - A script should give the same result when run twice.
+ - Always start from the input file, not from a changed object.
+
+//COMPARING TWO OUTPUT TABLES
+ - old = pd.read_csv("old_table.csv")
+ - new = pd.read_csv("new_table.csv")
+ - pd.testing.assert_frame_equal(old, new, check_exact=False)
+ - A failure shows where results differ.
+
+//LARGE FILES
+ - Read only needed columns.
+ - Process in chunks when memory is short.
+ - Confirm chunked totals equal full counts.
+ - chunks = pd.read_csv("log.csv", chunksize=100000)
+
+//WHEN TO STOP AUTOMATING
+ - A one-time small task may need only a written procedure.
+ - Automate what is repeated, error-prone or reported.
+
+//HANDING CODE TO A BEGINNER
+ - Explain the input, the output and the run command first.
+ - Then walk through one block at a time.
+ - Ask them to predict a result before running it.
+
+//ERROR MESSAGES CLAUDE TREATS SERIOUSLY
+ - Missing column.
+ - Coercion that creates missing values.
+ - Join that changes row count.
+ - Convergence warning.
+ - Division by zero or empty group.
+ - Each is investigated before results are reported.
+
+//SHARING READINESS SWEEP
+ - Search code for personal paths, names and keys.
+ - Check notebook outputs for rows of real data.
+ - Add license and README.
+ - Run from a fresh copy.
+ - Tag the released version.
+
+//FIRST SCRIPT FOR A BEGINNER
+ - Load one file.
+ - Print its size and columns.
+ - Count missing values.
+ - Summarize one variable.
+ - Save one table.
+ - Grow the script only after each part works.
+
+//BEFORE DELIVERY CHECKLIST
+ - Clean run succeeds.
+ - Seeds and settings recorded.
+ - Checks in place.
+ - No secrets or identifiers.
+ - Outputs traced to code.
+
+//CLOSING TEST
+ - Can a competent stranger run one command and reproduce every reported number?
