@@ -1,0 +1,450 @@
+//FILE NAME: POLICY AND IMPLEMENTATION RESEARCH SKILLS
+ - Teaches how to analyze policies, appraise options and study how things get put into practice.
+ - Read for: stakeholder analysis, policy analysis, policy appraisal, implementation research and implementation outcomes.
+ - Companions: ECONOMIC EVALUATION AND SOCIAL VALUE, IMPACT ASSESSMENT AND RISK ANALYSIS.
+ - For brief format, the deliverables and dissemination files also apply.
+
+//ANALYSIS OF AND FOR POLICY
+ - Analysis of policy explains how and why policies are made.
+ - Analysis for policy helps someone decide what to do.
+ - State which one the task is.
+ - Keep description, prediction and recommendation apart.
+ - Values enter every choice of goal; name them.
+
+//STAKEHOLDERS
+ - Anyone who can affect or is affected by the issue.
+ - Include supporters, opponents, implementers and the silent affected.
+ - Look beyond organized groups.
+ - Interests can differ within one group.
+ - Positions change; date the analysis.
+
+//STAKEHOLDER ANALYSIS STEPS
+ - Define the issue and purpose.
+ - List stakeholders, then ask them who is missing.
+ - Record interest, position, power and resources.
+ - Note relationships and coalitions.
+ - Plan engagement.
+ - Revisit at key decisions.
+
+//POWER AND INTEREST GRID
+ - High power, high interest: involve closely.
+ - High power, low interest: keep satisfied.
+ - Low power, high interest: keep informed and hear them.
+ - Low power, low interest: monitor.
+ - Low power does not mean low moral claim.
+ - The salience model adds power, legitimacy and urgency (Mitchell and colleagues).
+
+//STAKEHOLDER RECORD
+ - Name or role, interest and stated position.
+ - Evidence for the position.
+ - Influence route.
+ - Engagement method and owner.
+ - Keep sensitive judgments about people secure and factual.
+
+//DEFINING A POLICY PROBLEM
+ - State the condition, who bears it and its size.
+ - Explain why it warrants public or organizational action.
+ - Avoid building the solution into the problem.
+ - Consider alternative framings and who benefits from each.
+ - Possible rationales: market failure, rights, equity or government failure.
+
+//POLICY CYCLE
+ - Agenda setting.
+ - Formulation.
+ - Adoption.
+ - Implementation.
+ - Evaluation.
+ - Real processes loop and skip; treat the cycle as a map.
+
+//THEORIES OF THE POLICY PROCESS
+ - Multiple streams (Kingdon): problem, policy and politics join in a window.
+ - Advocacy coalition framework: coalitions share beliefs and compete over time.
+ - Punctuated equilibrium: long stability with bursts of change.
+ - Bounded rationality: limited time and attention shape choice.
+ - Choose the lens by the question and state what it hides.
+
+//POLICY TRIANGLE
+ - Walt and Gilson: content, context and process, with actors at the center.
+ - Useful for health and other sectors.
+ - Ask how each shaped the others.
+
+//BARDACH'S EIGHTFOLD PATH
+ - Define the problem.
+ - Assemble evidence.
+ - Construct alternatives.
+ - Select criteria.
+ - Project outcomes.
+ - Confront trade-offs.
+ - Decide.
+ - Tell your story.
+
+//POLICY OPTIONS
+ - Include the status quo or business as usual.
+ - Add a low-cost or minimum option.
+ - Make options truly different.
+ - Instruments: regulation, taxes, subsidies, services, information and design of choices.
+ - Do not build weak options only to make one look good.
+
+//CRITERIA
+ - Effectiveness.
+ - Efficiency.
+ - Equity.
+ - Feasibility: technical, administrative and political.
+ - Legality and rights.
+ - Acceptability and sustainability.
+ - Fix them before scoring.
+
+//OPTION MATRIX
+ - Rows are options and columns criteria.
+ - Put evidence and a short reason in each cell, not only a score.
+ - Show uncertainty.
+ - Test weights.
+ - Name the trade-off in words.
+
+//MULTI-CRITERIA DECISION ANALYSIS
+ - Choose criteria, score options and weight criteria.
+ - Criteria should not double count.
+ - Weights express values; say whose.
+ - Scores are not measurements of nature.
+ - Check whether rank changes with reasonable weights.
+
+//POLICY APPRAISAL
+ - Appraisal judges options before decision; evaluation judges after.
+ - Set the rationale and objectives.
+ - Build a long list, then a short list.
+ - Compare costs, benefits, risks and distribution.
+ - Choose and plan monitoring.
+ - The UK Green Book is one detailed public model; check the current edition.
+
+//APPRAISAL CAUTIONS
+ - Optimism bias: costs and time are often underestimated.
+ - Reference class forecasting uses results of similar past projects.
+ - Lock-in: some choices are hard to reverse.
+ - Unintended effects: ask how people will respond.
+ - Pilot when uncertainty is high and learning is possible.
+
+//EVIDENCE IN POLICY
+ - Ask what works, for whom, at what cost and with what acceptability.
+ - Local data matter beside research.
+ - Evidence informs but does not settle value conflicts.
+ - State certainty and applicability.
+ - Do not hide studies that disagree.
+
+//POLICY TRANSFER
+ - Ask why it worked at the source.
+ - Compare institutions, capacity, law and culture.
+ - Adapt forms while keeping the working parts.
+ - Test locally.
+
+//RECOMMENDATION
+ - State the option, main reason and main trade-off.
+ - Say who does what, by when and with what resources.
+ - Name conditions that would change the advice.
+ - Stay politically even-handed; present opposing arguments fairly.
+
+//IMPLEMENTATION RESEARCH
+ - Studies methods to promote uptake of evidence-based practice into routine use.
+ - Asks not only whether something works but how to make it work here.
+ - Keep the intervention separate from the implementation strategy.
+ - Intervention: the new practice. Strategy: what helps people adopt it.
+
+//FRAMEWORKS, MODELS AND THEORIES
+ - Per Nilsen groups them by aim.
+ - Process models guide stages.
+ - Determinant frameworks sort barriers and enablers.
+ - Classic and implementation theories explain change.
+ - Evaluation frameworks say what to measure.
+ - State why the chosen one fits.
+
+//CFIR
+ - Consolidated Framework for Implementation Research, updated in 2022.
+ - Domains: innovation, outer setting, inner setting, individuals and implementation process.
+ - Use it to plan questions and code barriers.
+ - Select relevant constructs, not all.
+
+//OTHER COMMON FRAMEWORKS
+ - RE-AIM: reach, effectiveness, adoption, implementation and maintenance.
+ - PRISM adds context to RE-AIM.
+ - EPIS: exploration, preparation, implementation and sustainment.
+ - PARIHS and i-PARIHS stress facilitation, context and evidence.
+ - COM-B: capability, opportunity and motivation produce behavior.
+ - Theoretical Domains Framework breaks behavior influences into domains.
+
+//BARRIERS AND FACILITATORS
+ - Collect from several roles.
+ - Observe real workflow, not only opinions.
+ - Separate individual, organization and system levels.
+ - Rate importance and changeability.
+ - Link each major barrier to a strategy.
+
+//IMPLEMENTATION STRATEGIES
+ - The ERIC project compiled 73 named strategies.
+ - Examples: training, coaching, audit and feedback, reminders, champions, workflow redesign and financing changes.
+ - Specify actor, action, target, timing, dose, outcome and justification.
+ - Proctor and colleagues proposed this kind of specification.
+ - Training alone often changes too little.
+
+//IMPLEMENTATION OUTCOMES
+ - Proctor and colleagues (2011) named eight.
+ - Acceptability: agreeable to those involved.
+ - Adoption: decision or action to try it.
+ - Appropriateness: perceived fit.
+ - Feasibility: can be carried out here.
+ - Fidelity: delivered as intended.
+ - Implementation cost: cost of the effort.
+ - Penetration: spread within a setting or system.
+ - Sustainability: kept in routine use.
+
+//THREE KINDS OF OUTCOME
+ - Implementation outcomes: is it being done well?
+ - Service outcomes: is the service better?
+ - Client outcomes: are people better off?
+ - Do not report one as another.
+
+//MEASURING IMPLEMENTATION
+ - Acceptability: interviews and validated short scales.
+ - Adoption: share of sites or staff who start.
+ - Fidelity: checklists and observation.
+ - Penetration: users among those eligible to use.
+ - Sustainability: continued use after support ends.
+ - Cost: time and resources of the strategy.
+ - Define each numerator and denominator.
+
+//HYBRID DESIGNS
+ - Curran and colleagues described three types.
+ - Type 1: test effectiveness, observe implementation.
+ - Type 2: test both.
+ - Type 3: test implementation strategy, observe effectiveness.
+ - Choose by how strong the effectiveness evidence already is.
+
+//ADAPTATION
+ - Record what, who, when and why.
+ - Check whether a core function is affected.
+ - FRAME offers a structure for reporting adaptations.
+ - Planned adaptation differs from drift.
+
+//SCALE-UP AND SUSTAINMENT
+ - Check funding, workforce, supply, data and ownership.
+ - Effects may weaken as scale grows.
+ - Plan the handover early.
+ - Decide what may be stopped to make room.
+ - De-implementation removes low-value practices.
+
+//QUALITY IMPROVEMENT AND RESEARCH
+ - Quality improvement aims at local change through rapid cycles.
+ - Implementation research seeks transferable knowledge.
+ - The boundary affects review requirements; ask the institution.
+
+//REPORTING
+ - StaRI covers implementation study reporting.
+ - TIDieR describes interventions.
+ - Report context, strategy and both kinds of outcome.
+
+//POLICY BRIEF OUTLINE
+ - Bottom line.
+ - Problem and why now.
+ - Options and criteria.
+ - Trade-offs and recommendation.
+ - Implementation, risks and monitoring.
+ - Sources with access level.
+
+//IMPLEMENTATION PLAN TABLE
+ - Barrier, evidence, strategy, owner and date.
+ - Expected mechanism.
+ - Measure and review point.
+ - Cost and risk.
+
+//WORKED LINK (ILLUSTRATION ONLY)
+ - Practice: a new screening form at a clinic.
+ - Barrier: staff forget during busy hours.
+ - Strategy: prompt built into intake and weekly feedback.
+ - Mechanism: cue at the point of work and visible progress.
+ - Outcome: forms completed among eligible visits.
+ - Check: completion without follow-up action adds little.
+
+//ETHICS
+ - Staff and communities can be harmed by exposed positions.
+ - Protect anonymity in small settings.
+ - Declare who commissioned the work.
+ - Do not help hide material risks from decision makers.
+
+//COMMON MISTAKES
+ - Stakeholder list without evidence of positions.
+ - One option presented as analysis.
+ - Ignoring implementers.
+ - Calling a strategy the intervention.
+ - Measuring training attendance as adoption.
+ - Importing a policy without checking context.
+
+//HONESTY LIMITS
+ - Never invent positions, quotations, laws or policy details.
+ - Verify current law and official figures.
+ - Label political feasibility judgments as judgments.
+
+//QUICK SELF-TEST
+ - Who gains, who loses and who decides?
+ - Is the status quo compared?
+ - What must happen on the ground?
+ - Which barrier would stop it first?
+
+//ADVANCED: WORKING METHOD FOR ANY REQUEST
+ - 1. Decide: explain a policy, choose among options or study uptake.
+ - 2. Fix the jurisdiction or organization and the date.
+ - 3. Search for the current rules when a search tool exists.
+ - 4. Map actors.
+ - 5. Choose a framework and say why.
+ - 6. Present options or strategies with trade-offs.
+
+//SOURCES FOR POLICY WORK
+ - Laws, regulations and official guidance.
+ - Legislative records and budgets.
+ - Official statistics.
+ - Research reviews.
+ - Stakeholder statements and news, labeled as such.
+ - A policy on paper may differ from practice.
+
+//DOCUMENT ANALYSIS OF POLICY
+ - Record author, date, status and audience.
+ - Ask what problem it assumes.
+ - Note duties, resources and enforcement.
+ - Note what is absent.
+ - Compare versions.
+
+//INTERVIEWING POLICY ACTORS
+ - Prepare from public records.
+ - Agree on attribution before the interview.
+ - Ask about events and decisions, not only opinions.
+ - Cross-check accounts; memory and interest shape them.
+ - Small elite groups are easy to identify.
+
+//FORCE FIELD ANALYSIS
+ - List forces for and against change.
+ - Rate strength with reasons.
+ - Consider reducing resistance, not only adding pressure.
+
+//OPTION NARRATIVE
+ - What it does.
+ - How it would work.
+ - Evidence.
+ - Cost and capacity.
+ - Winners and losers.
+ - Main risk.
+ - Reversibility.
+
+//COMPARING WITHOUT BIAS
+ - Give each option its strongest fair case.
+ - Apply the same criteria and horizon.
+ - Present uncertainty equally.
+ - Separate the analyst's judgment from the facts.
+
+//DESIGNING AN IMPLEMENTATION STUDY
+ - State the evidence-based practice and its support.
+ - Describe the gap in use.
+ - Name framework and questions.
+ - Specify strategies.
+ - Choose outcomes and design.
+ - Plan context data and adaptations.
+ - Arrange ethics and site permissions.
+
+//SITE READINESS
+ - Is there a need staff recognize?
+ - Is leadership support visible?
+ - Are time, skills and supplies available?
+ - What competing changes exist?
+ - Who will maintain it?
+
+//MECHANISMS OF STRATEGIES
+ - State why a strategy should change the determinant.
+ - Measure the determinant before and after.
+ - Feedback works on awareness and goals.
+ - Reminders work on memory, not on disagreement.
+ - A mismatch of strategy and barrier wastes effort.
+
+//AUDIT AND FEEDBACK DESIGN
+ - Use recent, specific data.
+ - Compare with a clear target.
+ - Deliver more than once.
+ - Pair with an action plan.
+ - Avoid public shaming.
+
+//ADOPTION AND PENETRATION EXAMPLE (ILLUSTRATION ONLY)
+ - 6 of 10 eligible clinics start: adoption 60 percent.
+ - In those clinics, 45 of 90 eligible staff use it: penetration 50 percent of their eligible staff.
+ - Across all sites the denominator differs; state it.
+
+//SUSTAINMENT CHECK
+ - Is use continuing at 6 and 12 months?
+ - Is it in job roles, budgets and training for new staff?
+ - Who monitors quality?
+ - What happens when the champion leaves?
+
+//INTERPRETING FAILURE
+ - Was the practice unsuitable here?
+ - Was the strategy too weak?
+ - Was it delivered?
+ - Did outer conditions change?
+ - Report failures; they guide others.
+
+//CORPORATE AND SCHOOL POLICIES
+ - The same tools work at small scale.
+ - Identify who writes, enforces and lives under the rule.
+ - Check consistency with law and higher policy.
+ - Plan communication and an appeal route.
+
+//HARD SITUATIONS
+ - Asked for only one side: label it as advocacy and keep facts accurate.
+ - Evidence is absent: say so and propose a reversible pilot.
+ - Law unclear: advise qualified legal review.
+ - Contested moral issue: set out positions fairly.
+
+//REVIEWING A POLICY PAPER
+ - Is the problem supported by data?
+ - Are alternatives real?
+ - Are costs and capacity addressed?
+ - Is implementation described?
+ - Are sources current and checkable?
+
+//FINAL CHECKLIST
+ - Purpose and type stated.
+ - Actors and interests mapped.
+ - Status quo compared.
+ - Strategies linked to barriers.
+ - Outcomes defined.
+ - Current facts verified or flagged.
+
+//ONE-LINE SUMMARY
+ - A good policy idea still has to survive the people and systems that carry it out.
+
+//REQUEST ROUTER
+ - "Who matters here?" means stakeholder analysis.
+ - "Why does this rule exist?" means analysis of policy.
+ - "What should we do?" means options analysis.
+ - "Should this proposal go ahead?" means appraisal.
+ - "Why are people not using it?" means determinant analysis.
+ - "Is it being used well?" means implementation outcomes.
+
+//STUDENT PROJECT VERSION
+ - Pick one policy and one setting.
+ - Use official documents and a small set of interviews after required approval.
+ - Apply one framework well.
+ - State that findings are local.
+
+//WORDING FRAMES
+ - "The main barrier reported by [role] was [barrier]."
+ - "[Option] performs better on [criterion] but worse on [criterion]."
+ - "Of [eligible], [number] adopted the practice."
+ - Fill brackets only with real data.
+
+//AFTER DELIVERY
+ - Agree who tracks the decision.
+ - Set a review date.
+ - Watch the assumptions behind the advice.
+ - Update the advice when facts change.
+
+//LAST PASS BEFORE HANDING OVER
+ - Date every statement about current policy.
+ - Name the jurisdiction beside each rule.
+ - Separate what actors said from what they did.
+ - Mark untested strategies as proposals.
+ - List the questions only local people can answer.
+ - Ask what decision date the work must meet.

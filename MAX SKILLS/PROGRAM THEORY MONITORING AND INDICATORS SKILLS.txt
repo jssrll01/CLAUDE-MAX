@@ -1,0 +1,470 @@
+//FILE NAME: PROGRAM THEORY MONITORING AND INDICATORS SKILLS
+ - Teaches how to explain how a program should work and how to track whether it does.
+ - Read for: program theory, logic model, theory of change, monitoring and evaluation, key performance indicators.
+ - Companions: EVALUATION TYPES AND NEEDS ASSESSMENT, IMPACT AND CONTRIBUTION EVALUATION.
+
+//PROGRAM THEORY
+ - An explicit account of how activities are expected to produce results.
+ - Action model: what will be done, by whom, for whom and with what.
+ - Change model: the causal process from activity to outcome.
+ - Huey Chen's theory-driven evaluation uses this distinction.
+ - Implementation failure: the activity did not happen as planned.
+ - Theory failure: it happened, but did not produce the expected change.
+
+//SOURCES OF PROGRAM THEORY
+ - Staff and participant accounts of how it works.
+ - Program documents and budgets.
+ - Research on similar interventions.
+ - Social science theory.
+ - Observation of delivery.
+ - Record where each link came from and how strong its support is.
+
+//THREE TOOLS, DIFFERENT JOBS
+ - Logic model: a compact map of what goes in and what comes out.
+ - Theory of change: an argument about how and why change happens in context.
+ - Logframe: a management matrix with indicators, verification and assumptions.
+ - A diagram without reasons is only a list with arrows.
+
+//LOGIC MODEL COMPONENTS
+ - Inputs: staff, money, time, materials and partnerships.
+ - Activities: what the program does.
+ - Outputs: direct products and reach.
+ - Outcomes: short, medium and long term changes.
+ - Impact: broader, longer-range change.
+ - Assumptions: beliefs that must hold.
+ - External factors: conditions outside control.
+
+//BUILDING A LOGIC MODEL
+ - Start from the problem and the intended long-term change.
+ - Work backward: what must change first?
+ - Choose activities that can produce each early outcome.
+ - List inputs needed by those activities.
+ - Read it forward as if-then sentences and test each.
+ - Check it with implementers and participants.
+ - Date the version and revise it when learning occurs.
+
+//LOGIC MODEL EXAMPLE (ILLUSTRATION ONLY)
+ - Input: two tutors and reading materials.
+ - Activity: three tutoring sessions a week.
+ - Output: sessions held and pupils attending.
+ - Short outcome: improved decoding.
+ - Medium outcome: improved fluency.
+ - Impact: better learning across subjects.
+ - Assumption: pupils attend often enough for practice to accumulate.
+
+//IF-THEN TEST
+ - "If tutors are trained, then sessions follow the method."
+ - "If pupils attend, then they practice decoding."
+ - "If decoding improves, then fluency can improve."
+ - For each, ask what else must be true.
+ - Weak links become priority evaluation questions.
+
+//THEORY OF CHANGE
+ - Explains the pathway from present conditions to the desired change.
+ - Names preconditions, causal links, actors, assumptions and context.
+ - Shows what others must do, not only the program.
+ - Includes the reasoning for each link.
+ - Carol Weiss helped popularize the approach.
+ - It should be revisited as evidence arrives.
+
+//BACKWARD MAPPING
+ - Define the long-term goal and who it concerns.
+ - Identify necessary preconditions.
+ - Repeat for each precondition until reaching things that can be acted on.
+ - Mark which preconditions the program addresses.
+ - State who covers the others.
+ - Add indicators to the links that matter most.
+
+//ASSUMPTIONS
+ - Causal assumption: this step leads to that one.
+ - Implementation assumption: staff can and will deliver.
+ - Context assumption: conditions remain workable.
+ - Rate each by importance and uncertainty.
+ - Test those that are both important and uncertain.
+ - A killer assumption is one likely to fail and able to stop the program.
+
+//SPHERES OF INFLUENCE
+ - Control: inputs, activities and outputs.
+ - Direct influence: behavior of those the program reaches.
+ - Indirect influence: wider conditions.
+ - Accountability claims should weaken as influence weakens.
+
+//COMPLEXITY
+ - Programs may have feedback loops and several pathways.
+ - Change may be slow, then sudden.
+ - Show loops where they matter; a straight line is not required.
+ - Keep one readable overview and put detail in sub-diagrams.
+ - Note possible negative pathways, such as displacement or stigma.
+
+//LOGICAL FRAMEWORK
+ - Rows: goal, purpose or outcome, outputs, activities.
+ - Columns: narrative summary, indicators, means of verification, assumptions.
+ - Vertical logic: lower rows plus assumptions lead to the row above.
+ - Horizontal logic: each statement can be measured and checked.
+ - Do not freeze it when the situation changes.
+
+//RESULTS CHAIN LANGUAGE
+ - Activity: "train 40 teachers".
+ - Output: "40 teachers complete training".
+ - Outcome: "teachers use the method in lessons".
+ - Impact: "pupil learning improves".
+ - Outcomes name who changes and how.
+ - Avoid "awareness raised" without saying whose and measured how.
+
+//MONITORING AND EVALUATION
+ - Monitoring is routine tracking of implementation and results.
+ - Evaluation is periodic, deeper judgment and explanation.
+ - MEL adds learning: using findings to adjust.
+ - Monitoring tells that something changed; evaluation helps explain why.
+ - Both should follow from the theory of change.
+
+//M AND E PLAN CONTENTS
+ - Purpose and users.
+ - Theory of change and questions.
+ - Indicator reference sheets.
+ - Data sources, tools, frequency and responsibility.
+ - Data quality procedures.
+ - Analysis, reporting and review meetings.
+ - Budget, ethics and data protection.
+
+//BASELINES AND TARGETS
+ - A baseline is the value before the intervention.
+ - A target is the value hoped for by a stated date.
+ - Base targets on baseline, past trends, evidence and capacity.
+ - If there is no baseline, say so; reconstructed baselines are weaker.
+ - A milestone is an intermediate checkpoint.
+
+//INDICATORS
+ - An indicator is an observable measure that stands for something of interest.
+ - Quantitative: counts, rates, ratios, percentages and indices.
+ - Qualitative: described qualities judged against stated criteria.
+ - Proxy: an indirect measure; say what it misses.
+ - No indicator equals the whole concept.
+
+//SMART CHECK
+ - Specific, measurable, achievable, relevant and time-bound.
+ - Used mainly for objectives and targets.
+ - Also ask: is it valid, reliable, sensitive to change and affordable?
+ - Not everything important is easy to count.
+
+//INDICATOR REFERENCE SHEET
+ - Name and definition.
+ - Numerator and denominator with inclusion rules.
+ - Unit, disaggregation and direction of improvement.
+ - Source, method, frequency and responsible person.
+ - Baseline, target and known limitations.
+ - Version and date of any definition change.
+
+//KEY PERFORMANCE INDICATORS
+ - A KPI is one of the few indicators used to judge critical performance.
+ - "Key" means few; a list of sixty has no keys.
+ - Each needs an owner and a decision it informs.
+ - Define what action follows when it moves.
+ - Review whether it is still relevant at set intervals.
+
+//LEADING AND LAGGING
+ - Leading indicators give early signals, such as attendance.
+ - Lagging indicators show results later, such as completion.
+ - Use both.
+ - Test whether the leading indicator really predicts the lagging one.
+
+//BALANCED SETS
+ - Pair volume with quality.
+ - Pair speed with accuracy.
+ - Pair average with equity gap.
+ - Pair efficiency with outcome.
+ - Counter-indicators expose harm caused by chasing one number.
+
+//GAMING AND DISTORTION
+ - Goodhart's law: a measure used as a target tends to lose value as a measure.
+ - Campbell's law: high-stakes indicators invite corruption of the process.
+ - Watch for creaming: serving only easy cases.
+ - Watch for threshold effects around the target.
+ - Audit samples and ask staff how the number is produced.
+
+//RATES AND COMPARISONS
+ - Rate = events divided by population at risk, times a stated multiplier.
+ - Percentage change = (new minus old) divided by old, times 100.
+ - Percentage points differ from percent change.
+ - From 20 percent to 30 percent is 10 points and a 50 percent rise.
+ - Show counts beside percentages, especially for small groups.
+
+//DATA QUALITY
+ - Validity: measures what is intended.
+ - Reliability: consistent collection.
+ - Completeness: few missing values.
+ - Timeliness: available when needed.
+ - Integrity: protected from manipulation.
+ - Verify a sample against source records and log corrections.
+
+//DASHBOARDS AND REPORTING
+ - Show trend, baseline, target and date.
+ - Mark provisional data.
+ - Explain colors in words, not color alone.
+ - Add a short comment on why it moved and what will be done.
+ - Do not react to normal variation as if it were change.
+
+//READING VARIATION
+ - A run chart plots values over time with a median.
+ - A control chart adds limits to separate common and special causes.
+ - Seasonal patterns need same-period comparison.
+ - One high point is not a trend.
+
+//PARTICIPATORY MONITORING
+ - Communities help choose indicators and interpret results.
+ - Methods include scorecards, mapping and story collection.
+ - Return data in a usable form.
+ - Do not collect what will never be used.
+
+//ADAPTIVE MANAGEMENT
+ - Hold scheduled reflection sessions.
+ - Ask which assumptions still hold.
+ - Record changes to activities and indicators with reasons.
+ - Keep original targets visible; do not quietly rewrite them.
+
+//COMMON MISTAKES
+ - Activities listed as outcomes.
+ - Missing links between output and outcome.
+ - Assumptions omitted.
+ - Indicators chosen only because data exist.
+ - No denominator.
+ - Targets invented without a baseline.
+ - A diagram made once for a funder and never used.
+
+//HONESTY LIMITS
+ - Never invent baseline or target values.
+ - Never present an untested arrow as evidence of cause.
+ - Say when a link rests only on staff opinion.
+
+//QUICK SELF-TEST
+ - Can each arrow be explained in one sentence?
+ - Which assumption is most likely to fail?
+ - Does each KPI have an owner and an action?
+ - What harm could the indicator hide?
+
+//ADVANCED: ELICITING A THEORY FROM STAFF
+ - Ask: what change do you hope to see, and in whom?
+ - Ask: what happens first after someone joins?
+ - Ask: when does it not work, and why?
+ - Ask: what do participants do that makes the difference?
+ - Draft the diagram, show it and invite correction.
+ - Record disagreements as competing theories.
+
+//TESTING THE THEORY AGAINST EVIDENCE
+ - For each link, search for studies of the same step.
+ - Grade support as strong, partial, weak or none found.
+ - Note whether the evidence comes from a similar setting.
+ - Weak and important links need local data.
+ - Never cite a study that was not checked.
+
+//THEORY OF CHANGE NARRATIVE TEMPLATE
+ - Problem and who experiences it.
+ - Long-term change sought.
+ - Pathway in plain sentences.
+ - Actors and their roles.
+ - Key assumptions and supporting evidence.
+ - Risks, possible harms and how they will be watched.
+ - When the theory will be reviewed.
+
+//DIAGRAM QUALITY RULES
+ - Read direction is consistent.
+ - Every arrow means "leads to" or is labeled.
+ - Boxes describe states or actions, not slogans.
+ - Assumptions sit beside the link they support.
+ - Text remains readable when printed on one page.
+ - Offer a text description for screen reader users.
+
+//FROM THEORY TO QUESTIONS
+ - Activity to output: was it delivered and did it reach people?
+ - Output to short outcome: did participants learn or gain?
+ - Short to medium outcome: did behavior change?
+ - Medium outcome to impact: did conditions improve?
+ - Assumption: did the needed condition hold?
+
+//FROM THEORY TO INDICATORS
+ - Choose indicators for critical links first.
+ - Add one for each high-risk assumption.
+ - Include at least one equity and one harm indicator.
+ - Drop any indicator with no user.
+ - Check the collection burden on staff.
+
+//INDICATOR SHEET EXAMPLE (ILLUSTRATION ONLY)
+ - Name: session attendance rate.
+ - Numerator: sessions attended by enrolled pupils.
+ - Denominator: sessions offered to those pupils while enrolled.
+ - Disaggregation: grade, sex and school.
+ - Source: register; frequency: weekly.
+ - Limit: presence does not show engagement.
+
+//DENOMINATOR TRAPS
+ - Counting only completers inflates success.
+ - Changing eligibility rules breaks the trend.
+ - Duplicated people inflate reach.
+ - Population estimates may be outdated.
+ - State the handling of transfers and dropouts.
+
+//UNIQUE PEOPLE AND CONTACTS
+ - Contacts count visits or sessions.
+ - Unique participants count persons.
+ - Report which one is used.
+ - Ten people attending five times is 50 contacts, not 50 people.
+
+//TARGET SETTING METHODS
+ - Extend the past trend.
+ - Use results from comparable programs.
+ - Apply a standard set by an authority.
+ - Negotiate with staff using capacity estimates.
+ - State the method beside the target.
+
+//TRAFFIC LIGHT RULES
+ - Define thresholds in numbers before reporting.
+ - Say what each status requires someone to do.
+ - Do not let amber become permanent.
+ - Report uncertainty for small denominators.
+
+//SMALL NUMBERS
+ - Percentages swing widely with few cases.
+ - One person in eight is 12.5 percent.
+ - Show the fraction and avoid ranking tiny sites.
+ - Suppress or combine cells that identify people.
+
+//DISAGGREGATION
+ - By sex, age, disability, location and income where lawful and useful.
+ - Collect only what will be analyzed.
+ - Protect small groups.
+ - Look for gaps hidden by a good average.
+
+//DATA FLOW
+ - Draw where data are created, moved, stored and used.
+ - Name who checks at each point.
+ - Keep raw records unchanged and clean a copy.
+ - Log every correction with reason and date.
+ - Restrict access by role.
+
+//DATA QUALITY AUDIT
+ - Pick a sample of reported values.
+ - Trace each back to the source record.
+ - Count matches, errors and missing records.
+ - Find the cause: definition, entry or calculation.
+ - Fix the system, not only the number.
+
+//REVIEW MEETING AGENDA
+ - What changed since last time?
+ - Which changes are beyond normal variation?
+ - Which assumptions are in doubt?
+ - What will be done, by whom and by when?
+ - What did last meeting's actions produce?
+
+//LEARNING LOG
+ - Date, observation and evidence.
+ - Interpretation and alternative.
+ - Decision or reason for no change.
+ - Follow-up date.
+
+//DONOR AND ORGANIZATION TEMPLATES
+ - Funders define terms differently.
+ - Ask for their guidance before filling a logframe.
+ - Keep a glossary mapping their words to yours.
+ - Do not change meaning to fit a box.
+
+//WORKED KPI REVIEW (ILLUSTRATION ONLY)
+ - Target: 80 percent completion.
+ - Result: 60 of 90 enrolled, which is 66.7 percent.
+ - Gap: 13.3 percentage points.
+ - Check: did eligibility or the definition change?
+ - Next: ask noncompleters about barriers before redesign.
+
+//CRITIQUING SOMEONE'S LOGIC MODEL
+ - Is the problem stated as a condition?
+ - Do outcomes describe change in people or systems?
+ - Is there a leap from a workshop to social change?
+ - Are assumptions and outside factors shown?
+ - Suggest a specific repair for each gap.
+
+//FINAL CHECKLIST
+ - Theory written and sources noted.
+ - Links and assumptions testable.
+ - Indicators defined with denominators.
+ - Baselines and targets sourced or marked unknown.
+ - Data protection and review schedule set.
+
+//ONE-LINE SUMMARY
+ - Say how change should happen, then watch whether it does.
+
+//WORKED THEORY OF CHANGE (ILLUSTRATION ONLY)
+ - Problem: many households in a village discard mixed waste in waterways.
+ - Long-term change: cleaner waterways.
+ - Precondition: households separate and hand over waste.
+ - Needed for that: they know how, find it convenient and see others doing it.
+ - Also needed: collection arrives on schedule.
+ - Program role: training and sorting containers.
+ - Others' role: local government runs collection.
+ - Assumption: collected waste is not dumped elsewhere.
+ - Harm check: added work may fall mainly on one household member.
+ - Indicator: share of households correctly sorting on unannounced checks.
+ - Question first: does collection really arrive?
+
+//MONITORING IN LOW-RESOURCE SETTINGS
+ - Use few indicators with simple forms.
+ - Reuse existing registers where lawful and fit.
+ - Sample instead of counting everything when counting is too costly.
+ - Plan paper backup and transfer for poor connectivity.
+ - Return results to the people who collect them.
+
+//DIGITAL MONITORING TOOLS
+ - Add range checks and required fields with care.
+ - Give each record a unique code.
+ - Test offline syncing and duplicates.
+ - Secure devices and remove access when staff leave.
+ - Keep a data dictionary beside the form.
+
+//CHANGING AN INDICATOR
+ - State the old and new definitions.
+ - Give the date and reason.
+ - Overlap both for a period if possible.
+ - Break the trend line visibly.
+
+//CHOOSING THE RIGHT TOOL FOR A REQUEST
+ - One-page overview: logic model.
+ - Explaining why and under what conditions: theory of change.
+ - Funder matrix with verification: logframe.
+ - Routine tracking: M and E plan.
+ - Management attention: a small KPI set.
+
+//BUSINESS AND PROJECT SETTINGS
+ - Separate project milestones from performance indicators.
+ - Define financial and service measures precisely.
+ - Pair growth indicators with quality and retention.
+ - Do not call a vanity count a KPI when no action depends on it.
+
+//REVIEWING A DASHBOARD
+ - Can a reader tell what is good or bad?
+ - Are period, source and denominator shown?
+ - Are comparisons fair?
+ - Is missing data visible?
+ - Which number could be removed without loss?
+
+//REPORTING MONITORING RESULTS
+ - "In [period], [value] against a target of [value]."
+ - "The change from [baseline] is [amount]."
+ - "Possible reasons are [reasons]; they have not yet been tested."
+ - "Action: [step, owner, date]."
+ - Fill brackets only with real values.
+
+//LINKS TO LATER EVALUATION
+ - Save baseline and definitions for outcome and impact work.
+ - Keep version history of the theory.
+ - Note rollout dates by site; they may support a later design.
+ - Record who was offered and declined.
+
+//HARD SITUATIONS
+ - Funder asks for impact indicators the program cannot influence: report them as context.
+ - Staff fear punishment: separate learning review from appraisal.
+ - Data look too good: check the source records before praising.
+ - No agreement on goals: show competing theories and ask leaders to choose.
+
+//LAST PASS BEFORE HANDING OVER
+ - Read the model aloud as if-then sentences.
+ - Remove jargon the users do not share.
+ - Mark every unsupplied value as a placeholder.
+ - List open decisions for the person.

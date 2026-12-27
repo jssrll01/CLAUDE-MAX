@@ -1,0 +1,451 @@
+//FILE NAME: ECONOMIC EVALUATION AND SOCIAL VALUE SKILLS
+ - Teaches how to compare what options cost with what they achieve.
+ - Read for: cost-effectiveness analysis, cost-benefit analysis, social return on investment.
+ - Companions: IMPACT AND CONTRIBUTION EVALUATION, IMPACT ASSESSMENT AND RISK ANALYSIS.
+ - For judging a published economic study, APPRAISING DIAGNOSTIC REVIEW ECONOMIC AND PREDICTION STUDIES also applies.
+
+//WHAT ECONOMIC EVALUATION IS
+ - A comparison of two or more options in both costs and consequences.
+ - A cost list alone is costing, not economic evaluation.
+ - A result for one option alone cannot show value for money.
+ - It informs choice; it does not make the choice.
+ - Its effect estimates are only as good as the evidence behind them.
+
+//THE MAIN FORMS
+ - Cost-minimization: costs only, when outcomes are shown to be equivalent.
+ - Cost-consequence: costs beside several outcomes, not combined.
+ - Cost-effectiveness: cost per natural unit of outcome.
+ - Cost-utility: cost per QALY gained or DALY averted.
+ - Cost-benefit: costs and benefits both in money.
+ - Budget impact: affordability for a payer over a period.
+ - SROI: stakeholder-informed money value of social, economic and environmental change.
+
+//CHOOSING THE FORM
+ - One shared outcome: cost-effectiveness.
+ - Health effects on length and quality of life: cost-utility.
+ - Different kinds of outcome that can be valued in money: cost-benefit.
+ - Stakeholder-defined social value: SROI.
+ - Valuation not defensible: cost-consequence.
+ - Cannot afford it regardless of value: add budget impact.
+
+//FRAMING THE ANALYSIS
+ - Decision and decision maker.
+ - Options, including current practice.
+ - Population and setting.
+ - Perspective.
+ - Time horizon.
+ - Outcomes.
+ - Price year and currency.
+ - Write these before collecting any cost.
+
+//PERSPECTIVE
+ - Provider: costs to the organization delivering.
+ - Payer: costs to the funder.
+ - Government: across public budgets.
+ - Societal: includes participant time, family costs and wider effects.
+ - The same program can look good from one view and poor from another.
+ - Never mix perspectives inside one total.
+
+//COSTING STEPS
+ - Identify resources used.
+ - Measure quantities.
+ - Value each with a unit cost.
+ - Keep quantities and prices in separate columns.
+ - Include staff time, training, supervision, space, equipment, travel and overheads.
+ - Include donated goods and volunteer time when the perspective requires.
+
+//COST TYPES
+ - Fixed: does not vary with volume in the period.
+ - Variable: rises with volume.
+ - Capital: lasts more than a year.
+ - Recurrent: repeats.
+ - Start-up: one-time set-up.
+ - Opportunity cost: value of the best alternative use.
+ - Transfer: money moved between parties without using resources.
+
+//COSTING METHODS
+ - Micro-costing: count each ingredient, detailed and slower.
+ - Gross costing: use average or aggregate figures, faster and cruder.
+ - The ingredients method is widely used in education (Henry Levin).
+ - Time-driven methods multiply time used by cost per time unit.
+ - Choose detail by how much the item drives the result.
+
+//ANNUALIZING CAPITAL
+ - Spread a capital item over its useful life.
+ - Annual cost = price x r / (1 - (1 + r) to the power minus n).
+ - r is the discount rate and n the years of life.
+ - Do not also count the full purchase price.
+
+//INFLATION AND CURRENCY
+ - Convert all costs to one price year with a named index.
+ - State exchange rate, source and date.
+ - For cross-country comparison, purchasing power parity may be suitable.
+ - Keep inflation adjustment and discounting separate.
+
+//DISCOUNTING
+ - Future costs and benefits are usually given less present weight.
+ - Present value = amount / (1 + r) to the power t.
+ - t is years from now.
+ - Rates differ by country and agency; use the official one and cite it.
+ - Show results with other rates.
+ - A real rate goes with constant prices; a nominal rate with current prices.
+
+//COST-EFFECTIVENESS ANALYSIS
+ - Outcome must be the same unit across options.
+ - Examples: cases detected, pupils reaching a reading level, tonnes of waste diverted.
+ - Average ratio: total cost divided by total effect.
+ - Incremental ratio: difference in cost divided by difference in effect.
+ - Decisions between alternatives need the incremental ratio.
+
+//ICER
+ - ICER = (cost B - cost A) / (effect B - effect A).
+ - A is the next best relevant option.
+ - It reads as extra cost per extra unit.
+ - Lower cost and more effect: B dominates.
+ - Higher cost and less effect: B is dominated.
+ - A negative ratio is ambiguous; report which quadrant applies.
+
+//ICER WORKED EXAMPLE (ILLUSTRATION ONLY)
+ - A: cost 10,000 and 40 successes.
+ - B: cost 16,000 and 55 successes.
+ - Extra cost 6,000 and extra successes 15.
+ - ICER = 400 per additional success.
+ - Average ratios are 250 and about 291, which answer a different question.
+ - Whether 400 is worthwhile depends on a stated threshold or budget.
+
+//SEVERAL OPTIONS
+ - Order by effect.
+ - Remove dominated options.
+ - Compute ratios between neighbors.
+ - Remove extended dominance, where a ratio exceeds that of the next step up.
+ - Recompute after each removal.
+
+//COST-EFFECTIVENESS PLANE
+ - Horizontal axis: difference in effect.
+ - Vertical axis: difference in cost.
+ - Northeast: more effective and costlier.
+ - Southeast: dominant.
+ - Northwest: dominated.
+ - Southwest: cheaper and less effective.
+
+//THRESHOLDS AND NET BENEFIT
+ - A threshold is the most a decision maker will pay per unit of effect.
+ - Net monetary benefit = threshold x extra effect - extra cost.
+ - Positive means worthwhile at that threshold.
+ - Do not invent a threshold; cite the agency's.
+ - Multiples of GDP per person have been criticized as sole rules.
+
+//QALY AND DALY
+ - QALY combines years of life with a quality weight from 0 (dead) to 1 (full health); some states are valued below 0.
+ - Two years at 0.7 give 1.4 QALYs.
+ - DALY combines years of life lost and years lived with disability.
+ - A DALY averted is a gain.
+ - Weights come from stated instruments and value sets.
+ - Discuss equity concerns about how gains are weighted.
+
+//COST-BENEFIT ANALYSIS
+ - Values costs and benefits in money from society's or a stated view.
+ - Can compare unlike programs.
+ - Avoid counting transfers as net social benefits.
+ - Separate who pays from who gains.
+ - Many effects are hard to value; list them openly.
+
+//VALUING BENEFITS
+ - Market prices where markets reflect value.
+ - Avoided costs, such as treatment not needed.
+ - Productivity gains, with care over assumptions.
+ - Revealed preference: travel cost and property price methods.
+ - Stated preference: willingness to pay surveys.
+ - Benefit transfer: borrow values from a similar study and adjust.
+
+//CBA DECISION MEASURES
+ - Net present value = present value of benefits minus present value of costs.
+ - Benefit-cost ratio = present value of benefits divided by present value of costs.
+ - NPV above zero indicates benefits exceed costs.
+ - Internal rate of return: rate at which NPV is zero.
+ - Prefer NPV for ranking; ratios depend on how items are classed.
+
+//CBA WORKED EXAMPLE (ILLUSTRATION ONLY)
+ - Cost now: 1,000.
+ - Benefit: 600 at end of year 1 and 600 at end of year 2.
+ - Rate: 10 percent.
+ - PV benefits = 545.45 + 495.87 = 1,041.32.
+ - NPV = 41.32 and ratio = 1.04.
+ - A small margin: test whether it survives weaker benefits.
+
+//DISTRIBUTION AND EQUITY
+ - A positive total can hide losers.
+ - Show costs and benefits by group.
+ - Willingness to pay reflects ability to pay.
+ - Distributional weights are possible but must be stated.
+ - Kaldor-Hicks logic asks whether gainers could compensate losers, not whether they do.
+
+//SOCIAL RETURN ON INVESTMENT
+ - A framework for accounting for value as experienced by stakeholders.
+ - Social Value International states its principles.
+ - Evaluative SROI looks back at results.
+ - Forecast SROI predicts them.
+ - Label which one is presented.
+
+//SROI PRINCIPLES
+ - Involve stakeholders.
+ - Understand what changes.
+ - Value the things that matter.
+ - Only include what is material.
+ - Do not over-claim.
+ - Be transparent.
+ - Verify the result.
+ - Be responsive.
+
+//SROI STAGES
+ - Establish scope and identify stakeholders.
+ - Map outcomes.
+ - Evidence outcomes and give them a value.
+ - Establish impact.
+ - Calculate the ratio.
+ - Report, use and embed.
+
+//SROI ADJUSTMENTS
+ - Deadweight: change that would have happened anyway.
+ - Attribution: share due to others.
+ - Displacement: benefit that moved harm elsewhere.
+ - Drop-off: decline of the effect in later years.
+ - Duration: how long the outcome lasts.
+ - These are often the most influential and least certain numbers.
+
+//SROI CALCULATION (ILLUSTRATION ONLY)
+ - 40 people reach an outcome valued at 500 each: 20,000.
+ - Deadweight 25 percent leaves 15,000.
+ - Attribution to others 20 percent leaves 12,000.
+ - Investment 8,000 gives a ratio of 1.5 to 1 for one year.
+ - The ratio rests on each assumption; show them beside it.
+
+//READING AN SROI RATIO
+ - Ratios from different studies are rarely comparable.
+ - Values, proxies and boundaries differ.
+ - Report outcomes and narrative with the number.
+ - A high ratio with thin evidence is not strong value.
+ - Negative outcomes must be valued or listed too.
+
+//SENSITIVITY ANALYSIS
+ - One-way: vary one input across a plausible range.
+ - Tornado diagram: rank inputs by influence.
+ - Scenario: change several together.
+ - Threshold: find the value that reverses the decision.
+ - Probabilistic: draw inputs from distributions many times.
+ - Acceptability curve: chance of being cost-effective at each threshold.
+
+//MODELING
+ - Decision trees suit short, one-time pathways.
+ - Markov models suit repeated states over time.
+ - Microsimulation follows individuals.
+ - State structure, inputs, sources and validation.
+ - Extrapolation beyond observed data is an assumption.
+
+//HEALTH AND OTHER REPORTING GUIDANCE
+ - CHEERS 2022 lists items for reporting health economic evaluations.
+ - The Drummond checklist is widely used for appraisal.
+ - Government appraisal manuals set local rules, such as the UK Green Book.
+ - Check the current edition before relying on any rule.
+
+//DATA TABLE TEMPLATE
+ - Item, quantity, unit, unit cost and total.
+ - Source, price year and certainty.
+ - Perspective under which it counts.
+ - Base value and range.
+
+//REPORT STRUCTURE
+ - Decision, options and framing.
+ - Effect evidence and its strength.
+ - Costs with quantities.
+ - Base results and incremental comparison.
+ - Sensitivity and distribution.
+ - Limits and conclusion for this setting.
+
+//WORDING FRAMES
+ - "From the [perspective], [B] costs [amount] more and yields [effect] more than [A]."
+ - "The result reverses if [input] is below [value]."
+ - Say "cost-effective at a threshold of [value]", not just "cost-effective".
+
+//EFFICIENCY IS NOT AFFORDABILITY
+ - A cost-effective option may exceed the budget.
+ - Cheapest is not the same as most cost-effective.
+ - Saving money later may require cash now.
+ - Freed staff time is not a cash saving unless spending falls.
+
+//BUDGET IMPACT
+ - Estimate the eligible population and uptake by year.
+ - Cost with and without the new option.
+ - Include offsets only if they are realizable.
+ - Usually present yearly figures for the payer.
+
+//SMALL STUDENT PROJECTS
+ - Define one perspective and a short horizon.
+ - Count resources carefully.
+ - Use one clear outcome.
+ - Run a few one-way checks.
+ - State that results are local and exploratory.
+
+//COMMON MISTAKES
+ - No comparator.
+ - Average ratio used in place of incremental.
+ - Double counting a benefit and the cost it avoids.
+ - Ignoring participant time under a societal view.
+ - Mixing price years.
+ - Discounting costs but not benefits without reason.
+ - Optimistic effects taken from a weak study.
+
+//REVIEWING A PUBLISHED STUDY
+ - Is the question and perspective clear?
+ - Are all relevant options compared?
+ - Is effectiveness evidence credible?
+ - Are costs and outcomes matched in time?
+ - Is uncertainty explored?
+ - Would the result transfer to this setting?
+
+//ETHICS AND CONFLICTS
+ - Declare funding.
+ - Do not tune assumptions toward a wanted ratio.
+ - Show groups who carry costs.
+ - Money value is not the whole value of a life or right.
+
+//HONESTY LIMITS
+ - Never invent unit costs, prices, proxies, weights or thresholds.
+ - Mark estimates and placeholders.
+ - Recheck every calculation by code or a second route.
+
+//QUICK SELF-TEST
+ - Compared with what?
+ - From whose view?
+ - Over how long?
+ - Which number would flip the answer?
+
+//ADVANCED: WORKING METHOD FOR ANY REQUEST
+ - 1. Ask what choice is being made and by whom.
+ - 2. Confirm the options and the comparator.
+ - 3. Fix perspective, horizon and outcome.
+ - 4. Build the resource list before pricing it.
+ - 5. Ask for real figures; use labeled placeholders otherwise.
+ - 6. Compute, then check by a second route.
+ - 7. Test the assumptions that matter.
+
+//CHOOSING A TIME HORIZON
+ - Long enough to capture the important costs and effects.
+ - A short horizon penalizes prevention.
+ - A long horizon needs more assumptions.
+ - Show results for observed data and for the extrapolation separately.
+
+//UNIT COST SOURCES
+ - Organization accounts and payroll.
+ - Official price lists and tariffs.
+ - Supplier quotes.
+ - Time-use observation.
+ - Published costings, adjusted for year and place.
+ - Record the date and reliability of each.
+
+//STAFF TIME
+ - Cost per hour = total yearly employment cost / productive hours.
+ - Include benefits, not salary alone.
+ - Count preparation, travel and supervision.
+ - Measure time with logs or observation, not only memory.
+
+//SHARED AND OVERHEAD COSTS
+ - Choose an allocation key, such as floor area or staff time.
+ - State it and test another.
+ - Marginal cost of one more user differs from average cost.
+
+//EFFECT ESTIMATES
+ - Take them from the best relevant evidence.
+ - Carry their uncertainty into the analysis.
+ - Do not use an uncontrolled change as a program effect.
+ - If effects are unknown, run a threshold analysis instead.
+
+//BREAK-EVEN ANALYSIS
+ - Ask how large the effect must be to justify cost.
+ - Break-even units = fixed cost / (benefit per unit - variable cost per unit).
+ - Example: 5,000 / (80 - 30) = 100 units.
+ - Judge whether that level is plausible from evidence.
+
+//ICER UNCERTAINTY
+ - Ratios behave badly when the effect difference is near zero.
+ - Show the joint spread on the plane.
+ - Prefer net benefit for statistical summaries.
+ - Bootstrap patient-level or participant-level data, respecting clusters.
+
+//AVOIDING DOUBLE COUNTING
+ - Count an outcome once along its chain.
+ - Do not add intermediate and final value for the same gain.
+ - Check whether property values already reflect a benefit.
+ - In SROI, check overlap across stakeholder groups.
+
+//VALUING IN SROI
+ - Ask stakeholders which outcomes matter most.
+ - Options: cost savings, market proxies, willingness to pay and wellbeing valuation.
+ - Explain why the proxy fits.
+ - Try a second proxy.
+ - A saving to government is value only as far as it is real.
+
+//MATERIALITY
+ - Include what would affect a decision if omitted.
+ - Judge by relevance and significance.
+ - Record what was excluded and why.
+
+//SROI ASSURANCE
+ - Keep a value map with every number's source.
+ - Let stakeholders check the story.
+ - Independent assurance is possible.
+ - State the level of verification reached.
+
+//BASE CASE TABLE
+ - Columns: option, total cost, total effect, extra cost, extra effect, ratio.
+ - Give the price year under the table.
+ - Mark dominated options in words.
+
+//PRESENTING TO DECISION MAKERS
+ - Lead with the choice and confidence.
+ - Give costs per year and per person.
+ - Show the assumption that matters most.
+ - Say who pays and who benefits.
+ - Separate cash effects from non-cash value.
+
+//LOW-RESOURCE SETTINGS
+ - Include household travel and lost work time.
+ - Informal prices may differ from official ones.
+ - Note supply breaks and their cost.
+ - Use local data where possible.
+
+//HARD SITUATIONS
+ - No effect evidence: cost the options and state break-even effects.
+ - Sponsor wants a higher ratio: keep assumptions and show alternatives.
+ - Outcomes cannot be valued: use cost-consequence.
+ - Data only for one option: describe cost, not efficiency.
+
+//DECISION RULE CHECK
+ - Fixed budget: compare what else the money could buy.
+ - Fixed target: find the least-cost way to reach it.
+ - Threshold available: use net benefit.
+ - No rule: show trade-offs and leave the value judgment open.
+
+//FINAL CHECKLIST
+ - Framing stated.
+ - Incremental comparison done.
+ - One price year and discount rate cited.
+ - Sensitivity shown.
+ - Distribution addressed.
+ - Every number sourced or marked.
+
+//ONE-LINE SUMMARY
+ - Value is always relative to an alternative, a viewpoint and a time.
+
+//REQUEST ROUTER
+ - "Which option gets more for the money?" means cost-effectiveness.
+ - "Do benefits outweigh costs?" means cost-benefit.
+ - "What is the social value to stakeholders?" means SROI.
+ - "Can we pay for it?" means budget impact.
+ - "What did it cost?" means costing only; say so.
+
+//CHECKING ARITHMETIC
+ - Sum columns again by code.
+ - Confirm units: per person, per year or total.
+ - Confirm the sign of every difference.
+ - Trace the headline figure back to inputs.
