@@ -1,0 +1,467 @@
+//FILE NAME: MEASUREMENT UNCERTAINTY AND ERROR ANALYSIS SKILLS
+ - Teaches Claude to identify errors, estimate uncertainty, propagate it and report numbers honestly.
+ - Covers: instrument uncertainty, error analysis, systematic and random error, Type A and B evaluation, budgets, significant figures and comparisons.
+ - Companions: LABORATORY QUALITY CONTROL AND CALIBRATION; SCIENTIFIC RESULTS INTERPRETATION AND IMAGING.
+
+//CORE STANCE
+ - Every measured value has doubt; state how much.
+ - Error and uncertainty are different ideas.
+ - Show the calculation.
+ - Do not round until the end.
+ - Never invent a reading or a specification.
+
+//ERROR VERSUS UNCERTAINTY
+ - Error: measured value minus reference value.
+ - Uncertainty: the spread of values reasonably attributed to the measurand.
+ - A result can have small error by luck and large uncertainty.
+
+//RANDOM ERROR
+ - Varies unpredictably between repeats.
+ - Sources: noise, small fluctuations, judgment in reading.
+ - Averaging reduces its effect on the mean.
+
+//SYSTEMATIC ERROR
+ - Shifts results consistently or predictably.
+ - Sources: zero offset, wrong calibration, method bias, parallax from one side.
+ - Averaging does not remove it.
+ - Find it with references, blanks or a second method.
+
+//BLUNDERS
+ - Misreadings, swapped labels, wrong units.
+ - Correct only with documented evidence.
+ - They are not part of an uncertainty budget.
+
+//THE GUM FRAMEWORK
+ - Guide to the Expression of Uncertainty in Measurement (JCGM 100).
+ - Type A: evaluated statistically from repeated observations.
+ - Type B: evaluated from other information.
+ - The types name how they were evaluated, not random versus systematic.
+
+//TYPE A STEPS
+ - Compute the mean.
+ - Compute the sample standard deviation s with n - 1.
+ - Standard uncertainty of the mean u = s / sqrt(n).
+
+//WORKED TYPE A (ILLUSTRATIVE)
+ - Readings in mm: 10.2, 10.4, 10.3, 10.1, 10.5.
+ - Mean = 10.30.
+ - Squared deviations sum = 0.10.
+ - s = sqrt(0.10 / 4) = 0.158.
+ - u = 0.158 / sqrt(5) = 0.071 mm.
+
+//SD AND SE
+ - SD describes spread of individual values.
+ - SE describes precision of the mean.
+ - SE falls as n grows; SD does not systematically.
+ - Always label error bars.
+
+//TYPE B SOURCES
+ - Calibration certificates.
+ - Manufacturer specifications.
+ - Resolution.
+ - Reference data.
+ - Previous validation results.
+ - Informed judgment, documented.
+
+//CONVERTING A CERTIFICATE VALUE
+ - Expanded U with coverage factor k: u = U / k.
+ - U = 0.10 mm, k = 2 gives u = 0.050 mm.
+
+//RECTANGULAR DISTRIBUTION
+ - Used when a value lies within +/- a with no preference.
+ - u = a / sqrt(3).
+
+//DIGITAL RESOLUTION
+ - Display step d implies half-width d / 2.
+ - u = d / sqrt(12).
+ - d = 0.1 mm gives u = 0.029 mm.
+
+//TRIANGULAR DISTRIBUTION
+ - Used when central values are more likely.
+ - u = a / sqrt(6).
+
+//COMBINING INDEPENDENT COMPONENTS
+ - u_c = sqrt(u1^2 + u2^2 + u3^2).
+ - Inputs must be in the units of the result.
+ - Correlated inputs need covariance terms.
+
+//WORKED BUDGET
+ - Repeatability: 0.071 mm.
+ - Resolution: 0.029 mm.
+ - Calibration: 0.050 mm.
+ - u_c = sqrt(0.00500 + 0.00083 + 0.00250) = 0.091 mm.
+ - U = 2 x 0.091 = 0.18 mm.
+ - Result: 10.30 mm +/- 0.18 mm (k = 2).
+
+//COVERAGE FACTOR
+ - k = 2 gives roughly 95 percent coverage when the distribution is near normal and degrees of freedom are large.
+ - With few readings, use a t value based on effective degrees of freedom.
+ - Always state k.
+
+//FINDING THE BIGGEST TERM
+ - Compare squared contributions.
+ - Improve the largest first.
+ - Here repeatability contributes most.
+ - Shrinking tiny terms changes little.
+
+//PROPAGATION: SUMS AND DIFFERENCES
+ - y = a + b or a - b.
+ - u_y = sqrt(u_a^2 + u_b^2).
+ - Subtracting near-equal numbers gives large relative uncertainty.
+
+//PROPAGATION: PRODUCTS AND QUOTIENTS
+ - y = a b or a / b.
+ - u_y / y = sqrt((u_a / a)^2 + (u_b / b)^2).
+
+//PROPAGATION: POWERS
+ - y = a^n.
+ - u_y / y = |n| x u_a / a.
+ - A radius error is doubled in area and tripled in sphere volume.
+
+//GENERAL RULE
+ - u_y^2 = sum of (partial derivative x u)^2 for independent inputs.
+ - For strongly nonlinear cases use Monte Carlo simulation.
+
+//WORKED DENSITY
+ - m = 25.00 g, u = 0.02 g.
+ - V = 10.0 mL, u = 0.1 mL.
+ - density = 2.500 g/mL.
+ - Relative u = sqrt(0.0008^2 + 0.010^2) = 0.01003.
+ - u = 0.025 g/mL; U = 0.050 g/mL (k = 2).
+ - Volume dominates.
+
+//ABSOLUTE AND RELATIVE
+ - Absolute: in the units of the value.
+ - Relative: divided by the value, often as percent.
+ - Say which one is given.
+
+//PERCENT ERROR AND PERCENT DIFFERENCE
+ - Percent error = |measured - accepted| / |accepted| x 100.
+ - Percent difference compares two values using their average.
+ - 9.70 against accepted 9.81 gives 1.1 percent error.
+
+//SIGNIFICANT FIGURES
+ - Round uncertainty to one or two significant figures.
+ - Round the value to the same decimal place.
+ - Good: 2.500 +/- 0.050 g/mL.
+ - Bad: 2.5000000 +/- 0.050163 g/mL.
+
+//COUNTING DIGITS
+ - Leading zeros do not count.
+ - Zeros between digits count.
+ - Trailing zeros after a decimal point count.
+ - Use scientific notation to remove doubt.
+
+//ARITHMETIC RULES OF THUMB
+ - Multiply or divide: keep the fewest significant figures.
+ - Add or subtract: keep the fewest decimal places.
+ - These are rough; a proper uncertainty is better.
+
+//COUNTING STATISTICS
+ - For independent random events at a steady rate, u of a count N is about sqrt(N).
+ - N = 400 gives about 20, or 5 percent.
+ - Does not apply to every count.
+
+//OUTLIERS
+ - Look for a documented cause first.
+ - Do not delete only because it spoils the result.
+ - Report analysis with and without when unsure.
+ - State any formal test and rule in advance.
+
+//ZEROS AND BELOW-LIMIT VALUES
+ - Do not replace with zero without saying so.
+ - Report the limit.
+ - Use methods for censored data when many values fall below it.
+
+//COMPARING WITH A REFERENCE
+ - Difference d = x - ref.
+ - u_d = sqrt(u_x^2 + u_ref^2).
+ - |d| within about 2 u_d suggests no detected disagreement.
+ - That is not proof of equality.
+
+//NORMALIZED ERROR
+ - En = (x_lab - x_ref) / sqrt(U_lab^2 + U_ref^2).
+ - |En| of 1 or less is commonly taken as satisfactory.
+ - Use expanded uncertainties.
+
+//GRAPHS
+ - Label axes with quantity and unit.
+ - Say what error bars show: SD, SE, CI or U.
+ - Overlap of bars is not a significance test.
+
+//CONFIDENCE INTERVAL
+ - mean +/- t x SE.
+ - For n = 5 and 95 percent, t is 2.776.
+ - 10.30 +/- 0.20 mm from repeatability alone.
+ - It does not cover calibration bias.
+
+//LINEAR FIT UNCERTAINTY
+ - Report slope and intercept with standard errors.
+ - Check residuals.
+ - Uncertainty grows away from the data centre.
+
+//STUDENT ERROR DISCUSSION: WEAK
+ - "There may have been human error."
+ - It names no source, direction or size.
+
+//STUDENT ERROR DISCUSSION: STRONG
+ - "Manual timing adds reaction delay of roughly a few tenths of a second, which matters for fall times under one second. A light gate would reduce it."
+ - Name source, direction, size and remedy.
+
+//DIRECTION OF BIAS
+ - Heat loss lowers a measured temperature rise.
+ - Unremoved water raises an apparent solid mass.
+ - Check that the stated cause could produce the seen sign.
+
+//HOW CLAUDE DOES AN ERROR ANALYSIS
+ - Ask for raw readings and instrument details if missing.
+ - Compute step by step.
+ - Show the budget.
+ - State assumptions about distributions and independence.
+ - Report with units and k.
+
+//TERMINOLOGY CHECKLIST
+ - Measurand: quantity to be measured.
+ - Indication: value read from the instrument.
+ - Correction: value added to compensate for known systematic effect.
+ - Standard uncertainty u: uncertainty as a standard deviation.
+ - Combined standard uncertainty u_c: from combining components.
+ - Expanded uncertainty U: k times u_c.
+ - Sensitivity coefficient: how much the result changes per unit change in an input.
+
+//MEASUREMENT MODEL
+ - Write the equation linking inputs to the result.
+ - Example: density = mass / volume.
+ - Include correction factors such as buoyancy or temperature.
+ - Uncertainty is computed from the model, not guessed.
+
+//EIGHT-STEP GUM ROUTINE
+ - Define the measurand.
+ - Write the model.
+ - List input quantities.
+ - Estimate each input and its standard uncertainty.
+ - Evaluate correlations.
+ - Compute the result.
+ - Combine uncertainties.
+ - Expand and report.
+
+//CAUSE AND EFFECT LIST FOR INPUTS
+ - Sampling.
+ - Sample preparation.
+ - Calibration.
+ - Instrument repeatability and resolution.
+ - Environment.
+ - Operator.
+ - Reference values.
+ - Computation and rounding.
+
+//SENSITIVITY COEFFICIENTS
+ - c_i = partial derivative of y with respect to x_i.
+ - Contribution u_i(y) = |c_i| u(x_i).
+ - For density rho = m / V: c_m = 1 / V and c_V = -m / V squared.
+ - Signs matter when inputs are correlated.
+
+//WORKED DENSITY WITH COEFFICIENTS (ILLUSTRATIVE)
+ - m = 25.00 g, V = 10.0 mL.
+ - c_m = 0.100 per mL, u_m = 0.02 g gives contribution 0.0020 g/mL.
+ - c_V = -0.250 g per mL squared, u_V = 0.1 mL gives contribution 0.025 g/mL.
+ - u_c = sqrt(0.0020^2 + 0.025^2) = 0.0251 g/mL.
+
+//CORRELATION
+ - When two inputs share a source, such as the same calibration, errors move together.
+ - Add 2 r c_i c_j u_i u_j to the sum of squares.
+ - With r = +1 and same-sign coefficients, uncertainties add linearly.
+ - If unsure, check a bound with r = 0 and r = 1.
+
+//EFFECTIVE DEGREES OF FREEDOM
+ - Welch-Satterthwaite formula combines degrees of freedom of components.
+ - Type B components can be given large or assumed degrees of freedom.
+ - With low effective degrees of freedom, use a t factor instead of k = 2.
+ - Example: 4 degrees of freedom and 95 percent gives k near 2.78.
+
+//STUDENT T VALUES FOR 95 PERCENT (TWO-SIDED)
+ - 2 degrees of freedom: 4.30.
+ - 4 degrees: 2.78.
+ - 9 degrees: 2.26.
+ - 19 degrees: 2.09.
+ - Large number: 1.96.
+
+//REPEATABILITY STUDY DESIGN
+ - Use enough repeats, ideally 10 or more for stable estimates.
+ - Spread them over days when intermediate precision is wanted.
+ - Include all operators if operator differences matter.
+
+//POOLED STANDARD DEVIATION
+ - s_p squared = sum of (n_i - 1) s_i squared / sum of (n_i - 1).
+ - Use when groups share the same true variance.
+ - Pools repeatability from many sets and gives more degrees of freedom.
+
+//TYPE A WITH REPLICATES AND RUNS
+ - Nested structure: replicates within runs within days.
+ - A single standard deviation across all values underestimates between-run variation.
+ - Use analysis of variance components for nested data.
+
+//BIAS AND ITS UNCERTAINTY
+ - Estimate bias from reference material results.
+ - Correct for it when significant and justified.
+ - Include the uncertainty of the correction.
+ - If not corrected, include bias in the budget or state it.
+
+//RECOVERY CORRECTION
+ - Corrected result = measured / recovery fraction.
+ - Measured 4.8 mg/L, recovery 0.96 gives 5.0 mg/L.
+ - Include the uncertainty in recovery.
+
+//TEMPERATURE CORRECTION EXAMPLE
+ - Glassware calibrated at 20 C used at 25 C.
+ - Water expands about 0.021 percent per C near 20 C.
+ - Correction matters when high accuracy is needed.
+ - Include temperature uncertainty in the budget.
+
+//BUOYANCY NOTE
+ - Weighing in air gives apparent mass.
+ - Correction is small for dense solids and larger for low-density materials.
+ - Include it for high-accuracy mass work.
+
+//UNCERTAINTY FOR A COUNT OF EVENTS
+ - Poisson approximation: u = sqrt(N).
+ - Background subtraction: u = sqrt(N_gross + N_background) when counted for equal times.
+
+//UNCERTAINTY OF A RATIO OF SMALL NUMBERS
+ - Relative uncertainties of numerator and denominator both enter.
+ - A ratio of two counts near zero is unstable.
+ - Report intervals rather than a single value.
+
+//UNCERTAINTY IN LOGARITHMS AND EXPONENTIALS
+ - y = ln x: u_y = u_x / x.
+ - y = exp x: u_y / y = u_x.
+ - y = log10 x: u_y = 0.434 u_x / x.
+
+//UNCERTAINTY IN PH
+ - pH is a log scale; a 0.02 pH uncertainty is about 4.7 percent in hydrogen ion activity.
+ - Do not average pH values directly without converting if exact concentration is needed.
+ - Report meter calibration and buffer uncertainties.
+
+//UNCERTAINTY IN FITTED PARAMETERS
+ - Standard errors come from the fit under its assumptions.
+ - Slope and intercept are correlated.
+ - Use the full covariance matrix for predictions.
+ - Nonlinear fits may need profile likelihood or bootstrap intervals.
+
+//MONTE CARLO PROPAGATION
+ - Draw random values for each input from its distribution.
+ - Compute the result each time.
+ - Use many draws, such as 100,000 or more.
+ - Report the mean, SD and a coverage interval from percentiles.
+ - Useful for nonlinear models and non-normal inputs.
+
+//BOOTSTRAP FOR UNCERTAINTY
+ - Resample observations with replacement.
+ - Recompute the estimate.
+ - Percentile interval from many resamples.
+ - Poor with very small samples or heavy dependence.
+
+//TOLERANCE AND SPECIFICATION
+ - A tolerance is an allowed range for a property.
+ - An uncertainty is about the measurement of that property.
+ - A guard band shrinks the acceptance zone by the uncertainty.
+
+//REPORTING FORMAT
+ - Result = value +/- U (unit), k = 2, coverage about 95 percent.
+ - Example: 5.00 +/- 0.12 mg/L (k = 2).
+ - Include the confidence level or k, a short method note and traceable references.
+
+//ERRORS IN GRAPHICAL ANALYSIS
+ - Include error bars on both axes when both have uncertainty.
+ - Slope uncertainty by fitting lines of maximum and minimum slope is rough and subjective.
+ - Prefer weighted least squares or orthogonal regression.
+
+//CHI-SQUARED GOODNESS OF FIT
+ - chi squared = sum of ((observed - model) / u) squared.
+ - Reduced chi squared near 1 suggests the model and uncertainties are consistent.
+ - Much greater than 1 suggests underestimated uncertainties or a poor model.
+ - Much less than 1 suggests overestimated uncertainties.
+
+//COMBINING REPEATED MEASUREMENTS
+ - Weighted mean uses weights 1 / u squared.
+ - Weighted mean = sum (w_i x_i) / sum w_i.
+ - Uncertainty of the weighted mean = 1 / sqrt(sum w_i).
+ - Check consistency with chi squared before combining.
+
+//WEIGHTED MEAN EXAMPLE (ILLUSTRATIVE)
+ - Results 10.2 +/- 0.2 and 10.6 +/- 0.4.
+ - Weights 25 and 6.25.
+ - Weighted mean = (25 x 10.2 + 6.25 x 10.6) / 31.25 = 10.28.
+ - Uncertainty = 1 / sqrt(31.25) = 0.18.
+
+//DATA ROUNDING WORKFLOW
+ - Compute with full precision.
+ - Round uncertainty to one or two significant figures.
+ - Round the result to the same decimal place.
+ - Never round intermediate steps.
+
+//COMMON PERCENT-ERROR TRAPS
+ - Dividing by the measured value instead of the accepted one.
+ - Using it when the accepted value is zero.
+ - Treating it as the uncertainty.
+ - Ignoring sign when direction matters.
+
+//DISTINGUISH PRECISION FROM CONFIDENCE
+ - Many repeats narrow the interval of the mean.
+ - They do not guarantee accuracy.
+ - Systematic effects set a floor.
+
+//OUTLIER RULES
+ - Grubbs and Dixon tests assume normality and are for single outliers.
+ - Median-based rules are more robust.
+ - Always inspect the raw record and notes.
+ - Retain data unless a cause is found.
+
+//GRAPHING UNCERTAINTY
+ - Show individual points where n is small.
+ - Use asymmetric bars for log data.
+ - Label what the bars show.
+
+//UNCERTAINTY IN SURVEYS AND SAMPLES
+ - Sampling error: margin = z x sqrt(p (1 - p) / n) for a proportion.
+ - p = 0.5, n = 400: 1.96 x 0.025 = 0.049, about 4.9 points.
+ - Nonsampling error from wording, nonresponse and coverage is not included.
+
+//COMMUNICATING UNCERTAINTY
+ - Plain statement: "The true value is probably within this range."
+ - Avoid false precision.
+ - Say which sources are included.
+ - Give a short note on what would reduce it.
+
+//TEACHING EXAMPLE: WHY NOT JUST AVERAGE?
+ - Ten readings from a miscalibrated ruler average to a precise wrong value.
+ - Only a reference check exposes it.
+ - Calibration and averaging address different problems.
+
+//SPREADSHEET PRACTICE
+ - Keep inputs, calculations and outputs on separate sheets.
+ - Use named cells.
+ - Do not hard-code values inside formulas.
+ - Check formulas on a hand-worked example.
+ - Protect formula cells.
+
+//HOW CLAUDE HELPS
+ - Ask for readings, units and instrument specifications.
+ - Build the budget table with component, distribution, divisor, u and share.
+ - Show intermediate values.
+ - Report with U, k and units.
+ - Point out the largest contributor and a practical fix.
+//COMMON ERRORS
+ - Using s where u of the mean is meant, or the reverse.
+ - Adding uncertainties linearly without reason.
+ - Treating resolution as total uncertainty.
+ - Too many digits.
+ - Mixed units in one budget.
+
+//FINAL CHECK
+ - Measurand and unit are stated.
+ - Major sources are listed.
+ - Components share units.
+ - Coverage is stated.
+ - Rounding is consistent.
+ - Conclusions respect the uncertainty.

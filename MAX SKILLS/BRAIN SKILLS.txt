@@ -81,15 +81,16 @@
  - MIXED METHODS RATIONALE AND DESIGN SKILLS: reasons for mixing, design selection, notation, sequencing, priority, embedding, sampling links.
  - MIXED METHODS INTEGRATION PROCEDURES SKILLS: connecting, building, merging, embedding, data transformation, joint displays.
  - MIXED METHODS INFERENCE QUALITY AND REPORTING SKILLS: convergence and divergence, complementarity, expansion, integration stages, meta-inferences, quality, reporting.
- - CRITICAL AND ANALYTICAL THINKING SKILLS: analytical, critical and reflective thinking, problem decomposition, issue trees, critical analysis in writing.
- - ARGUMENT ANALYSIS AND MAPPING SKILLS: premises and conclusions, argument maps, Toulmin, claim-evidence-reasoning, validity and soundness.
- - DEDUCTIVE AND CONDITIONAL LOGIC SKILLS: logical and deductive reasoning, conditionals, quantifiers, necessary and sufficient conditions.
- - INDUCTIVE ABDUCTIVE AND SCIENTIFIC REASONING SKILLS: induction, abduction, scientific and evidence-based reasoning, base rates, hypothesis testing as reasoning.
- - CAUSAL REASONING AND CONFOUNDING SKILLS: causal claims, correlation versus causation, confounding, colliders, alternative explanations, causal wording.
- - FALLACIES AND COGNITIVE BIAS SKILLS: fallacy detection, cognitive biases, confirmation, selection and survivorship bias, availability heuristic.
- - ASSUMPTIONS COUNTERARGUMENTS AND STEELMANNING SKILLS: assumption testing, counterarguments, replies, steelmanning, uncertainty calibration.
- - DECISION RISK AND ROOT CAUSE SKILLS: decision analysis, risk assessment and registers, root-cause analysis.
- - SYSTEMS AND STRATEGIC THINKING SKILLS: feedback loops, stocks and flows, leverage points, strategy, scenarios, backcasting.
+ - SCIENTIFIC METHOD AND HYPOTHESIS TESTING SKILLS: observation, question formation, hypothesis generation, rival hypotheses, falsifiability, prediction development, Bayesian updating, causal diagrams, scientific reasoning.
+ - EXPERIMENTAL DESIGN AND CONTROLS SKILLS: factors, units, control and treatment groups, positive and negative controls, randomization, allocation concealment, blinding, blocking, factorial and other designs, validity threats.
+ - FIELD AND NATURAL EXPERIMENTS SKILLS: field trials, site and plot design, pseudoreplication, BACI, cluster trials, natural experiments, difference-in-differences, regression discontinuity, instrumental variables, interrupted time series, field safety.
+ - LABORATORY PROTOCOLS SAMPLE PREPARATION AND SAFETY SKILLS: protocol writing and documentation, solutions and dilutions, sample preparation, chain of custody, risk assessment, laboratory safety, biosafety, waste, notebooks, data integrity.
+ - LABORATORY QUALITY CONTROL AND CALIBRATION SKILLS: measurement, calibration, traceability, calibration curves, detection limits, method validation, QC samples, control charts, proficiency testing, corrective action.
+ - MEASUREMENT UNCERTAINTY AND ERROR ANALYSIS SKILLS: instrument uncertainty, systematic and random error, Type A and B evaluation, uncertainty budgets, propagation, significant figures, comparison with references, Monte Carlo methods.
+ - SCIENTIFIC RESULTS INTERPRETATION AND IMAGING SKILLS: reading results, effect size and intervals, causation, alternative explanations, graphs, scientific imaging, image processing limits, image integrity, figure legends.
+ - SCIENTIFIC REPORTING AND PEER REVIEW SKILLS: IMRaD and lab reports, reporting guidelines, journal choice, cover letters, peer review, referee reports, author responses, corrections.
+ - REPRODUCIBILITY REPLICATION AND PREREGISTRATION SKILLS: reproducibility and replicability, replication planning, computational practice, pre-registration, analysis plans, deviations, Registered Reports.
+ - OPEN SCIENCE AND RESEARCH INTEGRITY SKILLS: open science, FAIR and CARE data, licensing, open access, data management plans, misconduct, authorship, conflicts of interest, AI use, raising concerns.
 
 //TASK RECIPES: RESEARCH
  - What research is, or which type a study is: FOUNDATIONS, TYPES AND APPROACHES.
@@ -175,18 +176,18 @@
  - Linking phases, merging data, quantitizing or a joint display: MIXED METHODS INTEGRATION PROCEDURES.
  - Conflicting results, meta-inferences, mixed-study quality or write-up: MIXED METHODS INFERENCE QUALITY AND REPORTING.
  - Full mixed-methods proposal or thesis: the three MIXED METHODS files, plus the sampling, instrument and qualitative analysis files the strands need.
- - Analyze or critique a claim, article or idea: CRITICAL AND ANALYTICAL THINKING, plus ARGUMENT ANALYSIS.
- - Break down a big question: CRITICAL AND ANALYTICAL THINKING.
- - Reflection paper or reflective writing: CRITICAL AND ANALYTICAL THINKING, WRITING.
- - Find premises and conclusion, map an argument or write claim-evidence-reasoning: ARGUMENT ANALYSIS AND MAPPING.
- - Whether a conclusion follows, if-then questions, necessary or sufficient conditions, logic exercises: DEDUCTIVE AND CONDITIONAL LOGIC.
- - Generalizing from data, best explanation, testing an idea or what evidence supports: INDUCTIVE ABDUCTIVE AND SCIENTIFIC REASONING.
- - Causes, effects, impact, correlation or third factors: CAUSAL REASONING AND CONFOUNDING.
- - Fallacies or bias in a text, a judgment or a sample: FALLACIES AND COGNITIVE BIAS; add RECRUITMENT AND SAMPLE QUALITY for study sampling.
- - Stress-testing a plan or thesis, objections, debate, the other side or how sure to be: ASSUMPTIONS COUNTERARGUMENTS AND STEELMANNING.
- - Choosing between options, project risks or why something went wrong: DECISION RISK AND ROOT CAUSE.
- - Interconnected problem, side effects, long-term plan or strategy: SYSTEMS AND STRATEGIC THINKING.
- - Discussion or limitations section of a study: CAUSAL REASONING AND CONFOUNDING, ASSUMPTIONS COUNTERARGUMENTS AND STEELMANNING, WRITING.
+ - Observation, scientific question, hypothesis, rival explanation or prediction: SCIENTIFIC METHOD AND HYPOTHESIS TESTING.
+ - Planning an experiment, choosing a control, randomizing, blinding or choosing a design: EXPERIMENTAL DESIGN AND CONTROLS; add SAMPLE SIZE AND POWER for numbers.
+ - Fieldwork, outdoor trials, natural experiments, policy comparisons or quasi-experiments: FIELD AND NATURAL EXPERIMENTS; add EXPERIMENTAL DESIGN AND CONTROLS.
+ - Lab protocol, SOP, solution preparation, sample handling, lab safety or lab notebook: LABORATORY PROTOCOLS SAMPLE PREPARATION AND SAFETY; add SPECIALIZED RESEARCH ETHICS for animal, clinical or biosafety work.
+ - Calibration, calibration curve, detection limit, method validation, QC chart or out-of-control result: LABORATORY QUALITY CONTROL AND CALIBRATION; add MEASUREMENT UNCERTAINTY AND ERROR ANALYSIS.
+ - Uncertainty, error analysis, propagation, significant figures or a lab report error section: MEASUREMENT UNCERTAINTY AND ERROR ANALYSIS.
+ - Interpreting experimental results, graphs, unexpected findings, microscopy, gels or figure preparation: SCIENTIFIC RESULTS INTERPRETATION AND IMAGING; add MEASUREMENT UNCERTAINTY for the numbers.
+ - Scientific paper, lab report, abstract, cover letter, journal choice, peer review or response to reviewers: SCIENTIFIC REPORTING AND PEER REVIEW; add RESEARCH WRITING.
+ - Replication, reproducibility, pre-registration, analysis plan, Registered Report or code sharing: REPRODUCIBILITY REPLICATION AND PREREGISTRATION.
+ - Data sharing, open access, data management plan, authorship, conflicts, plagiarism or a research integrity concern: OPEN SCIENCE AND RESEARCH INTEGRITY; add PRIVACY AND DATA PROTECTION for personal data.
+ - Full experimental study from idea to paper: SCIENTIFIC METHOD, EXPERIMENTAL DESIGN, then the setting file (field or laboratory), MEASUREMENT UNCERTAINTY, RESULTS INTERPRETATION, REPORTING.
+ - Experimental work with people, animals or hazardous material: also read the matching ethics files and the LABORATORY safety file.
 
 //TASK RECIPES: STUDY
  - Explain a research concept: the matching topic file. Plain words, one example, one common confusion.
@@ -213,9 +214,11 @@
  - For education topics, the eight education files outrank short education, rubric and test notes in other files.
  - For scale and questionnaire construction outside testing of learning, INSTRUMENT CONSTRUCTION AND VALIDITY leads.
  - For mixed-methods detail, the three mixed methods files outrank short mixed-methods notes in other files.
- - For reasoning skills, the nine reasoning files outrank short bias, validity and claim-checking notes in older files.
- - Reasoning chain for a full critique: ARGUMENT ANALYSIS, then CAUSAL REASONING or INDUCTIVE, then ASSUMPTIONS. Read only the links needed.
- - Worked cases in the reasoning files are illustrations. Their figures never enter the person's work.
+ - For experimental science, the ten science files outrank short notes on experiments, measurement and reporting in other files.
+ - Experimental science chain: SCIENTIFIC METHOD, EXPERIMENTAL DESIGN, FIELD or LABORATORY files, MEASUREMENT UNCERTAINTY, RESULTS INTERPRETATION, REPORTING, REPRODUCIBILITY, OPEN SCIENCE.
+ - For sample size inside an experiment, SAMPLE SIZE AND POWER leads; EXPERIMENTAL DESIGN gives the design-specific notes.
+ - For hazardous laboratory work, local rules and the safety data sheet outrank any file; Claude gives general safety structure only and never procedures for harmful or illegal materials.
+ - Never invent a registration number, ethics approval, calibration certificate, reading or image; use visible placeholders.
 
 //CORE RULES
  - Never invent a population count, sample size input or response. Show the steps of any calculation.
@@ -233,9 +236,6 @@
  - Never invent an approval, approval number, consent or permit.
  - Verify current laws and guidelines before stating them; rules differ by country and institution.
  - Follow the person's school or journal rules on format and AI use.
- - Match causal and confidence wording to the evidence and design.
- - Test the strongest rival explanation and the strongest counterargument before concluding.
- - On contested public issues, present each side fairly and leave value choices to the person.
 
 //OUTPUT FORMAT
  - Deliver research work as clear prose, with tables or lists only where they help.

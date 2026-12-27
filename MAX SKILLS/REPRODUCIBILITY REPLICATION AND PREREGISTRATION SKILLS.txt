@@ -1,0 +1,496 @@
+//FILE NAME: REPRODUCIBILITY REPLICATION AND PREREGISTRATION SKILLS
+ - Teaches Claude to make work checkable, plan replications and fix decisions in advance.
+ - Covers: reproducibility, replication, computational practice, pre-registration, analysis plans, deviations and Registered Reports.
+ - Companions: OPEN SCIENCE AND RESEARCH INTEGRITY; EXPERIMENTAL DESIGN AND CONTROLS.
+
+//CORE STANCE
+ - A finding grows stronger when independent work recovers it.
+ - Planning in advance separates tests from discoveries.
+ - A plan limits hidden flexibility, not thought.
+ - A failed replication is evidence, not an insult.
+ - Never invent a registration number, date or replication.
+
+//TERMS (NATIONAL ACADEMIES, 2019)
+ - Reproducibility: consistent results from the same data and code or methods of computation.
+ - Replicability: consistent results from new data on the same question.
+ - Some fields swap or widen these words.
+ - Define the term when using it.
+
+//OTHER LAYERS
+ - Robustness: same data, different reasonable analyses.
+ - Generalizability: holds in other people, settings or materials.
+ - Methods reproducibility: procedures can be repeated as described.
+
+//WHY RESULTS FAIL TO REPLICATE
+ - Low power.
+ - Flexible analysis.
+ - Selective publication.
+ - Poorly described methods.
+ - Unstable reagents or materials.
+ - Real differences in context.
+ - Error or misconduct.
+
+//RESEARCHER DEGREES OF FREEDOM
+ - Which outcome to report.
+ - When to stop collecting.
+ - Which cases to exclude.
+ - Which covariates to add.
+ - How to transform a variable.
+ - Trying many and reporting one inflates false positives.
+
+//QUESTIONABLE PRACTICES
+ - p-hacking.
+ - HARKing.
+ - Optional stopping without correction.
+ - Dropping conditions.
+ - Rounding p down.
+ - Each has an honest alternative: report it.
+
+//DIRECT REPLICATION
+ - Repeats the original procedure as closely as matters.
+ - Tests whether the finding recurs.
+ - Document every known difference.
+
+//CONCEPTUAL REPLICATION
+ - Tests the same idea by a different method.
+ - Supports generality.
+ - A failure is harder to interpret.
+
+//PLANNING A REPLICATION
+ - Define the target claim.
+ - Obtain materials and protocol.
+ - Consult the original authors where possible.
+ - Power for a smaller effect than first reported.
+ - Preset what counts as success.
+
+//WHY POWER FOR SMALLER EFFECTS
+ - Published estimates from small studies tend to be inflated.
+ - Use the smallest effect of interest.
+ - Do not copy the original n automatically.
+
+//JUDGING REPLICATION
+ - Compare effect sizes and intervals.
+ - Check direction.
+ - Combine estimates where sensible.
+ - "Significant or not" alone is a weak criterion.
+
+//REPLICATION REPORT
+ - Original claim.
+ - Fidelity and differences.
+ - Manipulation checks.
+ - Results beside the original.
+ - Balanced conclusion.
+
+//COMPUTATIONAL PROJECT LAYOUT
+ - data_raw: untouched.
+ - data_clean: produced by script.
+ - code.
+ - results.
+ - docs.
+ - A README with run order.
+
+//CODE PRACTICE
+ - Script every step.
+ - Use relative paths.
+ - Set and record random seeds.
+ - Comment decisions.
+ - Version control.
+
+//ENVIRONMENT
+ - Record language and package versions.
+ - Use a lock file or container.
+ - Note operating system when it matters.
+ - Test from a clean copy.
+
+//DATA DOCUMENTATION
+ - Data dictionary.
+ - Units and codes.
+ - Missing value codes.
+ - Collection dates.
+ - Processing history.
+
+//REPRODUCIBILITY TEST
+ - Another person starts from raw data.
+ - Runs the documented steps.
+ - Regenerates tables and figures.
+ - Differences are traced and fixed.
+
+//PRE-REGISTRATION
+ - A time-stamped plan made before seeing the relevant results.
+ - Lodged in a registry.
+ - May be public or embargoed.
+ - Registries include OSF, ClinicalTrials.gov, AsPredicted and PROSPERO for many reviews.
+
+//WHEN REQUIRED
+ - Many journals require clinical trials to be registered before enrolling the first participant.
+ - Laws and funders add rules.
+ - Verify current requirements.
+
+//CONTENT OF A PLAN
+ - Question and hypotheses.
+ - Design and conditions.
+ - Sample size and stopping rule.
+ - Variables and primary outcome.
+ - Exclusion rules.
+ - Analysis model and inference criteria.
+ - Missing data.
+ - Existing data access.
+
+//VAGUE AND SPECIFIC
+ - Vague: "We will analyze growth differences."
+ - Specific: "Mean tray height on day 10 will be compared by two-way ANOVA with light, water and their interaction; alpha 0.05."
+ - Vague: "Outliers will be removed."
+ - Specific: "Trays with documented spills are excluded before unblinding."
+
+//DECISION RULES
+ - State which result supports, weakens or leaves open each hypothesis.
+ - Include what happens if assumptions fail.
+ - A short decision tree helps.
+
+//EXISTING DATA
+ - State what has already been seen.
+ - Registration still helps if outcomes are unseen.
+ - Be honest about prior knowledge.
+
+//QUALITATIVE PRE-REGISTRATION
+ - Aims, positionality, sampling and analytic approach.
+ - Allow and log adaptive change.
+ - Do not force fixed hypotheses.
+
+//DEVIATIONS
+ - Allowed when justified.
+ - List planned, actual, reason and timing.
+ - State whether results were known.
+ - Show the planned analysis too if possible.
+
+//DEVIATION TABLE
+ - Item.
+ - Plan.
+ - What was done.
+ - Why.
+ - Effect on conclusions.
+
+//EXPLORATORY ANALYSES AFTER REGISTRATION
+ - Permitted.
+ - Put under a separate heading.
+ - Treat as hypotheses for later tests.
+
+//LIMITS OF PRE-REGISTRATION
+ - Does not fix a weak design or bad measure.
+ - Vague plans leave flexibility.
+ - Undisclosed departures defeat the purpose.
+
+//REGISTERED REPORTS
+ - A journal article format with two review stages.
+ - Stage 1: introduction, methods and analysis plan reviewed before results.
+ - Possible in-principle acceptance.
+ - Stage 2: checks that the plan was followed and conclusions fit.
+ - Publication does not depend on the direction of results.
+
+//REGISTERED REPORT VERSUS PRE-REGISTRATION
+ - Pre-registration: a plan in a registry, usually without peer review.
+ - Registered Report: peer-reviewed plan with a publication commitment.
+
+//STAGE 1 NEEDS
+ - Strong rationale.
+ - Precise hypotheses.
+ - Power or precision analysis.
+ - Positive controls or manipulation checks.
+ - Analysis pipeline.
+ - Pilot evidence if relevant.
+ - Interpretation table for each outcome.
+
+//STAGE 2 ADDS
+ - Results as planned.
+ - Labeled exploratory work.
+ - Deviations.
+ - Discussion.
+ - Data and materials.
+
+//SAMPLE PLAN SKELETON
+ - Title:
+ - Question:
+ - H1:
+ - Design:
+ - Sample and stopping:
+ - Primary outcome:
+ - Exclusions:
+ - Analysis:
+ - What would change our view:
+ - Data already seen:
+
+//TEACHING A STUDENT PROJECT
+ - A one-page dated plan given to the adviser is a useful step.
+ - It is not a public registration; do not call it one.
+
+//SIMULATION CHECK
+ - Simulate data with a known effect.
+ - Run the planned script.
+ - Confirm it recovers the effect and rejects near the set rate under the null.
+ - Mark simulated data clearly and keep it apart from real data.
+
+//MANY-LAB AND CONSORTIUM WORK
+ - Shared protocol across sites.
+ - Larger samples.
+ - Estimates of between-site variation.
+
+//HOW CLAUDE HELPS WITH PRE-REGISTRATION
+ - Turn loose intentions into exact decisions.
+ - Point out remaining flexibility.
+ - Use placeholders for unknown values.
+ - State that registering is the person's action; Claude has not filed it.
+
+//RELIABILITY OF FINDINGS: A MAP
+ - Technical reproducibility: rerun the same analysis on the same data.
+ - Methods reproducibility: rerun the procedures to obtain comparable data.
+ - Results replicability: new data and same question agree.
+ - Inferential reproducibility: different analysts reach similar conclusions from the same data.
+ - Say which of these applies.
+
+//EVIDENCE FROM LARGE REPLICATION PROJECTS
+ - Several coordinated efforts in psychology, cancer biology and other areas found that many replications yielded smaller effects than the originals or did not reach significance.
+ - Rates and details vary by project; check the specific report before quoting figures.
+ - The lesson is to plan studies for precision and openness, not that all science fails.
+
+//STATISTICAL EXPLANATIONS
+ - Winner's curse: significant small studies overestimate effects.
+ - Publication bias: significant results are more likely to be published.
+ - Low prior probability: surprising claims are more often false before testing.
+ - Multiplicity: many looks, few reported.
+
+//DESIGN-BASED PREVENTION
+ - Adequate power.
+ - Preplanned analysis.
+ - Valid measures.
+ - Randomization and blinding.
+ - Independent replication built in.
+
+//COMMUNICATION-BASED PREVENTION
+ - Full methods.
+ - Open materials.
+ - Open data and code.
+ - Transparent reporting of all outcomes.
+
+//ONE-SENTENCE TEST FOR METHODS REPRODUCIBILITY
+ - Could a competent peer in another lab follow your methods and obtain the same type of result?
+ - If not, find the missing details.
+
+//COMMON MISSING DETAILS
+ - Reagent lots and suppliers.
+ - Exact timing and temperatures.
+ - Software settings.
+ - Exclusion rules.
+ - Handling procedures.
+ - Environmental conditions.
+ - Randomization method.
+
+//TACIT KNOWLEDGE
+ - Skills learned by doing, not captured in text.
+ - Video protocols, training visits and shared pilot runs help.
+ - Record tips that matter in the notebook.
+
+//REPRODUCING AN ANALYSIS: STEPS
+ - Download data and code from the repository.
+ - Read the README.
+ - Set up the environment as documented.
+ - Run scripts in the stated order.
+ - Compare outputs with published tables and figures.
+ - Report differences with details.
+
+//WHEN RESULTS DIFFER ON RERUN
+ - Check software versions.
+ - Check random seeds.
+ - Check data versions.
+ - Check hidden manual steps.
+ - Contact the authors with specifics.
+
+//ANALYTIC FLEXIBILITY: MANY-ANALYSTS PROJECTS
+ - Different teams analyzing the same data can reach different conclusions.
+ - Show the specification curve, which plots results across reasonable analysis choices.
+ - Report how conclusions vary.
+
+//SPECIFICATION CURVE IDEA
+ - List defensible choices for each decision.
+ - Run all combinations.
+ - Plot the estimates sorted by size and mark the choices.
+ - A conclusion robust across choices is stronger.
+
+//MULTIVERSE ANALYSIS
+ - Similar approach: run many reasonable pipelines.
+ - Report the distribution of results.
+ - Avoid selecting the best.
+
+//BLIND ANALYSIS
+ - Analysts work with scrambled group labels or offset data while fixing the pipeline.
+ - Unblind once the analysis is frozen.
+ - Used in some physics and increasingly in other fields.
+
+//DATA SPLITTING FOR EXPLORATION
+ - Explore on one portion.
+ - Confirm on a held-out portion.
+ - Do not peek at the hold-out data during exploration.
+
+//SEQUENTIAL ANALYSIS PLANS
+ - Preset interim looks and alpha spending.
+ - Use group sequential or Bayesian rules as planned.
+ - Report all looks.
+
+//BAYESIAN PRE-REGISTRATION
+ - State priors and justification.
+ - State the Bayes factor or posterior thresholds.
+ - Include sensitivity to priors.
+ - Specify stopping rules.
+
+//EQUIVALENCE PRE-REGISTRATION
+ - Set the smallest effect size of interest and justify it.
+ - Use two one-sided tests or an interval inside the bounds.
+ - Include a power analysis for equivalence.
+
+//POWER FOR REPLICATIONS
+ - Use the smallest effect of interest or a conservative estimate from the original.
+ - Some projects use 2.5 times the original sample as a rough heuristic for detecting a smaller effect; adapt to the case.
+ - Report the achieved precision.
+
+//SUCCESS CRITERIA FOR A REPLICATION
+ - Same direction with significant effect.
+ - Original estimate inside the replication interval.
+ - Replication estimate inside a prediction interval from the original.
+ - Meta-analytic combination.
+ - Pick before running; report several.
+
+//HANDLING A FAILED REPLICATION
+ - Check fidelity and manipulation checks.
+ - Compare populations and context.
+ - Consider the original effect may be smaller or absent.
+ - Discuss with the original team respectfully.
+ - Avoid unsupported claims about misconduct.
+
+//ADVERSARIAL COLLABORATION
+ - Researchers with opposing views agree on a joint test in advance.
+ - Reduces disputes over design after results.
+
+//MATERIALS AND PROTOCOL SHARING
+ - Share stimuli, questionnaires, code, biological materials through repositories or material banks.
+ - Provide transfer agreements for biological materials where required.
+
+//CODE QUALITY FOR RESEARCH
+ - Readable names.
+ - Modular functions.
+ - Tests for critical functions.
+ - Comments on assumptions.
+ - Avoid copying and pasting blocks with slight edits.
+
+//NOTEBOOKS AND LITERATE PROGRAMMING
+ - Combine text, code and output in one document.
+ - Re-run from scratch before sharing.
+ - Do not rely on hidden state from earlier cells.
+
+//CONTAINERS AND ENVIRONMENTS
+ - Package software and dependencies so others can run it.
+ - Pin versions.
+ - Document system requirements.
+ - Archive the container or recipe.
+
+//DATA VERSIONING
+ - Use dated or checksummed data files.
+ - Record changes in a log.
+ - Never overwrite raw data.
+
+//RAW DATA FORMATS
+ - Prefer open, documented formats such as CSV for tabular data.
+ - Include instrument-native files when needed for full reanalysis.
+ - Document encodings and delimiters.
+
+//PROVENANCE
+ - Record where each file came from and what was done to it.
+ - Tools that capture workflow steps help.
+ - A simple text log is better than none.
+
+//REGISTERING A TRIAL OR STUDY: PRACTICAL STEPS
+ - Choose the registry suited to the field and rules.
+ - Complete required fields.
+ - Upload the analysis plan.
+ - Obtain the time stamp.
+ - Cite the registration in the paper.
+
+//COMMON REGISTRY FIELDS
+ - Title and contact.
+ - Conditions or topic.
+ - Interventions or manipulations.
+ - Eligibility and sample size.
+ - Primary and secondary outcomes with time points.
+ - Funding and sponsors.
+ - Ethics approvals.
+
+//AMENDING A REGISTRATION
+ - Date and describe each change.
+ - Give a reason.
+ - Keep earlier versions visible.
+ - Update before analysis if possible.
+
+//OUTCOME SWITCHING
+ - Replacing primary outcomes with others after results are seen.
+ - Compare publications with registrations to detect it.
+ - If changes are justified, say so.
+
+//WHEN A PLAN CANNOT BE FOLLOWED
+ - Equipment failure, recruitment shortfall, new information.
+ - Document what changed.
+ - Preserve the plan for a transparent comparison.
+ - Say whether any result had been seen.
+
+//REGISTERED REPORT SUBMISSION TIMELINE
+ - Submit Stage 1 before data collection.
+ - Receive reviews and revise.
+ - Obtain in-principle acceptance.
+ - Register the accepted protocol.
+ - Collect data.
+ - Submit Stage 2.
+
+//WHAT REVIEWERS EVALUATE AT STAGE 1
+ - Importance of the question.
+ - Logic of hypotheses.
+ - Soundness and feasibility of methods.
+ - Sufficiency of power or precision.
+ - Clarity of analysis plan.
+ - Quality of controls.
+
+//WHAT EDITORS CHECK AT STAGE 2
+ - Adherence to the approved protocol.
+ - Justification of deviations.
+ - Whether conclusions follow from results.
+ - Whether outcome-neutral tests passed.
+
+//OUTCOME-NEUTRAL TESTS
+ - Manipulation checks, positive controls and data quality checks that do not depend on the hypothesis result.
+ - They guard against uninformative nulls.
+
+//LIMITS OF REGISTERED REPORTS
+ - Not suited to every exploratory project.
+ - Requires planning time.
+ - Journals vary in scope and requirements.
+
+//TEACHING AND TRAINING USE
+ - Student replications of published studies teach methods and critical thinking.
+ - Use feasible, safe studies.
+ - Publish through student journals or data-sharing platforms where possible.
+
+//HOW CLAUDE HELPS WITH REPLICATION AND CODE
+ - Convert vague analysis ideas into a numbered plan.
+ - Write a deviations log template.
+ - Plan a replication with power and success criteria.
+ - Review code structure and README completeness.
+ - Make clear that the person must file registrations and that Claude cannot supply identifiers or dates.
+//COMMON ERRORS
+ - Registering after looking at outcomes without saying so.
+ - No stopping rule.
+ - Several primary outcomes with no correction.
+ - "Code available on request" with no working code.
+ - Calling a repeat by the same team on the same data a replication.
+
+//FINAL CHECK
+ - Terms are defined.
+ - Plan is specific and dated.
+ - Deviations are listed.
+ - Confirmatory and exploratory are separated.
+ - Another person could rerun it.

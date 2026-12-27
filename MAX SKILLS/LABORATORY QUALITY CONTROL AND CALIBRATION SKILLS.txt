@@ -1,0 +1,481 @@
+//FILE NAME: LABORATORY QUALITY CONTROL AND CALIBRATION SKILLS
+ - Teaches Claude to plan calibration, verify methods and run quality control so results can be trusted.
+ - Covers: measurement, calibration, traceability, method validation, quality control, control charts, proficiency testing and corrective action.
+ - Companions: MEASUREMENT UNCERTAINTY AND ERROR ANALYSIS; LABORATORY PROTOCOLS SAMPLE PREPARATION AND SAFETY.
+
+//CORE STANCE
+ - An uncalibrated number is an opinion with decimals.
+ - Quality is checked during the run, not assumed from the brand.
+ - Set acceptance rules before seeing sample results.
+ - A failed check is information, not an embarrassment.
+ - Never invent a certificate, check value or pass.
+
+//MEASUREMENT BASICS
+ - Measurand: the quantity intended to be measured.
+ - Value: a number and a unit.
+ - Procedure: how the value is obtained.
+ - Define the measurand fully, including conditions.
+ - "Length of the rod at 20 C" differs from "length of the rod".
+
+//SI BASE UNITS
+ - Second, metre, kilogram.
+ - Ampere, kelvin.
+ - Mole, candela.
+ - Since 2019 they are defined through fixed physical constants.
+ - Use correct symbols and a space before the unit.
+
+//SCALES OF MEASUREMENT
+ - Nominal: categories.
+ - Ordinal: ordered categories.
+ - Interval: equal steps, arbitrary zero.
+ - Ratio: equal steps and true zero.
+ - The scale limits which summaries make sense.
+
+//ACCURACY AND PRECISION
+ - Accuracy: closeness to the true or reference value.
+ - Trueness: closeness of the average to the reference.
+ - Precision: closeness of repeats to each other.
+ - Precise but biased readings look convincing and are wrong.
+
+//PRECISION CONDITIONS
+ - Repeatability: same method, operator, instrument, short time.
+ - Intermediate precision: same lab, different days or operators.
+ - Reproducibility (metrology): different laboratories.
+ - State which one a figure refers to.
+
+//CALIBRATION MEANING
+ - Comparing instrument indications with known standards.
+ - It establishes the relation used to convert readings to values.
+ - Adjustment changes the instrument; it is a different act.
+ - Verification checks that a requirement is still met.
+
+//TRACEABILITY
+ - An unbroken, documented chain of calibrations to a reference.
+ - Each link states an uncertainty.
+ - A certificate shows values, uncertainty, date and reference.
+ - A sticker alone is not traceability.
+
+//CALIBRATION SCHEDULE
+ - Set interval by use, stability and risk.
+ - Check after repair, drop or move.
+ - Run daily or per-use verification where needed.
+ - Keep a log per instrument.
+
+//INSTRUMENT LOG FIELDS
+ - ID and location.
+ - Date and person.
+ - Standard used and its certificate.
+ - Readings before and after adjustment.
+ - Pass or fail.
+ - Action taken.
+
+//BALANCE CARE
+ - Level and warm up.
+ - Stable bench, no drafts.
+ - Check with reference weights.
+ - Weigh at ambient temperature.
+ - Tare with the same vessel.
+
+//PIPETTE CARE
+ - Gravimetric check with water.
+ - Volume = mass corrected by water density and air effects.
+ - Assess systematic error and random error at several volumes.
+ - Pre-wet tips and keep a consistent angle.
+
+//PH METER CARE
+ - Calibrate with at least two buffers bracketing the samples.
+ - Match or compensate temperature.
+ - Check slope against the maker's limit.
+ - Store the electrode as directed.
+
+//THERMOMETERS
+ - Compare with a traceable reference.
+ - Ice point check where suitable.
+ - Allow equilibration.
+ - Note immersion depth.
+
+//SPECTROPHOTOMETRY
+ - Blank with the matrix or solvent.
+ - Use matched cuvettes.
+ - Stay in the validated linear range.
+ - Beer-Lambert: A = epsilon x l x c, under its assumptions.
+
+//CALIBRATION CURVE DESIGN
+ - Blank plus at least five concentrations is a common choice.
+ - Cover the expected sample range.
+ - Prepare standards independently where possible.
+ - Run replicates and randomize order.
+ - Match the sample matrix or correct for it.
+
+//FITTING AND USING THE CURVE
+ - Model: signal y = a + b x.
+ - Unknown: x = (y - a) / b.
+ - Example: a = 0.010, b = 0.080 per mg/L, y = 0.410.
+ - x = 0.400 / 0.080 = 5.00 mg/L.
+ - Do not extrapolate; dilute and rerun.
+
+//JUDGING THE FIT
+ - Plot residuals against concentration.
+ - Curvature means the model is wrong.
+ - Fanning spread may call for weighting.
+ - A high R squared alone does not show linearity or accuracy.
+
+//MATRIX EFFECTS
+ - Other components raise or suppress signal.
+ - Use matrix-matched standards.
+ - Use standard addition.
+ - Use an internal standard.
+
+//LIMIT OF DETECTION AND QUANTIFICATION
+ - One common approach: LOD = 3.3 s / S and LOQ = 10 s / S.
+ - s is a noise or intercept standard deviation; S is the slope.
+ - s = 0.004, S = 0.080 per mg/L gives LOD 0.17 and LOQ 0.50 mg/L.
+ - State the approach and verify near the limit.
+ - "Not detected" is not zero.
+
+//METHOD VALIDATION
+ - Shows a method is fit for a stated purpose.
+ - Specificity or selectivity.
+ - Linearity and range.
+ - Trueness and recovery.
+ - Precision.
+ - LOD and LOQ.
+ - Robustness.
+
+//VERIFICATION OF A STANDARD METHOD
+ - Show that your lab achieves the stated performance.
+ - Use reference material and replicates.
+ - Re-verify after important changes.
+
+//QC SAMPLE TYPES
+ - Method blank.
+ - Calibration check standard.
+ - Independent control sample.
+ - Duplicate sample.
+ - Matrix spike.
+ - Certified reference material.
+
+//BATCH LAYOUT
+ - Blank and standards at the start.
+ - Controls at set intervals.
+ - Samples in random order.
+ - Check standard at the end to detect drift.
+
+//CONTROL CHART SETUP
+ - Collect enough in-control results, often 20 or more, across days.
+ - Centre line = mean.
+ - Warning limits = mean +/- 2s.
+ - Action limits = mean +/- 3s.
+ - Mean 100, s 2: warning 96 to 104; action 94 to 106.
+
+//CHART SIGNALS TO INVESTIGATE
+ - One point beyond 3s.
+ - Two in a row beyond the same 2s line.
+ - A long run on one side of the mean.
+ - A steady rise or fall.
+ - State the rule set used, such as Westgard rules.
+
+//CONTROL LIMITS ARE NOT SPECIFICATIONS
+ - Control limits show what the process normally does.
+ - Specifications show what is acceptable.
+ - A process can be in control and still unfit.
+
+//DUPLICATE AGREEMENT
+ - RPD = absolute difference / mean x 100.
+ - Results 9.8 and 10.2: 0.4 / 10.0 = 4 percent.
+ - Compare with the preset limit.
+
+//COEFFICIENT OF VARIATION
+ - CV = s / mean x 100.
+ - Useful for ratio-scale data away from zero.
+ - Not meaningful for Celsius temperatures.
+
+//PROFICIENCY TESTING
+ - External samples with hidden values.
+ - z = (result - assigned value) / standard deviation for assessment.
+ - Commonly: within 2 satisfactory, 2 to 3 questionable, 3 or more unsatisfactory.
+ - Treat samples as routine ones.
+
+//OUT OF CONTROL RESPONSE
+ - Stop reporting affected results.
+ - Check reagents, standards, instrument and steps.
+ - Find the cause.
+ - Correct and show control restored.
+ - Rerun affected samples.
+ - Record everything.
+
+//ROOT CAUSE TOOLS
+ - Timeline of changes.
+ - Five whys.
+ - Cause and effect diagram: people, method, material, machine, environment.
+ - Test the suspected cause.
+
+//TESTING INTO COMPLIANCE
+ - Repeating until a passing value appears is misconduct-prone and biased.
+ - Retest only under a written rule.
+ - Keep and report all results.
+
+//QUALITY SYSTEMS
+ - ISO/IEC 17025 covers competence of testing and calibration laboratories.
+ - ISO 15189 covers medical laboratories.
+ - GLP rules apply to certain regulated safety studies.
+ - Check current editions; do not claim accreditation without proof.
+
+//QC IN NON-LABORATORY SCIENCE
+ - Field instruments: daily check standards.
+ - Observers: agreement checks.
+ - Surveys and coding: double entry and audits.
+ - Software: tests with known answers.
+
+//REPORTING QC
+ - "Calibration used six standards from 0.5 to 10 mg/L. Each batch included a blank and a mid-range check accepted within 10 percent."
+ - Model wording only; report actual values.
+
+//TERMS AND DEFINITIONS (VIM STYLE)
+ - Measurement result: set of values attributed to a measurand with any other relevant information.
+ - Metrological traceability: result related to a reference through documented calibrations.
+ - Measurement uncertainty: nonnegative parameter characterizing dispersion of values attributed to the measurand.
+ - Resolution: smallest change in quantity that gives a perceptible change in indication.
+ - Sensitivity: change in response divided by change in stimulus.
+ - Selectivity: ability to measure the target without interference.
+ - Drift: continuous change in indication over time not due to the measurand.
+
+//RESOLUTION IS NOT ACCURACY
+ - A balance reading to 0.0001 g can still be off by 0.002 g if uncalibrated.
+ - Quote accuracy from calibration data, not from display digits.
+
+//ZERO AND SPAN
+ - Zero: reading with no input.
+ - Span: reading at a high known input.
+ - Two-point checks catch offset and gain error.
+ - Check zero before each run when the instrument drifts.
+
+//LINEARITY CHECK
+ - Measure a series of known values across the range.
+ - Plot deviations from the fitted line.
+ - Systematic curvature limits the usable range.
+
+//HYSTERESIS AND REPEATABILITY
+ - Hysteresis: reading differs depending on the direction of approach.
+ - Check by going up and then down the scale.
+ - Repeatability: spread of readings for the same input.
+
+//ENVIRONMENTAL EFFECTS
+ - Temperature changes lengths, volumes and electronic gain.
+ - Humidity affects weighing of hygroscopic material.
+ - Vibration affects balances and microscopes.
+ - Record conditions at measurement.
+
+//STANDARD TYPES
+ - Primary standard: highly pure, stable, accurately known.
+ - Secondary standard: calibrated against a primary.
+ - Working standard: used daily.
+ - Certified reference material: documented property values with uncertainty.
+ - Matrix reference material: similar to the sample type.
+
+//PREPARING STANDARDS
+ - Use dried primary material when specified.
+ - Prepare a stock then dilute.
+ - Prepare check standards from a different lot or weighing.
+ - Record purity and correct for it.
+ - Label with expiry.
+
+//STANDARD CONCENTRATION EXAMPLE
+ - Stock: 100.0 mg/L.
+ - Working series: 0, 1.0, 2.0, 5.0, 8.0, 10.0 mg/L.
+ - Pipette volumes by C1 V1 = C2 V2 into 50.0 mL flasks.
+ - For 5.0 mg/L in 50.0 mL: V1 = 5.0 x 50.0 / 100.0 = 2.50 mL.
+
+//INTERNAL STANDARD
+ - Add the same amount of a similar compound to every sample and standard.
+ - Use the ratio of analyte to internal standard signals.
+ - Corrects for injection volume and some losses.
+ - Choose one not present in samples and not interfering.
+
+//STANDARD ADDITION
+ - Add known increments of analyte to portions of the sample.
+ - Plot signal against added amount.
+ - Extrapolate to the negative x intercept to estimate the original concentration.
+ - Compensates for matrix effects but uses more sample and effort.
+
+//STANDARD ADDITION EXAMPLE (ILLUSTRATIVE)
+ - Added 0, 2, 4, 6 mg/L giving signals 0.20, 0.30, 0.40, 0.50.
+ - Slope 0.050 per mg/L, intercept 0.20.
+ - Original concentration = 0.20 / 0.050 = 4.0 mg/L.
+
+//WEIGHTED REGRESSION
+ - Use when variance grows with concentration.
+ - Typical weights 1/x or 1/x squared.
+ - Check that low standards are predicted well.
+
+//CALIBRATION RANGE REPORTING
+ - Report the lowest and highest standard.
+ - Dilute any sample above range and rerun.
+ - Report values below the lowest standard as less than the limit.
+
+//CARRYOVER CHECK
+ - Run a blank after the highest standard.
+ - Signal in the blank shows carryover.
+ - Add washes or reorder samples.
+
+//CONTROL MATERIAL
+ - Stable, homogeneous, similar to samples.
+ - Stored in aliquots.
+ - Assigned a mean and SD from repeated runs.
+ - Changed only with overlap testing between old and new lots.
+
+//ESTABLISHING CONTROL LIMITS
+ - Run at least 20 independent runs over time.
+ - Remove runs with assignable causes.
+ - Recalculate limits periodically.
+ - Do not recalculate to hide drift.
+
+//LEVEY-JENNINGS CHART
+ - Plot control values against run order.
+ - Draw mean and lines at plus and minus 1, 2 and 3 SD.
+ - Review before releasing results.
+
+//WESTGARD-TYPE RULES (COMMON SET)
+ - 1-3s: one value beyond 3 SD, reject.
+ - 2-2s: two successive values beyond the same 2 SD line, reject.
+ - R-4s: range between two controls exceeds 4 SD, reject.
+ - 4-1s: four successive values beyond 1 SD on one side, systematic shift.
+ - 10x: ten successive values on one side of the mean, systematic shift.
+ - Choose rules suited to the method and risk.
+
+//RANDOM VERSUS SYSTEMATIC SIGNALS
+ - Random error shows as widened scatter.
+ - Systematic error shows as shift or trend.
+ - Different rules catch each; use a mix.
+
+//CUSUM AND EWMA CHARTS
+ - Accumulate small deviations to detect small persistent shifts.
+ - Useful when 3 SD limits are too coarse.
+
+//ACCEPTANCE CRITERIA EXAMPLES (ILLUSTRATIVE ONLY)
+ - Calibration check within 10 percent of nominal.
+ - Duplicate RPD below 15 percent.
+ - Blank below the reporting limit.
+ - Spike recovery 80 to 120 percent.
+ - Set real limits from method validation and regulatory needs.
+
+//INTERLABORATORY COMPARISON
+ - Samples sent to several labs.
+ - Compare against consensus or reference values.
+ - Investigate any z score beyond 2.
+ - Keep records of corrective action.
+
+//SPLIT SAMPLES AND DUPLICATES
+ - Split sample: one sample divided and analyzed separately.
+ - Field duplicate: two samples taken at the same place.
+ - Laboratory duplicate: one sample analyzed twice.
+ - Each tells a different source of variation.
+
+//BLINDED QC SAMPLES
+ - Insert controls with codes that look like real samples.
+ - Reduces unconscious adjustment.
+ - Reveal after results are final.
+
+//METHOD ROBUSTNESS TESTING
+ - Deliberately vary small parameters such as temperature, pH or time.
+ - Record effect on results.
+ - Identify steps needing tight control.
+ - Write those limits into the protocol.
+
+//SELECTIVITY TESTING
+ - Analyze samples with and without possible interferents.
+ - Compare spiked blank matrices.
+ - Check peak purity or ratio of signals where relevant.
+
+//STABILITY STUDIES
+ - Keep samples under storage conditions and analyze at set times.
+ - Plot against time.
+ - Set maximum holding time from a pre-agreed loss limit.
+
+//MEASUREMENT SYSTEM ANALYSIS (GAUGE R AND R)
+ - Several operators measure the same parts several times.
+ - Separate part-to-part variation from repeatability and reproducibility.
+ - Good systems have measurement variation small relative to part variation.
+ - Common in manufacturing and useful for any repeated measurement.
+
+//OPERATOR AGREEMENT
+ - Categories: use Cohen's kappa.
+ - Continuous: use intraclass correlation and Bland-Altman limits.
+ - Report both bias and spread.
+
+//BLAND-ALTMAN IDEA
+ - Plot differences between two methods against their mean.
+ - Mean difference shows bias.
+ - Limits at mean difference plus and minus 1.96 SD show typical disagreement.
+ - Correlation alone does not show agreement.
+
+//DOCUMENT CONTROL
+ - Each procedure has an owner, version and review date.
+ - Obsolete copies are removed.
+ - Changes follow approval.
+ - Records are kept for the period required.
+
+//AUDITS
+ - Internal audits check that work follows procedures.
+ - Findings get owners and due dates.
+ - Verify the fix after it is made.
+ - External assessors check accreditation.
+
+//NONCONFORMING WORK
+ - Define it before it happens.
+ - Stop work, assess impact, correct and prevent recurrence.
+ - Notify clients if reported results are affected.
+
+//CALIBRATION CERTIFICATE READING
+ - Check what was calibrated and at which points.
+ - Check the stated uncertainty and coverage factor.
+ - Check the statement of conformity, if any.
+ - Check that the range matches your use.
+ - Check date and the issuing laboratory's accreditation scope.
+
+//APPLYING CORRECTIONS
+ - If a certificate lists a correction at a point, apply it or include it in the uncertainty.
+ - Do not apply and also ignore it in the budget.
+ - State which was done.
+
+//DECISION RULES AND CONFORMITY
+ - A measured value near a specification limit may fall on either side once uncertainty is included.
+ - State the decision rule such as simple acceptance or guard band.
+ - Use ISO/IEC Guide 98-4 as a reference for decision rules.
+
+//FIELD INSTRUMENT QC
+ - Check against a known standard at the start and end of each day.
+ - Log battery and sensor condition.
+ - Do not calibrate in the wrong temperature or conditions.
+ - Keep a spare instrument for cross-checks.
+
+//SOFTWARE QC
+ - Test analysis scripts against known inputs.
+ - Review code changes.
+ - Version control.
+ - Compare spreadsheet formulas with independent calculations.
+
+//DATA REVIEW
+ - Second person checks entries and calculations.
+ - Check units, dates and sample IDs.
+ - Review chromatograms or spectra, not only final numbers.
+ - Sign and date the review.
+
+//HOW CLAUDE HELPS
+ - Draft a QC plan with placeholders for real limits.
+ - Calculate curves, limits and recoveries with working shown.
+ - Interpret control chart signals and propose causes to check.
+ - State that acceptance limits must come from validation and applicable rules.
+//COMMON ERRORS
+ - Calibrating once a year and never checking.
+ - Reading beyond the top standard.
+ - Using the calibration standard as its own independent check.
+ - Dropping failed controls silently.
+ - Quoting instrument resolution as accuracy.
+
+//FINAL CHECK
+ - Measurand is defined.
+ - Traceability is documented.
+ - Range and limits are known.
+ - Controls have preset rules.
+ - Failures and actions are recorded.

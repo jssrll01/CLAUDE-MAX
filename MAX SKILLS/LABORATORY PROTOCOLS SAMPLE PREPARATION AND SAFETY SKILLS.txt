@@ -1,0 +1,493 @@
+//FILE NAME: LABORATORY PROTOCOLS SAMPLE PREPARATION AND SAFETY SKILLS
+ - Teaches Claude to write usable protocols, plan sample handling and build safety into laboratory work.
+ - Covers: laboratory protocols, protocol documentation, sample preparation, chain of custody, laboratory safety, waste and notebooks.
+ - Companions: LABORATORY QUALITY CONTROL AND CALIBRATION; MEASUREMENT UNCERTAINTY AND ERROR ANALYSIS.
+
+//CORE STANCE
+ - A protocol is good when a trained stranger can follow it and get the same result.
+ - Safety is part of the method, not an appendix.
+ - Record what happened, not what should have happened.
+ - Local rules and the safety data sheet outrank general advice.
+ - Never invent a quantity, hazard class or approval.
+ - Do not supply procedures for dangerous or prohibited materials.
+
+//PROTOCOL VERSUS RELATED DOCUMENTS
+ - Research protocol: the study plan.
+ - Laboratory protocol: how to do one procedure.
+ - SOP: the approved, controlled version used by a lab.
+ - Notebook entry: what was done on a given day.
+ - Report: what was found.
+
+//PROTOCOL HEADER
+ - Title and ID.
+ - Version, date and author.
+ - Reviewer or approver.
+ - Change history.
+ - Status: draft, active or retired.
+
+//PROTOCOL BODY
+ - Purpose and scope.
+ - Principle in two or three lines.
+ - Hazards and controls.
+ - Materials with grade and supplier field.
+ - Equipment with settings.
+ - Preparation of solutions.
+ - Numbered steps.
+ - Controls and acceptance criteria.
+ - Calculations.
+ - Troubleshooting.
+ - Waste disposal.
+ - References actually used.
+
+//WRITING STEPS
+ - One action per step.
+ - Start with a verb.
+ - Give quantity, unit and tolerance.
+ - Give temperature, time and speed.
+ - Put warnings before the step they apply to.
+ - Mark safe stopping points.
+
+//VAGUE AND CLEAR
+ - Vague: "Spin the sample."
+ - Clear: "Centrifuge at 3,000 x g for 10 min at 4 C."
+ - Use g-force, because rpm depends on rotor radius.
+ - Vague: "Add some buffer."
+ - Clear: "Add 500 uL of buffer B by pipette."
+
+//SOLUTION CALCULATIONS
+ - Mass (g) = molarity x volume (L) x molar mass.
+ - 0.100 M NaCl, 250 mL: 0.100 x 0.250 x 58.44 = 1.46 g.
+ - Dissolve in less water, then make up to final volume.
+
+//DILUTION
+ - C1 V1 = C2 V2.
+ - 10 mL of 1.0 mg/L from 100 mg/L stock: V1 = 0.10 mL.
+ - Serial dilutions carry error forward.
+ - Record dilution factor for back-calculation.
+
+//LABELING SOLUTIONS
+ - Name and concentration.
+ - Solvent.
+ - Hazard marking.
+ - Preparer and date.
+ - Expiry or discard date.
+ - Lot or notebook reference.
+
+//PROTOCOL DEVELOPMENT
+ - Draft from a validated source.
+ - Dry run without hazardous material.
+ - Pilot with controls.
+ - Ask a second person to follow it.
+ - Fix unclear steps and release a version.
+
+//CHANGE CONTROL
+ - Never edit silently.
+ - State what changed and why.
+ - Date and approve.
+ - Keep old versions retrievable.
+ - Link data to the version used.
+
+//DEVIATIONS
+ - Record step, what happened, time and person.
+ - Judge effect on results.
+ - Decide before seeing outcomes whether to exclude.
+ - Report material deviations.
+
+//SAMPLE PLAN
+ - What is the sample meant to represent?
+ - How many, from where, when?
+ - What container and preservative?
+ - What storage and maximum holding time?
+ - What could change the analyte?
+
+//REPRESENTATIVE SAMPLING
+ - Mix heterogeneous material before subsampling where valid.
+ - Take several increments for solids.
+ - Avoid taking only the easy top layer.
+ - A precise analysis of a poor sample is still wrong.
+
+//SAMPLE IDENTIFICATION
+ - Unique code.
+ - Never rely on position alone.
+ - Label container, not only lid.
+ - Keep the code key separate when blinding or privacy requires it.
+
+//COMMON PREPARATION OPERATIONS
+ - Homogenizing.
+ - Weighing and drying.
+ - Extraction.
+ - Filtration and centrifugation.
+ - Dilution and concentration.
+ - Fixing, sectioning and staining for microscopy.
+
+//CONTAMINATION CONTROL
+ - Clean surfaces and tools between samples.
+ - Change tips for each sample.
+ - Work from low to high concentration.
+ - Separate clean preparation from amplified products.
+ - Run field, process and reagent blanks.
+
+//STABILITY AND LOSSES
+ - Note light, heat, oxygen and microbial change.
+ - Limit freeze-thaw cycles and count them.
+ - Estimate recovery with spiked samples.
+ - Recovery (%) = (spiked result - unspiked) / amount added x 100.
+ - Example: (14.6 - 5.0) / 10.0 = 96 percent.
+
+//CHAIN OF CUSTODY
+ - Who collected, moved, received and stored each sample.
+ - Date and time of each transfer.
+ - Condition on receipt.
+ - Essential in forensic, regulated and clinical work.
+
+//BIOLOGICAL AND HUMAN SAMPLES
+ - Consent and ethics approval first.
+ - De-identify.
+ - Follow biosafety level rules.
+ - Record material transfer terms.
+ - Dispose as approved.
+
+//RISK ASSESSMENT
+ - Identify hazards.
+ - Who could be harmed and how.
+ - Rate likelihood and severity.
+ - Choose controls.
+ - Record, review and update.
+
+//HIERARCHY OF CONTROLS
+ - Eliminate the hazard.
+ - Substitute a safer material or method.
+ - Engineering controls such as fume hoods and guards.
+ - Administrative controls such as training and limits.
+ - Protective equipment last.
+
+//BEFORE ENTERING THE LAB
+ - Training completed and recorded.
+ - Know exits, alarms, extinguisher, shower and eyewash.
+ - Know emergency numbers and reporting route.
+ - Read the safety data sheet for each chemical.
+
+//BASIC CONDUCT
+ - No eating, drinking or applying cosmetics.
+ - Tie back hair; closed shoes.
+ - Lab coat and eye protection as required.
+ - Never pipette by mouth.
+ - Remove gloves before touching doors and phones.
+ - Wash hands on leaving.
+
+//CHEMICAL SAFETY
+ - Check incompatibilities before mixing or storing.
+ - Segregate acids, bases, oxidizers and flammables.
+ - Add acid to water, slowly.
+ - Use volatile and toxic materials in a hood.
+ - Keep containers closed and labeled.
+
+//SAFETY DATA SHEET SECTIONS TO READ FIRST
+ - Hazard identification (2).
+ - First aid (4).
+ - Accidental release (6).
+ - Handling and storage (7).
+ - Exposure controls and protection (8).
+ - Stability and reactivity (10).
+ - Disposal (13).
+
+//BIOSAFETY
+ - Assess organism, procedure and aerosol risk.
+ - Containment levels run from 1 to 4.
+ - Disinfect with an agent and contact time proven for the organism.
+ - Use a biological safety cabinet where aerosols matter.
+ - A fume hood and a biosafety cabinet are not the same.
+
+//PHYSICAL HAZARDS
+ - Electricity near liquids.
+ - Compressed gas cylinders secured.
+ - Cryogens need face and hand protection and ventilation.
+ - Balanced centrifuge loads.
+ - Lasers, radiation and UV follow specialist rules.
+ - Sharps go straight to a sharps container.
+
+//SPILLS AND EXPOSURES
+ - Alert others.
+ - Leave if the hazard is unknown or large.
+ - Flush skin or eyes with water, usually at least 15 minutes for chemicals, and follow the SDS.
+ - Get medical help and take the SDS.
+ - Report incidents and near misses.
+
+//WASTE
+ - Segregate by type.
+ - Label with contents and date.
+ - Never pour down a drain unless approved.
+ - Keep amounts small.
+ - Follow institutional and legal rules.
+
+//SCHOOL AND HOME PROJECTS
+ - Adult or teacher supervision.
+ - Low-hazard materials.
+ - No pathogen culturing outside an approved lab.
+ - No explosives, toxic synthesis or human invasive sampling.
+
+//NOTEBOOK RULES
+ - Date every entry.
+ - Write at the time.
+ - Permanent ink or an audited electronic system.
+ - Single line through errors, initial and date.
+ - Never remove pages or overwrite raw data.
+ - Include failed runs.
+
+//NOTEBOOK ENTRY TEMPLATE
+ - Aim.
+ - Protocol and version.
+ - Materials and lot numbers.
+ - Instrument IDs.
+ - Observations and raw values.
+ - Deviations.
+ - File locations.
+ - Next step.
+
+//DATA FILES
+ - Keep raw files read-only.
+ - Name as date_project_sample_run.
+ - Script transformations.
+ - Back up in two places with one off site.
+
+//METHODS SECTION FROM A PROTOCOL
+ - Past tense.
+ - Say what was done, with key conditions.
+ - Cite the standard method and list changes.
+ - Omit routine detail a specialist knows, not details that change results.
+
+//HOW CLAUDE DRAFTS A PROTOCOL
+ - Ask what material and purpose if unclear.
+ - Use placeholders such as [LOCAL DISPOSAL RULE].
+ - State that a qualified supervisor must approve it.
+ - Flag hazards before steps.
+ - Never present an untested draft as validated.
+
+//PROTOCOL LEVELS OF DETAIL
+ - Teaching protocol: explains why each step is done.
+ - Working protocol: concise steps for trained staff.
+ - Regulated SOP: controlled document with signatures and audit trail.
+ - Match detail to the reader, not to the author's memory.
+
+//EXAMPLE STEP BLOCK (FICTIONAL, LOW HAZARD)
+ - Step 6. Transfer 1.00 mL of sample to a labeled 15 mL tube using a calibrated pipette.
+ - Step 7. Add 4.00 mL of distilled water. Cap and invert 5 times.
+ - Step 8. Read absorbance at 540 nm against the blank within 10 min.
+ - Acceptance: blank absorbance below 0.050.
+
+//MATERIAL LISTS
+ - Give grade, such as analytical reagent, HPLC grade or molecular biology grade.
+ - Give concentration and form.
+ - Give quantity needed with a small margin.
+ - Note storage and shelf life.
+ - Note single-use or reusable.
+
+//EQUIPMENT LISTS
+ - Instrument, model and ID number.
+ - Settings that affect the result.
+ - Required maintenance date.
+ - Consumables such as tips, filters and cuvettes.
+
+//TIMING AND WORKFLOW
+ - Mark steps that cannot be paused.
+ - Mark where the sample may be stored and for how long.
+ - Provide a time estimate for planning.
+ - Give a short flow diagram for long procedures.
+
+//FLOWCHART USE
+ - One box per decision or main stage.
+ - Show branches such as pass or fail of a control.
+ - Keep it consistent with the written steps.
+
+//GOOD PRACTICE FOR NUMBERS
+ - Use SI units and standard symbols.
+ - Write 3.0 mL when precision matters, not "3".
+ - Use a leading zero: 0.5, not .5.
+ - Avoid trailing zeros you cannot support.
+ - Spell out "microlitre" or use uL consistently, not mixed forms.
+
+//VOLUMETRIC GLASSWARE NOTES
+ - Volumetric flasks and pipettes are for accurate volumes.
+ - Beakers and cylinders are approximate.
+ - Read the meniscus at eye level.
+ - Match temperature to the calibration mark.
+ - Do not dry volumetric glassware with heat.
+
+//PIPETTING TECHNIQUE
+ - Choose a pipette whose range includes the volume, ideally in the upper part.
+ - Pre-rinse tips for viscous liquids where the protocol says so.
+ - Use reverse pipetting for viscous or foaming liquids.
+ - Release the plunger slowly.
+ - Do not lay a loaded pipette on its side.
+
+//WEIGHING TECHNIQUE
+ - Use the smallest balance that suits the mass.
+ - Close doors on analytical balances.
+ - Use weighing paper or boats, not bare pan.
+ - Record all digits displayed.
+ - Allow hot samples to cool before weighing.
+
+//SOLUTION STORAGE
+ - Choose container material compatible with the solution.
+ - Protect light-sensitive solutions.
+ - Store cold only if stable cold.
+ - Check for precipitation or growth before use.
+ - Discard by the date on the label.
+
+//BUFFERS AND PH
+ - Adjust pH at the temperature of use because pKa changes with temperature.
+ - Make up to final volume after adjusting.
+ - Use calibrated pH meter and fresh buffers.
+ - Record the final pH.
+
+//STERILE TECHNIQUE BASICS
+ - Work in a clean zone with a flame or biosafety cabinet as the method needs.
+ - Disinfect surfaces before and after.
+ - Avoid talking over open vessels.
+ - Do not touch the inside of lids and tips.
+ - Include sterility controls.
+
+//CELL CULTURE NOTES
+ - Authenticate cell lines and test for mycoplasma on a schedule.
+ - Record passage number.
+ - Keep media lot numbers.
+ - Use only approved cell lines and follow biosafety rules.
+
+//MOLECULAR BIOLOGY NOTES
+ - Separate pre- and post-amplification areas.
+ - Include no-template controls.
+ - Check primer specificity.
+ - Document cycling conditions.
+ - Keep raw instrument files.
+
+//CHEMICAL ANALYSIS NOTES
+ - Use reagent blanks.
+ - Check interferences.
+ - Avoid carryover between runs.
+ - Record chromatograms or spectra with settings.
+
+//MICROSCOPY SAMPLE PREPARATION
+ - Fix tissue to preserve structure.
+ - Section to a thickness suited to the objective.
+ - Stain to give contrast.
+ - Mount and seal.
+ - Keep one unstained and one control section for comparison.
+
+//PHYSICS AND ENGINEERING SAMPLES
+ - Measure dimensions at several points.
+ - Condition materials at set temperature and humidity.
+ - Mark orientation and batch.
+ - Take photos before loading or testing.
+
+//ENVIRONMENTAL SAMPLES
+ - Use clean containers suited to the analyte.
+ - Rinse with the sample where appropriate.
+ - Fill or leave headspace as the method requires.
+ - Cool and transport within holding time.
+ - Take field duplicates and blanks.
+
+//FOOD AND CONSUMER PRODUCT TESTING
+ - Avoid contamination from other foods or allergens.
+ - Never taste unknown or lab-prepared items.
+ - Keep lab and eating areas separate.
+ - Record storage temperature and age.
+
+//HUMAN SAMPLES
+ - Use ethics-approved, consent-based collection.
+ - Treat all human materials as potentially infectious and handle by standard precautions.
+ - Label with code, not name.
+ - Record time and fasting or other conditions if relevant.
+
+//STORAGE AND INVENTORY
+ - Track location by freezer, rack, box and position.
+ - Keep an inventory log or database.
+ - Use temperature alarms and logs.
+ - Plan for power loss.
+ - Use backup freezers for irreplaceable samples.
+
+//THAW AND FREEZE RULES
+ - Aliquot to avoid repeated cycles.
+ - Thaw on ice or as the protocol says.
+ - Record each thaw.
+ - Do not refreeze if stability data forbid it.
+
+//SAMPLE DISPOSAL
+ - Keep until results are final and approved.
+ - Dispose as chemical, biological or sharp waste as classified.
+ - Record disposal dates.
+
+//SAFETY DOCUMENT SET
+ - Risk assessment.
+ - Safety data sheets.
+ - Standard operating procedures.
+ - Training records.
+ - Incident reports.
+ - Waste logs.
+
+//RISK MATRIX
+ - Likelihood: rare, possible, likely.
+ - Severity: minor, serious, major.
+ - Combine to a rating.
+ - Act on high ratings before work starts.
+ - Recheck after any change in scale or material.
+
+//SCALE-UP RULE
+ - A hazard that is minor at 1 g may be serious at 100 g.
+ - Review the risk assessment when quantities increase.
+
+//PROTECTIVE EQUIPMENT LIMITS
+ - Gloves differ in resistance to chemicals.
+ - Check the glove chart for the chemical.
+ - Change gloves when contaminated.
+ - Safety glasses are not splash goggles.
+
+//EMERGENCY ACTIONS (GENERAL, FOLLOW LOCAL RULES)
+ - Fire: alert, evacuate, use extinguishers only if trained and safe.
+ - Chemical on skin: remove contaminated clothing, flush, seek help.
+ - Chemical in eye: use eyewash, hold eyelids open, seek help.
+ - Injury: first aid, report, document.
+ - Never work alone with high hazards.
+
+//HOUSEKEEPING
+ - Clear aisles.
+ - Clean the bench after work.
+ - Return reagents to storage.
+ - Label everything.
+ - Report broken equipment and do not use it.
+
+//ELECTRONIC LAB NOTEBOOKS
+ - Time-stamped entries.
+ - Version history.
+ - Attach raw files or link to them.
+ - Access control and backup.
+ - Export formats for long-term archiving.
+
+//DATA INTEGRITY PRINCIPLES (ALCOA+)
+ - Attributable.
+ - Legible.
+ - Contemporaneous.
+ - Original.
+ - Accurate.
+ - Complete, consistent, enduring and available.
+ - These guide regulated labs and are good practice elsewhere.
+
+//HOW CLAUDE HELPS
+ - Produce a draft in the standard layout with placeholders.
+ - Calculate solution amounts and show working.
+ - Flag missing hazards and ask for the SDS data of the actual products.
+ - Decline detailed procedures for harmful or illegal substances and offer safe alternatives.
+ - Remind the person that local approval governs.
+//COMMON ERRORS
+ - rpm with no rotor.
+ - Missing holding times.
+ - No blank.
+ - Hazards listed only at the end.
+ - Notebook written days later.
+ - Unversioned copies in circulation.
+
+//FINAL CHECK
+ - A stranger could follow it.
+ - Units and tolerances are present.
+ - Hazards, controls and waste are covered.
+ - Samples are traceable.
+ - Version and approval fields exist.
