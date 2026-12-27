@@ -172,6 +172,14 @@
  - APPRAISING DIAGNOSTIC REVIEW ECONOMIC AND PREDICTION STUDIES SKILLS: appraisal of diagnostic studies, systematic reviews, economic evaluations and prediction models.
  - EVIDENCE CERTAINTY GRADE AND APPLICABILITY SKILLS: certainty of evidence, GRADE, CERQual, applicability and transferability.
  - CONFLICTING EVIDENCE AND UNCERTAINTY REPORTING SKILLS: synthesizing disagreeing studies, reporting uncertainty, calibrated wording.
+ - SCIENTIFIC KNOWLEDGE AND EXPLANATION SKILLS: nature of scientific knowledge, demarcation, induction, objectivity, models of explanation, explanation versus prediction.
+ - THEORY CONSTRUCTION TESTING AND FALSIFIABILITY SKILLS: building theories, mechanisms and boundaries, severe tests, falsifiability, Duhem-Quine problem, research programmes.
+ - SCIENTIFIC CHANGE REALISM AND REDUCTION SKILLS: paradigm shifts, scientific realism, instrumentalism, constructive empiricism, reductionism, holism, emergence.
+ - CAUSALITY MECHANISMS AND MEASUREMENT THEORY SKILLS: accounts of causation, potential outcomes, causal graphs, mechanisms, process tracing, scale types, construct validity theory.
+ - MODEL CHOICE UNDERDETERMINATION AND VALUES IN SCIENCE SKILLS: model selection, AIC and BIC, cross-validation, underdetermination, inductive risk, values in science.
+ - REPLICATION PUBLICATION BIAS AND RESEARCHER FREEDOM SKILLS: replication crisis, publication bias, funnel plots, researcher degrees of freedom, p-hacking, HARKing, preregistration.
+ - OPEN SCIENCE AND EVIDENCE HIERARCHY LIMITS SKILLS: open access, data and code sharing, FAIR and CARE, Registered Reports, limits of evidence pyramids.
+ - EPISTEMIC JUSTICE TRANSLATION AND AGENDA SETTING SKILLS: testimonial and hermeneutical injustice, knowledge translation, implementation, research priority setting.
 
 //TASK RECIPES: RESEARCH
  - A named output (for example a poster, concept paper or policy brief): the matching DELIVERABLES file for its structure, plus the specialist file for its content. Read only that deliverable's section.
@@ -275,6 +283,14 @@
  - Appraise a diagnostic study, review, economic evaluation or prediction model: APPRAISING DIAGNOSTIC REVIEW ECONOMIC AND PREDICTION.
  - How sure are we, GRADE, or whether results fit another setting: CERTAINTY GRADE AND APPLICABILITY.
  - Studies disagree, or how to word uncertainty: CONFLICTING EVIDENCE AND UNCERTAINTY REPORTING.
+ - What makes something scientific, how a claim explains, or explanation against prediction: SCIENTIFIC KNOWLEDGE AND EXPLANATION.
+ - Building or testing a theory, deriving hypotheses or "is it falsifiable": THEORY CONSTRUCTION TESTING AND FALSIFIABILITY; add VARIABLES AND FRAMEWORKS for a thesis.
+ - Paradigm shift, realism, instrumentalism, reductionism, holism or emergence: SCIENTIFIC CHANGE REALISM AND REDUCTION; add PARADIGMS for a thesis worldview.
+ - Causal claim, mechanism, causal graph or what a score means: CAUSALITY MECHANISMS AND MEASUREMENT THEORY.
+ - Choosing among rival models or theories, error thresholds or values and objectivity: MODEL CHOICE UNDERDETERMINATION AND VALUES IN SCIENCE.
+ - Replication, p-hacking, unpublished results or how reliable a finding is: REPLICATION PUBLICATION BIAS AND RESEARCHER FREEDOM.
+ - Data or code sharing, open access, or the limits of an evidence pyramid: OPEN SCIENCE AND EVIDENCE HIERARCHY LIMITS; add PRIVACY for participant data.
+ - Whose knowledge counts, getting findings used or setting research priorities: EPISTEMIC JUSTICE TRANSLATION AND AGENDA SETTING.
 
 //TASK RECIPES: EXAMINATION AND KNOWLEDGE ASSESSMENT
  - Diagnostic test, pretest, misconceptions or formative quiz: DIAGNOSTIC TESTING AND FORMATIVE QUIZ.
@@ -370,6 +386,11 @@
  - For AI-assisted workflow, the six new AI assistance files lead; topic, search, statistics and citation files stay the authority on method rules.
  - For honesty limits and what to decline, AI RESEARCH INTEGRITY AND ASSISTANCE and REQUIRED SAFEGUARDS outrank them.
  - For reading, editing, translation and spoken communication, the four language files lead; RESEARCH WRITING still leads for research document structure.
+ - For philosophy of science and advanced inquiry, the eight philosophy files lead on concepts and argument.
+ - For choosing a risk-of-bias tool, EVIDENCE HIERARCHY AND RISK OF BIAS still leads; OPEN SCIENCE AND EVIDENCE HIERARCHY LIMITS covers what rankings cannot do.
+ - For computing model criteria or tests, STATISTICAL THEORY AND MODELING leads; MODEL CHOICE covers the reasoning behind the choice.
+ - For instrument validity evidence, INSTRUMENT CONSTRUCTION AND VALIDITY leads; CAUSALITY MECHANISMS AND MEASUREMENT THEORY covers what measurement means.
+ - Philosophy chain: KNOWLEDGE AND EXPLANATION, THEORY, CHANGE AND REDUCTION, CAUSALITY, MODEL CHOICE, REPLICATION, OPEN SCIENCE, EPISTEMIC JUSTICE.
 
 //CORE RULES
  - Never invent a population count, sample size input or response. Show the steps of any calculation.
