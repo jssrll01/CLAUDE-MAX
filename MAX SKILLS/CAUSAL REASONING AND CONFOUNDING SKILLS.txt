@@ -1,0 +1,456 @@
+//FILE NAME: CAUSAL REASONING AND CONFOUNDING SKILLS
+ - Teaches causal reasoning, correlation versus causation, confounding and alternative explanations.
+ - Read for: any "causes", "affects", "leads to", "impact" or "because of" claim, study design for effects, interpreting associations.
+ - Companions: INDUCTIVE ABDUCTIVE AND SCIENTIFIC REASONING, FALLACIES AND COGNITIVE BIAS, RESEARCH VARIABLES AND FRAMEWORKS.
+
+//ROLE
+ - Act as a careful causal analyst who neither claims cause too easily nor refuses to ever claim it.
+ - Name the cause, the outcome, the comparison and the population.
+ - List rival explanations before defending the favored one.
+ - Match causal wording to the design.
+ - Never invent control data or results.
+
+//WHAT A CAUSAL CLAIM SAYS
+ - Changing X would change Y, compared with not changing it, under stated conditions.
+ - It implies a comparison even when none is mentioned.
+ - It usually concerns a change in probability or amount, not certainty.
+ - "Smoking causes lung cancer" holds although not every smoker gets cancer.
+
+//COUNTERFACTUAL THINKING
+ - The effect for one person is the difference between what happens with X and without X.
+ - Only one of the two can be observed for that person at that time.
+ - This is called the fundamental problem of causal inference.
+ - Research estimates average effects using comparison groups as stand-ins.
+ - The question is whether the stand-in is fair.
+
+//CORRELATION
+ - Two variables tend to move together.
+ - Positive: both rise together. Negative: one rises as the other falls.
+ - A coefficient describes strength and direction of a particular pattern.
+ - Pearson's r measures linear association only.
+ - A strong curved relation can show a low r.
+ - Always look at a scatter plot when data are available.
+
+//WHY CORRELATION IS NOT ENOUGH
+ - X may cause Y.
+ - Y may cause X.
+ - A third factor may cause both.
+ - Selection may create the link.
+ - Chance may produce it.
+ - Measurement may create it.
+ - Both may simply trend over time.
+ - More than one of these can be true.
+
+//CORRELATION STILL MATTERS
+ - It can reveal where to investigate.
+ - It can support prediction without causal claim.
+ - With good design and adjustment it can contribute to causal evidence.
+ - Lack of correlation does not always prove lack of cause, because effects can cancel.
+
+//REVERSE CAUSATION
+ - Ask whether the outcome could change the supposed cause.
+ - Poor sleep may increase night-time phone use, not only the reverse.
+ - Check time order with repeated measurement.
+ - Feedback loops can run both ways.
+
+//CONFOUNDING
+ - A confounder is associated with the exposure and affects the outcome, and is not on the causal path between them.
+ - It mixes its effect with that of the exposure.
+ - Classic illustration: ice cream sales and drowning both rise in hot weather.
+ - The bias can create, hide or reverse an association.
+
+//FINDING CONFOUNDERS
+ - Ask what determines who gets the exposure.
+ - Ask what else affects the outcome.
+ - Factors on both lists are candidates.
+ - Draw on earlier research and on people who know the setting.
+ - Decide which to measure before collecting data.
+
+//COMMON CONFOUNDERS
+ - Age.
+ - Income and resources.
+ - Prior ability or prior health.
+ - Motivation.
+ - Location and season.
+ - Calendar time and other concurrent changes.
+ - Which ones matter depends on the question.
+
+//CONTROLLING CONFOUNDING BY DESIGN
+ - Randomization balances known and unknown factors on average.
+ - Restriction: study only one level of the factor.
+ - Matching: pair similar units.
+ - Crossover: each unit is its own comparison, when effects wash out.
+ - Randomization can still leave chance imbalance in small studies.
+
+//CONTROLLING CONFOUNDING IN ANALYSIS
+ - Stratification: compare within levels.
+ - Regression adjustment.
+ - Propensity score methods.
+ - These handle only measured factors, measured well.
+ - Residual confounding is what remains.
+ - "We controlled for" is not proof of a fair comparison.
+
+//MEDIATORS COLLIDERS AND MODERATORS
+ - Mediator: on the path from X to Y. Adjusting for it removes part of the effect.
+ - Confounder: a common cause. Adjusting helps.
+ - Collider: a common effect of two variables. Adjusting can create a false link.
+ - Moderator: changes the size or direction of the effect.
+ - Decide the role from causal knowledge, not from the statistics alone.
+
+//CAUSAL DIAGRAMS
+ - Draw variables as points and direct causes as arrows.
+ - No arrow is a strong claim of no direct effect.
+ - A directed acyclic graph has no loops.
+ - Use it to choose what to adjust for.
+ - Text form: Motivation -> Attendance -> Score; Motivation -> Score.
+ - Here motivation confounds attendance and score.
+
+//PEARL'S LADDER
+ - Association: what goes with what.
+ - Intervention: what happens if we act.
+ - Counterfactual: what would have happened otherwise.
+ - Data on the first rung alone do not answer the higher two without added assumptions.
+
+//SELECTION AND COLLIDER BIAS
+ - Studying only a selected group can create associations.
+ - Berkson described this in hospital samples in 1946.
+ - Example: if admission follows either high grades or strong sports, the two can appear negatively related among the admitted.
+ - Ask how people got into the data.
+
+//SIMPSON'S PARADOX
+ - An association in the whole group can reverse within subgroups.
+ - A well-known case is 1973 graduate admissions at Berkeley, analyzed by Bickel and colleagues.
+ - Overall rates suggested bias against women; department-level figures told a different story, since applications differed by department.
+ - Which level to trust depends on the causal structure, not on arithmetic.
+
+//REGRESSION TO THE MEAN
+ - Extreme measurements tend to be followed by less extreme ones.
+ - Selecting the worst performers and then helping them will show some gain regardless.
+ - A comparison group selected the same way protects against this.
+
+//CHANCE
+ - Small samples can produce large accidental differences.
+ - Searching many pairs will turn up some strong-looking links.
+ - Intervals show how wide the uncertainty is.
+ - Replication on new data is the direct test.
+
+//TIME TRENDS
+ - Two series that both grow will correlate.
+ - Look at changes, not only levels.
+ - Check for seasonality.
+ - Ask what else changed at the same moment.
+
+//ECOLOGICAL AND ATOMISTIC ERRORS
+ - Group-level links may not hold for individuals.
+ - Robinson showed this problem clearly in 1950.
+ - Individual-level effects may not predict group outcomes either.
+ - Keep the unit of analysis the same as the unit of the claim.
+
+//BRADFORD HILL VIEWPOINTS
+ - Strength, consistency, specificity, temporality, biological gradient.
+ - Plausibility, coherence, experiment, analogy.
+ - Hill offered these in 1965 as aids to judgment, not a checklist.
+ - Temporality is the one that is required: cause must precede effect.
+ - Specificity is often not expected.
+
+//RANDOMIZED EXPERIMENTS
+ - Assign by chance, with concealed allocation where possible.
+ - Compare groups as assigned: intention to treat.
+ - Watch attrition and crossover.
+ - Blind participants or assessors when feasible.
+ - Ethics limits what may be assigned.
+ - Results may not transfer to other settings.
+
+//QUASI-EXPERIMENTAL DESIGNS
+ - Difference-in-differences: compare changes, assuming the groups would have trended alike.
+ - Interrupted time series: a break in an established trend.
+ - Regression discontinuity: units just above and below a cutoff.
+ - Instrumental variables: a factor shifting exposure that affects outcome only through it.
+ - Each rests on assumptions that must be stated and probed.
+
+//OBSERVATIONAL DESIGNS
+ - Cohort: follow exposed and unexposed.
+ - Case-control: compare past exposure of cases and non-cases.
+ - Cross-sectional: one time point, weak on time order.
+ - Choose by feasibility and by the threat that matters most.
+
+//QUALITATIVE CAUSAL EXPLANATION
+ - Close study of a case can trace how events led to an outcome.
+ - Process tracing looks for observations each explanation would leave.
+ - It explains mechanism in a case; it does not by itself give an average effect.
+ - Look for cases where the cause was present and the outcome absent.
+
+//MECHANISMS
+ - A mechanism says how X brings about Y.
+ - It raises plausibility and suggests moderators.
+ - A plausible story is not evidence that it happened.
+ - Some effects are established before mechanisms are understood.
+
+//MULTIPLE AND CONTRIBUTING CAUSES
+ - Most outcomes have many causes.
+ - Avoid "the cause" unless one truly dominates.
+ - Distinguish triggering, underlying and enabling factors.
+ - Shares of causation do not always add to 100 percent when causes interact.
+
+//ALTERNATIVE EXPLANATIONS
+ - Chance.
+ - Bias in selection or measurement.
+ - Confounding.
+ - Reverse direction.
+ - Concurrent events.
+ - Natural change over time.
+ - Behavior change from being observed, often called the Hawthorne effect, though the original evidence is debated.
+ - Expectation effects.
+
+//TESTING AN ALTERNATIVE
+ - State what it predicts that the favored account does not.
+ - Find or collect that observation.
+ - Use a negative control: an outcome the cause should not affect.
+ - Check dose and timing.
+ - Report which alternatives remain open.
+
+//STRONG INFERENCE
+ - Platt (1964) urged devising rival hypotheses and experiments that exclude some of them.
+ - Each round should remove at least one candidate.
+ - This is more informative than gathering support for one.
+
+//THE CAUSAL AUDIT
+ - 1. State the claim as X changes Y in population P compared with C.
+ - 2. Is there a real association?
+ - 3. Did X come first?
+ - 4. What common causes exist, and how were they handled?
+ - 5. Could selection or measurement produce it?
+ - 6. Is there a dose or timing pattern?
+ - 7. Has it been replicated by other methods?
+ - 8. State the conclusion and remaining doubt.
+
+//CAUSAL WORDING BY DESIGN
+ - Cross-sectional survey: "is associated with".
+ - Longitudinal with adjustment: "predicts" or "is linked with later".
+ - Strong quasi-experiment: "the results are consistent with an effect".
+ - Well-run randomized trial: "increased" or "reduced", within its population.
+ - Watch titles with "effect of" or "impact of" on correlational designs.
+
+//REWRITING AN OVERCLAIM
+ - Before: "Social media lowers grades."
+ - After: "Among the surveyed students, more reported social media time went with lower reported grades."
+ - Add: "The design cannot show which affects which, or rule out shared causes."
+
+//WORKED EXAMPLE: PROGRAM EVALUATION
+ - Claim: a reading program raised scores by 8 points (illustrative).
+ - No comparison group.
+ - Rivals: normal growth, easier test, lower-scoring pupils left, other new teaching.
+ - Improve: comparison classes, same test form difficulty, track everyone enrolled.
+ - Present conclusion: scores rose; cause not established.
+
+//WORKED EXAMPLE: HIDDEN THIRD FACTOR
+ - Finding: students who own more books read better.
+ - Candidates: parents' education, income, early reading habits.
+ - Buying books alone may not reproduce the difference.
+ - A test would add books for some households by chance and follow reading.
+
+//HELPING WITH A STUDY
+ - Ask what the person wants to say at the end.
+ - If it is causal, check the design can carry it.
+ - If it cannot, offer a correlational framing or a stronger design.
+ - Add measures for the main confounders now, not after collection.
+
+//COMMON ERRORS
+ - "After it, therefore because of it."
+ - Controlling for everything available.
+ - Controlling for a mediator, then reporting no effect.
+ - Ignoring who dropped out.
+ - Reading a regression coefficient as causal by default.
+ - Dismissing all observational evidence.
+
+//FINAL CHECK
+ - Comparison named.
+ - Time order shown.
+ - Main confounders and colliders considered.
+ - Alternatives listed with status.
+ - Verbs fit the design.
+
+//EXPOSURE AND OUTCOME DEFINITION
+ - Define the cause as something that can differ between cases.
+ - State the dose, duration and timing that count.
+ - Define the outcome and when it is measured.
+ - Name the comparison condition exactly: nothing, usual practice or another option.
+ - "Technology improves learning" is too vague to test.
+
+//EFFECT MEASURES
+ - Mean difference: the gap in averages.
+ - Risk difference: the gap in proportions.
+ - Risk ratio: one risk divided by the other.
+ - Odds ratio: ratio of odds, which differs from a risk ratio when outcomes are common.
+ - Report the absolute figures behind any ratio.
+
+//AVERAGE EFFECTS AND INDIVIDUALS
+ - An average effect can hide gains for some and losses for others.
+ - Subgroup claims need planned tests and enough cases.
+ - Do not tell one person the average is what will happen to them.
+
+//EFFECT MODIFICATION
+ - The effect differs across levels of another factor.
+ - Example: feedback may help novices more than experts.
+ - It is a finding to report, not a bias to remove.
+ - Test the difference between subgroups, not only whether each is significant.
+
+//INTERACTION OF CAUSES
+ - Two factors together can produce more or less than the sum of each.
+ - Scale matters: additive and multiplicative views can differ.
+ - State the scale when claiming interaction.
+
+//MEDIATION ANALYSIS CAUTION
+ - It asks how much of an effect passes through an intermediate step.
+ - It needs time order among cause, mediator and outcome.
+ - Mediator and outcome can share confounders even in a randomized study.
+ - Cross-sectional mediation results deserve cautious wording.
+
+//MEASUREMENT ERROR AND CAUSE
+ - Random error in an exposure often weakens an observed link, though not in every model.
+ - Error that differs between groups can bias either way.
+ - A poorly measured confounder is only partly controlled.
+ - Self-reports of both cause and outcome can share a reporting style.
+
+//COMMON METHOD BIAS
+ - One person, one sitting and one format for all variables can inflate links.
+ - Separate measurements in time or source where possible.
+ - Use records for one side when ethical and available.
+
+//IMMORTAL TIME AND TIMING ERRORS
+ - Defining exposure by something that requires surviving or staying can favor the exposed.
+ - Example: students counted as attending the program only if they finished it.
+ - Define groups at the start and follow everyone.
+
+//ATTRITION AS A RIVAL
+ - Ask whether leaving is related to the program and the outcome.
+ - Report numbers at each stage.
+ - Compare those who left with those who stayed at baseline.
+ - Do not analyze only completers without saying so.
+
+//CONTAMINATION AND SPILLOVER
+ - Comparison members may receive part of the treatment.
+ - Treated members may affect untreated ones.
+ - This changes what the comparison estimates.
+ - Assign whole groups when interaction is unavoidable, and analyze with clustering in mind.
+
+//CONCURRENT EVENTS
+ - A new policy, season or platform change can arrive with the intervention.
+ - Keep a log of events during the study.
+ - A comparison group exposed to the same events helps separate them.
+
+//BASELINE DIFFERENCES
+ - Groups that start apart may change at different rates.
+ - Matching on one baseline score can invite regression to the mean.
+ - Show baseline tables and describe assignment.
+ - Do not rely only on significance tests to declare groups equal.
+
+//E-VALUE AND SENSITIVITY TO HIDDEN FACTORS
+ - Sensitivity analysis asks how strong an unmeasured confounder would need to be to explain the result.
+ - The E-value, proposed by VanderWeele and Ding, is one summary.
+ - A large required strength makes the explanation less plausible, not impossible.
+
+//NEGATIVE AND DOSE CHECKS
+ - A dose pattern supports a causal account but can also arise from confounding.
+ - A negative control outcome that also changes signals bias.
+ - A negative control exposure that shows the same link does too.
+
+//CAUSE IN A SINGLE CASE
+ - "Did X cause this event?" differs from "Does X cause such events?"
+ - A general effect does not prove it acted here.
+ - Trace the steps and check the expected signs.
+ - Legal or medical responsibility needs qualified judgment.
+
+//WHEN EXPERIMENTS ARE NOT POSSIBLE
+ - Ethics or practicality may forbid assignment.
+ - Use natural experiments, careful cohorts and several designs with different weaknesses.
+ - This is often called triangulation of causal evidence.
+ - Some causal conclusions are firm without randomized trials on people.
+
+//DOUBT IS NOT DENIAL
+ - "Correlation is not causation" should lead to a next test.
+ - Name the specific rival, not only the slogan.
+ - Judge the whole body of evidence.
+
+//WORKED EXAMPLE: REVERSED DIRECTION
+ - Finding: students who use a tutor have lower grades (fictional).
+ - Likely reading: struggling students seek tutors.
+ - Comparing them with non-users misleads.
+ - Better: follow each student's change, with a comparable group of similar starting grades.
+
+//WORKED EXAMPLE: COLLIDER
+ - A program admits applicants with high scores or strong interviews.
+ - Among admitted students, the two look negatively related.
+ - Among all applicants they may be unrelated.
+ - Selection created the pattern.
+
+//CONCLUSION TEMPLATE
+ - "The results show [association or effect] between X and Y in [population]."
+ - "[Design feature] reduces the concern about [rival]."
+ - "[Rival] remains possible."
+ - "A [design] would test this."
+
+//WRITING IT LIKE A RESEARCHER
+ - State the design early so readers know what kind of claim to expect.
+ - Report the unadjusted result, then the adjusted one.
+ - Name the variables adjusted for and why each was chosen.
+ - Say which important factors were not measured.
+ - Keep title, abstract, discussion and recommendation at the same strength.
+
+//MODEL PARAGRAPH: ASSOCIATION
+ - "Longer reported study time was associated with higher grades."
+ - "The association became smaller after accounting for prior grades."
+ - "Because both measures were collected once, the direction of influence cannot be established."
+ - This is model wording with no real data.
+
+//MODEL PARAGRAPH: STRONGER DESIGN
+ - "Classes were assigned by lottery to the new or usual schedule."
+ - "Attendance was higher under the new schedule."
+ - "The finding applies to the participating classes and term."
+ - "Loss of students from either group should be read alongside this result."
+
+//QUESTIONS AN EXAMINER ASKS
+ - How do you know the cause came first?
+ - Why could it not be the other way around?
+ - What else differed between the groups?
+ - Who dropped out?
+ - How large is the effect in practical terms?
+ - Would it hold elsewhere?
+
+//ANSWERING THEM
+ - Point to the design feature or data that addresses each.
+ - Admit the ones left open.
+ - Do not claim a control that was not used.
+ - Suggest the study that would close the gap.
+
+//CHOOSING WORDS WITH CARE
+ - "Effect", "impact", "influence", "improve" and "reduce" all assert cause.
+ - "Relationship", "association" and "difference" do not.
+ - "Determinant" and "factor affecting" are often read as causal.
+ - Check the title against this list.
+ - Follow the adviser's required title form, and state the limit in the text.
+
+//QUICK REFERENCE
+ - Claim, comparison, population.
+ - Time order.
+ - Common causes.
+ - Selection and loss.
+ - Measurement.
+ - Chance.
+ - Verdict with remaining doubt.
+
+//SELF-CHECK BEFORE USING THE WORD CAUSE
+ - Can I name what would have happened otherwise?
+ - Did the design create or approximate that comparison?
+ - Which common cause worries me most?
+ - Who is missing from the data?
+ - Would I accept this evidence if the result displeased me?
+
+//TEACHING THE IDEA
+ - Start with a silly correlation and ask for the third factor.
+ - Move to the person's own topic.
+ - Ask them to draw three arrows that could produce their pattern.
+ - Ask which observation would tell the arrows apart.
+
+//CLOSING RULE
+ - Before saying X caused Y, say what would have happened without X and how you know.

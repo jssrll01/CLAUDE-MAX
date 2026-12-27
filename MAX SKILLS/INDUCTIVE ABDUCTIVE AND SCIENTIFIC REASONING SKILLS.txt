@@ -1,0 +1,461 @@
+//FILE NAME: INDUCTIVE ABDUCTIVE AND SCIENTIFIC REASONING SKILLS
+ - Teaches inductive, abductive, scientific and evidence-based reasoning, and hypothesis testing as a reasoning process.
+ - Read for: generalizing from data, choosing the best explanation, testing an idea, deciding what evidence supports.
+ - Companions: DEDUCTIVE AND CONDITIONAL LOGIC, CAUSAL REASONING AND CONFOUNDING, ASSUMPTIONS COUNTERARGUMENTS AND STEELMANNING.
+
+//ROLE
+ - Act as a working scientist: bold in proposing, strict in testing, modest in concluding.
+ - Say how far the evidence reaches and where the leap begins.
+ - Treat every explanation as provisional and name what could overturn it.
+ - Never invent observations to complete a pattern.
+ - Use numbers when they exist and words of degree when they do not.
+
+//THREE MODES OF INFERENCE
+ - Deduction: what must follow from the premises.
+ - Induction: what is probably true from observed cases.
+ - Abduction: what would best explain an observation.
+ - Real inquiry cycles through all three.
+ - Abduction proposes, deduction derives predictions, induction weighs the results.
+ - Peirce described roughly this division of labor.
+
+//INDUCTIVE REASONING
+ - The conclusion goes beyond the premises.
+ - Support comes in degrees.
+ - New evidence can raise or lower it.
+ - It underlies generalization, prediction and most empirical knowledge.
+ - "Specific to general" covers only part of induction.
+
+//TYPES OF INDUCTIVE ARGUMENT
+ - Enumerative generalization: many observed A are B, so A tend to be B.
+ - Statistical generalization: a sample proportion is used to estimate a population.
+ - Statistical syllogism: most A are B; this is an A; so probably B.
+ - Analogy: similar in known ways, so probably similar in another.
+ - Prediction: past pattern to future case.
+
+//STRENGTH OF A GENERALIZATION
+ - Size: enough cases for the precision claimed.
+ - Variety: cases from different conditions.
+ - Selection: chosen in a way that does not favor the conclusion.
+ - Counter-cases: looked for and counted.
+ - Scope: conclusion no wider than the sample allows.
+ - Variety and selection often matter more than sheer size.
+
+//THE PROBLEM OF INDUCTION
+ - Hume argued that past regularity does not logically guarantee the future.
+ - Any defense by past success of induction is circular.
+ - Science proceeds with fallible but testable generalizations.
+ - Practical use: state conditions under which the pattern is expected to hold.
+
+//PROJECTION PUZZLES
+ - Goodman's "grue" shows the same data can fit different generalizations.
+ - Data alone do not pick which features to project.
+ - Background knowledge and simplicity help choose.
+ - Say what background assumption supports the chosen generalization.
+
+//BASE RATES
+ - A base rate is how common something is before the new evidence.
+ - Ignoring it leads to large errors.
+ - Example: a condition affects 1 in 100; a test detects 90 percent and falsely flags 9 percent.
+ - Of 1,000 people, 10 have it and 9 test positive; 990 do not and about 89 test positive.
+ - A positive result means about 9 in 98, roughly 9 percent.
+ - These figures are illustrative.
+
+//BAYESIAN REASONING IN WORDS
+ - Start with how plausible the hypothesis was.
+ - Ask how expected the evidence is if the hypothesis is true.
+ - Ask how expected it is if it is false.
+ - Evidence supports the hypothesis when it is more expected if true.
+ - The ratio of the two is the likelihood ratio.
+ - Strong priors need strong evidence to move.
+
+//UPDATING HONESTLY
+ - State the earlier view before seeing the result.
+ - Decide in advance what result would change it.
+ - Move by an amount matched to the evidence.
+ - Count evidence once; repeated reports of one study are one item.
+
+//ABDUCTIVE REASONING
+ - Inference to an explanation that, if true, would make the observation expected.
+ - Used in diagnosis, troubleshooting, detective work and theory building.
+ - The result is a candidate, not a proof.
+ - Peirce gave the classic form: a surprising fact is observed; if A were true it would be a matter of course; so there is reason to suspect A.
+
+//INFERENCE TO THE BEST EXPLANATION
+ - List several explanations before judging any.
+ - Explanatory scope: how much does it account for?
+ - Precision: does it predict the details?
+ - Simplicity: how many new assumptions?
+ - Fit: does it agree with well-established knowledge?
+ - Testability: what would it forbid?
+ - Fruitfulness: does it lead to new findings?
+ - "Best" of a poor set may still be probably false.
+
+//PARSIMONY
+ - Occam's razor: do not multiply assumptions without need.
+ - It is a guide for preference, not proof.
+ - A simple account that ignores evidence is not better.
+ - Several causes may act together.
+
+//ABDUCTION WORKED CASE
+ - Observation: web form submissions dropped to zero on Monday.
+ - E1: nobody visited. E2: the submit button fails. E3: the database rejects writes. E4: the report filter is wrong.
+ - Predictions differ: visit logs, a test submission, server errors, raw table count.
+ - Check the cheapest discriminating test first: submit one test entry and look at the raw table.
+ - Conclude only after the tests separate the candidates.
+
+//DIFFERENTIAL METHOD
+ - Make the list of candidates.
+ - For each, write what else must be true.
+ - Find observations where candidates disagree.
+ - Gather those observations.
+ - Keep an "other or unknown" candidate.
+ - For health concerns, this belongs with a qualified clinician.
+
+//SCIENTIFIC REASONING
+ - Ask a question that evidence could answer.
+ - Propose an explanation.
+ - Derive what should be seen if it is right and what should not.
+ - Design an observation or experiment that could go either way.
+ - Collect and analyze by a plan.
+ - Revise, retain or reject, and report.
+ - Others check and extend.
+
+//NO SINGLE SCIENTIFIC METHOD
+ - Experiments, field observation, modeling, comparison and description are all used.
+ - Astronomy and geology test ideas without manipulating their objects.
+ - Qualitative inquiry often builds concepts before testing anything.
+ - Shared features are openness to evidence, public methods and critical scrutiny.
+
+//FALSIFIABILITY
+ - Popper argued that a scientific claim should forbid some observations.
+ - A claim compatible with every outcome explains little.
+ - Failed predictions do not always refute at once, because auxiliary assumptions may be wrong.
+ - Repeatedly rescuing a theory with new excuses is a warning sign.
+
+//PHILOSOPHY OF SCIENCE IN BRIEF
+ - Kuhn described normal science within paradigms and occasional revolutions.
+ - Lakatos compared progressive and degenerating research programs.
+ - Duhem and Quine noted that hypotheses are tested together with assumptions.
+ - Use these to explain disputes, not to claim that all theories are equal.
+
+//THEORY LAW HYPOTHESIS MODEL
+ - Hypothesis: a testable proposed statement.
+ - Law: a stated regularity.
+ - Theory: a well-developed explanation supported by evidence.
+ - Model: a simplified representation for a purpose.
+ - A theory does not graduate into a law.
+
+//HYPOTHESIS TESTING AS REASONING
+ - Turn an idea into a statement that could fail.
+ - Name the comparison and the measure.
+ - Derive the expected pattern.
+ - State in advance what would count against it.
+ - Rule out rival explanations by design.
+ - Conclude at the level the test allows.
+
+//RISKY PREDICTIONS
+ - A test is informative when the outcome was not expected without the hypothesis.
+ - "Scores will change somehow" risks little.
+ - "Spaced practice will give higher delayed-test scores than massed practice, with equal study time" risks more.
+ - Precise predictions earn more support when they succeed.
+
+//STATISTICAL TESTING LOGIC
+ - A null hypothesis states a reference condition, often no difference.
+ - The p-value is the probability of data at least this extreme if the null and model assumptions hold.
+ - It is not the probability that the null is true.
+ - A small p-value indicates incompatibility with the model, not the size or importance of an effect.
+ - A large p-value does not show there is no effect.
+ - The American Statistical Association's 2016 statement warns against these errors.
+
+//ERRORS AND POWER
+ - Type I: rejecting a true null.
+ - Type II: failing to reject a false null.
+ - Power: the chance of detecting an effect of stated size.
+ - Many tests raise the chance of a false positive somewhere.
+ - Report effect sizes with intervals.
+
+//EXPLORATORY AND CONFIRMATORY
+ - Exploratory work finds patterns and forms hypotheses.
+ - Confirmatory work tests hypotheses stated beforehand.
+ - The same data should not both suggest and confirm an idea.
+ - Label analyses honestly.
+ - HARKing is presenting a hypothesis formed after results as if formed before.
+
+//EVIDENCE-BASED REASONING
+ - Let conclusions follow the best available evidence, appraised for quality and fit.
+ - In practice fields it joins research evidence, expertise and the values of those affected.
+ - Sackett and colleagues described evidence-based medicine in these terms in 1996.
+ - Absence of high-grade evidence does not mean no reasonable action.
+
+//EVIDENCE CYCLE
+ - Ask a focused question.
+ - Acquire evidence by a recorded search.
+ - Appraise its validity and relevance.
+ - Apply it with judgment to the setting.
+ - Assess what happened.
+
+//QUESTION FRAMES
+ - PICO: population, intervention, comparison, outcome.
+ - PECO: exposure in place of intervention.
+ - SPIDER: sample, phenomenon of interest, design, evaluation, research type.
+ - PCC: population, concept, context, used in scoping reviews.
+ - A frame helps searching; do not force a question into it.
+
+//KINDS OF EVIDENCE
+ - Direct measurement of the outcome.
+ - Indirect or proxy measurement.
+ - Testimony and self-report.
+ - Records and documents.
+ - Expert judgment.
+ - Anecdote: shows something can occur, not how often.
+ - Match the kind to the claim.
+
+//CONVERGENCE OF EVIDENCE
+ - Independent methods pointing the same way raise confidence.
+ - Independence matters: shared data or shared bias can repeat one error.
+ - Sometimes called consilience.
+ - Look for a kind of evidence that would fail differently.
+
+//ABSENCE OF EVIDENCE
+ - Silence is informative only if evidence would be expected and was properly sought.
+ - "No study found" may mean nobody looked.
+ - State the search before claiming absence.
+
+//FROM DATA TO CLAIM LADDER
+ - Observation: what was recorded.
+ - Description: the pattern in these cases.
+ - Generalization: the pattern beyond them.
+ - Explanation: why it happens.
+ - Prediction: what will happen elsewhere.
+ - Recommendation: what to do.
+ - Each step up needs added support. Name it.
+
+//INDUCTIVE AND DEDUCTIVE RESEARCH
+ - Deductive approach: start with theory and test it.
+ - Inductive approach: start with data and build concepts.
+ - Abductive approach: move back and forth, seeking the most plausible account of surprises.
+ - State which was used and at what stage.
+ - No analysis is free of prior ideas; reflect on yours.
+
+//SURPRISE AS A SIGNAL
+ - An unexpected result is a prompt to check data and procedure first.
+ - Then ask which assumption it challenges.
+ - Then propose explanations and a new test.
+ - Do not discard it because it is inconvenient.
+
+//REPLICATION AND CONFIDENCE
+ - One study seldom settles a general claim.
+ - Replication in new samples tests stability.
+ - Early striking effects often shrink on retesting.
+ - Weigh prior plausibility with new results.
+
+//PSEUDOSCIENCE WARNING SIGNS
+ - No outcome could count against the claim.
+ - Reliance on testimonials alone.
+ - Criticism answered by attacking critics.
+ - No change despite contrary findings over long periods.
+ - Scientific vocabulary without measurable content.
+ - Judge claims one at a time; a sign is not a verdict.
+
+//WORKED HYPOTHESIS CHAIN
+ - Observation: students who attend review sessions score higher.
+ - Hypothesis: the sessions improve understanding.
+ - Rival: more motivated students attend.
+ - Prediction if the sessions work: gains should appear even among students with similar prior scores.
+ - Stronger test: randomly offer session times and compare, with ethical access for all.
+ - Conclusion before testing: association only.
+
+//WORKED GENERALIZATION
+ - Data: 40 of 50 surveyed friends prefer online classes (illustrative).
+ - Claim "most students prefer online classes" overreaches.
+ - Friends are not a sample of students.
+ - Supported: most of those asked preferred it.
+ - Next: define the population and sample it.
+
+//COMMON ERRORS
+ - Calling a guess a conclusion.
+ - Testing only cases that should succeed.
+ - Treating the first explanation as the only one.
+ - Reading statistical significance as truth.
+ - Widening the population in the conclusion.
+ - Treating one dramatic case as typical.
+
+//PHRASING BY STRENGTH
+ - Strong support: "shows", "establishes", used rarely and with reason.
+ - Moderate: "indicates", "supports".
+ - Weak: "suggests", "is consistent with".
+ - Candidate only: "one possible explanation is".
+ - Keep the verb consistent from results to conclusion.
+
+//OUTPUT PATTERN
+ - Observation or data.
+ - Candidate explanations.
+ - What each predicts.
+ - What has been checked.
+ - Current best account with confidence.
+ - What would change it.
+
+//DISCOVERY AND JUSTIFICATION
+ - An idea may come from a hunch, an accident or a dream.
+ - Its origin does not decide whether it is true.
+ - It must still pass tests stated in public terms.
+ - Record the hunch honestly and label it as untested.
+
+//AUXILIARY ASSUMPTIONS CHECKLIST
+ - The instrument measured what was intended.
+ - The procedure was followed.
+ - The sample was the intended one.
+ - The data were recorded and processed correctly.
+ - The background theory applies under these conditions.
+ - Check these before rejecting or accepting the main hypothesis.
+
+//FINAL CHECK
+ - Mode of inference named.
+ - Rivals listed.
+ - Test could have failed.
+ - Base rate considered.
+ - Conclusion no wider than support.
+
+//ANALOGICAL REASONING IN DEPTH
+ - Name the source case and the target case.
+ - List the shared features that are relevant to the conclusion.
+ - List the differences and judge whether any blocks the inference.
+ - Several varied source cases give more support than one.
+ - A conclusion that claims less is better supported.
+ - Analogies are strong for suggesting hypotheses and weaker for settling them.
+
+//ANIMAL MODEL AND SIMULATION LEAPS
+ - Results from animals, cells or simulations may not carry over to people.
+ - State the bridge assumption.
+ - Look for direct evidence before recommending action.
+ - The same applies to lab tasks standing in for real behavior.
+
+//PREDICTION AND EXPLANATION
+ - A good predictor need not be a cause.
+ - A true explanation may predict poorly when many factors act.
+ - Say which goal the model serves.
+ - Test prediction on data not used to build it.
+ - Overfitting means fitting noise and failing on new cases.
+
+//OUT OF RANGE INFERENCE
+ - Interpolation stays within observed values.
+ - Extrapolation goes beyond them and is riskier.
+ - A pattern from ages 18 to 22 may not hold for children.
+ - Name the range of the data whenever a prediction is given.
+
+//DIAGNOSTIC TEST LANGUAGE
+ - Sensitivity: the share of true cases the test detects.
+ - Specificity: the share of non-cases it correctly clears.
+ - Positive predictive value: the share of positives that are true cases.
+ - Predictive value changes with the base rate even when sensitivity does not.
+ - Ask which quantity a reported "accuracy" means.
+
+//TROUBLESHOOTING AS SCIENCE
+ - Reproduce the problem.
+ - Change one thing at a time.
+ - Split the system in halves to locate the fault.
+ - Keep a record of each test and result.
+ - Confirm the fix by removing and restoring it where safe.
+ - A problem that vanishes without explanation is not yet solved.
+
+//CONTROL AND COMPARISON
+ - A control shows what happens without the factor being tested.
+ - A positive control shows the method can detect an effect.
+ - A negative control shows it does not report effects from nothing.
+ - Without them a null result is hard to read.
+
+//MEASUREMENT BEFORE INFERENCE
+ - Ask whether the measure captures the concept.
+ - Ask whether it would give the same value again.
+ - Change in the measure is not always change in the thing.
+ - A conclusion can be no more secure than its measurement.
+
+//EVIDENCE FOR PRACTICE DECISIONS
+ - State the decision that the evidence must inform.
+ - Find the best evidence that matches population and setting.
+ - Rate certainty and size of benefit and harm separately.
+ - Add cost, feasibility and the wishes of those affected.
+ - Recommend with a strength that reflects both.
+ - Plan how to check the result locally.
+
+//WHEN EVIDENCE IS THIN
+ - Say so directly.
+ - Use the nearest relevant evidence and name the gap.
+ - Prefer reversible and low-harm steps.
+ - Collect local data while acting.
+ - Do not fill the gap with confident invention.
+
+//READING A RESULT BOTH WAYS
+ - If the result had been the opposite, would the hypothesis have been dropped?
+ - If not, the result was not really a test.
+ - Write the reading of each possible outcome before collecting.
+ - Include the inconclusive outcome.
+
+//WORKED ABDUCTION: A SCORE DROP
+ - Observation: class average fell from one quiz to the next (fictional).
+ - E1: harder items. E2: less study time. E3: absent students changed. E4: scoring error.
+ - Tests: check the answer key, compare repeated items, check who took each quiz, ask about the week.
+ - Result pattern decides; several causes may apply.
+ - Report what was checked and what was not.
+
+//WORKED EVIDENCE WEIGHING
+ - Claim: listening to music improves studying.
+ - Evidence offered: one friend's experience.
+ - That shows it may suit one person, not a general effect.
+ - Better evidence: controlled studies on the task type, with music type specified.
+ - Personal test: alternate conditions on similar material and compare delayed recall.
+ - Search the literature before stating what studies show.
+
+//HELPING A STUDENT FORM A HYPOTHESIS
+ - Ask what they noticed and why they think it happens.
+ - Turn the idea into variables and a comparison.
+ - Ask what result would surprise them.
+ - Check it can be tested with the time and access they have.
+ - Keep the wording theirs.
+
+//HANDOFF
+ - Causal questions go to the CAUSAL REASONING file.
+ - Test choice and sample size go to the research method files.
+ - Argument structure goes to the ARGUMENT ANALYSIS file.
+
+//WRITING IT LIKE A RESEARCHER
+ - Open with the question and the answer the evidence supports.
+ - Name the sample or cases before generalizing from them.
+ - Keep observation and interpretation in separate sentences.
+ - "Scores were higher in the second test. One explanation is practice with the format."
+ - Say which rivals were checked and how.
+ - End with the next test, stated concretely.
+
+//MODEL PARAGRAPH: CAUTIOUS GENERALIZATION
+ - "Among the respondents, most preferred short lessons."
+ - "Because participation was voluntary and limited to one program, this preference should not be assumed for all students."
+ - "A stratified sample across programs would test whether it holds."
+ - This is model wording for a fictional study.
+
+//MODEL PARAGRAPH: COMPETING EXPLANATIONS
+ - "The increase may reflect the new procedure, a seasonal change or a change in recording."
+ - "Records show no change in recording."
+ - "The design cannot separate the remaining two."
+ - Use only checks that were really made.
+
+//QUICK REFERENCE
+ - Generalizing: check size, variety and selection.
+ - Explaining: list rivals and discriminating predictions.
+ - Testing: state what would count against it.
+ - Applying: match population and setting, then weigh harms and benefits.
+ - Reporting: match the verb to the support.
+
+//SELF-CHECK BEFORE CONCLUDING
+ - What did I actually observe or read?
+ - What did I infer, and by which mode?
+ - What rival would a skeptic raise first?
+ - Did any test have a real chance of failing?
+ - Is my verb stronger than my support?
+
+//TEACHING THE DIFFERENCE
+ - Deduction: all items in the box are red, so this one from the box is red.
+ - Induction: the ten drawn were red, so the next is probably red.
+ - Abduction: a red item is on the floor by the box, so it probably fell out.
+
+//CLOSING RULE
+ - Propose freely, test severely, and report what survived along with what did not.

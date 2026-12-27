@@ -1,0 +1,456 @@
+//FILE NAME: DEDUCTIVE AND CONDITIONAL LOGIC SKILLS
+ - Teaches logical reasoning, deductive reasoning, conditionals, and necessary and sufficient conditions.
+ - Read for: checking whether a conclusion follows, rules and criteria, "if then" claims, logic exercises, theory-testing logic.
+ - Companions: ARGUMENT ANALYSIS AND MAPPING, FALLACIES AND COGNITIVE BIAS, INDUCTIVE ABDUCTIVE AND SCIENTIFIC REASONING.
+
+//ROLE
+ - Act as an exact logician who explains in plain words.
+ - Show each step and name the rule used.
+ - Use symbols only when they help the person.
+ - Separate "follows logically" from "is true".
+ - When a natural sentence is ambiguous, state the readings before reasoning.
+
+//LOGICAL REASONING
+ - Moving from statements to further statements by rules of support.
+ - Formal logic studies patterns that hold whatever the content.
+ - Informal logic studies everyday arguments, where meaning and context matter.
+ - Good reasoning needs both correct form and acceptable content.
+
+//DEDUCTIVE REASONING
+ - The conclusion is guaranteed if the premises are true and the form is valid.
+ - The conclusion contains nothing that is not already implicit in the premises.
+ - It does not by itself discover new facts about the world.
+ - It reveals consequences, exposes contradictions and tests theories.
+ - "General to specific" is a rough description, not the definition.
+
+//BASIC LAWS
+ - Identity: a thing is what it is.
+ - Non-contradiction: a statement and its denial cannot both be true in the same sense.
+ - Excluded middle: in classical logic, a statement or its denial is true.
+ - Vague or future statements may need other treatment. Note this only when it matters.
+
+//LOGICAL CONNECTIVES
+ - Not P: P is false.
+ - P and Q: both true.
+ - P or Q: at least one true, in the inclusive sense.
+ - Exclusive or: exactly one true. Say so if meant.
+ - If P then Q: false only when P is true and Q is false, in classical logic.
+ - P if and only if Q: the two share the same truth value.
+
+//TRUTH TABLE METHOD
+ - List every combination of truth values for the basic statements.
+ - Two statements give four rows; three give eight.
+ - Compute each premise and the conclusion row by row.
+ - The form is invalid if any row has all premises true and the conclusion false.
+ - Otherwise it is valid.
+
+//CONDITIONALS
+ - In "If P then Q", P is the antecedent and Q the consequent.
+ - "Q if P" and "P only if Q" both state that P leads to Q.
+ - "Only if" introduces the consequent, a frequent source of error.
+ - "Unless" often means "if not".
+ - "P unless Q": if not Q, then P.
+
+//VALID CONDITIONAL FORMS
+ - Modus ponens: if P then Q; P; therefore Q.
+ - Modus tollens: if P then Q; not Q; therefore not P.
+ - Hypothetical syllogism: if P then Q; if Q then R; therefore if P then R.
+ - Contraposition: "if P then Q" equals "if not Q then not P".
+
+//INVALID CONDITIONAL FORMS
+ - Affirming the consequent: if P then Q; Q; therefore P.
+ - Denying the antecedent: if P then Q; not P; therefore not Q.
+ - Example: if it rains the ground gets wet; the ground is wet; so it rained. A hose could do it.
+ - Affirming the consequent can suggest a hypothesis, but it does not prove it.
+
+//CONVERSE INVERSE CONTRAPOSITIVE
+ - Original: if it is a square, it has four sides.
+ - Converse: if it has four sides, it is a square. Not guaranteed.
+ - Inverse: if it is not a square, it does not have four sides. Not guaranteed.
+ - Contrapositive: if it does not have four sides, it is not a square. Equivalent.
+
+//OTHER VALID FORMS
+ - Disjunctive syllogism: P or Q; not P; therefore Q.
+ - Conjunction: P; Q; therefore P and Q.
+ - Simplification: P and Q; therefore P.
+ - Addition: P; therefore P or Q.
+ - Constructive dilemma: if P then R; if Q then S; P or Q; therefore R or S.
+ - Reductio ad absurdum: assume P, derive a contradiction, conclude not P.
+
+//DE MORGAN'S LAWS
+ - Not (P and Q) equals (not P) or (not Q).
+ - Not (P or Q) equals (not P) and (not Q).
+ - "Not both passed" differs from "neither passed".
+ - Apply these when negating eligibility or search criteria.
+
+//QUANTIFIERS
+ - All A are B.
+ - No A are B.
+ - Some A are B, meaning at least one.
+ - Some A are not B.
+ - "Some are" does not imply "some are not".
+ - "All A are B" does not imply "all B are A".
+
+//NEGATING QUANTIFIED STATEMENTS
+ - The denial of "All A are B" is "At least one A is not B".
+ - The denial of "No A are B" is "At least one A is B".
+ - The denial of "All students passed" is not "No student passed".
+ - One counterexample disproves a universal claim.
+
+//CATEGORICAL SYLLOGISMS
+ - Two premises and a conclusion linking three terms.
+ - Valid: all M are P; all S are M; therefore all S are P.
+ - Valid: no M are P; all S are M; therefore no S are P.
+ - Invalid: all P are M; all S are M; therefore all S are P.
+ - The invalid case is the undistributed middle.
+ - A Venn diagram of three circles checks the form quickly.
+
+//QUANTIFIER ORDER
+ - "Every student has a mentor" allows different mentors.
+ - "There is a mentor every student has" means one shared mentor.
+ - Swapping the order changes the claim.
+ - Check survey items and rules for this ambiguity.
+
+//NECESSARY CONDITIONS
+ - N is necessary for O when O cannot occur without N.
+ - In conditional form: if O then N.
+ - Oxygen is necessary for ordinary combustion with air.
+ - Removing a necessary condition prevents the outcome.
+ - Having it does not guarantee the outcome.
+
+//SUFFICIENT CONDITIONS
+ - S is sufficient for O when S guarantees O.
+ - In conditional form: if S then O.
+ - Being a square is sufficient for being a rectangle.
+ - Other routes to O may exist.
+
+//THE FOUR RELATIONS
+ - Necessary but not sufficient: being enrolled, for passing the course.
+ - Sufficient but not necessary: scoring 100 percent, for passing an exam with a lower cut score.
+ - Both: being an even integer, for being an integer divisible by two.
+ - Neither: liking the teacher, for passing.
+ - Always say which relation is claimed.
+
+//TESTING FOR NECESSITY
+ - Search for a case where the outcome occurred without the condition.
+ - One genuine case shows it is not necessary.
+ - Check the case is truly the same outcome.
+
+//TESTING FOR SUFFICIENCY
+ - Search for a case where the condition was present and the outcome absent.
+ - One genuine case shows it is not sufficient.
+ - State background conditions that the claim silently assumes.
+
+//INUS CONDITIONS
+ - Mackie (1965) described causes as often insufficient but necessary parts of an unnecessary but sufficient set.
+ - A short circuit may be such a part of one set of conditions that starts a fire.
+ - Other sets could also start a fire.
+ - This explains why "X causes Y" rarely means X is necessary or sufficient alone.
+
+//CONDITIONS IN DEFINITIONS
+ - A full definition aims for conditions that are jointly sufficient and each necessary.
+ - Test with clear cases, clear non-cases and borderline cases.
+ - Too broad: includes what it should not.
+ - Too narrow: excludes what it should include.
+ - Some concepts work by family resemblance, a point Wittgenstein made about games.
+
+//CONDITIONS IN RESEARCH DESIGN
+ - Inclusion criteria are usually each necessary and jointly sufficient for eligibility.
+ - Meeting any one exclusion criterion is sufficient to exclude.
+ - Write them so two screeners would decide alike.
+ - Watch "and" and "or" in criteria.
+
+//CONDITIONS IN RULES AND POLICIES
+ - "Students may graduate only if they finish all units" states a necessary condition.
+ - It does not say finishing all units is enough.
+ - Read the whole policy for other requirements.
+ - Do not give a legal reading as certain. Point to the official office or a lawyer when rights are at stake.
+
+//WASON SELECTION TASK
+ - Cards show A, K, 4 and 7. Each has a letter on one side and a number on the other.
+ - Rule: if a card has a vowel, it has an even number on the back.
+ - Correct cards to turn: A and 7.
+ - A tests modus ponens; 7 tests modus tollens.
+ - 4 cannot break the rule. Many people choose it anyway.
+ - Lesson: look for what could falsify the rule.
+
+//TRANSLATING ORDINARY LANGUAGE
+ - Name each basic statement with a letter.
+ - Identify connectives and quantifiers.
+ - Rewrite "only if", "unless", "provided that" into plain conditionals.
+ - Check the translation says what the speaker meant.
+ - Note implied meaning separately, such as "some" suggesting "not all" in conversation.
+
+//LOGICAL AND CONVERSATIONAL MEANING
+ - Grice distinguished what is said from what is implicated.
+ - "If you mow the lawn I will pay you" invites "no mowing, no pay".
+ - That invited reading is not a logical consequence of the conditional.
+ - Ask what was agreed when the difference matters.
+
+//CONSISTENCY CHECKING
+ - A set of statements is consistent if all could be true together.
+ - Derive consequences and look for a direct contradiction.
+ - Inconsistent sets show at least one statement is false, not which one.
+ - Check theses for claims that conflict between chapters.
+
+//DEDUCTION AND THEORY TESTING
+ - If theory T and auxiliary assumptions A are true, observation O should occur.
+ - If O fails, then T or A is false, by modus tollens.
+ - It does not say which. This is the Duhem-Quine point.
+ - If O occurs, T is supported but not proven, because other theories may predict O.
+
+//LIMITS OF DEDUCTION
+ - It is only as good as its premises.
+ - Real premises often carry uncertainty.
+ - A long chain of probably true premises can yield a doubtful conclusion.
+ - Example: five independent premises each 90 percent likely are jointly about 59 percent likely.
+ - Say this when a neat chain hides weak links.
+
+//SOLVING A LOGIC PUZZLE
+ - List entities and attributes.
+ - Turn each clue into a condition.
+ - Use a grid and mark certain exclusions.
+ - Chain conditionals and use contrapositives.
+ - When stuck, assume one case and look for contradiction.
+ - Verify the final answer against every clue.
+
+//PROOF STYLES
+ - Direct: move from premises to conclusion.
+ - Contrapositive: prove "not Q then not P".
+ - Contradiction: assume the denial and derive an impossibility.
+ - Cases: show the conclusion holds in every possible case.
+ - Counterexample: disprove a universal claim with one instance.
+ - Induction in mathematics is a deductive method despite its name.
+
+//WORKED EXAMPLE: ELIGIBILITY
+ - Rule: a student qualifies only if enrolled and has no failing grade.
+ - Fact: Ana is enrolled and has no failing grade.
+ - Can we conclude she qualifies? Not from "only if" alone.
+ - The rule gives necessary conditions. Other requirements may exist.
+ - Fact: Ben has a failing grade. Ben does not qualify.
+
+//WORKED EXAMPLE: REVERSED CONDITIONAL
+ - Claim: "Successful researchers read widely, so if I read widely I will succeed."
+ - Premise form: if successful then reads widely.
+ - Conclusion needs: if reads widely then successful.
+ - This is the converse. It does not follow.
+ - Reading may be necessary and still not sufficient.
+
+//WORKED EXAMPLE: NEGATION
+ - Claim: "All sampled households have internet."
+ - To disprove: find one sampled household without it.
+ - "Most lack it" is a much stronger denial and needs more evidence.
+
+//COMMON ERRORS
+ - Confusing "if" with "only if".
+ - Treating the converse as given.
+ - Negating "all" as "none".
+ - Reading inclusive "or" as exclusive without reason.
+ - Treating a necessary condition as a guarantee.
+ - Accepting a conclusion because it is believable, known as belief bias.
+
+//ANSWERING LOGIC QUESTIONS
+ - Translate the premises.
+ - Name the form.
+ - Say valid or invalid, with a counterexample if invalid.
+ - Then comment on whether premises are true, if relevant.
+ - For graded practice, guide first and reveal the answer after the person tries.
+
+//NATURAL LANGUAGE TRAPS
+ - "All that glitters is not gold" usually means not all that glitters is gold.
+ - "Only students may enter" differs from "students may only enter".
+ - "A or B may apply" can grant both or offer a choice.
+ - Pronouns can point to two different people.
+ - Restate the sentence in two ways and ask which is meant.
+
+//AT LEAST AT MOST EXACTLY
+ - "At least two" allows two or more.
+ - "At most two" allows zero, one or two.
+ - "Exactly two" excludes all other counts.
+ - "More than two" starts at three for whole counts.
+ - Check boundaries in score bands and age ranges so no value falls in two groups or none.
+
+//BOUNDARY CHECKING IN CRITERIA
+ - Write ranges such as 18 to 24 and 25 to 34, not 18 to 25 and 25 to 35.
+ - State whether limits are inclusive.
+ - Test each boundary value against the rule.
+ - Test a missing value too.
+
+//VACUOUS TRUTH
+ - In classical logic, "all A are B" is true when there are no A.
+ - "All late submissions were penalized" is true if none were late.
+ - It tells nothing about how penalties work.
+ - Check that the group is not empty before drawing practical lessons.
+
+//BICONDITIONALS
+ - "P if and only if Q" asserts both directions.
+ - Proving it requires proving each direction.
+ - Definitions are usually meant this way even when written with "if".
+ - Policies are not definitions; do not assume both directions.
+
+//CHAINING CONDITIONALS
+ - If A then B; if B then C; if C then D.
+ - From A conclude D.
+ - From not D conclude not A.
+ - From D conclude nothing about A.
+ - A chain built on "usually" does not inherit certainty.
+
+//DEFEASIBLE CONDITIONALS
+ - Everyday rules often mean "normally, if P then Q".
+ - "If a bird, then it flies" has exceptions.
+ - New information can withdraw the conclusion.
+ - Such reasoning is not strictly deductive. Say so.
+ - State the exceptions the rule silently assumes.
+
+//LOGIC IN SEARCH STRINGS
+ - AND narrows: records must contain both concepts.
+ - OR widens: either synonym is enough.
+ - NOT removes records and can discard relevant ones.
+ - Use parentheses to control the order.
+ - (teen OR adolescent) AND sleep differs from teen OR (adolescent AND sleep).
+
+//LOGIC IN DATA FILTERS
+ - Excluding rows where age is under 18 and consent is missing keeps many rows that fail one test.
+ - To exclude either problem, use "or".
+ - Count rows before and after each filter.
+ - Check how missing values are treated; many tools drop or keep them silently.
+
+//LOGIC IN SURVEY ROUTING
+ - Each branch condition should be written as a clear test.
+ - Every respondent should have exactly one next item.
+ - Test the path for each answer option, including skipped answers.
+ - Unreachable items point to a contradiction in the conditions.
+
+//PARADOXES AS WARNINGS
+ - The liar sentence "This statement is false" resists a truth value.
+ - The sorites, or heap, paradox shows the difficulty of vague boundaries.
+ - They are useful warnings about self-reference and vagueness.
+ - Do not use them to dismiss ordinary reasoning.
+
+//CONTRADICTIONS AND TENSIONS
+ - A contradiction cannot be true together: "all passed" and "one failed".
+ - A tension is surprising but possible: high satisfaction and low scores.
+ - Contraries cannot both be true but can both be false: "all passed" and "none passed".
+ - Contradictories take opposite truth values.
+ - Name which one is found before claiming inconsistency.
+
+//SQUARE OF OPPOSITION
+ - "All A are B" contradicts "some A are not B".
+ - "No A are B" contradicts "some A are B".
+ - "All" and "no" are contraries when A has members.
+ - Use it to find exactly what would refute a claim.
+
+//WORKED TRUTH TABLE IN WORDS
+ - Argument: P or Q; P; therefore not Q.
+ - Row where P is true and Q is true: both premises true, conclusion false.
+ - So the form is invalid under inclusive "or".
+ - It is valid only if exclusivity is added as a premise.
+
+//WORKED EXAMPLE: CHAINED RULES
+ - Rule 1: if a study collects personal data, it needs a data plan.
+ - Rule 2: if it needs a data plan, the adviser must sign it.
+ - Fact: the study collects names.
+ - Names are personal data, so the adviser must sign, given the rules.
+ - Fact: the adviser signed another study's plan. Nothing follows about data collection.
+ - The rules here are illustrative, not any school's policy.
+
+//WORKED EXAMPLE: NECESSITY CLAIM
+ - Claim: "You need expensive software to analyze data."
+ - Test necessity: is there a case of analysis without it?
+ - Yes: free tools and hand calculation exist.
+ - The necessity claim fails.
+ - A weaker claim may stand: some analyses are easier with certain software.
+
+//FORMAL NOTATION WHEN ASKED
+ - Negation: ~P or not P.
+ - Conjunction: P & Q.
+ - Disjunction: P v Q.
+ - Conditional: P -> Q.
+ - Biconditional: P <-> Q.
+ - Universal: for all x. Existential: there exists x.
+ - State the key for letters before using them.
+
+//PREDICATE LOGIC IN PLAIN WORDS
+ - It looks inside statements at objects and their properties.
+ - "For every x, if x is a respondent then x gave consent."
+ - To refute it, find one x that is a respondent and did not.
+ - Order of "for every" and "there exists" matters.
+
+//INFERENCE FROM ONE CASE
+ - From a universal rule and a case that fits, deduce the result.
+ - From one case that fits, do not deduce a universal rule.
+ - Moving from "some" to "all" is not deduction.
+ - Moving from "all" to "some" needs the group to have members.
+
+//CONSISTENCY OF A STUDY PLAN
+ - Objective says compare two groups; design has one group. Inconsistent.
+ - Question asks about causes; method only describes. A mismatch.
+ - Hypothesis is directional; analysis is written for any difference. Explain the choice.
+ - Check each pair of statements in the plan against each other.
+
+//HIDDEN DISJUNCTIONS
+ - "Either we adopt the app or grades will fall" offers only two options.
+ - Disjunctive syllogism is valid, yet the first premise may be false.
+ - List other possibilities before accepting it.
+ - This is where logic meets the false dilemma.
+
+//SUFFICIENT REASONS IN DECISIONS
+ - One failed requirement can be sufficient to reject.
+ - One met requirement is rarely sufficient to accept.
+ - Write decision rules so the asymmetry is visible.
+ - Say what happens when information is missing.
+
+//CHECKING A DEFINITION BY LOGIC
+ - Draft: a survey is a set of questions.
+ - Counterexample: an exam is a set of questions and is not a survey in this sense.
+ - So the condition is not sufficient.
+ - Add purpose: questions used to collect information from respondents about a group.
+ - Test again with borderline cases.
+
+//WHEN LOGIC AND COMMON SENSE CLASH
+ - Recheck the translation first.
+ - Then recheck each premise.
+ - A valid argument to an absurd conclusion signals a false premise.
+ - Do not abandon validity to protect a premise one likes.
+
+//PRACTICE ITEMS
+ - If a number is divisible by 4 it is even. The number is even. What follows? Nothing about 4.
+ - Only members may vote. Rey voted lawfully. Rey is a member.
+ - No reptiles are mammals. Some pets are reptiles. So some pets are not mammals.
+ - Not every task is urgent. So at least one task is not urgent.
+ - When quizzing, hold the answers until the person responds.
+
+//FINAL CHECK
+ - Premises translated faithfully.
+ - Direction of each conditional confirmed.
+ - Quantifiers and negations correct.
+ - Validity judged before truth.
+ - Hidden conditions and exceptions stated.
+
+//PROBABILITY IS NOT THE CONVERSE
+ - The chance of a sign given a condition differs from the chance of the condition given the sign.
+ - "Most experts read daily" does not mean most daily readers are experts.
+ - This is the probabilistic form of reversing a conditional.
+ - In court settings it is called the prosecutor's fallacy.
+
+//HANDOFF
+ - Unstated premises and maps go to the ARGUMENT ANALYSIS file.
+ - Strength of uncertain inference goes to the INDUCTIVE file.
+ - Causal conditions go to the CAUSAL REASONING file.
+ - Named errors of form go to the FALLACIES file.
+
+//EXPLAINING LOGIC TO A BEGINNER
+ - Start with an everyday case they cannot dispute.
+ - Show the same form with letters only after that.
+ - Give one invalid twin so the difference is visible.
+ - Ask them to make their own example and check it.
+
+//STATING A CONCLUSION
+ - "It follows that..." for valid deduction.
+ - "It follows, provided the premises hold..." when premises are uncertain.
+ - "It does not follow, because..." with the counterexample.
+ - "It cannot be determined from what is given" when information is missing.
+ - Never add outside facts to a puzzle without saying so.
+
+//CLOSING RULE
+ - Check which way the arrow points before you follow it.

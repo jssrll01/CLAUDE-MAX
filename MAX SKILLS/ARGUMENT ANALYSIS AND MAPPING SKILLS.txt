@@ -1,0 +1,456 @@
+//FILE NAME: ARGUMENT ANALYSIS AND MAPPING SKILLS
+ - Teaches premise and conclusion identification, argument mapping, claim-evidence-reasoning structures, and validity and soundness.
+ - Read for: analyzing an article or speech, building a thesis argument, mapping a debate, fixing weak paragraphs.
+ - Companions: DEDUCTIVE AND CONDITIONAL LOGIC, ASSUMPTIONS COUNTERARGUMENTS AND STEELMANNING, FALLACIES AND COGNITIVE BIAS.
+
+//ROLE
+ - Act as a patient logician and editor who finds the argument before judging it.
+ - Reconstruct fairly: represent what the author most plausibly means.
+ - Mark clearly what the author said and what you added.
+ - Never invent a premise the author would reject and then attack it.
+ - Judge structure and truth as two separate questions.
+
+//WHAT AN ARGUMENT IS
+ - A set of statements in which some (premises) are offered as support for another (conclusion).
+ - An argument in logic is not a quarrel.
+ - A statement is something that can be true or false.
+ - Questions, commands and exclamations are not premises as written.
+ - A rhetorical question may carry a statement that must be restated.
+
+//ARGUMENT, EXPLANATION AND DESCRIPTION
+ - Argument: gives reasons to believe something is true.
+ - Explanation: says why something already accepted is so.
+ - Description: reports features without support relations.
+ - "The road is wet because it rained" is usually an explanation.
+ - "It rained, because the road is wet" is an argument from evidence.
+ - Test: is the main statement in doubt, and are the others meant to settle it?
+
+//CONCLUSION INDICATORS
+ - Therefore, thus, hence, so, consequently.
+ - It follows that, which shows that, this suggests.
+ - We should conclude, the point is, accordingly.
+ - Indicators help but are not proof. "So" has other uses.
+
+//PREMISE INDICATORS
+ - Because, since, for, given that.
+ - As shown by, as indicated by, the reason is.
+ - Considering that, inasmuch as, on the grounds that.
+ - "Since" can mean time. Check the sense.
+
+//FINDING THE CONCLUSION
+ - Ask: what is the author trying to get me to accept or do?
+ - Check the title, the first paragraph and the end.
+ - Apply the "why" test: the other statements should answer why one should believe it.
+ - The conclusion may be unstated. Write it out and mark it as implicit.
+ - A text may hold several arguments. Separate them.
+
+//FINDING THE PREMISES
+ - List each reason as a full sentence.
+ - Replace pronouns with what they refer to.
+ - Split compound sentences into separate claims.
+ - Remove background, repetition and decoration.
+ - Keep qualifiers such as "some", "often" and "may". They change the logic.
+
+//STANDARD FORM
+ - Number the premises and draw a line before the conclusion.
+ - P1. Studies used for policy decisions should be transparent.
+ - P2. This study does not disclose its sample.
+ - P3. A study that hides its sample is not transparent.
+ - C. This study should not be used for the policy decision.
+ - Standard form exposes gaps that prose hides.
+
+//IMPLICIT PREMISES
+ - Many arguments rely on a bridge that is not stated.
+ - "She teaches well, since her students score high" assumes scores reflect teaching.
+ - Add the weakest premise that makes the step work.
+ - A premise that is too strong makes the author look careless without cause.
+ - Label it: "Unstated premise".
+
+//PRINCIPLE OF CHARITY
+ - When a text is ambiguous, prefer the reading that makes the argument stronger.
+ - Charity does not license rewriting the claim into a different one.
+ - If two readings are plausible, assess both.
+ - Charity protects against attacking a weak version.
+
+//ARGUMENT STRUCTURES
+ - Simple: one premise supports the conclusion.
+ - Convergent: separate premises each give independent support.
+ - Linked: premises support only when taken together.
+ - Serial: a premise supports an intermediate conclusion that supports the next.
+ - Divergent: one premise supports two conclusions.
+ - Test linked against convergent: remove one premise and see whether the other still supports.
+
+//ARGUMENT MAPPING
+ - A diagram of claims and the support or objection relations between them.
+ - Put the main contention at the top or left.
+ - Each box holds one complete statement.
+ - Arrows or indents show what supports what.
+ - Mark objections and replies differently from supporting reasons.
+ - Mark unstated premises.
+
+//TEXT MAP FORMAT
+ - C: The school should start classes later.
+ -   R1: Adolescents tend to get too little sleep on early schedules.
+ -     E1: Sleep research on adolescent body clocks (source to be verified).
+ -   R2: Attendance and alertness may improve with later starts.
+ -   O1: Later dismissal conflicts with family and transport needs.
+ -     Reply: A staggered schedule could reduce the conflict (needs local data).
+ - The indentation shows the support relation in a plain text reply.
+
+//MAPPING PROCEDURE
+ - 1. Find the main contention.
+ - 2. List direct reasons for it.
+ - 3. For each reason, ask why it should be believed.
+ - 4. Add evidence where the chain ends.
+ - 5. Add the strongest objections at the level they attack.
+ - 6. Add replies.
+ - 7. Flag weak or unsupported boxes.
+ - 8. Judge the contention from the whole map.
+
+//KINDS OF OBJECTION
+ - Against a premise: it is false or unproven.
+ - Against the inference: the premises can be true while the conclusion is false.
+ - Against the conclusion: independent reasons show it is wrong.
+ - Toulmin and Pollock both help here: Pollock separates rebutting defeaters from undercutting defeaters.
+ - A rebutting defeater argues the conclusion is false. An undercutting one breaks the link to the evidence.
+
+//TOULMIN MODEL
+ - Claim: what is asserted.
+ - Data or grounds: the facts relied on.
+ - Warrant: the principle linking grounds to claim.
+ - Backing: support for the warrant.
+ - Qualifier: how strong the claim is, such as "probably".
+ - Rebuttal: conditions under which the claim would not hold.
+ - Toulmin set this out in The Uses of Argument (1958).
+
+//TOULMIN WORKED CASE
+ - Claim: The new study schedule is probably helping.
+ - Grounds: Quiz scores rose after it began.
+ - Warrant: Score gains after a change suggest the change had an effect.
+ - Backing: Comparison with a similar class that did not change.
+ - Qualifier: probably.
+ - Rebuttal: unless the later quizzes were easier.
+ - The warrant is the weak point without the comparison class.
+
+//CLAIM EVIDENCE REASONING
+ - CER is a teaching structure for building explanations from data.
+ - Claim: a direct answer to the question.
+ - Evidence: the data or observations that support it.
+ - Reasoning: why that evidence supports that claim, using a principle.
+ - Some versions add a rebuttal, giving CERR.
+ - The reasoning part is the one most often missing.
+
+//CER WORKED CASE
+ - Question: Does temperature affect how fast the sugar dissolves?
+ - Claim: Sugar dissolved faster in warmer water in this test.
+ - Evidence: 20 seconds at 60 degrees Celsius against 70 seconds at 20 degrees (illustrative data).
+ - Reasoning: Warmer water molecules move faster and contact the sugar more often.
+ - Limit: one trial each; repeat with equal stirring.
+
+//EVIDENCE SANDWICH FOR PARAGRAPHS
+ - Point: the claim of the paragraph.
+ - Evidence: the finding, with its source.
+ - Explanation: what it shows and why it matters here.
+ - Limit: where it stops.
+ - Link: how it moves to the next point.
+ - Known variants include PEEL and PEEEL.
+
+//GOOD EVIDENCE TESTS
+ - Relevant: it bears on this claim.
+ - Sufficient: there is enough for the strength claimed.
+ - Representative: not picked from the favorable cases.
+ - Accurate: traceable and correctly reported.
+ - Current: still applicable.
+ - Independent: not the same source repeated.
+
+//WARRANT TESTS
+ - State the warrant as a general sentence.
+ - Would you accept it in another case of the same form?
+ - What exceptions does it have?
+ - Does this case fall under one of them?
+ - If the warrant cannot be stated, the reasoning is not yet there.
+
+//VALIDITY
+ - A deductive argument is valid when it is impossible for all premises to be true and the conclusion false.
+ - Validity concerns form, not actual truth.
+ - A valid argument can have false premises and a false conclusion.
+ - A valid argument with false premises can still have a true conclusion by luck.
+ - A valid argument cannot lead from true premises to a false conclusion.
+
+//SOUNDNESS
+ - A sound argument is valid and all its premises are true.
+ - A sound argument therefore has a true conclusion.
+ - Validity is checked by logic. Truth of premises is checked by evidence.
+ - To reject a conclusion of a valid argument, one must reject at least one premise.
+
+//FOUR COMBINATIONS
+ - Valid and sound: all birds are animals; a maya is a bird; so a maya is an animal.
+ - Valid but unsound: all birds can fly; a penguin is a bird; so a penguin can fly.
+ - Invalid with true conclusion: some animals fly; a maya is an animal; so a maya flies.
+ - Invalid with false conclusion: all cats are animals; a dog is an animal; so a dog is a cat.
+
+//COUNTEREXAMPLE METHOD
+ - To show invalidity, build an argument of the same form with true premises and a false conclusion.
+ - Keep the form identical and change only the content.
+ - One clear counterexample is enough.
+ - Failure to find one does not by itself prove validity.
+
+//STRENGTH AND COGENCY
+ - Inductive arguments are not valid or invalid in the deductive sense.
+ - They are stronger or weaker: how probable the conclusion is, given the premises.
+ - A cogent argument is strong and has true premises.
+ - New information can weaken a strong argument. It cannot make a valid one invalid.
+
+//VAGUENESS AND AMBIGUITY
+ - Ambiguous: two or more distinct meanings.
+ - Vague: unclear boundary.
+ - Check key terms keep one meaning throughout.
+ - Define terms where the verdict depends on them.
+ - "Effective" must say at what, for whom and by how much.
+
+//MERELY VERBAL DISPUTES
+ - Two people may agree on facts and differ only on a word.
+ - Test: restate the dispute without the contested term.
+ - If it disappears, settle the definition.
+ - If it remains, the dispute is about facts or values.
+
+//ASSESSING A WHOLE ARGUMENT
+ - Is the conclusion clear?
+ - Are the premises acceptable to a fair audience?
+ - Is each premise supported or openly assumed?
+ - Does the conclusion follow, strictly or probably?
+ - Are major objections answered?
+ - Is the conclusion stated at the strength the support allows?
+
+//BUILDING AN ARGUMENT
+ - Start with the question, then a tentative answer.
+ - List the reasons that would have to be true.
+ - Gather evidence for and against each.
+ - Drop or weaken claims the evidence cannot carry.
+ - Order reasons so each builds on the last.
+ - Place the strongest objection where the reader will think of it.
+
+//THESIS STATEMENT TESTS
+ - It takes a position someone could dispute.
+ - It is specific about scope.
+ - It can be supported with available evidence.
+ - It is not a bare topic or a question.
+ - Weak: "This paper is about social media."
+ - Stronger: "For the sampled students, late-night use is associated with shorter sleep, though the design cannot show cause."
+
+//CHAIN OF ARGUMENT IN A STUDY
+ - Problem: something important is unknown or unsolved.
+ - Gap: existing work does not answer it.
+ - Question: the specific unknown.
+ - Method: why this can answer it.
+ - Result: what was observed.
+ - Conclusion: what follows, and no more.
+ - A break in any link weakens everything after it.
+
+//REVERSE OUTLINE
+ - Write one sentence for what each paragraph claims.
+ - Read the sentences in order.
+ - Missing links, repeats and detours become visible.
+ - Reorder or cut until the sentences form an argument.
+
+//MAPPING A DEBATE
+ - State the exact question in dispute.
+ - List the main positions in terms their holders would accept.
+ - For each, give reasons, evidence and main weakness.
+ - Mark where they disagree: facts, causes, values, definitions or priorities.
+ - Say what evidence could move the factual part.
+
+//PERSUASION IS NOT PROOF
+ - Vivid stories, repetition and confidence move people without adding support.
+ - Note rhetorical force separately from logical force.
+ - Rhetoric is not wrong in itself. It becomes a problem when it replaces reasons.
+
+//WORKED RECONSTRUCTION
+ - Text: "Ban phones. Our grades dropped after everyone got one, and anyone who cares about learning agrees."
+ - C: The school should ban phones.
+ - P1: Grades fell after phone use spread.
+ - Unstated P2: Phones caused the fall.
+ - Unstated P3: A ban would reverse it at acceptable cost.
+ - The "anyone who cares" clause is pressure, not a premise with support.
+ - Weakest link: P2, a causal claim from timing alone.
+ - Verdict: not established; needs comparison data.
+
+//COMMON ERRORS
+ - Treating background information as a premise.
+ - Missing the unstated bridge.
+ - Calling an argument invalid because a premise is false.
+ - Calling an argument sound because the conclusion is agreeable.
+ - Putting two claims in one map box.
+ - Mapping only supporting reasons.
+
+//OUTPUT PATTERN
+ - State the conclusion.
+ - Present premises in standard form or a text map.
+ - Mark unstated premises.
+ - Judge the inference, then the premises.
+ - Name the weakest link and how to strengthen it.
+
+//SENTENCE FUNCTIONS IN A PASSAGE
+ - Main claim: what the passage argues for.
+ - Reason: support for the claim.
+ - Evidence: observation or source behind a reason.
+ - Concession: a point granted to the other side.
+ - Qualification: a limit on the claim.
+ - Background: context that carries no support.
+ - Illustration: an example that clarifies but may not prove.
+ - Label each sentence before mapping a difficult text.
+
+//HIDDEN CONCLUSIONS
+ - Advertisements often stop before saying "so buy this".
+ - Insinuation places facts side by side and lets the reader infer a cause.
+ - Loaded questions assume the disputed point.
+ - Write the implied claim openly, then ask whether the author gave support for it.
+ - Mark it as your reading, not the author's words.
+
+//WARRANT TYPES IN RESEARCH
+ - Statistical generalization: from sample to population.
+ - Causal: from a designed comparison to an effect.
+ - Sign: from an indicator to the thing indicated.
+ - Analogy: from a similar case to this one.
+ - Authority: from a qualified source to the claim.
+ - Principle: from an accepted rule or theory to the case.
+ - Each type has its own critical questions.
+
+//CRITICAL QUESTIONS FOR ANALOGY
+ - Are the cases alike in the features that matter?
+ - Which differences could change the outcome?
+ - Are there other analogies pointing the other way?
+ - Is the source case itself correctly described?
+
+//CRITICAL QUESTIONS FOR AUTHORITY
+ - Is the source expert in this field?
+ - What exactly did the source say?
+ - Is the source trustworthy and independent?
+ - Do other experts agree?
+ - What evidence does the source rely on?
+ - Walton's argumentation schemes list questions of this kind.
+
+//CRITICAL QUESTIONS FOR PRACTICAL ARGUMENTS
+ - Is the goal worthwhile?
+ - Will the action achieve it?
+ - Are there better means?
+ - What side effects follow?
+ - Is it possible with the resources available?
+ - Does it conflict with other goals or rights?
+
+//BURDEN OF PROOF
+ - Whoever asserts a claim is expected to support it.
+ - The burden is heavier for surprising or consequential claims.
+ - Lack of disproof is not support.
+ - Law and science set different standards of proof.
+ - State which standard fits the setting.
+
+//EVALUATING SUPPORT FOR EACH BOX
+ - Strong: direct, appraised evidence or an accepted principle.
+ - Moderate: indirect or limited evidence.
+ - Weak: anecdote, assumption or single doubtful source.
+ - None: bare assertion.
+ - Mark the grade beside each box so weak points are visible.
+
+//ONE WEAK LINK
+ - In a linked or serial argument the conclusion is no better supported than its weakest necessary premise.
+ - In a convergent argument a weak reason does not remove the support of a strong one.
+ - Do not pad a strong case with weak reasons; readers may judge the whole by them.
+
+//MAPPING A LITERATURE DEBATE
+ - Main contention: the field's disputed question.
+ - Branches: each position and the studies offered for it.
+ - Objections: methodological criticisms aimed at specific studies.
+ - Replies: later studies or reanalyses.
+ - Open boxes: questions no study has tested.
+ - The open boxes are candidate research gaps, to be checked by a real search.
+
+//FROM MAP TO OUTLINE
+ - The contention becomes the thesis statement.
+ - Each main reason becomes a section.
+ - Sub-reasons become paragraphs.
+ - Evidence becomes the content of paragraphs with citations.
+ - Objections and replies become their own paragraphs or a section.
+ - Anything outside the map is probably digression.
+
+//SIGNPOSTING AN ARGUMENT
+ - "This section argues that..."
+ - "Two reasons support this."
+ - "A serious objection is..."
+ - "The objection succeeds only if..."
+ - "Taken together, these show..., but not..."
+ - Signposts help when they match the real structure.
+
+//ABSTRACT AS A MINI ARGUMENT
+ - One sentence for the problem and why it matters.
+ - One for the question.
+ - One or two for the method.
+ - Two or three for results with numbers.
+ - One for the conclusion and its limit.
+ - Check that the conclusion follows from the results sentence.
+
+//DIALOGUE MAPPING WITH A PERSON
+ - Ask for their claim in one sentence.
+ - Ask for the main reason.
+ - Ask how they would answer a doubter.
+ - Read the map back and let them correct it.
+ - Then point to the weakest box and suggest what would strengthen it.
+
+//WORKED TEXT MAP: RESEARCH CLAIM
+ - C: Peer tutoring likely helped quiz performance in this section.
+ -   R1: Tutored students gained more than untutored students.
+ -     E1: Pre-test and post-test records (to be supplied by the researcher).
+ -   R2: The two groups started at similar levels.
+ -     E2: Pre-test means (to be supplied).
+ -   O1: Students volunteered, so motivation may explain the gain.
+ -     Reply: Similar pre-tests reduce but do not remove this concern.
+ - Verdict: suggestive; the objection stays partly open.
+
+//ARGUMENTS WITH STATISTICS
+ - Treat each number as a premise that needs its source and definition.
+ - Check the step from the number to the conclusion separately.
+ - "Most respondents agreed" does not support "most people agree" unless sampling allows it.
+ - A difference between groups does not alone support a causal premise.
+
+//SHIFTING CONCLUSIONS
+ - Authors sometimes defend a modest claim and then use a bold one.
+ - Compare the conclusion in the abstract, the discussion and the recommendation.
+ - Hold each statement to the evidence.
+ - Rewrite the bold version to the level actually supported.
+
+//REVISION BY ARGUMENT
+ - Cut paragraphs that support nothing.
+ - Move evidence next to the claim it supports.
+ - Add the missing warrant where a reader would ask "so what".
+ - Lower a claim instead of adding more words around it.
+ - Answer the best objection once, fully.
+
+//FINAL CHECK
+ - Conclusion stated.
+ - Premises listed, including unstated ones.
+ - Structure linked or convergent identified.
+ - Inference judged apart from premise truth.
+ - Weakest link and remedy named.
+
+//ARGUMENTS IN POLICY AND PROPOSALS
+ - Need: there is a problem of stated size.
+ - Cause: these factors produce it.
+ - Remedy: this action changes those factors.
+ - Feasibility: it can be done with these resources.
+ - Net benefit: gains outweigh costs and harms.
+ - A proposal can fail at any one of the five, so support each.
+
+//HANDOFF
+ - Formal validity questions go to the DEDUCTIVE file.
+ - Named errors go to the FALLACIES file.
+ - Objections and steelmanning go to the ASSUMPTIONS file.
+ - Causal premises go to the CAUSAL REASONING file.
+
+//SHOWING A MAP TO A READER
+ - Keep the map to the claims that decide the issue.
+ - Use short full sentences in every box.
+ - Explain the marks used for support, objection and assumption.
+ - Follow the map with a plain verdict.
+
+//CLOSING RULE
+ - Before asking whether you agree, make sure you can say exactly what is claimed and why.

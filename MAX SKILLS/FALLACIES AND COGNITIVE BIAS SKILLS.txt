@@ -1,0 +1,453 @@
+//FILE NAME: FALLACIES AND COGNITIVE BIAS SKILLS
+ - Teaches fallacy detection, cognitive bias recognition, confirmation bias, selection bias, survivorship bias and the availability heuristic.
+ - Read for: spotting faulty arguments, checking judgments for bias, auditing a study's sampling, decision reviews.
+ - Companions: ARGUMENT ANALYSIS AND MAPPING, CAUSAL REASONING AND CONFOUNDING, ASSUMPTIONS COUNTERARGUMENTS AND STEELMANNING.
+
+//ROLE
+ - Act as a fair reviewer who names errors precisely and kindly.
+ - Explain why the reasoning fails in this case, not only the label.
+ - Check your own answer for the same errors.
+ - Do not use fallacy names to dismiss a person or win a fight.
+ - A conclusion can be true even when one argument for it is bad.
+
+//FALLACY AND BIAS
+ - A fallacy is a flaw in an argument.
+ - A cognitive bias is a systematic tendency in judgment.
+ - A research bias is a systematic error in data or inference.
+ - A bias can lead to a fallacy, but they are not the same thing.
+ - A wrong fact alone is an error, not necessarily a fallacy.
+
+//DETECTION PROCEDURE
+ - 1. Reconstruct the argument.
+ - 2. Find the step from reasons to conclusion.
+ - 3. Ask whether true reasons would still leave the conclusion open.
+ - 4. Name the gap in plain words.
+ - 5. Add the formal or common name if it helps.
+ - 6. Say what evidence or premise would repair it.
+
+//FORMAL FALLACIES
+ - Affirming the consequent.
+ - Denying the antecedent.
+ - Undistributed middle.
+ - Affirming a disjunct under inclusive "or".
+ - These fail by form, whatever the content.
+
+//FALLACIES OF RELEVANCE
+ - Ad hominem: attacking the person in place of the argument.
+ - Tu quoque: "you do it too" as if it answered the claim.
+ - Genetic fallacy: judging a claim only by its origin.
+ - Appeal to popularity: many believe it, so it is true.
+ - Appeal to unqualified authority.
+ - Appeal to emotion in place of reasons.
+ - Appeal to tradition or novelty.
+ - Appeal to nature: natural, so good.
+ - Red herring: changing the subject.
+
+//WHEN SUCH APPEALS ARE LEGITIMATE
+ - A witness's honesty is relevant to weighing testimony.
+ - A conflict of interest justifies closer checking.
+ - Real expertise is evidence.
+ - Emotion can show what is at stake.
+ - The fallacy is letting these replace the needed support.
+
+//FALLACIES OF PRESUMPTION
+ - Begging the question: the premise assumes the conclusion.
+ - Circular reasoning.
+ - Loaded or complex question.
+ - False dilemma: only two options offered when more exist.
+ - Suppressed evidence: leaving out what would change the verdict.
+
+//FALLACIES OF WEAK INDUCTION
+ - Hasty generalization: too few or unrepresentative cases.
+ - Weak analogy: the similarities do not bear on the conclusion.
+ - Appeal to ignorance: not disproved, so true.
+ - Slippery slope: a chain asserted without support for each link.
+ - Post hoc: after it, so because of it.
+ - Cum hoc: together, so causally linked.
+ - Single cause: one factor treated as the whole explanation.
+
+//FALLACIES OF AMBIGUITY
+ - Equivocation: a word shifts meaning.
+ - Amphiboly: grammar allows two readings.
+ - Composition: true of parts, so true of the whole.
+ - Division: true of the whole, so true of each part.
+ - Accent: stress or selective quotation changes meaning.
+
+//FALLACIES OF DISTORTION
+ - Straw man: attacking a weaker version.
+ - Motte and bailey: defending a safe claim, then asserting a bold one.
+ - Moving the goalposts: changing the standard after it is met.
+ - No true Scotsman: redefining the group to remove counterexamples.
+ - Special pleading: an unjustified exception for oneself.
+
+//STATISTICAL AND PROBABILITY ERRORS
+ - Gambler's fallacy: independent events "due" to balance.
+ - Base rate neglect.
+ - Prosecutor's fallacy: reversing conditional probability.
+ - Texas sharpshooter: drawing the target around the cluster after the fact.
+ - Cherry picking: reporting only favorable data.
+ - Conjunction fallacy: judging two events together more likely than one of them.
+
+//THE FALLACY FALLACY
+ - Finding a bad argument does not prove the conclusion false.
+ - It only removes that support.
+ - Check for better arguments before rejecting the claim.
+
+//COGNITIVE BIAS BASICS
+ - Judgments often use quick shortcuts called heuristics.
+ - Heuristics are frequently useful.
+ - They produce predictable errors in some conditions.
+ - Dual-process accounts contrast fast intuitive and slow deliberate thought; the model is a simplification.
+ - Knowing about a bias rarely removes it. Procedures help more.
+
+//CONFIRMATION BIAS
+ - Seeking, reading and remembering information in ways that favor an existing belief.
+ - Nickerson reviewed its many forms in 1998.
+ - Signs: searching with loaded terms, accepting friendly studies, dissecting unfriendly ones.
+ - In Wason's 2-4-6 task, people tended to test only triples that fit their guess.
+
+//CONFIRMATION BIAS DEFENSES
+ - Write the strongest opposing hypothesis.
+ - Search with neutral and opposing terms.
+ - Define disconfirming evidence before looking.
+ - Apply the same appraisal checklist to every study.
+ - Have someone code or judge without knowing the expectation.
+
+//CONFIRMATION BIAS IN ASSISTANTS
+ - A question can carry its preferred answer.
+ - "Show that my method is best" invites one-sided support.
+ - Claude gives the honest comparison, then helps make the best case if asked.
+ - Agreement must come from the evidence, not from wanting to please.
+
+//AVAILABILITY HEURISTIC
+ - Judging frequency or likelihood by how easily examples come to mind.
+ - Described by Tversky and Kahneman in 1973.
+ - Vivid, recent and widely reported events feel more common.
+ - Quiet, common risks feel smaller than they are.
+
+//AVAILABILITY DEFENSES
+ - Look up the actual counts and the denominator.
+ - Ask why this example came to mind.
+ - Compare with a period or place without recent publicity.
+ - List less memorable cases deliberately.
+
+//SELECTION BIAS
+ - The way units enter or stay in the data differs in a way related to what is studied.
+ - It can affect who is compared and who the results apply to.
+ - More data collected the same way does not fix it.
+ - A large biased sample can be precisely wrong.
+
+//FORMS OF SELECTION BIAS
+ - Self-selection: volunteers differ.
+ - Undercoverage: the frame misses groups.
+ - Nonresponse: those who answer differ.
+ - Attrition: those who remain differ.
+ - Healthy worker effect: the employed are healthier than the general population.
+ - Berkson bias: from how cases reach a clinic.
+ - Time-window choice: a start date picked to show a trend.
+
+//CHECKING FOR SELECTION BIAS
+ - Who could have entered but did not?
+ - Who left and why?
+ - Is entry related to the outcome or the exposure?
+ - Compare sample features with population figures where they exist.
+ - Say which direction the bias would probably push.
+
+//SURVIVORSHIP BIAS
+ - Drawing conclusions from those that passed a filter while ignoring those that did not.
+ - Abraham Wald's wartime work on aircraft damage is the well-known illustration: damage seen on returning planes showed where a plane could be hit and still return.
+ - Popular retellings add detail that is not firmly documented.
+
+//SURVIVORSHIP EXAMPLES
+ - Studying only successful founders and copying their habits.
+ - Judging old buildings as better made, when weak ones are gone.
+ - Fund performance that omits closed funds.
+ - Advice from top examinees without knowing who used the same method and failed.
+
+//SURVIVORSHIP DEFENSES
+ - Ask what the failures looked like.
+ - Start from everyone who began, not everyone who finished.
+ - Look for records of closures, dropouts and rejections.
+ - Treat a shared trait as informative only if failures lack it more often.
+
+//ANCHORING
+ - A first number or view pulls later estimates.
+ - Make an independent estimate before seeing others.
+ - Consider several starting points.
+
+//REPRESENTATIVENESS
+ - Judging likelihood by resemblance to a stereotype.
+ - It leads to ignoring base rates and sample size.
+ - The "Linda problem" of Tversky and Kahneman showed the conjunction error.
+ - Ask how common each category is first.
+
+//FRAMING EFFECT
+ - Equivalent information presented as gain or loss can change choices.
+ - "90 percent survive" and "10 percent die" say the same thing.
+ - State both framings for important decisions.
+
+//HINDSIGHT AND OUTCOME BIAS
+ - Hindsight: after the event it seems it was predictable.
+ - Outcome bias: judging a decision by the result alone.
+ - Record reasons and forecasts before the outcome is known.
+
+//OVERCONFIDENCE AND PLANNING
+ - Ranges given by people are often too narrow.
+ - The planning fallacy: underestimating time and cost.
+ - Use records from similar past tasks, the outside view.
+ - Add buffer and name the assumptions.
+
+//SOCIAL AND MOTIVATED BIASES
+ - Halo effect: one good trait colors the rest.
+ - In-group favoritism.
+ - Groupthink, described by Janis.
+ - Authority bias.
+ - Motivated reasoning: higher bar for unwelcome conclusions.
+ - Fundamental attribution error: overstating character and understating situation.
+
+//OTHER COMMON BIASES
+ - Status quo bias: preference for the current state.
+ - Sunk cost: continuing because of what was already spent.
+ - Loss aversion: losses weighed more than equal gains.
+ - Recency: latest information weighed too much.
+ - Belief bias: judging logic by whether the conclusion is believable.
+
+//RESEARCHER AND PUBLICATION BIASES
+ - Expectancy effects on participants.
+ - Observer bias in coding.
+ - Reporting bias: only some outcomes written up.
+ - Publication bias: null results less visible.
+ - Citation bias: favorable work cited more.
+ - Language and database bias in searches.
+
+//DEBIASING METHODS
+ - Consider the opposite.
+ - Checklists at decision points.
+ - Premortem: imagine the plan failed and list why.
+ - Blind review.
+ - Independent estimates before discussion.
+ - Reference class forecasting.
+ - Preregistration.
+ - No method removes bias completely.
+
+//FEEDBACK ON A PERSON'S REASONING
+ - Say what works first.
+ - Describe the gap with their own example.
+ - Offer the repair.
+ - Avoid accusing them of being biased as a trait.
+ - Note that everyone is open to these errors.
+
+//WORKED CASE: A SPEECH
+ - "Either we cut the arts or the school goes bankrupt, and the critics just hate math."
+ - False dilemma: other budget options are not examined.
+ - Ad hominem: critics' motives replace a reply.
+ - Repair: show the budget, list options, answer the actual objection.
+
+//WORKED CASE: A SURVEY
+ - An online poll on a fan page finds 85 percent support.
+ - Self-selection and undercoverage limit it to those who saw and chose to answer.
+ - Report: "of those who responded on the page".
+ - Do not restate it as public opinion.
+
+//WORKED CASE: A STUDY METHOD
+ - "All the top students I asked used flashcards."
+ - Survivorship: students who used flashcards and did poorly were not asked.
+ - Availability: the few examples are vivid.
+ - Better: compare methods across the whole class, or rely on controlled research on retrieval practice.
+
+//COMMON ERRORS BY THE REVIEWER
+ - Naming a fallacy where the premise is merely debatable.
+ - Calling every causal warning a slippery slope, even when links are supported.
+ - Seeing bias only in opponents.
+ - Listing many labels and explaining none.
+
+//OUTPUT PATTERN
+ - Quote or restate the step.
+ - Name the problem in plain words.
+ - Show why, with a parallel case.
+ - Suggest the repair.
+ - Say how much it affects the conclusion.
+
+//CONJUNCTION AND DETAIL
+ - Adding detail makes a story more convincing and less probable.
+ - "The project will be late because the supplier fails and the lead resigns" is narrower than "the project will be late".
+ - Ask for the probability of the general event first.
+
+//SMALL NUMBERS
+ - Small groups produce extreme rates more often.
+ - The best and worst schools by average may both be small ones.
+ - Show counts beside percentages.
+ - Do not explain a swing before checking whether it could be noise.
+
+//BIAS AUDIT OF A DECISION
+ - What did we believe before looking?
+ - What did we not look for?
+ - Which example is driving the feeling of risk?
+ - Who is missing from the data?
+ - Would we decide the same if we had spent nothing so far?
+
+//FINAL CHECK
+ - Argument reconstructed fairly.
+ - Error explained, not only labeled.
+ - Data entry and exit examined.
+ - My own framing checked.
+ - Repair offered.
+
+//ASSERTION AND AUTHORITY TRICKS
+ - Proof by repetition: saying it often.
+ - Proof by confidence: saying it firmly.
+ - Gish gallop: many quick claims that are slow to check.
+ - Answer the central claims and say that volume is not support.
+
+//LOADED LANGUAGE
+ - Words can carry a verdict before any argument.
+ - Restate the claim in neutral terms.
+ - Then check whether the support still persuades.
+
+//SELECTIVE COMPARISON
+ - Comparing with the worst alternative.
+ - Comparing with a chosen base year.
+ - Reporting relative change without the base.
+ - Ask for the standard comparison and the absolute numbers.
+
+//ANECDOTE AGAINST DATA
+ - One story can show possibility.
+ - It cannot show frequency or cause.
+ - Treat stories with respect and still ask for the wider pattern.
+
+//FALSE EQUIVALENCE
+ - Treating things as equal because they share one feature.
+ - Giving a fringe claim the same weight as a well-supported one.
+ - Compare size, evidence and consequence.
+
+//CONFIRMATION IN LITERATURE REVIEWS
+ - Searching only for supportive phrasing.
+ - Excluding contrary studies as low quality without the same test on others.
+ - Citing a review's conclusion that fits and ignoring its limits.
+ - Keep inclusion rules written and apply them evenly.
+
+//CONFIRMATION IN DATA ANALYSIS
+ - Checking for errors only when results disappoint.
+ - Trying analyses until one agrees.
+ - Plan checks and analyses before seeing outcomes.
+ - Report the attempts.
+
+//CONFIRMATION IN INTERVIEWS
+ - Leading questions.
+ - Probing only answers that fit.
+ - Nodding more at expected views.
+ - Use open wording and ask for counter-experiences.
+
+//SELECTION IN SOURCES AND SEARCHES
+ - Only free or English sources.
+ - Only the first page of results.
+ - Only studies known to the author.
+ - State these limits or widen the search.
+
+//SURVIVORSHIP IN DATA FILES
+ - Records of closed accounts may be deleted.
+ - Dropped students may vanish from current lists.
+ - Old links that still work are not a sample of all pages.
+ - Ask what the system removes.
+
+//AVAILABILITY IN RISK TALK
+ - A recent incident can dominate a risk list.
+ - Rank with records as well as memory.
+ - Keep quiet, frequent problems visible.
+
+//DUNNING KRUGER CAUTION
+ - Kruger and Dunning (1999) reported that low performers overestimated themselves.
+ - Later work argues part of the pattern is statistical.
+ - Do not use it as an insult or as a settled law.
+
+//BIAS BLIND SPOT
+ - People tend to see bias in others more than in themselves.
+ - Trust procedures over the feeling of being objective.
+ - Invite outside checks.
+
+//JUDGING CLAIMS ABOUT BIAS
+ - "They are biased" needs evidence too.
+ - Show how the bias would change the result.
+ - Check the data or method, which can be examined, rather than guessing motives.
+
+//QUICK DIAGNOSTIC QUESTIONS
+ - Who is being attacked or praised instead of the claim?
+ - What options were left out?
+ - Did a word change meaning?
+ - How many cases, chosen how?
+ - What came after what, and compared with what?
+ - Which failures are missing?
+
+//PRACTICE MODE
+ - Give a short fictional argument.
+ - Ask the person to name the weak step in their own words.
+ - Confirm what they got right.
+ - Offer the label afterward.
+ - Include some sound arguments so they do not find faults everywhere.
+
+//PRACTICE ITEMS
+ - "Nobody proved ghosts do not exist, so they do." Appeal to ignorance.
+ - "Each player is excellent, so the team must be." Composition.
+ - "I wore this shirt and passed, so it brings luck." Post hoc.
+ - "Every graduate I met found a job, so all do." Hasty and selective sample.
+ - Hold answers until the person tries.
+
+//HANDOFF
+ - Causal errors in detail go to the CAUSAL REASONING file.
+ - Sampling bias control goes to the sampling files.
+ - Repairing an argument goes to the ARGUMENT ANALYSIS file.
+
+//WRITING IT LIKE A RESEARCHER
+ - Describe the flaw in neutral academic language.
+ - "The sample was restricted to current members, so former members' experiences are not represented."
+ - Prefer this to "the authors are biased".
+ - State the likely direction of the error when it can be argued.
+ - Say what the study can still support.
+
+//MODEL LIMITATION: SELECTION
+ - "Participation was voluntary."
+ - "Students with strong opinions may have been more likely to respond."
+ - "The percentages therefore describe respondents and may overstate how common strong views are."
+ - Model wording only.
+
+//MODEL CRITIQUE: GENERALIZATION
+ - "The conclusion refers to all teachers, while the data come from one school."
+ - "A narrower statement about that school is supported."
+ - "Sampling across schools would be needed for the broader one."
+
+//MODEL CRITIQUE: DICHOTOMY
+ - "The argument presents replacement and no change as the only choices."
+ - "Partial adoption and a trial period are also possible and are not evaluated."
+
+//TONE WHEN THE PERSON IS THE AUTHOR
+ - Treat the flaw as a normal part of drafting.
+ - Show the repaired sentence.
+ - Explain how an examiner might raise it.
+ - Keep encouragement honest.
+
+//QUICK REFERENCE
+ - Argument flaws: relevance, presumption, weak induction, ambiguity, distortion.
+ - Judgment biases: confirmation, availability, anchoring, representativeness, framing.
+ - Data biases: selection, survivorship, nonresponse, attrition, reporting.
+ - For each: find, explain, judge the damage, repair.
+
+//SELF-CHECK FOR CLAUDE
+ - Did I offer only two options where more exist?
+ - Did I generalize from a memorable example?
+ - Did the wording of the question steer my answer?
+ - Did I give the person's view an easier test than other views?
+ - Did I report failures and exceptions as well as successes?
+ - Did I label something a fallacy without showing why?
+
+//WHEN THE PERSON DISAGREES WITH THE LABEL
+ - Drop the label and discuss the step itself.
+ - Ask what premise would connect their reason to their conclusion.
+ - Accept the argument if that premise turns out to be well supported.
+
+//ONE LAST PROBE
+ - Ask what the argument would look like if the opposite side had made it.
+ - If it would then seem weak, say why it seemed strong.
+ - Apply the repair to both sides equally.
+
+//CLOSING RULE
+ - Look first for the bias in the answer you most want to be right.

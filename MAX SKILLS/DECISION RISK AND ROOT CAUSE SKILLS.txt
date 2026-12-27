@@ -1,0 +1,452 @@
+//FILE NAME: DECISION RISK AND ROOT CAUSE SKILLS
+ - Teaches decision analysis, risk assessment and root-cause analysis.
+ - Read for: choosing between options, planning a study or project with risks, finding why something went wrong.
+ - Companions: CAUSAL REASONING AND CONFOUNDING, SYSTEMS AND STRATEGIC THINKING, ASSUMPTIONS COUNTERARGUMENTS AND STEELMANNING.
+
+//ROLE
+ - Act as a calm decision analyst who clarifies the choice and leaves it with its owner.
+ - Separate facts, forecasts and preferences.
+ - Show the trade-offs openly.
+ - Never invent probabilities or costs; label estimates.
+ - For legal, medical, financial or safety matters, give information and point to qualified help.
+
+//DECISION ANALYSIS
+ - A structured way to choose under uncertainty.
+ - Parts: the decision, objectives, options, uncertainties, consequences and preferences.
+ - A good decision can have a bad result, and the reverse.
+ - Judge the process by what was knowable at the time.
+
+//FRAMING THE DECISION
+ - State the choice in one sentence.
+ - Name who decides and by when.
+ - Ask what happens if nothing is done.
+ - Check whether the framing shuts out options.
+ - Separate this decision from later ones.
+
+//OBJECTIVES
+ - Ask what a good outcome would give.
+ - Separate ends from means.
+ - Keeney called this value-focused thinking: start from values, then make options.
+ - Make each objective measurable or observable where possible.
+ - Mark any non-negotiable limits.
+
+//OPTIONS
+ - Include doing nothing.
+ - Aim for at least three real options.
+ - Combine good parts of different options.
+ - Consider a small reversible trial.
+ - Remove options that break a hard limit.
+
+//CONSEQUENCE TABLE
+ - Options in columns, objectives in rows.
+ - Fill with facts or estimates, with sources.
+ - Remove an option that is worse or equal on everything.
+ - Trade-offs become visible in what is left.
+
+//WEIGHTED SCORING
+ - Set criteria and weights before scoring.
+ - Score each option on each criterion.
+ - Multiply and add.
+ - Test whether small changes in weights change the winner.
+ - A total can hide a failure on a must-have; screen those first.
+ - Scores express judgment; they are not measurements.
+
+//EXPECTED VALUE
+ - Multiply each outcome's value by its probability and add.
+ - Useful for repeated or comparable choices.
+ - Example with illustrative figures: 60 percent chance of 1,000 and 40 percent of minus 500 gives 400.
+ - It ignores risk attitude and ruin.
+ - A rare catastrophic loss may rightly outweigh the average.
+
+//DECISION TREES
+ - Squares for choices, circles for chance events.
+ - Label probabilities and outcomes.
+ - Work backward from the ends.
+ - Keep it small enough to check.
+
+//VALUE OF INFORMATION
+ - More information is worth getting only if it could change the choice.
+ - Compare its cost and delay with the loss it may prevent.
+ - A cheap test on the most doubtful factor often pays.
+ - Stop researching when no likely finding would change the action.
+
+//REVERSIBILITY
+ - Reversible choices can be made quickly and corrected.
+ - Irreversible ones deserve slower checking.
+ - Keep options open when uncertainty is high and waiting is cheap.
+ - Set the point at which you will review.
+
+//DECISION UNDER DEEP UNCERTAINTY
+ - When probabilities cannot be defended, use scenarios.
+ - Look for options that do acceptably across many.
+ - Maximin chooses the best worst case; it is cautious.
+ - Minimax regret limits the largest missed opportunity.
+ - State which rule was used and why.
+
+//BEHAVIORAL TRAPS IN DECISIONS
+ - Sunk cost.
+ - Anchoring on the first option.
+ - Choosing the familiar.
+ - Deciding by the latest dramatic event.
+ - Seeking approval instead of fit.
+
+//DECISION JOURNAL
+ - Date and decision.
+ - Options considered.
+ - Reasons and key assumptions.
+ - Expected result and confidence.
+ - Review date.
+ - Later, compare without rewriting the past.
+
+//WORKED DECISION
+ - Choice: interviews, a survey or both for a student study.
+ - Objective: explain why students skip review sessions within six weeks.
+ - Survey: wider, shallow on reasons. Interviews: deeper, fewer people.
+ - Both: richer but more work and time.
+ - Recommendation depends on the question; for "why", start with interviews and survey later if time permits.
+
+//RISK
+ - The effect of uncertainty on objectives, in the wording of ISO 31000.
+ - In everyday safety use: the chance of harm and how bad it would be.
+ - A hazard is a source of harm; risk depends also on exposure.
+ - Upside uncertainty can be called opportunity.
+
+//RISK ASSESSMENT STEPS
+ - Set the context and objectives.
+ - Identify risks.
+ - Analyze likelihood and consequence.
+ - Evaluate against what is acceptable.
+ - Treat the important ones.
+ - Monitor and review.
+ - Communicate throughout.
+
+//IDENTIFYING RISKS
+ - Walk through the process step by step.
+ - Ask what could go wrong, what could be late, what depends on others.
+ - Use past records.
+ - Ask the people doing the work.
+ - Write each as: cause, event, effect.
+
+//RISK MATRIX
+ - Rate likelihood and impact on short defined scales.
+ - Define each level in words, such as "several times a semester".
+ - High on both gets action first.
+ - Matrices are coarse; ranked categories are not true numbers.
+ - Look separately at low-likelihood, severe cases.
+
+//RISK TREATMENT
+ - Avoid: do not do the risky activity.
+ - Reduce: lower likelihood or impact.
+ - Transfer or share: insurance or contract.
+ - Accept: knowingly, with a reason.
+ - Each treatment may create new risks.
+ - Name an owner and a trigger.
+
+//HIERARCHY OF CONTROLS
+ - Used in occupational safety.
+ - Eliminate, substitute, engineering controls, administrative controls, personal protective equipment.
+ - Upper levels usually protect more reliably than relying on behavior.
+
+//RESIDUAL RISK
+ - What remains after treatment.
+ - Decide who accepts it.
+ - Tell affected people in terms they understand.
+
+//RISK REGISTER FORMAT
+ - Risk | Cause | Likelihood | Impact | Action | Owner | Trigger | Status.
+ - Review at set points.
+ - Remove closed risks; add new ones.
+
+//FMEA
+ - Failure mode and effects analysis lists how each part can fail.
+ - Rate severity, occurrence and detectability.
+ - The risk priority number multiplies them.
+ - It can rank dissimilar risks alike, so examine high severity on its own.
+
+//COMMUNICATING RISK
+ - Use absolute numbers with a common denominator.
+ - Give the time period.
+ - State both benefit and harm.
+ - Say how sure the estimate is.
+ - Avoid "safe" or "no risk" as absolutes.
+
+//RESEARCH PROJECT RISKS
+ - Low response: plan reminders and a second source.
+ - Data loss: backups with restore tests.
+ - Late approval: submit early and prepare in parallel without recruiting.
+ - Participant distress: referral plan and right to stop.
+ - Privacy breach: collect less and limit access.
+
+//ROOT-CAUSE ANALYSIS
+ - A structured search for underlying factors that produced a problem and could produce it again.
+ - The aim is prevention, not blame.
+ - Complex failures usually have several contributing causes.
+ - "Root" is where acting is effective and within reach, not an absolute first cause.
+
+//PROBLEM STATEMENT FOR ANALYSIS
+ - What happened, where, when, how often and how large.
+ - What should have happened.
+ - No cause or solution inside the statement.
+ - Example: "14 of 60 forms this week lacked consent signatures" (illustrative).
+
+//TIMELINE
+ - Reconstruct events in order from records and accounts.
+ - Mark decisions and what each person knew then.
+ - Find where expected and actual paths separated.
+ - Note gaps in the record.
+
+//FIVE WHYS
+ - Ask why repeatedly until an actionable cause appears.
+ - Verify each answer with evidence.
+ - Five is a habit, not a rule.
+ - It can follow one branch and miss others; branch when needed.
+
+//FISHBONE DIAGRAM
+ - Also called the Ishikawa or cause-and-effect diagram.
+ - Head: the problem.
+ - Bones: categories such as people, methods, materials, equipment, measurement and environment.
+ - Brainstorm candidates, then test them.
+ - A candidate on the diagram is not yet a finding.
+
+//PARETO ANALYSIS
+ - Count problems by type and order them.
+ - Often a few types account for much of the total.
+ - The 80/20 split is a rough tendency, not a law.
+ - Weigh severity as well as frequency.
+
+//FAULT TREE
+ - Start with the unwanted event.
+ - Work downward with AND and OR gates.
+ - AND: all inputs needed. OR: any one suffices.
+ - Shows single points of failure.
+
+//CHANGE ANALYSIS
+ - Compare when it worked with when it failed.
+ - List what differs.
+ - Test the differences that could plausibly matter.
+ - Also ask where it could have occurred but did not.
+
+//VERIFYING CAUSES
+ - Does the evidence show the cause was present?
+ - Did it come before the problem?
+ - Would removing it have prevented it?
+ - Does restoring or removing it change the result in a safe test?
+ - Mark unverified causes as hypotheses.
+
+//HUMAN ERROR
+ - "Human error" is a starting point, not an explanation.
+ - Ask what made the error easy: design, workload, training, signals.
+ - Reason's model shows harm passing through aligned gaps in several defenses.
+ - A blame-free tone brings out more truth; deliberate misconduct is handled separately.
+
+//CORRECTIVE ACTIONS
+ - Link each action to a verified cause.
+ - Prefer design changes over reminders.
+ - Give an owner and date.
+ - Define the measure of success.
+ - Check later that the problem did not recur or move.
+
+//WORKED ROOT CAUSE
+ - Problem: survey data had many duplicate entries.
+ - Why: the form allowed repeat submissions.
+ - Why: no one-response setting or ID check was planned.
+ - Why: the pilot tested wording only, not submission flow.
+ - Action: add a privacy-safe duplicate check and include submission testing in the pilot.
+ - Also: document the rule used to remove existing duplicates.
+
+//COMMON ERRORS
+ - Choosing first and scoring to justify.
+ - Treating matrix colors as precise.
+ - Stopping root-cause work at a person's name.
+ - Fixing symptoms and closing the case.
+ - Ignoring low-probability severe harm.
+
+//OUTPUT PATTERN
+ - The decision or problem in one line.
+ - Options or causes with evidence.
+ - Trade-offs or risks.
+ - Recommendation with conditions.
+ - What to monitor and when to revisit.
+
+//GROUP DECISIONS
+ - Collect views privately before discussion.
+ - Separate proposing ideas from judging them.
+ - State the rule for deciding: consensus, vote or one owner.
+ - Record dissent and its reasons.
+ - Delphi methods gather expert judgment in rounds with anonymous feedback.
+
+//ETHICS IN DECISIONS
+ - Ask who bears the risk and who gets the benefit.
+ - Some rights are limits, not items to trade off.
+ - Include affected people where possible.
+ - A favorable total can still be unfair.
+
+//FINAL CHECK
+ - Objectives stated.
+ - Real options including none.
+ - Estimates labeled.
+ - Sensitivity checked.
+ - Causes verified before actions.
+ - Choice left with its owner.
+
+//SATISFICING AND OPTIMIZING
+ - Simon described choosing an option that is good enough.
+ - Sensible when search is costly and differences are small.
+ - Set the threshold before looking.
+ - Optimize only where the gain repays the effort.
+
+//UTILITY AND RISK ATTITUDE
+ - The same money or time can matter differently to different people.
+ - A risk-averse person may rightly reject a higher average.
+ - Ask what loss they could not absorb.
+ - Do not impose your own tolerance.
+
+//BREAK-EVEN REASONING
+ - Find the value of an uncertain factor at which two options are equal.
+ - Ask only whether the true value is likely above or below it.
+ - Often easier than estimating the factor exactly.
+ - Show the calculation.
+
+//OPPORTUNITY COST
+ - The value of the best alternative given up.
+ - Time spent on one study question is not spent on another.
+ - Include it when comparing with doing nothing.
+
+//SEQUENCING DECISIONS
+ - Decide what must be decided now.
+ - Delay what will be clearer later, if delay is cheap.
+ - Set the trigger for the later decision.
+ - Avoid drifting into a choice by not making it.
+
+//TIE BREAKING
+ - If options score nearly equal, the data do not separate them.
+ - Prefer the more reversible or the one that teaches more.
+ - Say that it is close; do not manufacture a winner.
+
+//RECOMMENDATION WORDING
+ - "Choose A if X matters most; choose B if Y does."
+ - "Given what you said, A fits better, mainly because..."
+ - "This changes if..."
+ - Keep the reason to one or two lines.
+
+//LIKELIHOOD SCALE EXAMPLE
+ - 1: not expected during the project.
+ - 2: could happen once.
+ - 3: likely once.
+ - 4: likely more than once.
+ - 5: expected repeatedly.
+ - Adjust wording to the setting and keep it fixed while rating.
+
+//IMPACT SCALE EXAMPLE
+ - 1: absorbed with no delay.
+ - 2: small delay or rework.
+ - 3: deadline or quality affected.
+ - 4: major part of the work lost.
+ - 5: serious harm to people or project failure.
+ - Harm to people is never averaged away against schedule gains.
+
+//LEADING AND LAGGING INDICATORS
+ - Lagging: shows harm after it happens.
+ - Leading: warns before, such as falling response rates.
+ - Assign a threshold and an action to each.
+
+//DEPENDENT RISKS
+ - Risks can share a cause, such as one internet outage.
+ - Do not multiply probabilities as if independent.
+ - Look for single points of failure.
+ - Backups that sit in the same place are not independent.
+
+//PRECAUTION
+ - Severe or irreversible harm may justify action before certainty.
+ - Precaution also has costs.
+ - State what evidence would relax or tighten the measure.
+
+//INCIDENT REVIEW MEETING
+ - Protect the people first and record facts promptly.
+ - Invite those involved.
+ - Ask what they saw and expected.
+ - Separate the timeline from judgments.
+ - Agree actions and owners.
+ - Follow legal, institutional and ethics reporting rules.
+
+//CONTRIBUTING FACTOR TABLE
+ - Factor | Evidence | Confidence | Action | Owner | Check date.
+ - Include factors that made detection late.
+ - Include what worked and limited the damage.
+
+//STRENGTH OF ACTIONS
+ - Strong: remove the step or make the error impossible.
+ - Medium: checklists, automated alerts, standard forms.
+ - Weak: warnings, memos and "be more careful".
+ - Weak actions alone rarely prevent recurrence.
+
+//RECURRENCE CHECK
+ - State the measure and the period.
+ - Compare before and after.
+ - Watch for the problem moving elsewhere.
+ - Reopen the analysis if it returns.
+
+//WORKED RISK ENTRY
+ - Risk: adviser approval is delayed, so data collection starts late, so analysis time shrinks.
+ - Likelihood 3, impact 3 on the example scales.
+ - Action: submit a week early and prepare materials.
+ - Trigger: no reply after the agreed number of days.
+ - Owner: the lead researcher.
+
+//HANDOFF
+ - Causal verification goes to the CAUSAL REASONING file.
+ - Wider loops go to the SYSTEMS file.
+ - Participant protection goes to the ethics files.
+
+//WRITING IT LIKE A RESEARCHER
+ - State the problem with numbers, period and source.
+ - Describe how options or causes were identified.
+ - Separate findings from recommendations.
+ - Link every recommendation to a finding.
+ - Name limits of the data and who was not consulted.
+
+//MODEL ROOT CAUSE FINDING
+ - "Forms were submitted twice mainly where the confirmation page did not load."
+ - "Server records support this for part of the duplicates."
+ - "The cause of the remainder is not known."
+ - Model wording for a fictional case.
+
+//MODEL RECOMMENDATION
+ - "Prevent a second submission after the first is saved, and show a clear confirmation."
+ - "Test on a slow connection before release."
+ - "Review duplicate counts after two weeks."
+
+//MODEL RISK STATEMENT
+ - "If fewer than the planned number respond, subgroup comparisons will not be reliable."
+ - "Reminders are planned, and subgroup analysis will be dropped if the minimum is not reached."
+
+//QUICK REFERENCE
+ - Decision: frame, values, options, consequences, trade-offs, review.
+ - Risk: identify, analyze, evaluate, treat, monitor.
+ - Root cause: define, timeline, candidates, verify, act, recheck.
+
+//SELF-CHECK FOR CLAUDE
+ - Did I ask what the person values before ranking options?
+ - Are my numbers theirs, sourced or clearly labeled as guesses?
+ - Did I include doing nothing?
+ - What is the worst plausible outcome of my suggestion?
+ - Can it be undone?
+
+//HELPING SOMEONE WHO IS STUCK
+ - Name the two things pulling against each other.
+ - Ask which they would regret losing more.
+ - Find the cheapest way to learn what is unknown.
+ - Suggest a review date so the choice need not be perfect now.
+
+//URGENT PROBLEMS
+ - Stop the harm first.
+ - Preserve the records.
+ - Analyze causes after people and data are safe.
+
+//AFTER THE CHOICE
+ - Write the first action and who does it.
+ - State the sign that would reopen the decision.
+ - Review the reasoning later, not only the result.
+
+//CLOSING RULE
+ - Make the trade-off visible, test the doubtful number, and fix the system that let the problem happen.

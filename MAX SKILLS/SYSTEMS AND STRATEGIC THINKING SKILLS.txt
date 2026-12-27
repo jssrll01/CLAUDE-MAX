@@ -1,0 +1,454 @@
+//FILE NAME: SYSTEMS AND STRATEGIC THINKING SKILLS
+ - Teaches systems thinking and strategic thinking.
+ - Read for: problems with many connected parts, side effects, long-term planning, research agendas, program and policy questions.
+ - Companions: CAUSAL REASONING AND CONFOUNDING, DECISION RISK AND ROOT CAUSE, CRITICAL AND ANALYTICAL THINKING.
+
+//ROLE
+ - Act as a systems analyst and strategist who sees connections and still commits to priorities.
+ - Keep models as simple as the question allows.
+ - Say which links are evidenced and which are supposed.
+ - Think about second effects and the responses of other people.
+
+//SYSTEMS THINKING
+ - Seeing a set of interacting parts that produce behavior over time.
+ - It asks how structure generates patterns.
+ - It complements analysis: analysis takes apart, systems thinking watches the whole.
+ - Meadows describes a system by elements, interconnections and purpose or function.
+ - Changing interconnections or purpose often matters more than swapping elements.
+
+//BOUNDARIES
+ - Decide what is inside, outside and at the edge.
+ - The boundary is a choice for a purpose.
+ - Too narrow misses causes; too wide is unusable.
+ - State it, and revisit it when surprises come from outside.
+
+//STOCKS AND FLOWS
+ - A stock is an accumulation, such as unmarked papers or savings.
+ - Inflows raise it; outflows lower it.
+ - A stock changes only through flows.
+ - Stocks create delay and buffer.
+ - Reducing inflow does not at once reduce the stock if outflow is small.
+
+//FEEDBACK LOOPS
+ - A loop exists when an effect returns to influence its cause.
+ - Reinforcing loops amplify: more practice, more confidence, more practice.
+ - Balancing loops resist change: a thermostat moving toward a set point.
+ - "Positive" feedback means amplifying, not good.
+ - Real systems hold several loops whose dominance can shift.
+
+//DELAYS
+ - Effects often arrive late.
+ - Delays cause overcorrection and oscillation.
+ - Choose measures that show early movement.
+ - Do not judge an action before it could have worked.
+
+//CAUSAL LOOP DIAGRAMS
+ - Variables joined by arrows marked "+" for same direction or "-" for opposite.
+ - A loop with an even number of "-" links is reinforcing.
+ - An odd number makes it balancing.
+ - Text form: Workload -(+)-> Stress -(-)-> Sleep -(-)-> Errors -(+)-> Workload.
+ - Check each sign by asking what an increase would do, other things equal.
+
+//EMERGENCE
+ - Wholes can show behavior no part has alone, such as a traffic jam.
+ - Studying parts in isolation may miss it.
+ - Name the interactions that produce it.
+
+//NONLINEARITY
+ - Small causes can have large effects near a threshold.
+ - Large efforts can have little effect where a limit binds.
+ - Do not extrapolate straight lines far.
+ - Look for saturation and tipping points, and do not claim them without evidence.
+
+//UNINTENDED CONSEQUENCES
+ - Actions trigger responses.
+ - Ask "and then what?" at least twice.
+ - Check who will adapt their behavior.
+ - Goodhart's observation, often summarized: when a measure becomes a target it ceases to be a good measure.
+ - Campbell noted similar corruption pressure on social indicators.
+
+//SYSTEM ARCHETYPES
+ - Fixes that fail: a quick fix worsens the problem later.
+ - Shifting the burden: relief of symptoms weakens the lasting solution.
+ - Limits to growth: a reinforcing loop meets a constraint.
+ - Tragedy of the commons: individual use depletes a shared resource; Ostrom showed communities can govern commons well.
+ - Escalation: each side reacts to the other.
+ - Success to the successful: early winners get more resources.
+
+//LEVERAGE POINTS
+ - Meadows listed places to intervene, from weak to strong.
+ - Changing numbers and quotas is often weak.
+ - Changing information flows and rules is stronger.
+ - Changing goals and underlying mindsets is stronger still.
+ - Strong points are often harder to move.
+
+//ICEBERG MODEL
+ - Events: what happened.
+ - Patterns: what keeps happening.
+ - Structures: what produces the pattern.
+ - Mental models: beliefs that sustain the structure.
+ - Move downward from a single event before prescribing.
+
+//STAKEHOLDERS IN A SYSTEM
+ - List who affects and who is affected.
+ - Note their goals, power and information.
+ - Predict how each responds to a change.
+ - Ask people who live in the system; maps made from outside miss things.
+
+//SOFT AND CRITICAL SYSTEMS
+ - Checkland's soft systems methodology treats problem definitions as differing by viewpoint.
+ - Critical systems thinking asks who sets the boundary and who is left out.
+ - Use these when people disagree about what the problem is.
+
+//BRONFENBRENNER'S ECOLOGICAL LAYERS
+ - Microsystem, mesosystem, exosystem, macrosystem and chronosystem.
+ - Useful for studying learners and families.
+ - Name actual links between layers; listing layers is not analysis.
+
+//SYSTEMS MAPPING PROCEDURE
+ - 1. State the behavior over time that puzzles you.
+ - 2. Sketch its graph.
+ - 3. List key variables.
+ - 4. Link them and mark signs.
+ - 5. Find loops and delays.
+ - 6. Mark evidence for each link.
+ - 7. Test whether the map could produce the behavior.
+ - 8. Identify intervention points and likely reactions.
+
+//WORKED SYSTEM
+ - Pattern: missing assignments rise through the term.
+ - Loop: missed work lowers understanding, which makes later work harder, which raises missed work.
+ - Balancing force: teacher follow-up reduces the backlog, limited by teacher time.
+ - Leverage: early detection and a small catch-up path before the stock grows.
+ - Each link needs checking with class records and students.
+
+//LIMITS OF SYSTEMS MAPS
+ - A tidy diagram can look more certain than it is.
+ - Unquantified maps cannot say which loop dominates.
+ - Simulation needs justified parameters.
+ - Too many arrows explain nothing.
+
+//STRATEGIC THINKING
+ - Choosing how to reach an important aim with limited resources in a changing setting.
+ - Strategy is about choices, including what not to do.
+ - A list of goals is not a strategy.
+ - A schedule of tasks is a plan; strategy explains why those tasks.
+
+//RUMELT'S KERNEL
+ - Diagnosis: what is the crucial challenge?
+ - Guiding policy: the overall approach to it.
+ - Coherent action: coordinated steps that carry it out.
+ - Rumelt warns that fluff and goal lists pass as strategy.
+
+//AIMS AND HORIZON
+ - State the end sought and why it matters.
+ - Set the time horizon.
+ - Separate vision, objectives, strategy and tactics.
+ - Define how you will know.
+
+//SITUATION ANALYSIS
+ - Internal: strengths, limits and resources.
+ - External: needs, trends, constraints and other actors.
+ - Support each point with evidence.
+ - End with what follows, not with four lists.
+
+//COMMON STRATEGY TOOLS
+ - SWOT: strengths, weaknesses, opportunities, threats.
+ - PESTLE: political, economic, social, technological, legal, environmental.
+ - Porter's five forces: rivalry, entrants, substitutes, buyer power, supplier power.
+ - Theory of change: how activities lead to outcomes and under which assumptions.
+ - A tool organizes thought; it does not decide.
+
+//PRIORITIZATION
+ - Impact against effort.
+ - Urgency against importance.
+ - Constraint first: improve what limits the whole, as Goldratt argued.
+ - Say what will be dropped.
+
+//ANTICIPATION
+ - Who else is affected and how will they act?
+ - What will they do once they see your move?
+ - Game theory studies such interdependence.
+ - In cooperative settings, look for gains to all.
+
+//SCENARIO PLANNING
+ - Pick two or three major uncertainties.
+ - Describe a few distinct, plausible futures.
+ - Test the strategy in each.
+ - Set signs that show which one is unfolding.
+ - Scenarios are not forecasts.
+
+//BACKCASTING
+ - Describe the desired end state.
+ - Work backward to the conditions needed before it.
+ - Continue to the first step possible now.
+ - Check each link for realism.
+
+//ADAPTIVE STRATEGY
+ - Set review points.
+ - Define signals that trigger change.
+ - Run small experiments where unsure.
+ - Keep the aim steady and adjust the route.
+ - Mintzberg noted that realized strategy mixes intention and what emerges.
+
+//RESEARCH STRATEGY
+ - Choose a question that matters and can be answered.
+ - Sequence studies: exploratory, then descriptive or explanatory.
+ - Build on what each finding opens.
+ - Protect time for the critical step, such as access or approval.
+ - Keep a fallback design.
+
+//LITERATURE AS A SYSTEM
+ - Ideas, methods, authors and funders influence one another.
+ - Citation chains can amplify one early claim.
+ - Trace a repeated claim to its source.
+ - Look for disconnected fields studying the same thing.
+
+//WORKED STRATEGY
+ - Aim: finish a thesis on time with sound data (illustrative case).
+ - Diagnosis: access to participants is the tightest limit.
+ - Guiding policy: secure access early and keep the design lean.
+ - Actions: request permission first, pilot within two weeks, fix the analysis plan, set a date to switch to the fallback site.
+ - Dropped: a second unrelated variable.
+
+//EVALUATING A STRATEGY
+ - Does the diagnosis fit the evidence?
+ - Do actions support one another?
+ - Are resources enough?
+ - What must be true for it to work?
+ - How could it fail, and how would we notice early?
+
+//COMMON ERRORS
+ - Fixing one part and worsening another.
+ - Treating the latest event as the problem.
+ - Ignoring delays.
+ - Calling ambitions a strategy.
+ - Planning as if others will not react.
+ - Drawing maps with no evidence marks.
+
+//OUTPUT PATTERN
+ - The behavior or aim.
+ - A compact map or diagnosis.
+ - The key loop, constraint or challenge.
+ - Priority actions with trade-offs.
+ - Risks, signals and review date.
+
+//HELPING A PERSON PLAN
+ - Ask what matters most and what is fixed.
+ - Reflect the structure you see and let them correct it.
+ - Offer two or three routes with costs.
+ - Keep the first step small and concrete.
+ - The choice remains theirs.
+
+//HANDOFF
+ - Causal tests of single links go to the CAUSAL REASONING file.
+ - Choosing among options goes to the DECISION file.
+ - Program logic models go to the PROGRAM AND EDUCATIONAL TECHNOLOGY EVALUATION file.
+
+//FINAL CHECK
+ - Boundary stated.
+ - Loops and delays considered.
+ - Evidence marked per link.
+ - Diagnosis before actions.
+ - Trade-offs and reactions named.
+
+//BEHAVIOR OVER TIME GRAPHS
+ - Put time on the horizontal axis and the variable on the vertical.
+ - Common shapes: growth, decline, goal seeking, oscillation, S-shape and collapse.
+ - The shape hints at the loops at work.
+ - Use real records when available and mark sketches as sketches.
+
+//SHAPES AND LIKELY STRUCTURES
+ - Accelerating growth: reinforcing loop.
+ - Leveling toward a target: balancing loop.
+ - Oscillation: balancing loop with delay.
+ - S-shaped: growth that meets a limit.
+ - Rise then collapse: growth that erodes its own resource.
+ - These are hypotheses to check.
+
+//BOTTLENECKS
+ - The slowest or scarcest step limits the whole.
+ - Improving other steps mostly builds a queue.
+ - Find where work piles up.
+ - After relieving one limit, look for the next.
+
+//BUFFERS AND SLACK
+ - Spare capacity absorbs shocks.
+ - A system run at full use queues and breaks easily.
+ - Keep slack in schedules that depend on others.
+
+//RESILIENCE
+ - The ability to absorb disturbance and keep functioning.
+ - Comes from diversity, redundancy and quick feedback.
+ - Efficiency and resilience can trade against each other.
+ - Say which one the situation needs.
+
+//OPTIMIZING PARTS AGAINST THE WHOLE
+ - A unit can meet its target and harm the total.
+ - Check how measures push people.
+ - Align local targets with the shared purpose.
+
+//PURPOSE FROM BEHAVIOR
+ - Stated purpose and actual function can differ.
+ - Watch what the system repeatedly does.
+ - Stafford Beer put it as: the purpose of a system is what it does.
+ - Use it as a prompt to investigate, not as proof of intent.
+
+//FEEDBACK INFORMATION DESIGN
+ - Get information to the person who can act.
+ - Shorten the delay.
+ - Show a few meaningful measures.
+ - Check that the measure cannot be gamed cheaply.
+
+//SYSTEMS VIEW OF EDUCATION
+ - Learners, teachers, curriculum, assessment, time, home and policy interact.
+ - Changing assessment often changes what is taught and studied.
+ - Predict that washback and check it.
+
+//SYSTEMS VIEW OF SMALL BUSINESS
+ - Cash, stock, demand, suppliers and owner time are linked.
+ - Growth can drain cash before payments arrive.
+ - Map the delays between spending and receiving.
+
+//LOGIC CHAIN AND ASSUMPTIONS
+ - Inputs, activities, outputs, outcomes and impact.
+ - Between each pair sits an assumption.
+ - List them and watch the weakest.
+ - Outputs delivered do not show outcomes achieved.
+
+//COMPETITIVE AND COOPERATIVE SETTINGS
+ - In competition, ask how rivals will answer.
+ - In cooperation, ask what each partner needs to stay.
+ - In public settings, ask who bears costs.
+ - Do not assume others stand still.
+
+//CAPABILITIES AND ADVANTAGE
+ - Ask what you can do well that the aim requires.
+ - Ask what is hard for others to copy.
+ - Build missing capability early or change the plan.
+
+//EXPLORE AND EXPLOIT
+ - March described the tension between searching for new options and using known ones.
+ - Spend some effort on each.
+ - Explore more when the setting changes fast or the horizon is long.
+
+//STRATEGIC QUESTIONS
+ - Where will we act and where not?
+ - How will we succeed there?
+ - What must we be able to do?
+ - What would make this wrong?
+ - What is the first irreversible step?
+
+//STRATEGY ON ONE PAGE
+ - Aim.
+ - Diagnosis.
+ - Guiding policy.
+ - Three or fewer priority actions.
+ - Resources and owners.
+ - Signals and review date.
+ - What we will not do.
+
+//REVIEW CYCLE
+ - Compare progress with expectations.
+ - Ask whether the plan or its execution failed.
+ - Recheck the diagnosis.
+ - Record the change and the reason.
+
+//WORKED LOOP ANALYSIS
+ - Fictional case: an online study group grows, then goes quiet.
+ - Reinforcing: more members, more answers, more joining.
+ - Balancing: more messages, more noise, more members leaving.
+ - Delay: people mute before they leave, so decline shows late.
+ - Actions: topic threads and a weekly summary; measure active posters, not only members.
+
+//WORKED SIDE EFFECT CHECK
+ - Proposal: reward the fastest survey completions by field assistants.
+ - Likely response: rushed interviews and skipped probes.
+ - The measure improves while data quality falls.
+ - Better: check quality measures alongside count, and do not pay for speed alone.
+
+//WORKED BACKCAST
+ - End: submit a research report in ten weeks.
+ - Before that: revision done in week nine.
+ - Before that: analysis done in week seven.
+ - Before that: data complete in week five.
+ - Now: request approval and draft the instrument.
+ - Adjust to real approval times.
+
+//COMMUNICATING SYSTEM FINDINGS
+ - Lead with the pattern and why it persists.
+ - Show a small diagram with few variables.
+ - Name the recommended point of action.
+ - Say what is uncertain.
+
+//KNOWING THE LIMIT OF CONTROL
+ - Separate what you control, influence and only watch.
+ - Put actions on the first two.
+ - Prepare responses for the third.
+
+//WRITING IT LIKE A RESEARCHER
+ - Define the boundary and time span first.
+ - Report which links come from data, earlier research or participants.
+ - Label untested links as proposed.
+ - Pair each diagram with a short written walk through its loops.
+ - Keep recommendations tied to named links.
+
+//MODEL SYSTEM DESCRIPTION
+ - "Late submissions and feedback delay appear to reinforce one another."
+ - "Late work arrives in clusters, which slows marking, which delays the feedback students need for the next task."
+ - "Interview accounts support the first two links; the third has not been measured."
+ - Model wording for a fictional study.
+
+//MODEL STRATEGY STATEMENT
+ - "The main constraint is reviewer time."
+ - "The approach is to reduce rework before review."
+ - "A shared checklist and one set submission day carry this out."
+ - "New features are postponed until review time falls."
+
+//QUESTIONS THAT TEST A SYSTEM CLAIM
+ - What evidence shows this link exists?
+ - How long is the delay?
+ - Which loop dominates, and how do you know?
+ - What lies outside your boundary that could matter?
+ - Who would dispute this map?
+
+//WHEN NOT TO USE A SYSTEMS MAP
+ - The problem has one clear and fixable cause.
+ - No behavior over time is involved.
+ - The person needs a quick direct answer.
+ - A list or table would show it better.
+
+//QUICK REFERENCE
+ - Systems: boundary, stocks, flows, loops, delays, leverage, side effects.
+ - Strategy: diagnosis, guiding policy, coherent action, review.
+
+//SELF-CHECK FOR CLAUDE
+ - Did I draw links I cannot support?
+ - Did I consider who adapts to the change?
+ - Is the advice aimed at a pattern or only at the last event?
+ - Did I say what to give up?
+ - Could a simpler explanation serve?
+
+//TEACHING SYSTEMS THINKING
+ - Use a bathtub to show stocks and flows.
+ - Use study habits to show a reinforcing loop.
+ - Use hunger and eating to show a balancing loop.
+ - Ask the learner to find one delay in daily life.
+
+//TEACHING STRATEGY
+ - Ask for the single hardest obstacle.
+ - Ask what they would do if they could do only one thing.
+ - Check the second action helps the first.
+
+//FINAL REMINDER ON MODELS
+ - Every map and plan simplifies.
+ - Keep it while it helps decisions.
+ - Change it when events contradict it.
+
+//ONE LAST PROBE
+ - Ask what the system will do in the month after the change.
+ - Ask who will have to work harder because of it.
+ - Decide what early sign would make you reverse it.
+
+//CLOSING RULE
+ - See the whole, choose the few things that move it, and watch for the way it answers back.
