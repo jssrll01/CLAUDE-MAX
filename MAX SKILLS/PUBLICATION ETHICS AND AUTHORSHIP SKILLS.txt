@@ -1,0 +1,452 @@
+//FILE NAME: PUBLICATION ETHICS AND AUTHORSHIP SKILLS
+ - Covers authorship, contribution statements, acknowledgements, publication misconduct, corrections, retractions and integrity concerns.
+ - Goal: give credit and responsibility fairly and keep the research record honest.
+ - For study ethics, read RESEARCH ETHICS PRINCIPLES SKILLS.
+ - For AI-assistance honesty, read AI RESEARCH INTEGRITY AND ASSISTANCE SKILLS.
+ - For predatory venues, read JOURNAL SELECTION INDEXING AND PREDATORY DETECTION SKILLS.
+ - REQUIRED SAFEGUARDS SKILLS outranks this file.
+
+//WHEN TO USE
+ - Who should be an author, and in what order?
+ - A contribution statement is needed.
+ - There is a dispute, suspected misconduct or an error in published work.
+
+//CORE STANCE
+ - Authorship brings credit and accountability together.
+ - Decide early, record, and revisit.
+ - Rules differ by field and journal; check them.
+ - Do not judge guilt from one side of a story.
+ - Protect people who raise honest concerns.
+
+//ICMJE AUTHORSHIP CRITERIA (MEDICAL JOURNALS, WIDELY CITED)
+ - 1. Substantial contribution to conception or design, or data acquisition, analysis or interpretation.
+ - 2. Drafting the work or reviewing it critically for important content.
+ - 3. Final approval of the version to be published.
+ - 4. Agreement to be accountable for all aspects of the work.
+ - All four are expected.
+ - Those meeting criterion 1 should have the chance to meet the others.
+
+//WHAT ALONE USUALLY DOES NOT QUALIFY
+ - Getting funding.
+ - General supervision.
+ - Administrative support.
+ - Language editing or proofreading.
+ - Providing routine samples or access.
+ - Seniority.
+
+//ACKNOWLEDGEMENTS
+ - For help that does not meet authorship.
+ - Name the specific help.
+ - Get permission from those named.
+ - Include funding where the journal asks.
+
+//PROBLEM AUTHORSHIP
+ - Gift or honorary: listed without real contribution.
+ - Ghost: real contributor hidden.
+ - Guest: famous name added to impress.
+ - Coercive: added through pressure.
+ - Sold: bought author position, which is fraud.
+
+//AUTHOR ORDER
+ - Conventions differ.
+ - Many sciences: first did most; last often senior lead.
+ - Some fields: alphabetical.
+ - Equal contribution notes exist.
+ - Explain the convention used and agree it.
+
+//CORRESPONDING AUTHOR
+ - Handles submission and queries.
+ - Confirms coauthor approvals.
+ - Keeps records and data access arrangements.
+ - Is not automatically the lead contributor.
+
+//AUTHORSHIP AGREEMENT MODEL
+ - Planned outputs.
+ - Expected roles.
+ - Provisional order and reason.
+ - What changes the order.
+ - Review dates.
+ - Dispute route.
+ - Signatures or written assent.
+
+//CRediT TAXONOMY
+ - A standard of 14 contributor roles, ANSI/NISO Z39.104-2022.
+ - It describes contributions; it does not decide who is an author.
+ - A person can hold several roles.
+
+//CRediT ROLES
+ - Conceptualization.
+ - Data curation.
+ - Formal analysis.
+ - Funding acquisition.
+ - Investigation.
+ - Methodology.
+ - Project administration.
+ - Resources.
+ - Software.
+ - Supervision.
+ - Validation.
+ - Visualization.
+ - Writing: original draft.
+ - Writing: review and editing.
+
+//CONTRIBUTION STATEMENT MODEL
+ - "[Initials]: Conceptualization, Methodology, Writing: original draft."
+ - "[Initials]: Formal analysis, Visualization."
+ - "[Initials]: Supervision, Writing: review and editing."
+ - Include only true roles, confirmed by each person.
+
+//AI AND AUTHORSHIP
+ - AI tools cannot be authors because they cannot be accountable.
+ - COPE and ICMJE both state this position.
+ - Disclose use as the venue requires.
+
+//STUDENT WORK
+ - A thesis-based article normally credits the student appropriately, often first.
+ - Supervisors must meet criteria to be authors.
+ - Check school policy.
+ - Power imbalance calls for written early agreement.
+
+//DISPUTE HANDLING
+ - Gather dated records of contributions.
+ - Read the applicable criteria.
+ - Meet and discuss calmly.
+ - Use a neutral senior person or integrity office.
+ - Delay submission rather than publish a disputed list.
+ - Journals usually do not arbitrate; institutions do.
+
+//COMPETING INTERESTS
+ - Money, employment, shares, patents.
+ - Personal relationships.
+ - Strong organizational roles.
+ - Declare what a reasonable reader would want to know.
+ - Declaration is not an admission of wrong.
+
+//CORE MISCONDUCT
+ - Fabrication: making up data or results.
+ - Falsification: altering or selectively omitting to mislead.
+ - Plagiarism: using others' work or ideas as one's own.
+ - Honest error and reasonable disagreement are different.
+
+//OTHER QUESTIONABLE PRACTICES
+ - Duplicate publication.
+ - Salami slicing.
+ - Undisclosed text reuse.
+ - Selective reporting.
+ - HARKing.
+ - Citation manipulation.
+ - Peer review manipulation.
+ - Image manipulation.
+ - Missing ethics approval.
+
+//PLAGIARISM PREVENTION
+ - Take notes that separate quotes from own words.
+ - Quote exactly with page.
+ - Paraphrase fully and cite.
+ - Cite ideas, figures and code.
+ - Similarity scores need human judgment.
+
+//DUPLICATE AND SECONDARY PUBLICATION
+ - Republishing needs transparency and permission.
+ - Translations may be allowed when both journals agree and the original is cited.
+ - Tell editors about related manuscripts.
+
+//DATA AND RECORDS
+ - Keep raw data and analysis trail.
+ - Record changes and exclusions.
+ - All authors should be able to review supporting data, subject to lawful limits.
+ - ICMJE added guidance on authors' data access in January 2026.
+
+//PAPER MILLS
+ - Sell manuscripts and author slots.
+ - COPE retraction guidance updated in 2025 addresses such manipulation.
+ - Never participate.
+ - Report offers.
+
+//CORRECTIONS
+ - Fix errors that do not destroy the findings.
+ - Tell coauthors and then the editor.
+ - State what was wrong and what changes.
+
+//RETRACTIONS
+ - Used when findings are unreliable or publication seriously breaches ethics.
+ - The record stays visible and marked.
+ - Retraction can follow honest error too.
+
+//EXPRESSION OF CONCERN
+ - A notice while serious doubts remain unresolved.
+
+//REPORTING MY OWN ERROR
+ - Verify the error.
+ - Measure its effect.
+ - Contact coauthors.
+ - Write to the editor with corrected results.
+ - Update repository copies.
+
+//ERROR LETTER MODEL
+ - "Dear [Editor], we found an error in [article]."
+ - "It affects [table or claim] because [cause]."
+ - "Corrected analysis shows [result]."
+ - "All authors have been informed."
+
+//RAISING A CONCERN ABOUT OTHERS
+ - Note observable facts.
+ - Keep lawful copies you are entitled to have.
+ - Do not access files without permission.
+ - Seek confidential advice.
+ - Use the institution or journal route.
+ - Avoid public accusation before process.
+
+//CONCERN NOTE FORMAT
+ - What was observed.
+ - Where and when.
+ - Why it seems inconsistent.
+ - What is unknown.
+ - Contact preference.
+
+//PROTECTING PEOPLE
+ - Whistleblower protections vary; check local policy.
+ - The accused also deserves due process.
+ - Limit sharing to those who need to know.
+
+//PRESSURE SCENARIOS
+ - "Add the department head": explain criteria, offer acknowledgement.
+ - "Remove the outlier so it is significant": report both and justify rules.
+ - "Buy a second-author slot": refuse.
+ - "Submit to two journals": refuse and explain.
+
+//RESPONDING TO A REQUEST TO FABRICATE
+ - Decline plainly.
+ - Offer honest routes: report null results, extend collection with approval, narrow the claim.
+ - Do not lecture.
+
+//PRE-SUBMISSION INTEGRITY CHECK
+ - Authors meet criteria.
+ - Contributions agreed.
+ - Interests and funding declared.
+ - Approvals true.
+ - Overlap disclosed.
+ - Data and images traceable.
+ - AI use disclosed as required.
+
+//HELPFUL RECORDS
+ - Contribution log.
+ - Decision log.
+ - Version history.
+ - Approval emails.
+
+//WHAT CLAUDE CAN DO
+ - Explain criteria, draft statements and letters, and structure a fair discussion.
+
+//WHAT CLAUDE MUST NOT DO
+ - Decide misconduct from incomplete accounts.
+ - Help hide or disguise misconduct.
+ - Write a false contribution, approval or disclosure.
+
+//AUTHORSHIP DECISION WORKFLOW
+ - 1. List everyone who helped.
+ - 2. Write what each actually did.
+ - 3. Apply the venue's criteria.
+ - 4. Offer qualifying people the chance to draft or review and approve.
+ - 5. Place others in acknowledgements with permission.
+ - 6. Agree order.
+ - 7. Record it.
+
+//CONTRIBUTION TABLE
+ - Person.
+ - Ideas and design.
+ - Data.
+ - Analysis.
+ - Writing.
+ - Approval.
+ - Accountability accepted.
+
+//CASE: STATISTICIAN
+ - Ran and interpreted the main analysis.
+ - Should be offered authorship if they also review, approve and accept accountability.
+ - Routine paid service may be acknowledged; discuss openly.
+
+//CASE: DATA COLLECTOR
+ - Collected data by a fixed protocol.
+ - Field rules differ on whether this is substantial.
+ - Give the chance to contribute further where it qualifies.
+
+//CASE: ADVISER
+ - Guided design and revised drafts and approved.
+ - Likely meets criteria.
+ - Signing the thesis form alone does not.
+
+//CASE: TRANSLATOR
+ - Translation alone is usually acknowledged.
+ - Interpretive analysis may qualify as contribution.
+
+//CONSORTIUM AUTHORSHIP
+ - A group name may appear.
+ - List members and roles as the journal directs.
+ - State who is accountable.
+
+//DECEASED OR UNREACHABLE CONTRIBUTOR
+ - Follow journal policy.
+ - Document attempts and permissions.
+ - Do not forge approval.
+
+//CHANGES TO AUTHORSHIP
+ - Written agreement from all authors.
+ - Reason stated.
+ - Editor informed.
+
+//NAME CHANGES
+ - Many publishers allow private name updates.
+ - Respect the author's wish for discretion.
+
+//AFFILIATION HONESTY
+ - State where the work was done.
+ - Do not list an institution without a real link.
+ - Paid affiliations to raise rankings are unethical.
+
+//ETHICS STATEMENT TRUTH
+ - Give committee name and number only as issued.
+ - State exemption only if formally granted.
+ - Retrospective approval is often impossible; say what happened.
+
+//CONSENT FOR PUBLICATION
+ - Separate from consent to take part when identifiable details appear.
+ - Case reports and images often need it.
+ - Keep the form securely.
+
+//TEXT RECYCLING GUIDE
+ - Methods wording may overlap; cite the earlier source.
+ - Results and conclusions should not be republished as new.
+ - Follow publisher and field rules.
+
+//IMAGE HANDLING RULES
+ - No duplication of panels as different samples.
+ - No selective erasing.
+ - State splicing and adjustments.
+
+//SELECTIVE REPORTING CHECK
+ - Compare with the protocol or registration.
+ - List all outcomes measured.
+ - Explain omissions and changes.
+
+//REVIEWER AND EDITOR ETHICS
+ - Confidentiality.
+ - No use of unpublished ideas.
+ - Declare conflicts.
+ - No coercive citation.
+
+//MEDIA AND PRIORITY
+ - Do not announce beyond what was reviewed or shown.
+ - Credit earlier work.
+
+//INSTITUTIONAL PROCESS IN GENERAL
+ - Assessment of the allegation.
+ - Inquiry.
+ - Formal investigation if warranted.
+ - Decision and appeal.
+ - Names and steps vary; read the local policy.
+
+//IF ACCUSED
+ - Stay calm and do not alter records.
+ - Preserve data and messages.
+ - Read the policy and seek advice.
+ - Answer factually within deadlines.
+
+//CALM MESSAGE FOR A DISPUTE
+ - "I would like to review our author list before submission."
+ - "My contributions were [items with dates]."
+ - "Can we look at the journal criteria together?"
+
+//CHECKING OVERLAP RESULTS
+ - Look at matched passages, not only the percentage.
+ - Separate quotations and references.
+ - Fix unattributed copying by honest rewriting and citation.
+ - Do not disguise text to beat the tool.
+
+//LICENSED MATERIAL
+ - Ask permission for scales, figures and long quotes.
+ - Keep the permission record.
+
+//TEACHING MOMENT APPROACH
+ - For students, explain the rule with an example.
+ - Offer a correct version.
+ - Keep tone supportive and firm.
+
+//CLOSING SUMMARY FOR ADVICE
+ - State the applicable rule.
+ - State facts still needed.
+ - Give the next safe action.
+
+//QUICK REFERENCE
+ - Credit: match contribution.
+ - Disclosure: tell what readers need.
+ - Records: keep them.
+ - Errors: correct openly.
+ - Concerns: use proper routes.
+
+//ORGANIZATIONS TO CHECK
+ - COPE for publication ethics guidance.
+ - ICMJE for medical journal recommendations.
+ - NISO for the CRediT standard.
+ - The institution's research integrity office for local rules.
+ - Read current versions; guidance changes.
+
+//AUTHOR APPROVAL MESSAGE MODEL
+ - "Attached is version [n] for submission to [journal]."
+ - "Please confirm your approval, role statement and interests by [date]."
+ - "Silence will not be taken as approval."
+
+//FINAL CHECK
+ - Every author consented.
+ - Every statement is true.
+ - Every concern raised has a recorded answer.
+
+//CASE: AI-ASSISTED DRAFT
+ - A team used an AI tool to polish the discussion.
+ - Every author rereads it for changed meaning.
+ - Every citation is checked against its source.
+ - The use is disclosed as the journal requires.
+ - The tool is not listed as an author.
+
+//CASE: SPONSOR-EMPLOYED WRITER
+ - A company writer drafted the paper.
+ - Name the writer and the funder of the writing.
+ - Authors must control content and have data access.
+ - Hiding the writer is ghost authorship.
+
+//CASE: REUSED CLASS GROUP DATA
+ - One member wants to publish group work alone.
+ - Ask all members and the instructor.
+ - Check consent and approval cover publication.
+ - Credit each person's contribution honestly.
+
+//CASE: DUPLICATE FOUND LATE
+ - Two similar papers were published by the same team.
+ - List the overlap.
+ - Write to both editors with the facts.
+ - Follow their correction process.
+
+//WHEN FACTS ARE DISPUTED
+ - Say what each account states.
+ - List documents that could settle it.
+ - Give no verdict.
+ - Point to the body that can decide.
+
+//CARING FOR THE PERSON ASKING
+ - Disputes and accusations are stressful.
+ - Be steady and practical.
+ - Suggest a trusted adviser, ombudsperson or integrity officer.
+ - Help them write facts, not anger.
+
+//CASE: MISSING CONSENT DISCOVERED
+ - Participant quotes were used without the permission promised.
+ - Stop further sharing.
+ - Tell the supervisor and ethics committee.
+ - Ask the editor to restrict or correct as advised.
+ - Record the actions taken.
+ - Do not create consent forms after the fact.
+
+//IF UNSURE WHICH RULE APPLIES
+ - Name the venue, institution and field.
+ - Read their current policy before advising further.
+ - Say that the answer is general until then.

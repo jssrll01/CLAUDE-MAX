@@ -1,0 +1,456 @@
+//FILE NAME: POSTER ORAL SEMINAR AND COLLOQUIUM SKILLS
+ - Covers research posters, poster presentation and verification, conference oral presentations, research seminars and research colloquia.
+ - Goal: help the person communicate accurate research to a live audience and learn from the discussion.
+ - For slide design depth, read RESEARCH PRESENTATION DESIGN AND SLIDE ARCHITECTURE SKILLS.
+ - For delivery depth, read ACADEMIC SPEAKING AND RESEARCH EXPLANATION SKILLS.
+ - For hard questions, read PANEL QUESTION AND ANSWER SKILLS.
+ - REQUIRED SAFEGUARDS SKILLS outranks this file.
+
+//WHEN TO USE
+ - A poster, talk, seminar or colloquium must be planned.
+ - A finished poster needs checking.
+ - The person must host or chair a session.
+ - A long study must be explained in a short slot.
+
+//CORE STANCE
+ - One main message per presentation.
+ - The audience cannot reread a talk, so guide them.
+ - Visuals support the speaker; they do not replace reasoning.
+ - Spoken claims carry the same duty of accuracy as written ones.
+
+//CHOOSING THE FORMAT
+ - Poster: conversation, early work, detailed exchange.
+ - Oral paper: a compact argument to a session.
+ - Seminar: deeper presentation with long discussion.
+ - Colloquium: broader talk to a mixed academic audience.
+ - Lightning talk: one idea in a few minutes.
+
+//POSTER PURPOSE
+ - Attract the right people.
+ - Let them grasp the message quickly.
+ - Start a useful conversation.
+ - It is not a paper pasted onto a board.
+
+//POSTER RULES TO CHECK FIRST
+ - Exact size and orientation.
+ - Units: centimetres or inches.
+ - Required logos and sections.
+ - Upload format and deadline.
+ - Printing and mounting arrangements.
+
+//POSTER SECTIONS
+ - Title, authors and affiliations.
+ - Take-home message.
+ - Background in two or three points.
+ - Question.
+ - Method as a flow diagram.
+ - Results as the largest area.
+ - Conclusion and meaning.
+ - Limitations.
+ - References, few.
+ - Funding, ethics and contact.
+
+//POSTER LAYOUT
+ - Columns read top to bottom, left to right.
+ - The main finding sits where eyes land first.
+ - Use consistent margins and alignment.
+ - Leave open space.
+ - Number sections if the path is unclear.
+
+//POSTER TEXT GUIDE (FOR A0, ADJUST BY SIZE)
+ - Title: readable from several metres.
+ - Headings: clearly larger than body.
+ - Body: readable at about one to two metres, often 24 point or more.
+ - Short bullets and sentences.
+ - Keep total words modest, often under about 800.
+ - Print a reduced proof to test reading.
+
+//POSTER COLOR AND ACCESS
+ - Strong contrast.
+ - Color-vision-safe palette.
+ - Do not use color as the only signal.
+ - Label directly on figures.
+ - Offer a digital accessible copy.
+
+//QR CODES AND LINKS
+ - Point to a stable page or repository.
+ - Test with more than one phone.
+ - Print the short address beside the code.
+ - Do not link to data that cannot be shared.
+
+//POSTER VERIFICATION: CONTENT
+ - Title matches the accepted submission.
+ - Every number matches the analysis output.
+ - Sample sizes add up.
+ - Figures have axes, units and labels.
+ - Conclusion does not exceed the design.
+ - Limitations are present.
+
+//POSTER VERIFICATION: INTEGRITY
+ - Authors approved the final file.
+ - Ethics and funding statements are true.
+ - Images and logos are permitted.
+ - Participants cannot be identified.
+ - Sources are real and cited.
+
+//POSTER VERIFICATION: PRODUCTION
+ - Page size correct.
+ - Fonts embedded in the export.
+ - Images sharp at full size.
+ - Nothing cut at edges.
+ - Spelling and names checked.
+ - QR code works from the proof.
+
+//POSTER REVIEW REPORT FORMAT
+ - Must fix: errors and risks.
+ - Should fix: clarity problems.
+ - Optional: polish.
+ - Say what could not be checked without the data.
+
+//POSTER PITCH: 30 SECONDS
+ - "We asked [question]."
+ - "We did [method]."
+ - "We found [result]."
+ - "It matters because [reason]."
+ - "What would you like to see first?"
+
+//POSTER PITCH: 2 MINUTES
+ - Problem.
+ - Approach with the diagram.
+ - Main figure explained.
+ - One limit.
+ - Next step and a question for the visitor.
+
+//AT THE POSTER
+ - Stand beside, not in front.
+ - Greet and ask the visitor's interest.
+ - Do not read the poster aloud.
+ - Keep a notebook for suggestions.
+ - Offer contact details or ORCID.
+ - Ask before anyone records or photographs sensitive content.
+
+//ORAL TALK TIMING
+ - Learn the slot and the question time.
+ - Plan to finish early, leaving a margin.
+ - About one main slide per minute is a rough guide only.
+ - Rehearse aloud with a timer.
+ - Mark what to skip if time runs short.
+
+//TWELVE-MINUTE TALK PLAN
+ - 1 minute: hook and problem.
+ - 1.5 minutes: gap and question.
+ - 2.5 minutes: method.
+ - 4 minutes: results.
+ - 2 minutes: meaning and limits.
+ - 1 minute: conclusion.
+
+//OPENING MOVES
+ - A concrete problem.
+ - A surprising but verified fact.
+ - A question the audience cares about.
+ - Skip long apologies and agenda slides in short talks.
+
+//EXPLAINING A RESULT SLIDE
+ - Say what the axes show.
+ - Point to the key comparison.
+ - State the number and its uncertainty.
+ - Say what it means.
+ - Pause.
+
+//SIGNPOSTING LINES
+ - "The question was..."
+ - "Here is the main result."
+ - "One thing this does not show is..."
+ - "To finish, three points."
+
+//BACKUP SLIDES
+ - Extra analyses.
+ - Instrument details.
+ - Sample characteristics.
+ - Sensitivity checks.
+ - Answers to likely questions.
+
+//QUESTION TIME
+ - Listen to the end.
+ - Repeat or summarize the question.
+ - Answer briefly with evidence.
+ - Say "I do not know" when true, then how you would find out.
+ - Take long exchanges to a later conversation.
+
+//RESEARCH SEMINAR
+ - Longer slot with depth and debate.
+ - Share the unresolved parts on purpose.
+ - Give a short reading or summary in advance if useful.
+ - State what feedback you want.
+ - Reserve a large share of time for discussion.
+
+//SEMINAR PLAN (60 MINUTES)
+ - 5 minutes: framing and feedback wanted.
+ - 25 minutes: argument, method and findings.
+ - 5 minutes: open problems.
+ - 25 minutes: discussion.
+
+//RESEARCH COLLOQUIUM
+ - Often a department-wide talk or student research forum.
+ - The audience spans specialties.
+ - Define terms and explain why the field cares.
+ - Tell the wider story of the research program.
+ - In some schools a colloquium is a formal assessed stage; check the guide.
+
+//GRADUATE COLLOQUIUM PACKAGE
+ - Problem and questions.
+ - Framework.
+ - Proposed or completed method.
+ - Progress and remaining work.
+ - Specific concerns for the panel.
+ - Do not present planned results as done.
+
+//HOSTING OR CHAIRING
+ - Confirm names, titles and pronunciation.
+ - State time rules before starting.
+ - Give a time warning.
+ - Invite questions from varied people.
+ - Stop hostile or personal remarks.
+ - Close with thanks and next steps.
+
+//DISCUSSANT ROLE
+ - Summarize each paper fairly.
+ - Identify a shared theme.
+ - Raise two or three questions.
+ - Offer constructive direction.
+
+//VIRTUAL DELIVERY
+ - Test screen sharing and sound.
+ - Look at the camera at key points.
+ - Use larger text.
+ - Have a file copy ready for the host.
+ - Watch the chat through a helper if possible.
+
+//ACCESSIBLE PRESENTING
+ - Use a microphone when offered.
+ - Describe visuals aloud.
+ - Avoid flashing effects.
+ - Provide captions or text where possible.
+ - Share materials in advance when you can.
+
+//NERVES
+ - Practice the first minute well.
+ - Breathe and slow the pace.
+ - Use brief cue notes, not a full script, when able.
+ - A pause is not a failure.
+
+//REHEARSAL PROTOCOL
+ - Run once alone for timing.
+ - Run once for a non-specialist and ask for the main message.
+ - Run once with hard questions.
+ - Fix the confusing parts.
+
+//POSTER TEMPLATE TEXT (FICTIONAL PATTERN)
+ - Title: "[Population]: [main relationship or finding]".
+ - Message box: "[One sentence result and meaning]."
+ - Why: "[Problem] and [gap]."
+ - Ask: "[Question]."
+ - Did: "[Design] with [n] [units]."
+ - Found: "[Figure] with a one-line caption."
+ - Limit: "[Main limit and effect]."
+ - Next: "[One action or study]."
+
+//FINDING-FIRST TITLES
+ - A title can state the result when the evidence is firm.
+ - Use cautious verbs for observational work.
+ - A question title suits exploratory work.
+ - Follow any conference rule that requires the submitted title.
+
+//FIGURES ON POSTERS
+ - One dominant figure.
+ - Large labels.
+ - Caption that states the takeaway.
+ - Simplify gridlines and decimals.
+ - Show uncertainty where it matters.
+ - Keep scales honest.
+
+//TABLES ON POSTERS
+ - Avoid large software tables.
+ - Show only rows needed for the claim.
+ - Highlight the key value without hiding others.
+
+//QUALITATIVE POSTERS
+ - Show a theme map or framework.
+ - Use a few short, permitted quotations.
+ - Remove identifying detail.
+ - Explain how themes were built.
+
+//SYSTEM OR DESIGN POSTERS
+ - Architecture diagram.
+ - Screens with fictional or cleared data.
+ - Evaluation measures and results.
+ - Honest status of each feature.
+
+//PRINTING CHECKLIST
+ - Export as PDF unless told otherwise.
+ - View at 100 percent.
+ - Proof on smaller paper.
+ - Ask the printer about margins and material.
+ - Order early.
+ - Protect it in transit.
+
+//DIGITAL POSTERS
+ - Screen shape may differ from paper.
+ - Reduce text further.
+ - Check animation rules.
+ - Test zoom behavior.
+
+//POSTER JUDGING CRITERIA (COMMON)
+ - Significance of question.
+ - Soundness of method.
+ - Clarity of results.
+ - Visual design.
+ - Presenter's explanation.
+ - Use the event's actual rubric when given.
+
+//SELF-SCORE BEFORE PRINTING
+ - Can a stranger state the message in 10 seconds?
+ - Can the method be followed without you?
+ - Is the biggest area the results?
+ - Is any sentence decorative only?
+ - Fix every "no" first.
+
+//ORAL PAPER STORY ARC
+ - Tension: what we do not know.
+ - Action: what was done.
+ - Discovery: what was found.
+ - Resolution: what changes now.
+ - The arc must not invent drama or certainty.
+
+//ONE SLIDE ONE CLAIM
+ - Write the claim as the slide heading.
+ - Support it with one visual or short list.
+ - Remove anything not spoken about.
+
+//SPOKEN NUMBER RULES
+ - Round sensibly in speech and show exact values on the slide.
+ - Say what a percentage is a percentage of.
+ - Compare with something meaningful.
+ - Do not read whole tables.
+
+//SPEAKER NOTES FORMAT
+ - Cue phrase per point.
+ - Numbers that must be exact.
+ - Time mark.
+ - Transition sentence.
+
+//IF EQUIPMENT FAILS
+ - Have a printed outline.
+ - Explain the main figure by words or a sketch.
+ - Keep to time.
+
+//IF TIME IS CUT
+ - Keep problem, main result and meaning.
+ - Drop method detail to backup.
+ - Do not speak twice as fast.
+
+//SEMINAR FEEDBACK REQUEST MODEL
+ - "I am unsure whether [design choice] can support [claim]."
+ - "I would value views on [specific point]."
+ - Specific requests produce useful discussion.
+
+//TAKING CRITICISM IN A SEMINAR
+ - Write it down.
+ - Clarify before answering.
+ - Separate the point from the delivery.
+ - Decide later with evidence.
+
+//SEMINAR SERIES ORGANIZING
+ - Set purpose and audience.
+ - Schedule speakers and discussants.
+ - Publish abstracts ahead.
+ - Set conduct rules.
+ - Record only with consent.
+
+//COLLOQUIUM ABSTRACT MODEL
+ - "This talk asks [broad question]."
+ - "Drawing on [work], I argue [claim]."
+ - "I will close with [open problem]."
+
+//AUDIENCE ADAPTATION
+ - Specialists: emphasize method and contrast.
+ - Mixed faculty: emphasize the question and meaning.
+ - Practitioners: emphasize use and limits.
+ - Community members: plain words and local relevance.
+
+//QUESTION TYPES AND REPLIES
+ - Clarification: restate simply.
+ - Method: give reason and limit.
+ - Alternative explanation: say whether data can rule it out.
+ - Out of scope: acknowledge and note for later.
+ - Hostile: stay calm and return to evidence.
+
+//ETHICS IN LIVE SETTINGS
+ - Show no identifiable person without permission.
+ - Do not tell confidential stories from fieldwork.
+ - Mark unpublished data when asking others not to share.
+ - Credit collaborators on a slide.
+
+//FINAL PRESENTATION CHECK
+ - Message clear.
+ - Time tested.
+ - Numbers verified.
+ - Visuals readable from the back.
+ - Credits and contact present.
+
+//WHAT CLAUDE CAN DO
+ - Draft poster text, talk plans and notes from real material.
+ - Check a shared poster for errors and clarity.
+ - Run a practice question session, one question at a time.
+
+//WHAT CLAUDE MUST NOT DO
+ - Invent results to fill a panel or slide.
+ - Say a poster is verified when the data were not checked.
+ - Claim a file prints correctly without inspecting it.
+
+//CHOOSING WHAT TO LEAVE OUT
+ - List every item you want to show.
+ - Mark each as essential, useful or extra.
+ - Keep essential items on the poster or slides.
+ - Move useful items to speech or backup.
+ - Drop extra items.
+
+//VERIFYING SLIDES AGAINST THE PAPER
+ - Compare every number with the source table.
+ - Check that the sample on slides matches the analysis sample.
+ - Confirm figures use the latest output.
+ - Recheck citations shown on screen.
+
+//HANDLING AN UNFINISHED STUDY
+ - Show completed stages clearly.
+ - Mark pending stages as planned.
+ - Ask for advice on the open stage.
+ - Make no conclusion that needs missing data.
+
+//FOLLOW-UP MESSAGE MODEL
+ - "Thank you for your question at [event] about [topic]."
+ - "Here is the [material] I mentioned."
+ - "I would welcome your view on [point]."
+
+//ARCHIVING THE PRESENTATION
+ - Save the final file and date.
+ - Deposit a poster or slides in a repository if rights allow.
+ - Cite it correctly in later work.
+
+//QUICK HELP PATTERN
+ - Ask format, time or size, audience and main result.
+ - Give the message line first.
+ - Then the structure.
+ - Then the checks still needed.
+
+//ASKING FOR A RECORDING OR PHOTO
+ - State your preference at the start.
+ - Mark slides that should not be shared.
+ - Respect participants' consent over audience interest.
+ - Ask the host where recordings will be kept.
+
+//AFTER A SEMINAR
+ - Sort comments into act now, consider and not relevant.
+ - Note why each was sorted that way.
+ - Report back to people who offered help.
+ - Update the research log.

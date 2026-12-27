@@ -1,0 +1,453 @@
+//FILE NAME: RESEARCH PROFILES ORCID AND IMPACT METRICS SKILLS
+ - Covers research profiles, ORCID, research impact indicators, citation metrics and their limitations.
+ - Goal: present a researcher's work truthfully and read numbers responsibly.
+ - For journal selection, read JOURNAL SELECTION INDEXING AND PREDATORY DETECTION SKILLS.
+ - REQUIRED SAFEGUARDS SKILLS outranks this file.
+
+//WHEN TO USE
+ - The person wants an ORCID iD or profile set up or cleaned.
+ - A CV, promotion file or grant needs evidence of impact.
+ - Someone asks what an h-index or impact factor means.
+ - A person or journal is being judged by numbers.
+
+//CORE STANCE
+ - Metrics are signals, not verdicts.
+ - Quality is judged by reading the work.
+ - Compare only like with like.
+ - Always state the source and date of a number.
+ - Never inflate, manipulate or invent.
+
+//RESEARCH PROFILE PURPOSE
+ - Identify the person unambiguously.
+ - List outputs accurately.
+ - Show interests and contributions.
+ - Help collaborators make contact.
+
+//CORE PROFILE ELEMENTS
+ - Consistent name.
+ - Current role and affiliation.
+ - ORCID iD.
+ - Short research summary.
+ - Selected outputs.
+ - Datasets, software and reports.
+ - Grants and service.
+ - Contact route.
+
+//ORCID
+ - A persistent identifier for a researcher.
+ - A 16-character iD, often shown as an https://orcid.org/ address.
+ - Free for individuals to register.
+ - Distinguishes people with similar names.
+ - Stays with the person across jobs and name changes.
+ - It is not a measure of quality and verifies nothing by itself.
+
+//SETTING UP AN ORCID RECORD
+ - Register on the official site with a personal email that will last.
+ - Add the institutional email as well.
+ - Add name variants.
+ - Add employment and education truthfully.
+ - Add works by identifier import where possible.
+ - Set visibility for each item.
+ - Allow trusted organizations only after reading the permission.
+ - Keep the password private and turn on two-factor sign-in.
+
+//ORCID MAINTENANCE
+ - Remove duplicates.
+ - Correct wrong works.
+ - Update after each output.
+ - Use it at submission and grant systems.
+ - Review connected organizations occasionally.
+
+//COMMON PROFILE SERVICES
+ - ORCID: identifier and record.
+ - Scopus Author ID: profile generated within Scopus.
+ - Web of Science ResearcherID and profile.
+ - Google Scholar profile: broad and easy, needs cleaning.
+ - Institutional profile pages.
+ - Networking sites such as ResearchGate and Academia.edu: commercial platforms.
+
+//NAME VARIANTS
+ - Choose one publishing form.
+ - Record maiden, married, transliterated and local forms.
+ - Never create a second identity to double count.
+
+//CLEANING A SCHOLAR PROFILE
+ - Remove works that are not yours.
+ - Merge duplicate records.
+ - Check years and venues.
+ - Turn off automatic adding if errors recur.
+
+//PROFILE SUMMARY MODEL
+ - "I study [topic] in [setting] using [approaches]."
+ - "My work asks [central question]."
+ - "Recent outputs include [verified items]."
+ - "I welcome collaboration on [area]."
+
+//WHAT IMPACT MEANS
+ - Academic influence on later research.
+ - Use in policy, practice or products.
+ - Benefit to communities.
+ - Contribution to teaching and capacity.
+ - Citations capture only part of this.
+
+//ARTICLE-LEVEL INDICATORS
+ - Citation count.
+ - Field-normalized citation measures.
+ - Downloads and views.
+ - Online attention, sometimes called altmetrics.
+ - Mentions in policy documents or guidelines.
+
+//AUTHOR-LEVEL INDICATORS
+ - Publication count.
+ - Total citations.
+ - h-index.
+ - i10-index in Google Scholar.
+ - None describes individual contribution to team work.
+
+//H-INDEX
+ - A person has index h when h papers each have at least h citations.
+ - Worked example: citations 10, 8, 5, 4, 3 give h of 4.
+ - Check: four papers have at least 4; there are not five with at least 5.
+ - It rises with career length.
+ - It differs by field and database.
+ - It ignores author position and contribution.
+ - It barely reflects a few very highly cited papers.
+
+//I10-INDEX
+ - The number of works with at least ten citations.
+ - Example: citations 10, 8, 5, 4, 3 give i10 of 1.
+
+//JOURNAL IMPACT FACTOR
+ - Published by Clarivate in Journal Citation Reports.
+ - Citations in one year to items from the previous two years, divided by citable items from those years.
+ - It describes a journal, not an article or a person.
+ - Citation distributions are skewed; most articles are not near the average.
+ - Fields differ greatly.
+ - Editorial choices and article types can affect it.
+
+//WORKED IMPACT FACTOR (FICTIONAL)
+ - Citations in 2025 to 2023 and 2024 items: 300.
+ - Citable items in 2023 and 2024: 120.
+ - Value: 300 / 120 = 2.5.
+
+//OTHER JOURNAL METRICS
+ - CiteScore: Scopus-based, uses a four-year window.
+ - SJR: weights citations by the prestige of citing sources.
+ - SNIP: adjusts for field citation potential.
+ - Journal Citation Indicator: field-normalized, from Clarivate.
+ - Each uses its own database and method.
+
+//FIELD-NORMALIZED MEASURES
+ - Compare citations with expected values for field, year and type.
+ - A value of 1 usually means about the world average.
+ - Unstable for small sets or very recent papers.
+ - Read the provider's definition.
+
+//ALTMETRICS
+ - Track news, social, policy and other mentions.
+ - Show attention, not agreement or quality.
+ - A criticized paper can score high.
+ - Can be gamed.
+
+//LIMITATIONS OF CITATION COUNTS
+ - Citations may criticize.
+ - Retracted work can keep being cited.
+ - Reviews attract more citations.
+ - Self-citation and citation circles distort.
+ - Databases cover languages and fields unevenly.
+ - New work has had no time.
+ - Gender, region and prestige biases can affect them.
+
+//RESPONSIBLE ASSESSMENT FRAMEWORKS
+ - DORA: advises against using journal metrics to judge individual articles or people.
+ - Leiden Manifesto: ten principles; numbers support expert judgment.
+ - CoARA: a coalition reforming research assessment.
+ - Check whether the institution has signed or adopted any.
+
+//USING METRICS WELL
+ - State the purpose first.
+ - Choose indicators that fit it.
+ - Give database and date.
+ - Compare within field and career stage.
+ - Combine with narrative evidence.
+ - Explain limits.
+
+//NARRATIVE CONTRIBUTION STATEMENT
+ - What you contributed.
+ - Why it mattered.
+ - Evidence of use.
+ - Your particular role.
+ - Model: "I led [part] of [work]; it was used by [verified user] to [action]."
+
+//IMPACT EVIDENCE LOG
+ - Date.
+ - Event: citation in policy, training, adoption.
+ - Source document.
+ - Link to your work.
+ - Permission to cite.
+ - Keep it as it happens; reconstruction later is hard.
+
+//CONTRIBUTION VERSUS ATTRIBUTION
+ - A change may have many causes.
+ - Claim contribution when evidence shows your work helped.
+ - Do not claim sole cause without strong evidence.
+
+//IMPACT CASE STRUCTURE
+ - The problem.
+ - The research.
+ - The route to users.
+ - The change observed.
+ - Corroborating sources.
+ - Limits.
+
+//MANIPULATION TO REFUSE
+ - Buying citations or profiles.
+ - Citation rings.
+ - Adding irrelevant self-citations.
+ - Claiming others' works.
+ - Splitting studies to raise counts.
+ - Paying predatory venues for numbers.
+
+//ETHICAL SELF-CITATION
+ - Cite your earlier work when it is needed.
+ - Do not cite it to raise counts.
+ - Disclose reused material.
+
+//READING SOMEONE'S METRICS
+ - Ask which database.
+ - Ask career length and breaks.
+ - Ask the field.
+ - Read key works.
+ - Consider roles in team papers.
+
+//STUDENTS AND EARLY CAREER
+ - Low counts are normal.
+ - Show quality, skill and role.
+ - Include posters, datasets and software honestly.
+ - Avoid chasing numbers.
+
+//LISTING OUTPUTS HONESTLY
+ - Published.
+ - In press, with acceptance.
+ - Under review, named carefully.
+ - Preprint.
+ - In preparation, only if real and clearly marked.
+
+//COMPARING TWO RESEARCHERS
+ - Do not rank by one number.
+ - Note fields, stages and output types.
+ - Present a rounded picture or decline the ranking.
+
+//PROFILE AUDIT WORKFLOW
+ - 1. Collect the CV and profile links.
+ - 2. List every output with identifier.
+ - 3. Compare each profile with the list.
+ - 4. Mark missing, wrong and duplicate items.
+ - 5. Fix at the source where possible.
+ - 6. Set a date for the next check.
+
+//AUDIT TABLE COLUMNS
+ - Output.
+ - Identifier.
+ - ORCID status.
+ - Scopus status.
+ - Scholar status.
+ - Action needed.
+
+//PERSISTENT IDENTIFIERS AROUND A PROFILE
+ - DOI for publications and datasets.
+ - ORCID for people.
+ - ROR for research organizations.
+ - ISSN for serials and ISBN for books.
+ - Grant identifiers from funders.
+ - Linking identifiers reduces manual errors.
+
+//ORCID AND SUBMISSIONS
+ - Many journals and funders request or require it.
+ - Sign in through the official ORCID page only.
+ - Read what access you grant.
+ - Never ask another person for their password.
+
+//PRIVACY ON PROFILES
+ - Publish a work contact, not a home address.
+ - Do not list personal numbers or birth dates.
+ - Consider safety for sensitive research topics.
+ - Set private fields that are not needed.
+
+//PROFILE FOR A STUDENT
+ - Program and interests.
+ - Thesis topic, marked in progress.
+ - Posters or presentations actually given.
+ - Skills with evidence.
+ - Adviser listed with permission.
+
+//SHORT BIOGRAPHY MODELS
+ - 50 words: name, role, place, topic, one output.
+ - 100 words: add approach, question and current work.
+ - Third person for programs; first person for personal pages.
+ - Check every title and affiliation.
+
+//CV SECTIONS FOR RESEARCH
+ - Education.
+ - Positions.
+ - Publications by type.
+ - Presentations.
+ - Grants with role and status.
+ - Data and software.
+ - Supervision and teaching.
+ - Review and service.
+ - Public engagement.
+
+//DESCRIBING GRANT ROLE
+ - Principal investigator, co-investigator or assistant.
+ - Funded, submitted or not funded stated correctly.
+ - Amount only if permitted and accurate.
+
+//WHERE CITATION COUNTS COME FROM
+ - Each database indexes different sources.
+ - Google Scholar often reports higher counts than Scopus or Web of Science.
+ - None is the true total.
+ - Do not mix sources inside one comparison.
+
+//CHECKING A CITATION COUNT
+ - Open the source.
+ - Search by DOI or title.
+ - Record count and date.
+ - Watch for merged or split records.
+
+//REPORTING TEMPLATE
+ - "[Count] citations in [database] as of [date]."
+ - "h-index [value] in [database] as of [date]."
+ - "Field-normalized value [x] from [tool], covering [years]."
+ - Fill only with checked values.
+
+//FIELD DIFFERENCES EXAMPLES
+ - Biomedicine tends to cite quickly and often.
+ - Mathematics tends to cite more slowly and less.
+ - Books matter in many humanities fields.
+ - So raw counts across fields mislead.
+
+//SMALL NUMBERS
+ - One paper can change an average sharply.
+ - Percentages on small sets are unstable.
+ - Show the counts as well.
+
+//TIME WINDOWS
+ - State the publication years covered.
+ - State the citation years counted.
+ - Recent work needs caution.
+
+//CAREER BREAKS AND FAIRNESS
+ - Leave, illness, care and service affect output.
+ - Some assessments allow a statement of circumstances.
+ - The person decides what to disclose.
+ - Do not ask for private details.
+
+//GOODHART PROBLEM
+ - When a number becomes a target, people may optimize the number.
+ - Watch for quantity replacing quality.
+ - Use several kinds of evidence.
+
+//INSTITUTION DASHBOARDS
+ - Define every indicator.
+ - Show data source and update date.
+ - Let researchers correct records.
+ - Avoid league tables of individuals.
+
+//EVALUATING A CLAIM SUCH AS "HIGH IMPACT"
+ - Ask which indicator.
+ - Ask compared with what.
+ - Ask what year and database.
+ - Ask what reading the work shows.
+
+//NON-TRADITIONAL OUTPUTS
+ - Datasets.
+ - Software.
+ - Protocols.
+ - Teaching resources.
+ - Exhibitions and performances.
+ - Policy submissions.
+ - Community reports.
+ - List them with identifiers or evidence.
+
+//EVIDENCE OF USE FOR SOFTWARE AND DATA
+ - Downloads with caution.
+ - Reuse in published work.
+ - Named adopters who agree.
+ - Issue reports and contributions from others.
+
+//REVIEW AND EDITORIAL SERVICE
+ - List journals reviewed for if policy allows.
+ - Do not reveal specific confidential manuscripts.
+ - State editorial roles with dates.
+
+//PREDATORY PROFILE OFFERS
+ - Paid awards, "top scientist" listings and vanity directories.
+ - Pressure to pay for a certificate or ranking.
+ - These add no real evidence.
+ - Verify the organizer before listing anything.
+
+//SCENARIO: PROMOTION FILE
+ - Ask the official criteria.
+ - Separate required numbers from narrative.
+ - Give each number with source and date.
+ - Add short explanations of key works.
+
+//SCENARIO: "IS AN H-INDEX OF 5 GOOD?"
+ - Explain it depends on field, career stage and database.
+ - Suggest comparing with stated local criteria.
+ - Suggest showing the key works.
+
+//SCENARIO: A JOURNAL'S IMPACT FACTOR AS PROOF
+ - Explain it describes the journal average.
+ - Recommend appraising the article's design and results.
+ - Use the appraisal files.
+
+//SCENARIO: WRONG PAPERS ON A PROFILE
+ - Identify the items.
+ - Use the service's correction route.
+ - Add ORCID to reduce repeats.
+ - Keep a dated record.
+
+//FINAL CHECK
+ - Names and affiliations correct.
+ - Outputs real and labelled by status.
+ - Numbers sourced and dated.
+ - Limits of metrics stated.
+ - No private data exposed.
+
+//WHAT CLAUDE CAN DO
+ - Draft summaries and narrative statements.
+ - Explain and calculate indicators from supplied data.
+ - Plan a profile cleanup.
+
+//WHAT CLAUDE MUST NOT DO
+ - Guess anyone's metrics.
+ - Invent outputs, awards or roles.
+ - Help buy or fake citations.
+ - Build a profile of another private individual.
+ - Judge a person's worth by a number.
+
+//PERCENTILE MEASURES
+ - Show where a paper falls among similar papers.
+ - "Top 10 percent" needs field, year, type and database.
+ - They handle skew better than averages.
+ - Small collections still vary widely.
+
+//WORKED H-INDEX TABLE METHOD
+ - Sort citation counts from high to low.
+ - Number the rows 1, 2, 3 onward.
+ - Find the last row where citations are at least the row number.
+ - That row number is h.
+ - Example: 25, 9, 6, 2, 1 gives h of 3.
+
+//TEAM SCIENCE AND COUNTS
+ - Large collaborations can raise totals quickly.
+ - Full counting gives each author one paper.
+ - Fractional counting divides credit by authors.
+ - State which counting method was used.
+
+//EXPLAINING METRICS TO A COMMITTEE
+ - One sentence on what each measures.
+ - One sentence on what it cannot show.
+ - A pointer to the actual works.

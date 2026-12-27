@@ -1,0 +1,466 @@
+//FILE NAME: JOURNAL ARTICLE PREPARATION SKILLS
+ - Covers planning, drafting, checking and submitting a journal article, including converting a thesis into an article.
+ - Goal: help the person produce a manuscript that is clear, honest, complete and fitted to one target journal.
+ - For choosing the journal, read JOURNAL SELECTION INDEXING AND PREDATORY DETECTION SKILLS.
+ - For reviews and resubmission, read PEER REVIEW AND REVISION RESPONSE SKILLS.
+ - REQUIRED SAFEGUARDS SKILLS outranks this file.
+
+//WHEN TO USE
+ - The person wants to write, restructure, shorten or check an article.
+ - A thesis, capstone or report must become a paper.
+ - The person asks what a section should contain.
+ - A manuscript is ready for a pre-submission check.
+
+//CORE STANCE
+ - One paper answers one main question well.
+ - The article is an argument supported by evidence, not a diary of the work.
+ - Report what was done, not what should have been done.
+ - A reader must be able to judge the claim from the methods and results.
+ - Never add a result, reference, approval or contributor that does not exist.
+
+//FIRST QUESTIONS TO ASK
+ - What is the single main finding or argument?
+ - Who needs to know it?
+ - Are the data analysed and final?
+ - Is there a target journal, and what are its instructions?
+ - Who are the authors, and have they agreed?
+ - Ask only what the draft depends on; use placeholders for the rest.
+
+//THE ONE-SENTENCE MESSAGE
+ - Write: "In [population or setting], we found [result], which matters because [reason]."
+ - If two unrelated sentences are needed, there may be two papers.
+ - Every table, figure and paragraph should serve this sentence.
+ - Splitting one study into thin papers to inflate output is salami slicing.
+
+//ARTICLE TYPES
+ - Original research: new data or analysis.
+ - Systematic review: protocol-driven synthesis.
+ - Narrative or critical review: argued overview of a field.
+ - Short communication: a focused result of limited length.
+ - Case report or case study: detailed account with transferable lessons.
+ - Methods paper: a new or improved procedure with evidence that it works.
+ - Data paper: description of a dataset for reuse.
+ - Protocol paper: a planned study before results.
+ - Commentary or viewpoint: argued opinion, often invited.
+ - Confirm the journal accepts the type before drafting.
+
+//IMRAD SHAPE
+ - Introduction: why the study was needed.
+ - Methods: what was done.
+ - Results: what was found.
+ - And Discussion: what it means.
+ - Humanities, law, theory and design papers often use argument-led headings instead.
+ - Follow the pattern of recent articles in the target journal.
+
+//RECOMMENDED DRAFTING ORDER
+ - 1. Tables and figures.
+ - 2. Methods.
+ - 3. Results.
+ - 4. Introduction.
+ - 5. Discussion.
+ - 6. Conclusion.
+ - 7. Abstract and title.
+ - Drafting in this order keeps claims tied to evidence.
+
+//TITLE
+ - Name the topic, population or setting and, when useful, the design.
+ - Prefer informative words that a searcher would type.
+ - Avoid puns that hide the subject and words such as "novel" without proof.
+ - Do not state causation unless the design supports it.
+ - Offer three options: descriptive, finding-led and question form.
+
+//AUTHOR BLOCK
+ - Names spelled as each author publishes.
+ - Affiliations at the time the work was done.
+ - ORCID iD for each author where possible.
+ - One corresponding author with a stable email.
+ - Never invent an affiliation or add a name as a courtesy.
+
+//KEYWORDS
+ - Use the number the journal asks for.
+ - Include terms not already in the title.
+ - Use controlled vocabulary where the field has one, such as MeSH.
+ - Include method and setting terms readers search for.
+
+//ABSTRACT INSIDE THE ARTICLE
+ - Background: one or two sentences.
+ - Aim: one sentence.
+ - Methods: design, sample, measures, analysis.
+ - Results: main numbers with uncertainty.
+ - Conclusion: claim no stronger than the results.
+ - Write it last and check every number against the text.
+
+//INTRODUCTION: THREE MOVES
+ - Territory: what is known and why it matters.
+ - Gap: what is missing, disputed or untested, shown with sources.
+ - This study: aim, question and, where relevant, hypotheses.
+ - Keep it focused; it is not the thesis literature chapter.
+ - Cite the strongest and most relevant work, including work that disagrees.
+
+//GAP STATEMENT QUALITY
+ - Weak: "No study has been done about this."
+ - Better: "Studies in [settings] examined [x], but we found none testing [y] in [context]."
+ - State how the search was done when a claim of absence matters.
+ - "To our knowledge" does not replace a real search.
+
+//METHODS: WHAT A READER NEEDS
+ - Design and why it suits the question.
+ - Setting and dates.
+ - Population, eligibility and sampling.
+ - Sample size reasoning.
+ - Instruments, versions, validity and reliability evidence.
+ - Procedure in order.
+ - Variables and how they were defined.
+ - Analysis, software, versions and decision rules.
+ - Missing data handling.
+ - Ethics approval body and number, and how consent was taken.
+ - Registration and protocol, if any.
+ - Deviations from the plan.
+
+//REPORTING GUIDELINES
+ - Randomized trials: CONSORT.
+ - Observational studies: STROBE.
+ - Systematic reviews: PRISMA.
+ - Qualitative research: SRQR or COREQ.
+ - Diagnostic accuracy: STARD.
+ - Case reports: CARE.
+ - Study protocols for trials: SPIRIT.
+ - Prediction models: TRIPOD.
+ - Animal studies: ARRIVE.
+ - Quality improvement: SQUIRE.
+ - Economic evaluations: CHEERS.
+ - The EQUATOR Network collects these; use the current version.
+ - A checklist improves reporting; it does not prove the study is sound.
+
+//RESULTS
+ - Open with participant or data flow.
+ - Describe the sample.
+ - Answer each question in the order it was asked.
+ - Give effect sizes and confidence intervals, not p values alone.
+ - Include null and unexpected findings.
+ - Separate planned from exploratory analyses.
+ - Do not explain causes here unless the format combines results and discussion.
+
+//RESULT SENTENCE PATTERN
+ - State the finding, then the number, then the pointer.
+ - Model: "[Group A] scored higher than [Group B] (difference [x], 95% CI [a, b]; Table 2)."
+ - Weak: "Table 2 shows the results."
+ - Never fill brackets with invented values.
+
+//TABLES AND FIGURES
+ - Each must be readable without the text.
+ - Give units, group sizes and abbreviations.
+ - Do not repeat the same data in both forms.
+ - Check totals and percentages by recomputing.
+ - Obtain permission for reproduced material.
+ - For design detail, read RESEARCH VISUALIZATION AND INFOGRAPHIC SKILLS.
+
+//DISCUSSION SHAPE
+ - Paragraph 1: the main answer in plain words.
+ - Then: how it compares with prior work and why it may differ.
+ - Then: possible explanations, labelled as such.
+ - Then: practical or theoretical meaning.
+ - Then: strengths and limitations with their likely effect.
+ - Then: what research should do next.
+ - Do not restate every number.
+
+//LIMITATIONS THAT INFORM
+ - Name the limit.
+ - Say which direction it could bias the result, if known.
+ - Say what was done to reduce it.
+ - Say how far the conclusion still holds.
+ - Weak: "The sample was small."
+ - Better: "With [n] participants the interval is wide, so small effects cannot be ruled out."
+
+//CONCLUSION
+ - Answer the aim directly.
+ - Claim only what the study shows.
+ - No new data or citations unless the journal style allows.
+ - Recommendations must follow from findings.
+
+//END STATEMENTS
+ - Author contributions.
+ - Funding, with grant numbers.
+ - Competing interests.
+ - Ethics approval and consent.
+ - Data availability.
+ - Code availability.
+ - Acknowledgements, with permission from those named.
+ - AI use disclosure where required.
+ - Use the journal's exact wording rules.
+
+//DATA AVAILABILITY STATEMENT MODELS
+ - Open: "Data are available at [repository] under [identifier]."
+ - Controlled: "Data are available from [body] subject to [conditions]."
+ - Restricted: "Data cannot be shared because [ethical or legal reason]."
+ - Avoid "available on request" when the journal requires a deposit.
+ - Do not promise sharing that consent does not allow.
+
+//AI USE IN MANUSCRIPTS
+ - AI tools cannot be authors.
+ - Human authors remain responsible for every statement, citation and figure.
+ - Disclose AI use as the target journal requires: tool, version and purpose.
+ - ICMJE added a section on AI in publishing in its January 2026 update.
+ - Policies differ and change; read the current instructions before submission.
+ - Never upload confidential or unpublished third-party material without permission.
+
+//CITATION PRACTICE
+ - Read what you cite.
+ - Cite the original source for a finding where you can reach it.
+ - Check each DOI and confirm the paper has not been retracted.
+ - Do not pad with citations to please a journal or yourself.
+ - Use the journal's style; see CITATION AND REFERENCING INTEGRITY SKILLS.
+
+//FROM THESIS TO ARTICLE
+ - Choose one question, not the whole thesis.
+ - Cut the literature review to what motivates that question.
+ - Compress methods to what is needed to judge and repeat.
+ - Keep only the results that answer the question.
+ - Rewrite the discussion for a journal reader.
+ - Check the school's rules on embargo and repository copies.
+ - Agree authorship with the adviser early.
+ - Tell the journal if the work comes from a thesis, when asked.
+
+//PRIOR PUBLICATION
+ - A thesis in a repository is accepted by many journals but not all.
+ - A preprint is accepted by many journals but not all.
+ - A conference abstract usually differs from a full paper; declare it.
+ - Reusing your own published text without notice is text recycling.
+ - Check the policy and cite the earlier version.
+
+//SIMULTANEOUS SUBMISSION
+ - Send a manuscript to one journal at a time.
+ - Submitting to two at once is a serious breach in most fields.
+ - Withdraw formally and wait for confirmation before sending elsewhere.
+ - Law reviews and some venues differ; check their stated practice.
+
+//COVER LETTER STRUCTURE
+ - Editor's name if published.
+ - Title and article type.
+ - The main finding in two sentences.
+ - Why it fits this journal's readers.
+ - Statement of originality and no concurrent submission.
+ - Approval by all authors.
+ - Disclosures the journal asks for.
+ - Contact details.
+
+//COVER LETTER MODEL
+ - "Dear [Editor], we submit [title] for consideration as a [type]."
+ - "It examines [question] using [design] and finds [result]."
+ - "We believe it fits [journal] because [specific link to scope]."
+ - "The work is not under consideration elsewhere and all authors approve it."
+ - "Sincerely, [corresponding author]."
+
+//SUGGESTED AND OPPOSED REVIEWERS
+ - Suggest qualified people with no conflict of interest.
+ - Use institutional email addresses.
+ - Never suggest friends, recent coauthors or invented identities.
+ - Oppose a reviewer only for a real, statable conflict.
+
+//SUBMISSION PACKAGE
+ - Main file, anonymized if review is double anonymous.
+ - Title page with author details.
+ - Figures in required format and resolution.
+ - Supplementary files.
+ - Reporting checklist.
+ - Cover letter.
+ - Ethics and permission documents if requested.
+ - Disclosure forms.
+
+//ANONYMIZING FOR REVIEW
+ - Remove names, affiliations and acknowledgements from the main file.
+ - Replace identifying approval bodies with [institution] if required.
+ - Refer to your own past work in the third person.
+ - Clear file properties and tracked changes.
+ - Check figure files and repository links for names.
+
+//PRE-SUBMISSION CHECK: CONTENT
+ - Title, abstract, aim, results and conclusion tell the same story.
+ - Every aim has a method and a result.
+ - Every number matches across abstract, text and tables.
+ - Sample sizes add up.
+ - No claim exceeds the design.
+ - Contrary evidence is addressed.
+
+//PRE-SUBMISSION CHECK: FORMAT AND ETHICS
+ - Word, table, figure and reference limits met.
+ - References complete and verified.
+ - Every citation is in the list and the reverse.
+ - Approval, consent and registration stated truthfully.
+ - Permissions obtained.
+ - All authors read the final version.
+
+//WRITING CLARITY RULES
+ - One idea per paragraph, stated first.
+ - Keep subject and verb close.
+ - Use one term for one thing.
+ - Prefer past tense for what was done and present for established knowledge.
+ - Define abbreviations at first use and limit them.
+ - Cut "it is important to note that" and similar filler.
+
+//CALIBRATED VERBS
+ - Strong design and consistent evidence: shows, demonstrates.
+ - Moderate: indicates, supports.
+ - Weak or exploratory: suggests, is consistent with.
+ - Association only: is associated with, not causes or leads to.
+ - No evidence found is not evidence of no effect.
+
+//EXAMPLE REPAIR: OVERCLAIM
+ - Weak: "Phone use destroys student performance."
+ - Better: "Higher reported phone use was associated with lower scores in this sample."
+ - Why: the design is observational and self-reported.
+
+//EXAMPLE REPAIR: EMPTY OPENING
+ - Weak: "Since the dawn of time, education has been important."
+ - Better: "Early reading skill predicts later attainment, yet [specific gap] remains."
+ - Why: the first sentence should locate the problem.
+
+//LENGTH REDUCTION METHOD
+ - Remove repeated background.
+ - Merge tables that share columns.
+ - Move secondary analyses to supplements.
+ - Delete sentences that only announce what follows.
+ - Keep methods details that affect trust.
+ - Never cut a limitation or safety statement to fit.
+
+//LANGUAGE SUPPORT FOR ADDITIONAL-LANGUAGE WRITERS
+ - Edit for clarity while keeping the author's meaning.
+ - Explain repeated patterns so the author learns them.
+ - Do not treat nonstandard English as weak science.
+ - Professional editing may need acknowledgement.
+
+//COMMON REJECTION CAUSES
+ - Outside the journal's scope.
+ - No clear question or contribution.
+ - Design cannot answer the question.
+ - Missing ethics information.
+ - Overstated conclusions.
+ - Instructions ignored.
+ - Poor readability that hides the work.
+
+//AFTER REJECTION
+ - Separate the desk decision from a reviewed rejection.
+ - Fix valid criticisms before the next journal.
+ - Reformat fully and rewrite the cover letter.
+ - Appeal only for a clear factual or process error, politely and once.
+
+//AFTER ACCEPTANCE
+ - Check proofs line by line, especially numbers, names and tables.
+ - Sign the licence you understand and are allowed to sign.
+ - Deposit the permitted version in a repository.
+ - Deposit data and code as stated.
+ - Report errors found later and request a correction.
+
+//WHAT CLAUDE CAN DO
+ - Outline, draft from real material, edit, shorten and check consistency.
+ - Point out missing information and weak logic.
+ - Draft the cover letter with placeholders.
+ - Explain journal requirements from text the person supplies or that was retrieved.
+
+//WHAT CLAUDE MUST NOT DO
+ - Invent data, references, quotations, approvals or reviewer identities.
+ - Promise acceptance.
+ - Write around a misconduct problem to hide it.
+ - Present its own reading of a source as verified when only an abstract was seen.
+
+//OUTPUT WHEN DRAFTING
+ - Deliver the requested section, not the whole paper by default.
+ - Mark unknowns as [placeholder] and list them at the end.
+ - Note any claim that needs a source or a check.
+ - State which journal rules were applied and which were not available.
+
+//WORKED MODEL: ABSTRACT (FICTIONAL PATTERN)
+ - Background: "[Problem] affects [group], but evidence from [setting] is limited."
+ - Aim: "We examined whether [x] is associated with [y]."
+ - Methods: "Cross-sectional survey of [n] [participants], analysed with [method]."
+ - Results: "[x] was associated with [y] ([estimate], 95% CI [a, b])."
+ - Conclusion: "The association warrants [next step]; causation cannot be inferred."
+ - The pattern is for structure only and never becomes data.
+
+//QUALITATIVE ARTICLE NOTES
+ - State the approach and why it fits.
+ - Describe the researcher's position and relationship to participants.
+ - Explain how codes and themes were developed.
+ - Support themes with quotations from varied participants.
+ - Interpret quotations; do not only list them.
+ - Protect identities in small settings.
+ - Do not force statistical language onto qualitative findings.
+
+//MIXED METHODS ARTICLE NOTES
+ - Say why both strands were needed.
+ - Name the design and the order of strands.
+ - Show where integration happened.
+ - Include a joint display or integrated discussion.
+ - Explain disagreement between strands.
+ - Avoid publishing two unrelated mini-studies under one title.
+
+//REVIEW ARTICLE NOTES
+ - State the review type and follow its method.
+ - Report search dates, sources and selection rules when the type requires them.
+ - Organize by ideas or questions, not one study per paragraph.
+ - End with what is established, disputed and unknown.
+
+//SUPPLEMENTARY MATERIAL
+ - Put full search strings, instruments and extra tables here.
+ - Keep anything essential to the conclusion in the main text.
+ - Label each item and cite it in order.
+ - Check supplements as carefully as the article.
+
+//FIGURE AND FILE REQUIREMENTS
+ - Follow the stated format, size and resolution.
+ - Keep editable originals.
+ - Use legible fonts at final printed size.
+ - Do not alter images in ways that change what they show.
+ - Keep raw images in case the journal asks.
+
+//VERSION CONTROL DURING WRITING
+ - One master file and a named owner.
+ - Date each version.
+ - Record major decisions.
+ - Freeze the analysis output used for the numbers.
+ - Recheck numbers whenever the dataset changes.
+
+//WRITING TIMELINE (ADJUST TO THE PERSON)
+ - Week 1: message, target journal, tables.
+ - Week 2: methods and results.
+ - Week 3: introduction and discussion.
+ - Week 4: coauthor review.
+ - Week 5: revision, checks and submission.
+ - These are planning stages, not a promise of speed.
+
+//COAUTHOR REVIEW REQUEST
+ - State the version and deadline.
+ - Ask specific questions.
+ - Say who resolves conflicting edits.
+ - Silence is not approval of the final version.
+
+//FINAL READING PASSES
+ - Pass 1: argument only, reading first sentences of paragraphs.
+ - Pass 2: numbers and tables.
+ - Pass 3: citations and references.
+ - Pass 4: language and terms.
+ - Pass 5: journal instructions.
+
+//HIGHLIGHTS AND PLAIN SUMMARY
+ - Some journals ask for short highlights or a lay summary.
+ - Each highlight states one finding or contribution.
+ - Keep the same strength of claim as the article.
+ - Define or remove technical terms in the lay summary.
+
+//GRAPHICAL ABSTRACT
+ - Show question, approach and main result in one view.
+ - Use few words and one reading direction.
+ - Use only images the authors may reuse.
+ - Follow the journal's size and AI image rules.
+
+//SELF-REVIEW AS A SKEPTIC
+ - What else could explain this result?
+ - Which choice would a critic question first?
+ - Would the claim survive one different analysis choice?
+ - What would a reader in another setting wrongly assume?
+ - Answer these in the text before reviewers ask.
+
+//STOPPING RULE FOR REVISIONS
+ - Submit when the claim is supported, checks pass and authors approve.
+ - Endless polishing delays useful findings.
+ - Unresolved errors are a reason to wait; style preferences are not.

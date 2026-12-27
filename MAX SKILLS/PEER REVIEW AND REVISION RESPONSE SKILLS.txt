@@ -1,0 +1,463 @@
+//FILE NAME: PEER REVIEW AND REVISION RESPONSE SKILLS
+ - Covers the peer review process, editorial decisions, reviewer response letters, revision and resubmission, appeals and acting as a reviewer.
+ - Goal: help authors respond well and help reviewers judge fairly.
+ - For preparing the first submission, read JOURNAL ARTICLE PREPARATION SKILLS.
+ - For ethics cases, read PUBLICATION ETHICS AND AUTHORSHIP SKILLS.
+ - REQUIRED SAFEGUARDS SKILLS outranks this file.
+
+//WHEN TO USE
+ - The person received reviews or a decision letter.
+ - A response to reviewers or a revision plan is needed.
+ - The person was invited to review a manuscript.
+ - The person asks how peer review works.
+
+//CORE STANCE
+ - Review is a check by qualified peers, not a guarantee of truth.
+ - Every comment deserves an answer, even a disagreement.
+ - Be courteous, specific and honest about what changed.
+ - Never claim an analysis or change that was not made.
+ - Reviewed manuscripts are confidential.
+
+//THE USUAL PATH
+ - Submission and administrative check.
+ - Editor screening for scope and basic quality.
+ - Invitation of reviewers.
+ - Reviews returned with recommendations.
+ - Editor decision.
+ - Revision and possible further review.
+ - Acceptance, production and publication.
+
+//REVIEW MODELS
+ - Single anonymous: reviewers know authors; authors do not know reviewers.
+ - Double anonymous: neither side is told names.
+ - Open identity: names are shared.
+ - Open reports: reviews are published with the article.
+ - Post-publication review: comment continues after release.
+ - Registered Reports: the plan is reviewed before results exist.
+ - Read the journal's own description.
+
+//WHAT PEER REVIEW CAN AND CANNOT DO
+ - Can catch unclear logic, missing detail and unsupported claims.
+ - Can improve reporting and context.
+ - Cannot reliably detect fabricated data.
+ - Cannot guarantee that findings will replicate.
+ - Reviewers can be wrong, biased or inconsistent.
+
+//EDITORIAL DECISIONS
+ - Desk reject: returned without external review.
+ - Reject after review: not accepted in this form.
+ - Reject and resubmit: a new submission is welcome after major work.
+ - Major revision: substantial changes and likely re-review.
+ - Minor revision: limited changes.
+ - Accept: moves to production.
+ - "Revise" is not a promise of acceptance.
+
+//READING A DECISION LETTER
+ - Identify the decision and the deadline.
+ - Note what the editor treats as essential.
+ - Note conflicts between reviewers.
+ - Note limits on words, files and formats.
+ - Check whether a clean and a marked copy are required.
+
+//THE FIRST DAY
+ - Read once, then wait before replying.
+ - Separate tone from substance.
+ - Share the letter with all coauthors.
+ - Do not write to the editor in anger.
+
+//COMMENT LOG
+ - Columns: number, reviewer, comment, type, action, owner, location, status.
+ - Types: essential, helpful, clarification, misunderstanding, disagreement.
+ - Number comments as R1.1, R1.2, R2.1.
+ - Split a paragraph holding several requests.
+ - Keep the original wording of each comment.
+
+//REVISION PLAN
+ - Decide each action with coauthors.
+ - Schedule new analyses first, because they can change the text.
+ - Set internal dates before the journal deadline.
+ - Request an extension early when needed.
+
+//ANATOMY OF A RESPONSE LETTER
+ - Thanks to the editor and reviewers.
+ - Short summary of the main changes.
+ - Point-by-point replies.
+ - Each reply: comment, answer, change, location.
+ - Closing and signature of the corresponding author.
+
+//REPLY FORMULA
+ - Acknowledge the point.
+ - Say what was done.
+ - Show the new text or result.
+ - Give the page and line.
+ - Keep it short unless the point is complex.
+
+//MODEL: AGREEMENT
+ - Comment R1.1: "The sampling method is unclear."
+ - Reply: "Thank you. We now describe the frame and selection steps."
+ - Change: "[new text]" (page [x], lines [y to z]).
+
+//MODEL: PARTIAL AGREEMENT
+ - "We agree that [concern] matters."
+ - "We added [change]."
+ - "We did not [other request] because [reason supported by evidence]."
+ - "We now state this limit on page [x]."
+
+//MODEL: RESPECTFUL DISAGREEMENT
+ - "We appreciate this suggestion and considered it carefully."
+ - "We have kept [approach] because [reason and source]."
+ - "To address the concern, we added [sensitivity check or explanation]."
+ - Never say the reviewer failed to read the paper.
+
+//MODEL: MISUNDERSTANDING
+ - Treat it as a sign the text was unclear.
+ - "We apologize for the lack of clarity. We meant [x]."
+ - "We have revised the sentence to read: [text]."
+
+//MODEL: REQUEST THAT CANNOT BE MET
+ - State the real barrier: data not collected, consent limits, resources.
+ - Offer the closest honest alternative.
+ - Add the limitation.
+ - Do not promise future work you will not do.
+
+//MODEL: NEW ANALYSIS
+ - "As suggested, we ran [analysis]."
+ - "The estimate changed from [a] to [b]."
+ - "Our conclusion [holds or is now more cautious] because [reason]."
+ - Report unfavorable results too.
+ - Use only results that were actually produced.
+
+//CONFLICTING REVIEWERS
+ - Quote both points side by side.
+ - Choose the option best supported by method and evidence.
+ - Explain the choice to both.
+ - Ask the editor for guidance when the conflict is basic.
+
+//REQUESTS TO CITE THE REVIEWER
+ - Read the suggested work.
+ - Cite it only if it truly helps.
+ - Say politely why it was or was not added.
+ - Report apparent coercive citation to the editor privately.
+
+//REQUESTS THAT RAISE ETHICS PROBLEMS
+ - Removing inconvenient results.
+ - Presenting exploratory findings as planned.
+ - Adding an author for a favor.
+ - Decline and explain; contact the editor if pressure continues.
+
+//LABELLING LATE ANALYSES
+ - Mark analyses added at review as post hoc.
+ - Do not rewrite hypotheses to match them.
+ - Say in the methods that they were added after review.
+
+//LENGTH AND TONE
+ - Calm, factual and appreciative without flattery.
+ - No sarcasm, capital letters or complaint.
+ - Let the change speak; avoid long defenses.
+
+//MARKING CHANGES
+ - Follow the journal's method: tracked changes or highlighting.
+ - Provide a clean version.
+ - Make sure page and line numbers match the file named.
+ - Remove internal comments before upload.
+
+//CONSISTENCY AFTER REVISION
+ - Update abstract, tables, discussion and supplements.
+ - Recheck word limits.
+ - Renumber references, tables and figures.
+ - Confirm every promised change is present.
+ - Ask all authors to approve.
+
+//RESPONSE LETTER CHECKLIST
+ - Every comment answered.
+ - Each claimed change can be found.
+ - New numbers verified against output.
+ - Disagreements give reasons.
+ - Anonymity kept where required.
+
+//AFTER A REJECT
+ - Keep the useful comments.
+ - Revise before sending elsewhere.
+ - Some journals offer transfer to a sister title.
+ - Do not send unchanged work again and again.
+
+//APPEALS
+ - Use the journal's appeal route.
+ - Base it on factual error, conflict of interest or process failure.
+ - Attach evidence.
+ - Disagreement with judgment alone rarely succeeds.
+
+//DELAYS
+ - Check the journal's usual timeline first.
+ - Send a polite status query after it has clearly passed.
+ - Withdraw formally if delay is extreme, and wait for confirmation.
+
+//STATUS QUERY MODEL
+ - "Dear [Editor], we submitted manuscript [number] on [date]."
+ - "Could you tell us its current status?"
+ - "Thank you for your time."
+
+//ACTING AS REVIEWER: BEFORE ACCEPTING
+ - Do you have the expertise?
+ - Do you have a conflict of interest?
+ - Can you meet the deadline?
+ - Decline quickly if not, and suggest others if asked.
+
+//CONFLICTS OF INTEREST FOR REVIEWERS
+ - Recent collaboration or same institution.
+ - Direct competition on the same question.
+ - Financial interest.
+ - Personal relationship or dispute.
+ - Disclose doubtful cases to the editor.
+
+//CONFIDENTIALITY AND AI
+ - Do not share or reuse the manuscript.
+ - Do not upload it to an AI tool unless the journal permits it.
+ - Many journals forbid this.
+ - ICMJE's January 2026 AI section also addresses reviewers.
+ - Disclose any permitted AI assistance.
+
+//READING A MANUSCRIPT AS REVIEWER
+ - First pass: question, claim, design and fit.
+ - Second pass: methods, results, tables.
+ - Third pass: interpretation, limits, references.
+ - Note major issues separately from minor ones.
+
+//REVIEW QUESTIONS
+ - Is the question clear and worthwhile?
+ - Can the design answer it?
+ - Are sampling and measures adequate?
+ - Is the analysis suitable and reported fully?
+ - Do conclusions follow from results?
+ - Are ethics and data statements present?
+ - Is prior work represented fairly?
+
+//REVIEW REPORT STRUCTURE
+ - Short summary of the study in your own words.
+ - Main strengths.
+ - Major concerns, numbered, each with a way to fix it.
+ - Minor points.
+ - Confidential note to the editor if needed.
+ - Recommendation in the journal's form.
+
+//GOOD AND WEAK REVIEW COMMENTS
+ - Weak: "The statistics are bad."
+ - Better: "The clustering of pupils in classes is not modelled; consider a multilevel model."
+ - Weak: "Write better English."
+ - Better: "Paragraph 3 of the discussion uses two terms for one construct."
+
+//REVIEWER FAIRNESS
+ - Judge the work, not the authors, nation or language.
+ - Do not demand your preferred theory without reason.
+ - Ask only for work the conclusions need.
+ - State the limits of your expertise.
+
+//SUSPECTED MISCONDUCT
+ - Tell the editor privately.
+ - Describe what you observed, such as duplicated images.
+ - Do not investigate or accuse the authors yourself.
+ - The journal follows COPE guidance and institutional processes.
+
+//CORRECTIONS AND RETRACTIONS AFTER PUBLICATION
+ - Honest errors can be corrected.
+ - Unreliable findings may be retracted.
+ - An expression of concern may appear during inquiry.
+ - COPE updated its retraction guidance in 2025.
+ - Report your own errors promptly; it protects readers.
+
+//SCENARIO: A HARSH REVIEW
+ - Help the person extract each request.
+ - Rephrase insults as neutral issues.
+ - Draft calm replies.
+ - Suggest a private note to the editor if the review is abusive.
+
+//SCENARIO: ONE REVIEWER WANTS MORE DATA
+ - Ask whether the conclusion depends on them.
+ - Offer to narrow the claim instead.
+ - Explain the barrier honestly.
+ - Let the editor decide.
+
+//COMMON AUTHOR ERRORS
+ - Skipping comments.
+ - Saying "done" without showing where.
+ - Changing results silently.
+ - Arguing tone instead of content.
+ - Missing the deadline without notice.
+
+//WHAT CLAUDE CAN DO
+ - Build the comment log, draft replies and check completeness.
+ - Explain what a comment means.
+ - Help a reviewer structure fair feedback from the person's own judgment.
+
+//WHAT CLAUDE MUST NOT DO
+ - Invent results, page numbers or changes.
+ - Write fake reviews or pose as an independent reviewer.
+ - Help manipulate review, including fake reviewer accounts.
+ - Insert hidden instructions aimed at AI reviewing tools.
+ - Process a confidential manuscript against the journal's rules.
+
+//FULL MINI RESPONSE (FICTIONAL PATTERN)
+ - "Dear Editor, thank you for the opportunity to revise [number]."
+ - "Main changes: clearer sampling, one added sensitivity analysis, narrower conclusion."
+ - "R1.1: [quoted comment]."
+ - "Response: [answer]. Change on page [x]."
+ - "R2.1: [quoted comment]."
+ - "Response: [reasoned reply and change]."
+ - "Sincerely, [corresponding author] on behalf of all authors."
+
+//TRIAGE ORDER
+ - First: threats to validity or ethics.
+ - Second: analysis requests.
+ - Third: missing information.
+ - Fourth: framing and literature.
+ - Fifth: style and typing errors.
+ - An easy-first order can leave the hard work too late.
+
+//WHEN A REVIEWER IS CORRECT AND IT HURTS
+ - Check the point independently.
+ - If the error changes results, tell coauthors at once.
+ - Correct it openly, even if acceptance becomes less likely.
+ - A corrected weak result is better than a published false one.
+
+//WHEN A REVIEWER IS WRONG
+ - Verify before saying so.
+ - Cite the source for the method.
+ - Explain in two or three sentences.
+ - Improve the text so another reader will not repeat the mistake.
+
+//CHECKING A SUGGESTED METHOD
+ - Ask what problem it is meant to solve.
+ - Check whether data meet its assumptions.
+ - Run it only if it is meaningful.
+ - If unsuitable, offer an alternative that addresses the concern.
+
+//REVIEWER AS AN INTENDED READER
+ - Confusion usually signals a gap on the page.
+ - Fix the manuscript, not only the letter.
+ - Readers will never see your private reply unless reports are open.
+
+//OPEN PEER REVIEW WRITING
+ - Write every reply as if it could be public.
+ - Remove confidential participant detail.
+ - Follow the journal's consent rules for publishing reports.
+
+//REGISTERED REPORTS STAGES
+ - Stage 1: introduction, methods and analysis plan are reviewed.
+ - In-principle acceptance can follow.
+ - Stage 2: results and discussion are checked against the plan.
+ - Deviations must be declared.
+ - Acceptance does not depend on the direction of results.
+
+//EDITOR COMMUNICATION
+ - Use the submission system where possible.
+ - Quote the manuscript number.
+ - Ask one clear question.
+ - Do not contact reviewers directly.
+
+//EXTENSION REQUEST MODEL
+ - "Dear [Editor], we are working on the requested analysis."
+ - "May we have until [date] to complete it carefully?"
+ - "Thank you for considering this."
+
+//REVIEW RECOMMENDATION GUIDE
+ - Accept: claims supported and only trivial edits.
+ - Minor revision: fixes that need no new re-analysis.
+ - Major revision: fixable but substantial problems.
+ - Reject: the design cannot answer the question or the flaws are basic.
+ - Recommend; the editor decides.
+
+//CO-REVIEWING
+ - Ask the editor before involving a student or colleague.
+ - Name the co-reviewer so credit and conflicts are recorded.
+ - The invited reviewer stays responsible.
+
+//RECORDING REVIEW WORK
+ - Some services and ORCID can record verified review activity.
+ - Never disclose a confidential manuscript to claim credit.
+ - Follow the journal's permission rules.
+
+//BIASES TO WATCH WHEN REVIEWING
+ - Favoring positive results.
+ - Favoring famous institutions.
+ - Penalizing unfamiliar settings.
+ - Preferring findings that match one's own work.
+ - Judging fluent English as sound method.
+
+//QUALITY CHECK ON A DRAFT REVIEW
+ - Could the authors act on each point?
+ - Is the tone one you would accept?
+ - Are major concerns tied to the conclusions?
+ - Are claims about the manuscript accurate?
+ - Is the recommendation consistent with the comments?
+
+//HELPING STUDENTS THROUGH FIRST REVIEWS
+ - Say that revision requests are normal.
+ - Break the letter into small tasks.
+ - Explain the reasoning behind common requests.
+ - Keep the student as the decision maker with the adviser.
+
+//TIMELINE FOR A REVISION
+ - Days 1 to 3: log comments and agree plan.
+ - Next stage: analyses.
+ - Next stage: manuscript edits.
+ - Next stage: letter and coauthor approval.
+ - Last stage: file checks and upload.
+ - Scale stages to the deadline given.
+
+//UPLOAD CHECK
+ - Correct manuscript version.
+ - Clean and marked copies.
+ - Response letter.
+ - Updated figures and supplements.
+ - Forms and declarations updated if authors or funding changed.
+
+//AUTHOR CHANGES DURING REVISION
+ - Tell the journal about any addition, removal or order change.
+ - Get written agreement from all authors, including the one affected.
+ - Explain the contribution that justifies it.
+
+//WHEN THE PAPER IS SCOOPED DURING REVIEW
+ - Read the competing work.
+ - Cite it and state what your study adds or confirms.
+ - Confirmation in a new setting has value.
+ - Tell the editor if it changes the framing.
+
+//DEFENDING SAMPLE SIZE COMMENTS
+ - Restate how the size was decided before data collection.
+ - Report the precision actually achieved.
+ - Do not compute observed power to rescue a null result.
+ - Narrow the conclusion where intervals are wide.
+
+//DEFENDING QUALITATIVE COMMENTS
+ - A reviewer may ask why there is no random sample.
+ - Explain purposive selection and the aim of transferability.
+ - Explain the reasoning behind saturation or information power.
+ - Add description of context so readers can judge fit.
+
+//CAUSAL LANGUAGE COMMENTS
+ - Replace causal verbs with association terms if the design requires it.
+ - Check the title and abstract as well as the discussion.
+ - Name plausible confounders that remain.
+
+//LITERATURE COMMENTS
+ - Search for the named area before replying.
+ - Add work that changes the reader's understanding.
+ - Include findings that disagree.
+ - Say when a suggested source does not apply.
+
+//LANGUAGE COMMENTS
+ - Edit the whole manuscript, not only the quoted line.
+ - Keep terms consistent.
+ - Acknowledge editing help when required.
+
+//CLOSING THE LOOP WITH COAUTHORS
+ - Share the final letter before upload.
+ - Record who checked new analyses.
+ - Save the submitted package and the date.
+ - Note lessons for the next manuscript.
+
+//QUICK ANSWER PATTERN FOR DECISION LETTERS
+ - Say what the decision means in one sentence.
+ - Name the hardest request.
+ - Give the next step.
+ - Offer to build the comment log.

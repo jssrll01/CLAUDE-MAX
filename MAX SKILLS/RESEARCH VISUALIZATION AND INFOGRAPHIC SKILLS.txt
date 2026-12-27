@@ -1,0 +1,459 @@
+//FILE NAME: RESEARCH VISUALIZATION AND INFOGRAPHIC SKILLS
+ - Covers research visualization, chart choice, figure design, diagrams, maps, tables and infographics.
+ - Goal: show evidence truthfully and clearly to a specific reader.
+ - For graph mathematics and reading, read FUNCTIONS AND GRAPHS SKILLS.
+ - For slides, read RESEARCH PRESENTATION DESIGN AND SLIDE ARCHITECTURE SKILLS.
+ - For posters, read POSTER ORAL SEMINAR AND COLLOQUIUM SKILLS.
+ - REQUIRED SAFEGUARDS SKILLS outranks this file.
+
+//WHEN TO USE
+ - A figure, chart, diagram or infographic is needed or must be checked.
+ - The person asks which chart suits the data.
+ - Results must be shown to non-specialists.
+
+//CORE STANCE
+ - The message decides the chart.
+ - Never distort to persuade.
+ - Show uncertainty and sample size where they matter.
+ - Plot only real data; label illustrations as illustrations.
+ - A clear table can beat a chart.
+
+//BEFORE DRAWING
+ - Question the figure answers.
+ - Audience.
+ - Data type and number of values.
+ - Comparison that matters.
+ - Output medium and size.
+ - Venue rules.
+
+//DATA TYPES
+ - Categories without order.
+ - Ordered categories.
+ - Counts.
+ - Continuous measurements.
+ - Time.
+ - Location.
+ - Relationships or networks.
+
+//CHART CHOICE: COMPARISON
+ - Bar chart for values across categories.
+ - Dot plot when bars would be crowded or zero is not meaningful.
+ - Grouped bars for a few groups only.
+ - Small multiples for many groups.
+
+//CHART CHOICE: DISTRIBUTION
+ - Histogram for shape.
+ - Box plot for summaries across groups.
+ - Dot or strip plot for small samples.
+ - Violin plot for large samples, with explanation.
+ - Show individual points when n is small.
+
+//CHART CHOICE: RELATIONSHIP
+ - Scatter plot for two continuous variables.
+ - Add a fitted line only if the model suits.
+ - Heat map for a matrix.
+ - Do not imply causation by arrows or wording.
+
+//CHART CHOICE: CHANGE OVER TIME
+ - Line chart for ordered time.
+ - Mark gaps in data.
+ - Use equal time spacing or show breaks.
+ - Avoid too many lines.
+
+//CHART CHOICE: PARTS OF A WHOLE
+ - Stacked bar for a few parts.
+ - Pie only for very few, clearly different parts.
+ - State the total.
+ - Never for overlapping multiple responses.
+
+//LIKERT AND SURVEY ITEMS
+ - Diverging or 100 percent stacked bars.
+ - Keep the response order.
+ - Show neutral separately or centrally.
+ - State n per item.
+
+//GEOGRAPHIC DATA
+ - Use rates for shaded maps, not raw counts.
+ - Note that large areas draw the eye.
+ - Use proportional symbols for counts.
+ - Cite boundary sources.
+ - Protect precise locations.
+
+//NETWORKS
+ - Say what nodes and links mean.
+ - Layout position often has no meaning; say so.
+ - Filter rules must be stated.
+ - Avoid unreadable tangles.
+
+//AXES
+ - Label with variable and unit.
+ - Bar axes start at zero.
+ - Line or dot axes may not, if clearly shown.
+ - Use consistent scales across panels being compared.
+ - Label log scales.
+ - Avoid dual axes that manufacture agreement.
+
+//UNCERTAINTY
+ - Say what error bars show: SD, SE or CI.
+ - These are not interchangeable.
+ - Show intervals for estimates.
+ - Shade bands for model uncertainty.
+ - Give n.
+
+//COLOR
+ - Sequential palette for low to high.
+ - Diverging palette around a meaningful midpoint.
+ - Distinct hues for categories, kept few.
+ - Color-vision-safe choices.
+ - Check in grayscale.
+ - Same category keeps the same color.
+
+//TEXT IN FIGURES
+ - Legible at final size.
+ - Direct labels beat distant legends.
+ - Define abbreviations.
+ - Avoid rotated text where possible.
+
+//CAPTIONS
+ - What is shown.
+ - Who or what and n.
+ - Measures and units.
+ - What error bars or symbols mean.
+ - Data source.
+ - Takeaway if the style allows.
+
+//CAPTION MODEL (FICTIONAL)
+ - "Figure [x]. Mean [score] by [group] (n = [a], [b]). Bars show 95% CI."
+
+//ORDERING
+ - Sort categories by value when no natural order exists.
+ - Keep natural order for age or time.
+ - Group related items.
+
+//DECLUTTER
+ - Remove 3D effects.
+ - Remove heavy borders and gridlines.
+ - Limit decimals.
+ - Remove decoration that competes with data.
+
+//MISLEADING DESIGNS
+ - Truncated bar axis.
+ - Unequal intervals drawn equal.
+ - Cherry-picked time window.
+ - Area or volume scaled wrongly.
+ - Cumulative totals used to hide decline.
+ - Percentages without base.
+ - Hidden missing data.
+
+//REPAIR EXAMPLE
+ - Problem: bars start at 80 and make 82 versus 84 look double.
+ - Repair: start at zero, or use a dot plot with a labelled scale.
+ - State the actual difference.
+
+//ACCESSIBILITY
+ - Alt text stating chart type, variables and main pattern.
+ - Provide the data table.
+ - Sufficient contrast.
+ - Patterns or labels besides color.
+
+//ALT TEXT MODEL
+ - "Line chart of [measure] from [year] to [year]; it [rises or falls] from [a] to [b]."
+
+//TABLES AS VISUALS
+ - Use when exact values matter.
+ - Clear headings and units.
+ - Align decimals.
+ - Group rows logically.
+ - Minimal ruling lines.
+
+//FLOW AND CONCEPT DIAGRAMS
+ - One direction of reading.
+ - Consistent shapes with one meaning each.
+ - Label arrows: cause, sequence, data or influence.
+ - Participant flow shows numbers and reasons.
+ - A framework arrow is a proposal, not proof.
+
+//QUALITATIVE VISUALS
+ - Theme maps.
+ - Matrices of cases by themes.
+ - Timelines of experiences.
+ - Do not turn themes into percentages unless justified.
+
+//INFOGRAPHIC PURPOSE
+ - A guided summary combining words and visuals.
+ - Best for one topic and a clear audience.
+ - Not a replacement for methods.
+
+//INFOGRAPHIC PLAN
+ - Audience.
+ - One main message.
+ - Three supporting points.
+ - Data and sources.
+ - Reading order.
+ - Call to action if supported.
+
+//INFOGRAPHIC LAYOUT PATTERN
+ - Title stating the topic or finding.
+ - Context line.
+ - Main visual.
+ - Two or three supporting blocks.
+ - What it means.
+ - Limit.
+ - Source, date and contact.
+
+//ICONS AND PICTOGRAPHS
+ - Use equal-sized units.
+ - State what one icon represents.
+ - Avoid stereotyped figures.
+ - Check licences.
+
+//IMAGE INTEGRITY
+ - Do not add, remove or move features in research images.
+ - Apply adjustments evenly and report them.
+ - Label composites.
+ - Keep originals.
+
+//AI-GENERATED IMAGES
+ - Never present generated imagery as observed data.
+ - Many journals restrict AI figures; check the policy.
+ - Disclose permitted use.
+
+//REUSE AND PERMISSION
+ - Check licence before reusing a figure.
+ - "Adapted from" still needs rights where required.
+ - Credit creator and source.
+
+//REPRODUCIBLE FIGURES
+ - Generate from code where possible.
+ - Keep script and data version.
+ - Set random seeds for jitter or layouts.
+ - Record software versions.
+
+//PYTHON PATTERN
+ - Load the verified data file.
+ - Group and compute summaries.
+ - Plot with labelled axes.
+ - Save as SVG or high-resolution PNG.
+ - Inspect the saved image before delivery.
+
+//R PATTERN
+ - Read data.
+ - Build layers with ggplot2.
+ - Add labels, caption and theme.
+ - Export at final size.
+
+//SPREADSHEET PATTERN
+ - Keep raw data on its own sheet.
+ - Summarize with formulas.
+ - Chart the summary.
+ - Check ranges include every row.
+
+//EXPORT
+ - Vector formats for line art: SVG, PDF or EPS.
+ - PNG or TIFF for raster images.
+ - Meet stated resolution, often 300 dpi or more for print.
+ - Embed fonts.
+
+//FIGURE REVIEW CHECKLIST
+ - Does it answer one question?
+ - Do values match the source?
+ - Are axes honest and labelled?
+ - Is uncertainty explained?
+ - Is it readable at final size?
+ - Does the caption stand alone?
+ - Is it accessible?
+
+//TEST WITH A READER
+ - Show for ten seconds.
+ - Ask what they saw first.
+ - Ask what they conclude.
+ - Fix any wrong conclusion.
+
+//WHEN DATA ARE TOO FEW
+ - State the values in a sentence or small table.
+ - Do not draw a trend through two points.
+ - Do not decorate absence of data.
+
+//MISSING AND SUPPRESSED VALUES
+ - Mark them clearly.
+ - Never plot them as zero.
+ - Suppress very small groups when identity risk exists.
+
+//DASHBOARD BASICS
+ - Define each measure.
+ - Show update date and source.
+ - Put the key status first.
+ - Avoid gauges that waste space.
+
+//DISCIPLINE EXAMPLES
+ - Education: score distributions before and after with paired points.
+ - Health: forest plot of effects with intervals.
+ - Engineering: performance across loads with baselines.
+ - Social science: coefficient plot with intervals.
+
+//FOREST AND COEFFICIENT PLOTS
+ - Mark the no-effect line.
+ - State the scale, such as difference or ratio.
+ - Ratios often use a log scale.
+ - Name the reference group.
+
+//KAPLAN-MEIER CURVES
+ - Show numbers at risk.
+ - Mark censoring.
+ - Avoid reading the sparse tail strongly.
+
+//WHAT CLAUDE CAN DO
+ - Recommend a chart, write plotting code, draw diagrams and draft alt text.
+ - Run code on supplied data when a code tool exists, then inspect the result.
+
+//WHAT CLAUDE MUST NOT DO
+ - Invent data points.
+ - Claim a figure was checked without viewing it.
+ - Design to hide unfavorable values.
+
+//DESIGN WORKFLOW
+ - 1. Write the message in one sentence.
+ - 2. List the values needed.
+ - 3. Choose the simplest chart.
+ - 4. Draft with real data.
+ - 5. Label and caption.
+ - 6. Check against the source.
+ - 7. Test on a reader.
+ - 8. Export and inspect.
+
+//SKETCH FIRST
+ - Draw two or three layouts.
+ - Compare which shows the comparison fastest.
+ - Discard decorative options.
+
+//PAIRED DATA
+ - Show each person or unit's change when numbers allow.
+ - A slope chart works for two time points.
+ - Group means alone hide who improved or declined.
+
+//BEFORE AND AFTER WITHOUT CONTROL
+ - Show the change.
+ - Do not title it as program effect.
+ - State that other causes are possible.
+
+//PERCENT CHANGE VERSUS POINTS
+ - 20 to 30 percent is 10 percentage points.
+ - It is also a 50 percent relative increase.
+ - Label which one is shown.
+
+//SCALE BETWEEN PANELS
+ - Use the same axis when readers compare panels.
+ - If scales differ, say so clearly.
+
+//HIGHLIGHTING
+ - Gray for context.
+ - One strong color for the focus.
+ - Do not hide other values.
+
+//ANNOTATION
+ - Note the event or value that explains the pattern.
+ - Keep annotations short.
+ - Do not annotate causes without evidence.
+
+//SMALL SCREEN DESIGN
+ - Portrait layout.
+ - Fewer categories.
+ - Large labels.
+ - No hover-only information.
+
+//PRINT DESIGN
+ - Check margins and bleed.
+ - Test grayscale.
+ - Use sufficient line thickness.
+
+//GRAPHICAL ABSTRACT VERSUS INFOGRAPHIC
+ - Graphical abstract summarizes one article for researchers.
+ - Infographic may serve a public audience.
+ - Both need accurate claims.
+
+//INFOGRAPHIC TEXT MODEL (FICTIONAL)
+ - Title: "Sleep and attention in [group]".
+ - Fact: "[n] students took part".
+ - Finding: "[result]".
+ - Caution: "This shows a link, not a cause".
+ - Source: "[citation]".
+
+//SOURCE LINE RULES
+ - Name the data owner and year.
+ - Give a link or identifier.
+ - Say if values were recalculated.
+
+//CHECKING A CHART SOMEONE ELSE MADE
+ - Read title, axes and units.
+ - Check the baseline.
+ - Check totals.
+ - Ask what is missing.
+ - Compare with source numbers.
+ - Report problems and repairs.
+
+//FILE HANDOFF
+ - Final image.
+ - Editable source or script.
+ - Data used.
+ - Alt text.
+ - Caption.
+
+//COMMON SOFTWARE DEFAULT TRAPS
+ - Automatic bar baselines in line-like charts.
+ - Alphabetical order hiding rank.
+ - Too many decimal places.
+ - Tiny default fonts.
+ - Rainbow color maps for ordered values.
+
+//SAMPLE SIZE DISPLAY
+ - Put n in the axis label, legend or caption.
+ - Show changes in n across time points.
+
+//OVERPLOTTING
+ - Use transparency.
+ - Jitter slightly and say so.
+ - Use binned density for very large data.
+
+//OUTLIERS
+ - Show them.
+ - Investigate whether they are errors.
+ - If excluded, state the rule and show the effect.
+
+//SMOOTHING
+ - Name the method and window.
+ - Keep raw values visible when possible.
+
+//TIMELINES
+ - Scale spacing to real time.
+ - Mark planned versus completed stages.
+
+//GANTT CHARTS
+ - Tasks, start, duration and dependency.
+ - Milestones marked.
+ - See RESEARCH PLANNING SCHEDULING AND PRIORITIZATION SKILLS.
+
+//LOGIC MODEL DIAGRAMS
+ - Inputs, activities, outputs, outcomes.
+ - Label assumed links as assumptions.
+
+//QUICK SELECTION GUIDE
+ - Compare groups: bar or dot.
+ - See spread: histogram or box.
+ - See link: scatter.
+ - See trend: line.
+ - Need exact values: table.
+
+//DELIVERY NOTE PATTERN
+ - State the chart type and why.
+ - State data used.
+ - List checks done.
+ - List what the person should confirm.
+
+//HONESTY LINE FOR MOCKUPS
+ - Label placeholder graphics "illustrative, not real data".
+ - Remove the label only when real data replace every value.
+
+//REVISION AFTER FEEDBACK
+ - Keep the previous version.
+ - Change one issue at a time.
+ - Recheck values after every edit.

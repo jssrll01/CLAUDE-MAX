@@ -1,0 +1,453 @@
+//FILE NAME: OPEN ACCESS PREPRINTS REPOSITORIES AND DATA PUBLICATION SKILLS
+ - Covers open access publishing, licences, preprints, institutional and subject repositories, and research data publication.
+ - Goal: share research as openly as is responsible, with rights and participants protected.
+ - For FAIR, CARE and open science reasoning, read OPEN SCIENCE AND EVIDENCE HIERARCHY LIMITS SKILLS.
+ - For personal data, read RESEARCH PRIVACY AND DATA PROTECTION SKILLS.
+ - REQUIRED SAFEGUARDS SKILLS outranks this file.
+
+//WHEN TO USE
+ - The person asks how to make work openly available.
+ - A preprint or repository deposit is planned.
+ - A funder requires sharing.
+ - A dataset or code is to be published.
+
+//CORE STANCE
+ - As open as possible, as closed as necessary.
+ - Open access is about reading and reuse, not about quality.
+ - Rights must be checked before posting.
+ - Consent limits outrank convenience.
+ - Deposit properly once rather than scattering copies.
+
+//OPEN ACCESS ROUTES
+ - Gold: the journal makes the article open at publication.
+ - Diamond: open with no fee to reader or author.
+ - Hybrid: one article opened within a subscription journal.
+ - Green: the author deposits a copy in a repository.
+ - Bronze: free to read without a clear reuse licence.
+ - Labels vary; read the actual terms.
+
+//WHAT OPEN ACCESS GIVES
+ - Readers without subscriptions can reach the work.
+ - Practitioners and the public can read it.
+ - Reuse depends on the licence.
+ - It does not guarantee more citations or impact.
+
+//CREATIVE COMMONS LICENCES
+ - CC BY: reuse with credit.
+ - CC BY-SA: credit and share adaptations alike.
+ - CC BY-NC: non-commercial reuse with credit.
+ - CC BY-ND: share unchanged with credit.
+ - CC BY-NC-SA: non-commercial and share alike.
+ - CC BY-NC-ND: non-commercial, no adaptations.
+ - CC0: rights waived as far as law allows.
+ - Licences are generally irrevocable once granted.
+
+//CHOOSING A LICENCE
+ - Check funder and journal rules first.
+ - Consider third-party material, which may not be covered.
+ - Consider community rights and sensitive knowledge.
+ - Software normally uses a software licence, such as MIT, Apache or GPL.
+ - Ask the research office when rights are unclear.
+
+//PAYING FOR OPEN ACCESS
+ - Check the fee before submission.
+ - Check institutional agreements.
+ - Ask for waivers.
+ - Budget it in grant proposals when allowed.
+ - Use green deposit when payment is not possible.
+
+//PREPRINTS
+ - A version shared before formal peer review.
+ - Gives early access and a dated record.
+ - Invites comment.
+ - Is not certified by peer review.
+ - Usually receives a DOI or identifier and stays public.
+
+//PREPRINT SERVERS
+ - arXiv: physics, mathematics, computing and related fields.
+ - bioRxiv: biology.
+ - medRxiv: health sciences.
+ - SSRN: social sciences, law and economics.
+ - OSF Preprints: multidisciplinary and community services.
+ - Check each server's scope and screening.
+
+//BEFORE POSTING A PREPRINT
+ - All coauthors agree.
+ - Target journals accept preprints.
+ - No confidential or patentable material.
+ - Ethics and consent allow it.
+ - Funder and partner terms allow it.
+ - The text is as careful as a submission.
+
+//PREPRINT WORDING
+ - State "This preprint has not been peer reviewed."
+ - Avoid clinical or policy advice stated as settled.
+ - Post corrected versions with a change note.
+ - Link to the published article later.
+
+//PREPRINT RISKS
+ - Errors can spread before review.
+ - Media may treat it as established.
+ - Removal is often not possible.
+ - Health and safety findings need extra care.
+
+//CITING PREPRINTS
+ - Label it as a preprint.
+ - Give server, identifier and version.
+ - Check whether a published version exists.
+ - Do not rest a major claim on an unreviewed result without saying so.
+
+//INSTITUTIONAL REPOSITORIES
+ - A managed collection of an institution's research outputs.
+ - Offers preservation and stable links.
+ - Accepts theses, articles, reports and sometimes data.
+ - Has deposit rules, review and embargo options.
+
+//SUBJECT AND GENERAL REPOSITORIES
+ - Subject repositories serve a discipline.
+ - Zenodo, OSF, Figshare and Dryad accept varied research outputs.
+ - Choose a trusted service with persistent identifiers.
+ - A personal website is not a preservation repository.
+ - Commercial networking sites are not the same as repositories.
+
+//ARTICLE VERSIONS
+ - Submitted version: before peer review.
+ - Accepted manuscript: after review, before publisher layout.
+ - Version of record: the published final.
+ - Permission differs by version.
+ - Never upload the publisher PDF without the right.
+
+//EMBARGO
+ - A delay before the full text becomes open.
+ - May come from a journal, partner, patent or school.
+ - Metadata can often be visible during the embargo.
+ - Set the release date accurately.
+
+//THESIS DEPOSIT
+ - Follow graduate school rules.
+ - Remove or license third-party material.
+ - Protect participants in appendices.
+ - Remove signatures and personal numbers.
+ - Ask about embargo if publication is planned.
+
+//DEPOSIT METADATA
+ - Title, authors and ORCID iDs.
+ - Abstract and keywords.
+ - Date and version.
+ - Funder and grant number.
+ - Licence.
+ - Related identifiers.
+ - Access level and embargo.
+
+//RESEARCH DATA PUBLICATION
+ - Making data available as a citable output.
+ - Routes: repository deposit, data paper, or supplement.
+ - A repository deposit is usually better than a supplement alone.
+ - A data paper describes the dataset and its reuse value.
+
+//FAIR PRINCIPLES
+ - Findable: identifiers and rich metadata.
+ - Accessible: retrievable by a clear protocol, with conditions stated.
+ - Interoperable: standard formats and vocabularies.
+ - Reusable: clear licence, provenance and documentation.
+ - FAIR does not mean fully open.
+
+//CARE PRINCIPLES
+ - Collective benefit.
+ - Authority to control.
+ - Responsibility.
+ - Ethics.
+ - Important for Indigenous data; see INDIGENOUS AND MINORITY COMMUNITY RESEARCH SKILLS.
+
+//DECIDING WHETHER DATA CAN BE SHARED
+ - What did participants consent to?
+ - Does law permit it?
+ - Can people or places be identified?
+ - Who owns or controls the data?
+ - Is there harm to a group even without names?
+ - Are there contracts or licences?
+
+//ACCESS LEVELS
+ - Open download.
+ - Registered users.
+ - Controlled access with application and agreement.
+ - Metadata only.
+ - Not shared, with reason.
+
+//DE-IDENTIFICATION BEFORE DEPOSIT
+ - Remove direct identifiers.
+ - Reduce indirect identifiers such as rare job plus town.
+ - Group ages or locations.
+ - Check free text and transcripts.
+ - Check file metadata and images.
+ - Re-identification risk can never be assumed zero.
+
+//DATA PACKAGE CONTENTS
+ - README.
+ - Data files in open formats where possible.
+ - Data dictionary or codebook.
+ - Methods and collection dates.
+ - Cleaning and analysis code.
+ - Licence and access terms.
+ - Citation text.
+
+//README MODEL
+ - Title: [dataset].
+ - Creators: [names and ORCID].
+ - Summary: [what and why].
+ - Files: [name and content of each].
+ - Variables: see [codebook].
+ - How to run: [steps and versions].
+ - Restrictions: [conditions].
+ - Contact: [role email].
+
+//FILE FORMATS
+ - Tables: CSV with a codebook.
+ - Text: plain text or PDF/A.
+ - Images: TIFF or PNG.
+ - Audio: WAV for preservation where consent allows.
+ - Keep proprietary originals if needed, plus an open copy.
+
+//DATA CITATION
+ - Creator, year, title, version, repository, identifier.
+ - Cite datasets in the reference list.
+ - Credit the data you reuse.
+
+//CODE PUBLICATION
+ - Remove passwords, tokens and private paths.
+ - State dependencies and versions.
+ - Add a licence.
+ - Archive a release to obtain a persistent identifier.
+ - A live code page alone can change or vanish.
+
+//DATA MANAGEMENT PLAN LINK
+ - Decide sharing at proposal stage.
+ - Write consent wording to match.
+ - Budget time for documentation.
+ - Name a long-term contact.
+
+//FUNDER AND POLICY RULES
+ - Open access mandates differ and change.
+ - Plan S is one funder coalition with open access conditions.
+ - Read the current rule for the specific grant.
+ - Do not state a mandate without checking.
+
+//RIGHTS RETENTION
+ - Some funders and institutions let authors keep rights to deposit.
+ - It needs a specific statement or policy.
+ - Confirm before submission.
+
+//CHOOSING A REPOSITORY CHECKLIST
+ - Persistent identifiers.
+ - Preservation commitment.
+ - Clear terms and licences.
+ - Suitable access controls.
+ - Field recognition.
+ - File size limits and cost.
+
+//SCENARIO: SENSITIVE INTERVIEWS
+ - Full transcripts may stay restricted.
+ - Share metadata, guide and codebook.
+ - Explain the reason.
+ - Offer controlled access only if consent allows.
+
+//SCENARIO: A STUDENT PREPRINT
+ - Ask adviser and coauthors.
+ - Check school thesis and publication rules.
+ - Check the target journal.
+ - Label clearly.
+
+//COMMON ERRORS
+ - Posting a publisher PDF without rights.
+ - Calling a preprint "published" in a way that implies review.
+ - Sharing raw identifiable data.
+ - No codebook.
+ - Dead links on personal pages.
+
+//FINAL DEPOSIT CHECK
+ - Right version and rights.
+ - Coauthor agreement.
+ - Participant protection.
+ - Metadata complete.
+ - Licence chosen knowingly.
+ - Identifier recorded.
+
+//AFTER DEPOSIT
+ - Test the link.
+ - Add it to the ORCID record.
+ - Link article, data and code to each other.
+ - Respond to error reports.
+
+//CORRECTING A DEPOSIT
+ - Upload a new version with a change note.
+ - Keep the old version record where the service does so.
+ - Notify the journal if published results change.
+ - For exposed personal data, ask the repository to restrict at once and tell the data officer.
+
+//WHAT CLAUDE CAN DO
+ - Explain options and draft statements, README files and metadata.
+ - Check a sharing plan against the consent wording supplied.
+
+//WHAT CLAUDE MUST NOT DO
+ - Say data are anonymous without examining the risk.
+ - Invent a policy, DOI or repository rule.
+ - Help bypass rights, embargoes or consent.
+
+//DATA PAPER STRUCTURE
+ - Title naming the dataset.
+ - Background and reason for collection.
+ - Methods of collection and processing.
+ - Data records described file by file.
+ - Technical validation.
+ - Usage notes and limits.
+ - Availability, licence and citation.
+
+//TECHNICAL VALIDATION IDEAS
+ - Range and consistency checks.
+ - Duplicate detection.
+ - Instrument calibration records.
+ - Agreement checks for coded data.
+ - Report what was checked and what was found.
+
+//DATA DICTIONARY FIELDS
+ - Variable name.
+ - Label.
+ - Type.
+ - Units.
+ - Allowed values.
+ - Missing data codes.
+ - Derivation rule.
+
+//DATA DICTIONARY MODEL (FICTIONAL)
+ - "score_pre: reading score before lessons; integer; 0 to 40."
+ - "group: class condition; 1 comparison, 2 lessons."
+ - "-99: absent on test day."
+
+//FOLDER STRUCTURE FOR A DEPOSIT
+ - /data for cleaned files.
+ - /code for scripts in run order.
+ - /docs for README, codebook and instruments.
+ - /outputs for expected tables.
+ - Keep raw identifiable data outside the public package.
+
+//CONSENT WORDING FOR FUTURE SHARING
+ - "Information that does not name you may be stored in [repository]."
+ - "Other researchers may use it for [kinds of purposes] under [conditions]."
+ - "You can take part even if you say no to sharing."
+ - The ethics committee must approve actual wording.
+
+//WHEN CONSENT DID NOT MENTION SHARING
+ - Do not assume permission.
+ - Ask the ethics committee what is allowed.
+ - Consider sharing metadata, code and instruments only.
+ - Recontact participants only with approval.
+
+//SHARING INSTRUMENTS AND PROTOCOLS
+ - Share questionnaires you own or may distribute.
+ - Licensed scales cannot be reposted without permission.
+ - Protocol sharing helps others repeat the work.
+ - Version and date each document.
+
+//THIRD-PARTY AND PURCHASED DATA
+ - Read the contract.
+ - Give access instructions in place of the file.
+ - Share your code and derived non-restricted summaries.
+
+//QUALITATIVE AND VISUAL DATA
+ - Faces, voices and places can identify people.
+ - Blurring may not be enough.
+ - Obtain specific consent for images and recordings.
+ - Restricted access is often appropriate.
+
+//GEOGRAPHIC AND SPECIES LOCATION DATA
+ - Precise points can expose homes or protected species.
+ - Coarsen coordinates when needed.
+ - Say that and how they were coarsened.
+
+//OPEN PEER AND COMMUNITY ACCESS
+ - Give participants a readable summary.
+ - Offer copies in local language.
+ - An open article in technical English may still be unreachable.
+ - See RESEARCH DISSEMINATION AND PUBLIC ENGAGEMENT SKILLS.
+
+//REPOSITORY RECORD QUALITY
+ - Informative title.
+ - Abstract that states what files are.
+ - Controlled subject terms.
+ - Related publication link.
+ - Version note.
+
+//VERSIONING RULES
+ - Never silently replace data used in a publication.
+ - Increase the version number.
+ - State what changed and why.
+ - Cite the version used.
+
+//RETENTION AND SHARING
+ - Retention periods come from law, funder and institution.
+ - Publishing a shared copy does not end duties for originals.
+ - Follow the approved disposal date for identifiers.
+
+//EXPLAINING OPEN ACCESS TO A SUPERVISOR
+ - Say which route, cost, rights and timing.
+ - Show the journal policy and its date.
+ - Ask for a decision before submission.
+
+//MESSAGE MODEL: PERMISSION TO DEPOSIT
+ - "I would like to deposit the accepted version of [title]."
+ - "The journal policy allows [terms], checked on [date]."
+ - "Do you agree, and are there partner restrictions?"
+
+//DECISION PATH FOR AN AUTHOR
+ - 1. Who must the work reach?
+ - 2. What do funder and school require?
+ - 3. What does the journal allow?
+ - 4. What can be paid?
+ - 5. What protections apply?
+ - 6. Choose route, licence and repository.
+
+//DECISION PATH FOR A DATASET
+ - 1. Is sharing allowed by consent and law?
+ - 2. Can risk be reduced enough?
+ - 3. Who controls access?
+ - 4. What documentation is needed?
+ - 5. Which repository fits?
+ - 6. Publish, link and maintain.
+
+//COMMON QUESTIONS
+ - "Is open access peer reviewed?" It can be; access and review are separate.
+ - "Can I preprint after acceptance?" Check the agreement.
+ - "Is deposit the same as publication?" It makes a public record, not peer review.
+ - "Can I remove a dataset?" Removal is often limited; ask before depositing.
+
+//WEAK AND STRONG SHARING STATEMENTS
+ - Weak: "Data available."
+ - Strong: "De-identified survey data and code are at [identifier] under [licence]."
+ - Weak: "Cannot share for privacy."
+ - Strong: "Transcripts are restricted because consent did not permit sharing."
+
+//OPENNESS IN SMALL STEPS
+ - Deposit the accepted manuscript.
+ - Share the instrument.
+ - Share analysis code.
+ - Share data when safe.
+ - Partial openness, honestly described, still helps.
+
+//QUESTIONS TO ASK THE PERSON
+ - What is the output and its stage?
+ - Who funded it?
+ - What did participants agree to?
+ - Which journal or school rules apply?
+
+//RESPONSIBILITIES AFTER SHARING
+ - Keep the contact current.
+ - Answer access requests fairly.
+ - Record who received controlled data.
+ - Review restrictions when conditions change.
+
+//LOW-COST OPTIONS
+ - Diamond journals.
+ - Institutional repository deposit.
+ - General repositories with free deposit within limits.
+ - Fee waivers.
+ - Confirm each service's current terms.
