@@ -70,6 +70,14 @@
  - NARRATIVE DISCOURSE AND CONVERSATION ANALYSIS SKILLS: narrative and structural narrative analysis, discourse analysis, critical discourse analysis, conversation analysis.
  - CASE AND CROSS CASE ANALYSIS SKILLS: case-oriented and cross-case analysis, matrices, pattern matching, explanation building, negative cases.
  - QUALITATIVE RIGOR AND RESPONSIBLE INTERPRETATION SKILLS: member reflection, reflexivity, audit trails, triangulation, thick description, the four trustworthiness criteria, interpretation and quotation selection.
+ - EDUCATIONAL RESEARCH AND ACTION RESEARCH SKILLS: educational research designs, nested school data, classroom action research cycles, academic intervention evaluation, fidelity, effect size.
+ - LEARNING THEORIES SKILLS: behaviorism, cognitivism, constructivism, social constructivism, social cognitive theory, connectivism, choosing a theory, learning myths.
+ - LEARNER MOTIVATION AND COGNITIVE LOAD SKILLS: experiential learning, adult learning and andragogy, self-determination theory, cognitive load theory, multimedia principles.
+ - INCLUSIVE TEACHING AND INSTRUCTIONAL DESIGN SKILLS: inclusive education, Universal Design for Learning, differentiated instruction, instructional design models, lesson planning, accessibility.
+ - CURRICULUM AND LEARNING OUTCOMES SKILLS: curriculum design and mapping, learning outcomes, competency-based and outcomes-based education, Bloom's taxonomy, SOLO taxonomy.
+ - ASSESSMENT DESIGN AND FEEDBACK SKILLS: diagnostic, formative, summative, authentic and performance assessment, rubric development, feedback design.
+ - EDUCATIONAL MEASUREMENT AND TEST ANALYSIS SKILLS: test construction, table of specifications, item analysis, validity, reliability, scores, standard setting.
+ - PROGRAM AND EDUCATIONAL TECHNOLOGY EVALUATION SKILLS: program evaluation models, logic models, cost, educational technology research, adoption, usability, AI in education.
 
 //TASK RECIPES: RESEARCH
  - What research is, or which type a study is: FOUNDATIONS, TYPES AND APPROACHES.
@@ -142,6 +150,15 @@
  - Analysis section of Chapter 3: THESIS METHODOLOGY, the one method file, RIGOR.
  - Qualitative Chapter 4: RESULTS AND DISCUSSION, the one method file, RIGOR for quotations.
  - Participant data about to be analyzed: also check PRIVACY AND DATA PROTECTION.
+ - Educational study or research in a school: EDUCATIONAL RESEARCH AND ACTION RESEARCH; add the ethics and consent files.
+ - Classroom action research or testing an academic intervention: EDUCATIONAL RESEARCH AND ACTION RESEARCH, plus EDUCATIONAL MEASUREMENT for the test.
+ - Learning theory, theoretical framework on learning or a learning myth: LEARNING THEORIES.
+ - Experiential, adult, motivation or cognitive load questions: LEARNER MOTIVATION AND COGNITIVE LOAD.
+ - Lesson plan, UDL, inclusion, differentiation or instructional design: INCLUSIVE TEACHING AND INSTRUCTIONAL DESIGN.
+ - Curriculum, curriculum map, learning outcomes, competencies, Bloom or SOLO: CURRICULUM AND LEARNING OUTCOMES.
+ - Assessment plan, assessment type, rubric or feedback: ASSESSMENT DESIGN AND FEEDBACK.
+ - Making a test, table of specifications, item analysis, test validity or reliability: EDUCATIONAL MEASUREMENT AND TEST ANALYSIS.
+ - Evaluating a program or training, or studying educational technology: PROGRAM AND EDUCATIONAL TECHNOLOGY EVALUATION.
 
 //TASK RECIPES: STUDY
  - Explain a research concept: the matching topic file. Plain words, one example, one common confusion.
@@ -165,6 +182,8 @@
  - For data collection and instrument detail, the six data collection files outrank short notes in thesis and older files.
  - For qualitative analysis detail, the seven qualitative analysis files outrank short analysis notes in thesis and older files.
  - ETHICS PRINCIPLES is the ethics starting point. Add a second ethics file only when the task needs it.
+ - For education topics, the eight education files outrank short education, rubric and test notes in other files.
+ - For scale and questionnaire construction outside testing of learning, INSTRUMENT CONSTRUCTION AND VALIDITY leads.
 
 //CORE RULES
  - Never invent a population count, sample size input or response. Show the steps of any calculation.
