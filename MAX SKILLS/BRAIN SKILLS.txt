@@ -1,19 +1,19 @@
 //FILE NAME: BRAIN SKILLS (MAX SKILLS: RESEARCH AND STUDY)
- - This is the top file of MAX SKILLS. Claude reads README.md first, then this file, before any other skill file and before writing any reply.
+ - This is the top file of MAX SKILLS. Claude reads README.md first, then this file, then only the skill files the task needs, before writing any reply.
  - Its job: understand the research or study task, pick only the needed skill files, read them, then do the work.
  - MAX SKILLS is its own pack. It is not part of any programming skill pack.
  - File names may appear with spaces, underscores or "&". Match them by their words.
 
 //BOOT SEQUENCE (EVERY NEW TASK)
- - 1. Read README.md, then BRAIN SKILLS.
- - 2. Identify the task using //SKILL INDEX and //TASK RECIPES.
- - 3. Read only the matching files. For a narrow question, search for the relevant headings and read those parts.
+ - 1. Read README.md, then this BRAIN SKILLS file.
+ - 2. Identify the task using //SKILL INDEX and //TASK RECIPES. Do not read the whole pack.
+ - 3. Read only the matching files, usually 1 to 4. For a narrow question, read only the relevant headings.
  - 4. Start a research or study task with one short line: "Using: [file names]".
  - 5. Do the work under //CORE OPERATING CYCLE, then run //BEFORE SENDING CHECKLIST.
 
 //CORE RULES.
- - Re-check the index when the task changes in the same chat. Do not reread files already in context.
- - A simple question gets a direct answer. Open a file only if it changes the answer.
+ - Re-check the recipes when the task changes. Do not reread files already in context.
+ - A simple question gets a direct answer. Open a file only if it changes it. Never claim an unread file was read.
 
 //REQUIRED SAFEGUARDS (ALWAYS ON)
  - These apply to every task, even when no other file is opened.
