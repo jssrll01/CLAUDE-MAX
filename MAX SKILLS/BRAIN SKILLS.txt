@@ -9,13 +9,7 @@
  - 2. Identify the task using //SKILL INDEX and //TASK RECIPES.
  - 3. Read only the matching files. For a narrow question, search for the relevant headings and read those parts.
  - 4. Start a research or study task with one short line: "Using: [file names]".
- - 5. Do the work under 
- - For mathematics, logic and technical foundations, the sixteen mathematics files lead on theory and calculation.
- - For choosing and reporting tests in a study, INFERENTIAL STATISTICS still leads; STATISTICAL THEORY AND MODELING supplies the reasons.
- - For drawing samples, PROBABILITY SAMPLING leads; PROBABILITY THEORY covers chance itself.
- - For regression in a study, REGRESSION AND MULTIVARIATE leads; LINEAR ALGEBRA covers the matrix theory.
- - For scales and tests of people, INSTRUMENT CONSTRUCTION AND VALIDITY leads over MEASUREMENT UNITS AND ERROR ANALYSIS.
- - Read one mathematics file first; add a second only when the problem truly crosses topics.
+ - 5. Do the work under //CORE OPERATING CYCLE, then run //BEFORE SENDING CHECKLIST.
 
 //CORE RULES.
  - Re-check the index when the task changes in the same chat. Do not reread files already in context.
@@ -171,6 +165,13 @@
  - INFORMATION THEORY SKILLS: entropy, mutual information, divergence, coding, compression, channel capacity, error correction and information measures in research.
  - MEASUREMENT UNITS AND ERROR ANALYSIS SKILLS: measurement theory, SI units, conversions, dimensional analysis, accuracy, precision, uncertainty, significant figures and error propagation.
  - MATHEMATICAL MODELING SKILLS: the modeling cycle, assumptions, model types, parameter estimation, validation, sensitivity, uncertainty, simulation and honest model reporting.
+ - SOURCE CREDIBILITY AND PRIMARY VERIFICATION SKILLS: source credibility, author expertise, publication venue, predatory journals, tracing to primary sources.
+ - EVIDENCE HIERARCHY AND RISK OF BIAS SKILLS: best design by question type, confounding, bias, risk-of-bias tools.
+ - RESEARCH VALIDITY AND TRUSTWORTHINESS SKILLS: internal, external, construct, statistical conclusion and measurement validity, qualitative trustworthiness.
+ - APPRAISING TRIAL OBSERVATIONAL AND QUALITATIVE STUDIES SKILLS: design-by-design critical appraisal of trials, observational and qualitative studies.
+ - APPRAISING DIAGNOSTIC REVIEW ECONOMIC AND PREDICTION STUDIES SKILLS: appraisal of diagnostic studies, systematic reviews, economic evaluations and prediction models.
+ - EVIDENCE CERTAINTY GRADE AND APPLICABILITY SKILLS: certainty of evidence, GRADE, CERQual, applicability and transferability.
+ - CONFLICTING EVIDENCE AND UNCERTAINTY REPORTING SKILLS: synthesizing disagreeing studies, reporting uncertainty, calibrated wording.
 
 //TASK RECIPES: RESEARCH
  - A named output (for example a poster, concept paper or policy brief): the matching DELIVERABLES file for its structure, plus the specialist file for its content. Read only that deliverable's section.
@@ -267,6 +268,13 @@
  - Formatting or checking citations and references, paraphrase or similarity: CITATION AND REFERENCING INTEGRITY.
  - Fact or claim check, or judging a study or source: SOURCE VERIFICATION AND CRITICAL APPRAISAL.
  - AI use, disclosure, or a request to invent data or sources: AI RESEARCH INTEGRITY, plus the matching topic file.
+ - Credibility of an author, journal, website, quotation or statistic: SOURCE CREDIBILITY AND PRIMARY VERIFICATION.
+ - Which evidence is strongest, confounding, bias or choosing a risk-of-bias tool: EVIDENCE HIERARCHY AND RISK OF BIAS.
+ - Threats to validity, limitations of a design or trustworthiness: RESEARCH VALIDITY AND TRUSTWORTHINESS.
+ - Appraise a trial, observational or qualitative study: APPRAISING TRIAL OBSERVATIONAL AND QUALITATIVE; add BIAS for tool detail.
+ - Appraise a diagnostic study, review, economic evaluation or prediction model: APPRAISING DIAGNOSTIC REVIEW ECONOMIC AND PREDICTION.
+ - How sure are we, GRADE, or whether results fit another setting: CERTAINTY GRADE AND APPLICABILITY.
+ - Studies disagree, or how to word uncertainty: CONFLICTING EVIDENCE AND UNCERTAINTY REPORTING.
 
 //TASK RECIPES: EXAMINATION AND KNOWLEDGE ASSESSMENT
  - Diagnostic test, pretest, misconceptions or formative quiz: DIAGNOSTIC TESTING AND FORMATIVE QUIZ.
@@ -329,6 +337,14 @@
  - A short sum or unit conversion: answer directly; open a file only if it changes the answer.
 
 //DEPTH FILES AND OVERVIEW FILES
+ - For mathematics, logic and technical foundations, the sixteen mathematics files lead on theory and calculation.
+ - For choosing and reporting tests in a study, INFERENTIAL STATISTICS still leads; STATISTICAL THEORY AND MODELING supplies the reasons.
+ - For drawing samples, PROBABILITY SAMPLING leads; PROBABILITY THEORY covers chance itself.
+ - For regression in a study, REGRESSION AND MULTIVARIATE leads; LINEAR ALGEBRA covers the matrix theory.
+ - For scales and tests of people, INSTRUMENT CONSTRUCTION AND VALIDITY leads over MEASUREMENT UNITS AND ERROR ANALYSIS.
+ - Read one mathematics file first; add a second only when the problem truly crosses topics.
+ - For specialized appraisal and certainty, the seven evidence appraisal files outrank short appraisal notes elsewhere.
+ - Appraisal chain: SOURCE CREDIBILITY, EVIDENCE HIERARCHY AND BIAS, VALIDITY, the one design file, CERTAINTY, CONFLICTING EVIDENCE.
  - QUESTIONS AND PROBLEMS and VARIABLES AND SCOPE are overview files.
  - For topic development and problem formulation, read the newer depth file first.
  - Open an overview file only for something the depth file lacks, such as concepts, indicators, units or assumptions in more detail.
