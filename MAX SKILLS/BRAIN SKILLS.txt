@@ -200,59 +200,44 @@
  - SOFTWARE QUALITY EXPERT AND COMPARATIVE EVALUATION SKILLS: system quality evaluation, ISO/IEC 25010, expert evaluation, comparative system and algorithm evaluation.
  - DESIGN SCIENCE RESEARCH AND CONTRIBUTION SKILLS: DSR process, artifact creation and evaluation, design principles, development versus research contribution.
  - SYSTEM DOCUMENTATION LIMITATIONS AND CAPSTONE REPORTING SKILLS: technical documentation, manuals, capstone chapters, limitations, future enhancements, defense.
+ - INFORMATION RETRIEVAL DATABASE AND DIGITAL LIBRARY SKILLS: retrieval models, precision and recall, search engine literacy, query building, database searching, digital libraries, metadata.
+ - KNOWLEDGE ORGANIZATION BIBLIOMETRICS AND CITATION NETWORK SKILLS: classification, taxonomies, thesauri, ontologies, bibliometrics, scientometrics, responsible metrics, co-citation and coupling.
+ - SOCIAL NETWORK WEB CONTENT AND DIGITAL TRACE SKILLS: network analysis, centrality, web content coding, digital trace validity, data donation, web archives.
+ - DIGITAL HUMANITIES COMPUTATIONAL SOCIAL SCIENCE AND SIMULATION SKILLS: corpora, OCR and TEI, stylometry, computational social science, agent-based, discrete-event and Monte Carlo simulation.
+ - TEXT MINING NLP TOPIC MODELING AND SENTIMENT SKILLS: preprocessing, annotation, text classification, language models as annotators, topic models, sentiment and its limits.
+ - MACHINE LEARNING AND PREDICTIVE ANALYTICS SKILLS: task framing, splits, leakage, metrics, calibration, forecasting, interpretability, fairness, deployment.
+ - GEOSPATIAL ANALYSIS GIS AND REMOTE SENSING SKILLS: coordinate systems, spatial statistics, cartography, satellite imagery, accuracy assessment, location privacy.
+ - IMAGE AND AUDIO ANALYSIS SKILLS: image measurement, segmentation, image integrity, fake checks, acoustic and speech analysis, transcription, biometrics privacy.
+ - HCI USABILITY ACCESSIBILITY AND SOFTWARE PERFORMANCE EVALUATION SKILLS: HCI studies, usability testing, WCAG evaluation, software evaluation, load and performance testing.
+ - ALGORITHMIC AUDITING AND SECURITY PRIVACY RESEARCH SKILLS: bias and harm audits, lawful security research, threat modeling, disclosure, re-identification risk, privacy assessment.
 //TASK RECIPES: RESEARCH
- - Children, adolescents, school or university study: CHILDREN ADOLESCENTS SCHOOL AND UNIVERSITY; add CONSENT AND PARTICIPATION.
- - Older adults or persons with disabilities: OLDER ADULTS AND DISABILITY; add ACCESSIBILITY POWER AND PARTICIPANT PROTECTION.
- - Patients, clinic or medical records study: PATIENT AND CLINICAL POPULATION; add PRIVACY AND DATA PROTECTION.
- - Indigenous, minority or marginalized community: INDIGENOUS AND MINORITY COMMUNITY; add COMMUNITY ENGAGED AND PARTICIPATORY.
- - Low-resource, rural or remote fieldwork: LOW RESOURCE RURAL AND REMOTE; add SAMPLING files as needed.
- - Workplace, organization or online community: WORKPLACE ORGANIZATION AND ONLINE COMMUNITY; add SPECIALIZED RESEARCH ETHICS.
- - Disaster, outbreak, conflict or displacement: DISASTER AFFECTED COMMUNITY.
- - Cross-cultural, multilingual or cross-national study: CROSS CULTURAL MULTILINGUAL AND COMPARATIVE; add INSTRUMENT ADAPTATION.
- - Community-engaged, participatory or co-design study: COMMUNITY ENGAGED AND PARTICIPATORY.
- - Accessibility, accommodation, power imbalance or protection plan: ACCESSIBILITY POWER AND PARTICIPANT PROTECTION.
+ - Children, adolescents, school or university study: CHILDREN ADOLESCENTS SCHOOL AND UNIVERSITY; add CONSENT AND PARTICIPATION. | Older adults or persons with disabilities: OLDER ADULTS AND DISABILITY; add ACCESSIBILITY POWER AND PARTICIPANT PROTECTION.
+ - Patients, clinic or medical records study: PATIENT AND CLINICAL POPULATION; add PRIVACY AND DATA PROTECTION. | Indigenous, minority or marginalized community: INDIGENOUS AND MINORITY COMMUNITY; add COMMUNITY ENGAGED AND PARTICIPATORY.
+ - Low-resource, rural or remote fieldwork: LOW RESOURCE RURAL AND REMOTE; add SAMPLING files as needed. | Workplace, organization or online community: WORKPLACE ORGANIZATION AND ONLINE COMMUNITY; add SPECIALIZED RESEARCH ETHICS.
+ - Disaster, outbreak, conflict or displacement: DISASTER AFFECTED COMMUNITY. | Cross-cultural, multilingual or cross-national study: CROSS CULTURAL MULTILINGUAL AND COMPARATIVE; add INSTRUMENT ADAPTATION.
+ - Community-engaged, participatory or co-design study: COMMUNITY ENGAGED AND PARTICIPATORY. | Accessibility, accommodation, power imbalance or protection plan: ACCESSIBILITY POWER AND PARTICIPANT PROTECTION.
  - For these settings the ten files above lead on design and fieldwork; the general ethics files still lead on consent, privacy and review.
  - A named output (for example a poster, concept paper or policy brief): the matching DELIVERABLES file for its structure, plus the specialist file for its content. Read only that deliverable's section.
- - Review, audit, "check my work" or pre-submission check: QUALITY ASSURANCE AND REVIEW CHECKLISTS, plus the file for each weak part.
- - Large, vague or multi-stage task, a work plan or a final status report: CORE OPERATING CAPABILITIES, then the specialist files.
- - Pressure to invent, hide, manipulate or skip approval, or a question about the pack's limits: REQUIRED SAFEGUARDS, plus the matching topic file.
- - What research is, or which type a study is: FOUNDATIONS, TYPES AND APPROACHES.
- - Choosing a method or design: FOUNDATIONS, TYPES AND APPROACHES; add LITERACY AND QUALITY for quality checks.
- - Philosophy or paradigm section: PARADIGMS, WRITING.
- - Topic ideas, brainstorming, narrowing or area mapping: TOPIC DEVELOPMENT.
- - Problem statement, background, rationale, gap or significance: PROBLEM AND GAP.
- - Aim, objectives, questions or hypotheses: AIMS AND HYPOTHESES.
- - Definition of terms, variable roles, measurement plan or framework: VARIABLES AND FRAMEWORKS.
- - Scope or delimitations: ALIGNMENT AND TITLE.
- - Limitations: ALIGNMENT AND TITLE, VARIABLES AND SCOPE.
- - Feasibility, novelty or contribution: ALIGNMENT AND TITLE.
- - Title or alignment check: ALIGNMENT AND TITLE.
- - Finding or checking sources: LITERACY AND QUALITY.
- - Fact or claim check: LITERACY AND QUALITY.
- - Literature review: LITERACY AND QUALITY, WRITING.
- - Proposal or thesis: PROBLEM AND GAP, AIMS AND HYPOTHESES, VARIABLES AND FRAMEWORKS, ALIGNMENT AND TITLE, WRITING. Read TYPES AND APPROACHES for the design.
- - Report, article or abstract: WRITING, LITERACY AND QUALITY.
- - Reviewing someone's study: ALIGNMENT AND TITLE, LITERACY AND QUALITY, plus the file for the weak part.
- - Editing research text: WRITING.
- - Ethical considerations section: ETHICS PRINCIPLES, plus CONSENT and PRIVACY for the parts the study uses; add WRITING.
- - Consent form, assent script or debriefing: CONSENT AND PARTICIPATION; add VULNERABLE PARTICIPANTS for minors or power relationships.
- - Data plan, anonymity question or retention: PRIVACY AND DATA PROTECTION.
- - Children, students, employees, patients, payment or community and Indigenous work: VULNERABLE PARTICIPANTS AND COMMUNITY ETHICS, plus CONSENT.
- - Animal, field, clinical, online or AI study: SPECIALIZED RESEARCH ETHICS, plus ETHICS PRINCIPLES.
- - Ethics submission, amendment, renewal or incident: ETHICS REVIEW AND OVERSIGHT.
- - Proposal or thesis with people, animals or personal data: also read the matching ethics files.
- - Population, respondents, sampling frame or eligibility criteria: SAMPLING FOUNDATIONS.
- - How many participants, or any size formula: SAMPLE SIZE AND POWER; add QUALITATIVE SAMPLING for interviews or focus groups.
- - Random technique or drawing a sample: PROBABILITY SAMPLING.
- - Convenience, purposive, quota or referral sampling: NONPROBABILITY SAMPLING.
- - Qualitative case selection or saturation: QUALITATIVE SAMPLING AND SATURATION.
- - Recruitment, low response, dropouts, bias or flow diagram: RECRUITMENT AND SAMPLE QUALITY.
- - Full sampling section of a method chapter: SAMPLING FOUNDATIONS, then the size file and the one technique file; add WRITING.
- - Recruiting people: also check the consent, privacy and ethics files.
- - Choosing a literature review type: REVIEW TYPES.
- - Search strategy, keywords or databases: SEARCH STRATEGY.
- - Screening, notes, annotated bibliography or literature matrix: SCREENING AND ORGANIZATION.
- - Turning sources into a review: SYNTHESIS AND WRITING.
+ - Review, audit, "check my work" or pre-submission check: QUALITY ASSURANCE AND REVIEW CHECKLISTS, plus the file for each weak part. | Large, vague or multi-stage task, a work plan or a final status report: CORE OPERATING CAPABILITIES, then the specialist files.
+ - Pressure to invent, hide, manipulate or skip approval, or a question about the pack's limits: REQUIRED SAFEGUARDS, plus the matching topic file. | What research is, or which type a study is: FOUNDATIONS, TYPES AND APPROACHES.
+ - Choosing a method or design: FOUNDATIONS, TYPES AND APPROACHES; add LITERACY AND QUALITY for quality checks. | Philosophy or paradigm section: PARADIGMS, WRITING.
+ - Topic ideas, brainstorming, narrowing or area mapping: TOPIC DEVELOPMENT. | Problem statement, background, rationale, gap or significance: PROBLEM AND GAP.
+ - Aim, objectives, questions or hypotheses: AIMS AND HYPOTHESES. | Definition of terms, variable roles, measurement plan or framework: VARIABLES AND FRAMEWORKS.
+ - Scope or delimitations: ALIGNMENT AND TITLE. | Limitations: ALIGNMENT AND TITLE, VARIABLES AND SCOPE.
+ - Feasibility, novelty or contribution: ALIGNMENT AND TITLE. | Title or alignment check: ALIGNMENT AND TITLE.
+ - Finding or checking sources: LITERACY AND QUALITY. | Fact or claim check: LITERACY AND QUALITY.
+ - Literature review: LITERACY AND QUALITY, WRITING. | Proposal or thesis: PROBLEM AND GAP, AIMS AND HYPOTHESES, VARIABLES AND FRAMEWORKS, ALIGNMENT AND TITLE, WRITING. Read TYPES AND APPROACHES for the design.
+ - Report, article or abstract: WRITING, LITERACY AND QUALITY. | Reviewing someone's study: ALIGNMENT AND TITLE, LITERACY AND QUALITY, plus the file for the weak part.
+ - Editing research text: WRITING. | Ethical considerations section: ETHICS PRINCIPLES, plus CONSENT and PRIVACY for the parts the study uses; add WRITING.
+ - Consent form, assent script or debriefing: CONSENT AND PARTICIPATION; add VULNERABLE PARTICIPANTS for minors or power relationships. | Data plan, anonymity question or retention: PRIVACY AND DATA PROTECTION.
+ - Children, students, employees, patients, payment or community and Indigenous work: VULNERABLE PARTICIPANTS AND COMMUNITY ETHICS, plus CONSENT. | Animal, field, clinical, online or AI study: SPECIALIZED RESEARCH ETHICS, plus ETHICS PRINCIPLES.
+ - Ethics submission, amendment, renewal or incident: ETHICS REVIEW AND OVERSIGHT. | Proposal or thesis with people, animals or personal data: also read the matching ethics files.
+ - Population, respondents, sampling frame or eligibility criteria: SAMPLING FOUNDATIONS. | How many participants, or any size formula: SAMPLE SIZE AND POWER; add QUALITATIVE SAMPLING for interviews or focus groups.
+ - Random technique or drawing a sample: PROBABILITY SAMPLING. | Convenience, purposive, quota or referral sampling: NONPROBABILITY SAMPLING.
+ - Qualitative case selection or saturation: QUALITATIVE SAMPLING AND SATURATION. | Recruitment, low response, dropouts, bias or flow diagram: RECRUITMENT AND SAMPLE QUALITY.
+ - Full sampling section of a method chapter: SAMPLING FOUNDATIONS, then the size file and the one technique file; add WRITING. | Recruiting people: also check the consent, privacy and ethics files.
+ - Choosing a literature review type: REVIEW TYPES. | Search strategy, keywords or databases: SEARCH STRATEGY.
+ - Screening, notes, annotated bibliography or literature matrix: SCREENING AND ORGANIZATION. | Turning sources into a review: SYNTHESIS AND WRITING.
  - Systematic review: SYSTEMATIC REVIEW METHODS, SEARCH STRATEGY, SCREENING AND ORGANIZATION.
  - Meta-analysis, qualitative synthesis, realist or umbrella review: EVIDENCE SYNTHESIS METHODS, plus SYSTEMATIC REVIEW METHODS.
  - Which academic paper or thesis type, or how to write one: ACADEMIC PROJECT TYPES.
@@ -427,7 +412,21 @@
  - Manual, README, Chapter 4 or 5 of a system study, limitations or future work: SYSTEM DOCUMENTATION LIMITATIONS AND CAPSTONE REPORTING.
  - Full system capstone: APPLIED PROJECT AND REPORT for the frame, then only the file for the current stage.
  - System chain: PROPOSAL, REQUIREMENTS, MODELING, ARCHITECTURE, DEVELOPMENT, TESTING, EVALUATION, REPORTING.
+//TASK RECIPES: INFORMATION SCIENCE AND COMPUTATIONAL METHODS
+ - Finding sources, building a query, search engines, databases or digital libraries: INFORMATION RETRIEVAL DATABASE AND DIGITAL LIBRARY.
+ - Taxonomy, ontology, bibliometric study, h-index, citation or co-citation map: KNOWLEDGE ORGANIZATION BIBLIOMETRICS AND CITATION NETWORK.
+ - Social network, web or social media content, logs and traces, archived pages: SOCIAL NETWORK WEB CONTENT AND DIGITAL TRACE.
+ - Digital humanities, computational social science, any simulation study: DIGITAL HUMANITIES COMPUTATIONAL SOCIAL SCIENCE AND SIMULATION.
+ - Text mining, NLP, topic modeling, sentiment: TEXT MINING NLP TOPIC MODELING AND SENTIMENT.
+ - Predictive model, classification, forecasting, model results: MACHINE LEARNING AND PREDICTIVE ANALYTICS.
+ - Maps, GIS, spatial statistics, satellite or drone imagery: GEOSPATIAL ANALYSIS GIS AND REMOTE SENSING.
+ - Analyzing photos, video, scans or recordings: IMAGE AND AUDIO ANALYSIS.
+ - HCI study, usability test, accessibility check, software or performance evaluation: HCI USABILITY ACCESSIBILITY AND SOFTWARE PERFORMANCE EVALUATION.
+ - Bias audit, security or privacy study: ALGORITHMIC AUDITING AND SECURITY PRIVACY RESEARCH.
+ - Computational chain: search, data source file, analysis file, then REQUIRED SAFEGUARDS and the quality checks.
 //DEPTH FILES AND OVERVIEW FILES
+ - For computational and digital methods, the ten information science files lead on those methods; ethics, safeguard and statistics files still lead on their topics.
+ - LITERATURE SEARCH STRATEGY leads for review searches; SOFTWARE TESTING and USABILITY AND TECHNOLOGY ACCEPTANCE lead for capstone test plans and SUS or TAM.
  - For system development and IT capstone detail, the ten system files outrank short notes in APPLIED PROJECT, PROGRAM EVALUATION and defense files; research ethics, statistics and safeguard files still lead on their topics. For mathematics, logic and technical foundations, the sixteen mathematics files lead on theory and calculation.
  - For choosing and reporting tests in a study, INFERENTIAL STATISTICS still leads; STATISTICAL THEORY AND MODELING supplies the reasons. For drawing samples, PROBABILITY SAMPLING leads; PROBABILITY THEORY covers chance itself.
  - For regression in a study, REGRESSION AND MULTIVARIATE leads; LINEAR ALGEBRA covers the matrix theory. For scales and tests of people, INSTRUMENT CONSTRUCTION AND VALIDITY leads over MEASUREMENT UNITS AND ERROR ANALYSIS.

@@ -1,0 +1,465 @@
+//FILE NAME: MACHINE LEARNING AND PREDICTIVE ANALYTICS SKILLS
+ - Teaches machine learning for research and predictive analytics.
+ - Read for: framing a prediction task, building and evaluating models, spotting leakage, reporting honestly.
+ - Companions: REGRESSION AND MULTIVARIATE, STATISTICAL THEORY, ALGORITHMIC AUDITING.
+ - A high score on flawed data is not a finding.
+
+//RESEARCHER STANCE
+ - Ask whether prediction is really the goal.
+ - Define the decision the prediction would serve.
+ - Baselines come before complex models.
+ - Guard the test set.
+ - Never report training that did not happen.
+ - Explain errors and who bears them.
+ - Prediction does not establish cause.
+ - Plan for failure after deployment.
+
+//PROBLEM TYPES
+ - Regression predicts a number.
+ - Classification predicts a category.
+ - Ranking orders items.
+ - Time-to-event models handle censoring.
+ - Forecasting predicts future values in a series.
+ - Clustering groups without labels.
+ - Anomaly detection finds unusual cases.
+ - Recommendation predicts preference.
+
+//FRAMING THE TASK
+ - State the unit of prediction.
+ - State the outcome and how it was recorded.
+ - State the time of prediction.
+ - Use only information available at that time.
+ - State the horizon.
+ - Describe the action taken on a prediction.
+ - Estimate costs of false positives and false negatives.
+ - Ask whether a simple rule already works.
+
+//DATA UNDERSTANDING
+ - Document provenance and permission.
+ - Inspect distributions and ranges.
+ - Study missingness patterns.
+ - Check label quality.
+ - Find duplicates.
+ - Note changes in collection over time.
+ - Compare groups represented.
+ - Write a data sheet.
+
+//SPLITTING DATA
+ - Training data fit parameters.
+ - Validation data choose settings.
+ - Test data estimate final performance once.
+ - Split by group when records share a person or site.
+ - Split by time for forecasting.
+ - Stratify rare classes where appropriate.
+ - Never tune on the test set.
+ - Report sizes and events in each split.
+
+//CROSS-VALIDATION
+ - K-fold rotates the held-out part.
+ - Grouped folds keep related records together.
+ - Time series uses forward-chaining splits.
+ - Nested cross-validation separates tuning from estimation.
+ - Fit preprocessing inside each fold.
+ - Report variation across folds.
+ - Folds are not independent samples.
+ - Small data need wide caution.
+
+//LEAKAGE
+ - Leakage is information unavailable at real use entering training.
+ - Scaling on all data before splitting leaks.
+ - Selecting features on all data leaks.
+ - Oversampling before splitting leaks.
+ - Post-outcome variables leak.
+ - The same person in train and test leaks.
+ - Suspiciously high scores call for investigation.
+ - Trace every feature to its time of creation.
+
+//PREPROCESSING
+ - Impute using training data only.
+ - Add missingness indicators when informative.
+ - Encode categories with unseen values in mind.
+ - Scale for distance-based and penalized models.
+ - Transform skewed variables if helpful.
+ - Build features from domain knowledge.
+ - Use pipelines to keep steps together.
+ - Save the fitted transformations.
+
+//MODEL FAMILIES
+ - Linear and logistic models are transparent baselines.
+ - Penalties such as ridge and lasso control complexity.
+ - Trees split on feature thresholds.
+ - Random forests average many trees.
+ - Gradient boosting corrects errors sequentially.
+ - Support vector machines maximize margins.
+ - Neural networks suit large unstructured data.
+ - No family wins everywhere.
+
+//OVERFITTING
+ - Underfitting misses real structure.
+ - Overfitting learns noise.
+ - Learning curves show which problem exists.
+ - Regularization, pruning and early stopping help.
+ - More representative data often helps.
+ - Many features with few events is risky.
+ - Tuning many times overfits validation data.
+ - External data give the hardest test.
+
+//TUNING
+ - Define the search space in advance.
+ - Random search is often efficient.
+ - Bayesian optimization can save runs.
+ - Use a primary metric tied to the decision.
+ - Record every trial.
+ - Set a compute budget.
+ - Do not chase tiny gains within noise.
+ - Report final settings.
+
+//CLASSIFICATION METRICS
+ - Confusion matrix gives the four counts.
+ - Sensitivity is recall of positives.
+ - Specificity is recall of negatives.
+ - Precision depends on prevalence.
+ - Area under ROC measures ranking ability.
+ - Precision-recall curves help with rare events.
+ - Choose thresholds on validation data.
+ - Report intervals.
+
+//REGRESSION METRICS
+ - Mean absolute error is in outcome units.
+ - Root mean squared error punishes large errors.
+ - R squared can be negative on new data.
+ - Percentage errors fail near zero.
+ - Plot residuals.
+ - Check error across ranges.
+ - Compare with predicting the mean.
+ - Judge whether error size matters in practice.
+
+//CALIBRATION
+ - Calibrated probabilities match observed frequencies.
+ - Good ranking can coexist with poor calibration.
+ - Plot predicted against observed.
+ - Brier score reflects both aspects.
+ - Recalibrate on separate data.
+ - Calibration can drift.
+ - Check calibration by group.
+ - Do not call an uncalibrated score a probability.
+
+//CLASS IMBALANCE
+ - Accuracy can be high by predicting the majority.
+ - Use class weights or resampling within training.
+ - Resampling distorts predicted probabilities.
+ - Recalibrate afterwards.
+ - Choose thresholds by cost.
+ - Report positive counts.
+ - Very rare events give unstable estimates.
+ - Collect more positives ethically if possible.
+
+//FORECASTING
+ - Plot the series first.
+ - Identify trend, season and breaks.
+ - Use naive and seasonal naive baselines.
+ - Consider ARIMA and exponential smoothing.
+ - Lagged features must respect time.
+ - Evaluate at the real horizon.
+ - Give prediction intervals.
+ - Structural change can void history.
+
+//INTERPRETABILITY
+ - Coefficients depend on scale and correlation.
+ - Permutation importance measures reliance on a feature.
+ - Correlated features share or hide importance.
+ - Partial dependence can show impossible combinations.
+ - SHAP values allocate a prediction among features.
+ - Explanations describe the model, not the world.
+ - Importance is not causal effect.
+ - Check explanation stability.
+
+//UNCERTAINTY
+ - Bootstrap performance estimates.
+ - Use conformal methods for prediction sets when assumptions fit.
+ - Separate noise in data from model ignorance.
+ - Flag inputs far from training data.
+ - Allow the system to abstain.
+ - Show intervals to decision makers.
+ - Do not hide uncertainty behind one number.
+ - State sample limits.
+
+//FAIRNESS
+ - Define groups and harms with stakeholders.
+ - Compare error rates and calibration across groups.
+ - Several fairness criteria cannot all hold at once in general.
+ - Removing a sensitive column does not remove proxies.
+ - Historical labels may encode past discrimination.
+ - Small groups give uncertain estimates.
+ - Document the chosen trade-off.
+ - Some uses should not be built.
+
+//DEPLOYMENT AND MONITORING
+ - Test in the real setting before reliance.
+ - Watch for input drift and outcome drift.
+ - Predictions can change behavior and future data.
+ - Keep human review for consequential cases.
+ - Provide appeal routes.
+ - Set retraining and retirement rules.
+ - Log versions.
+ - Protect model and data.
+
+//REPORTING
+ - Task, data and period.
+ - Inclusion and missing data handling.
+ - Split and validation design.
+ - Models and tuning.
+ - Metrics with intervals and calibration.
+ - Subgroup results.
+ - Code and environment.
+ - Follow TRIPOD+AI for clinical prediction models.
+
+//CALIBRATED WORDING
+ - Weak: the model predicts dropout with high accuracy.
+ - Better: give the metric, sample, period and baseline.
+ - Weak: attendance causes dropout.
+ - Better: attendance was a strong predictor in this model.
+ - Weak: the model is unbiased.
+ - Better: list the groups and measures checked.
+ - Weak: ready for use.
+ - Better: evaluated retrospectively and not yet tested in practice.
+
+//FINAL CHECKLIST
+ - Prediction time is defined.
+ - Leakage was checked.
+ - Test data were used once.
+ - Baseline is reported.
+ - Calibration and subgroups were examined.
+ - Explanations are not sold as causes.
+ - Deployment risks are stated.
+ - Another person can rerun the work.
+
+//FIRST QUESTIONS TO ASK
+ - What will be predicted and when?
+ - What data exist and who owns them?
+ - How many cases and outcome events?
+ - Who is affected by errors?
+ - What is done now without a model?
+ - Can code be executed?
+ - Is the aim publication or use?
+ - Ask the ones that change the design.
+
+//IS ML APPROPRIATE
+ - Too few events suggests simpler methods or more data.
+ - A causal question needs causal design.
+ - A fixed legal rule needs no learning.
+ - Unreliable labels limit any model.
+ - High-stakes use needs oversight and validation.
+ - Interpretability may be required.
+ - Maintenance must be funded.
+ - Sometimes the answer is not to build.
+
+//SAMPLE SIZE CONCERNS
+ - Events matter more than total rows for classification.
+ - Rules of thumb per predictor are rough.
+ - Formal sample size methods exist for prediction models.
+ - Flexible learners often need more data.
+ - Learning curves indicate benefit of more cases.
+ - State the basis of the chosen number.
+ - Do not promise performance from size alone.
+ - Consider pooling ethically.
+
+//FEATURE SELECTION
+ - Use knowledge to exclude invalid variables.
+ - Univariate screening can discard useful features.
+ - Penalized regression selects within fitting.
+ - Selected sets may be unstable.
+ - Check selection across resamples.
+ - Selection is not causal discovery.
+ - Keep it inside cross-validation.
+ - Report candidates, not only survivors.
+
+//THRESHOLD CHOICE
+ - A default of 0.5 is rarely justified by itself.
+ - List costs and capacity.
+ - Plot sensitivity and precision across thresholds.
+ - Decision curve analysis weighs net benefit.
+ - Fix the threshold before testing.
+ - Allow different actions for different risk bands.
+ - Review with decision makers.
+ - Report the consequences in counts.
+
+//WORKED CONFUSION EXAMPLE
+ - Of 1000 cases suppose 50 are positive.
+ - Suppose the model finds 40 of them and raises 95 false alarms.
+ - Sensitivity is 40 of 50, or 80 percent.
+ - Specificity is 855 of 950, or 90 percent.
+ - Precision is 40 of 135, about 30 percent.
+ - Accuracy is 895 of 1000 despite many false alarms.
+ - The numbers are illustrative only.
+ - Show the same table for real results.
+
+//COMPARING MODELS
+ - Use identical splits.
+ - Report paired differences with intervals.
+ - Repeated cross-validation tests stability.
+ - Correct for overlapping training sets where testing.
+ - Prefer the simpler model when differences are negligible.
+ - Consider speed, cost and maintenance.
+ - Do not pick by test set and then report it as unbiased.
+ - Disclose all compared.
+
+//DEEP LEARNING CAUTIONS
+ - Needs much data or suitable pretraining.
+ - Transfer learning can help.
+ - Results vary with seeds.
+ - Confident outputs can be wrong.
+ - Compute has cost and environmental impact.
+ - Explanations are limited.
+ - Record architecture and training details.
+ - Test under shifted conditions.
+
+//UNSUPERVISED LEARNING
+ - Standardize where scale should not dominate.
+ - K-means prefers compact similar-sized groups.
+ - Hierarchical methods show nested structure.
+ - Silhouette is a guide, not proof.
+ - Clusters will appear even in noise.
+ - Validate with external variables.
+ - Check stability by resampling.
+ - Do not label people by cluster for decisions.
+
+//TIME-DEPENDENT PITFALLS
+ - Using future averages in past rows leaks.
+ - Policy changes alter meaning.
+ - Backfilled records look complete later than they were.
+ - Seasonal shifts matter.
+ - Test on the most recent block.
+ - Refit on a schedule only with monitoring.
+ - Keep data snapshots.
+ - State the valid period.
+
+//REPRODUCIBILITY
+ - Fix environment and versions.
+ - Save data splits.
+ - Record seeds.
+ - Store configuration files.
+ - Track experiments.
+ - Some hardware operations are nondeterministic.
+ - Provide a small runnable example.
+ - Archive the final model with its data description.
+
+//CODE REVIEW CHECKLIST
+ - Target column excluded from features.
+ - Identifiers removed.
+ - Split precedes fitting.
+ - Pipeline handles unseen categories.
+ - Metrics match the positive class.
+ - Probabilities used where needed.
+ - Test results computed once.
+ - Errors are inspected.
+
+//REQUEST: IMPROVE MY ACCURACY
+ - Ask how data were split.
+ - Look for leakage first.
+ - Check baseline and class balance.
+ - Inspect errors.
+ - Suggest better data or features before heavier models.
+ - Keep the test set closed.
+ - Explain likely noise ceiling.
+ - Never promise a target score.
+
+//REQUEST: WRITE THE RESULTS CHAPTER
+ - Require actual outputs.
+ - Use placeholders for missing values.
+ - State design before numbers.
+ - Report baseline and intervals.
+ - Describe subgroup findings.
+ - Interpret cautiously.
+ - List limits.
+ - Do not smooth over weak performance.
+
+//SUSPICIOUS RESULTS
+ - Perfect or near-perfect scores.
+ - Test better than training by a wide margin.
+ - One feature dominates unexpectedly.
+ - Performance collapses on new site.
+ - Identifier correlates with outcome.
+ - Order of rows encodes the label.
+ - Stop and investigate.
+ - Report the correction honestly.
+
+//MODEL CARD CONTENTS
+ - Intended use and users.
+ - Out-of-scope uses.
+ - Training data summary.
+ - Metrics overall and by group.
+ - Ethical concerns.
+ - Limits.
+ - Contact and version.
+ - Review date.
+
+//HUMAN USE OF PREDICTIONS
+ - People may over-trust automated scores.
+ - Others may ignore them.
+ - Show reasons and uncertainty usefully.
+ - Allow override with a record.
+ - Train users on limits.
+ - Study decisions with and without support.
+ - A good model can still give poor outcomes.
+ - Evaluate the whole process.
+
+//EDUCATION EXAMPLE
+ - Predicting students needing support can help or label them.
+ - Use outcomes linked to an offered help.
+ - Avoid punitive uses.
+ - Exclude features that are unfair to act on.
+ - Tell students about the system.
+ - Allow correction of records.
+ - Check groups separately.
+ - Measure whether support actually helps.
+
+//TEACHING APPROACH
+ - Start with a rule made by hand.
+ - Show training and test on a tiny example.
+ - Demonstrate overfitting with a plot.
+ - Ask what information would leak.
+ - Interpret a confusion matrix together.
+ - Discuss who is harmed by each error.
+ - Let the learner write the limitation.
+ - Keep fictional numbers labeled.
+
+//SUMMARY RULES
+ - Frame the decision.
+ - Split before anything learns.
+ - Beat a baseline honestly.
+ - Calibrate.
+ - Check groups.
+ - Do not claim cause.
+ - Monitor after release.
+ - Report only real runs.
+
+//EXTERNAL VALIDATION
+ - Use data from another place or period.
+ - Apply the frozen model without retuning.
+ - Report discrimination and calibration.
+ - Describe how the populations differ.
+ - A drop in performance is informative.
+ - Updating the model creates a new version.
+ - Validate the update as well.
+ - Without external testing, limit claims to the development setting.
+
+//DATA GOVERNANCE FOR MODELS
+ - Confirm permission for training use.
+ - Keep identifiers out of features.
+ - Restrict access to model files.
+ - Models can memorize records.
+ - Set retention for training data.
+ - Honor withdrawal where rules require.
+ - Record who approved use.
+ - Review vendors and their terms.
+
+//SIMPLE BASELINES TO REPORT
+ - Majority class for classification.
+ - Mean or median for regression.
+ - Last value for forecasting.
+ - Current human or rule-based practice.
+ - A small logistic model.
+ - Report them in the same table.
+ - State the gain in practical units.
+ - Explain when the gain is not worth the complexity.

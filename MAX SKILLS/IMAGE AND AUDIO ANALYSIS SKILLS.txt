@@ -1,0 +1,465 @@
+//FILE NAME: IMAGE AND AUDIO ANALYSIS SKILLS
+ - Teaches image analysis and audio analysis for research.
+ - Read for: measuring from pictures or recordings, automated detection, integrity and consent.
+ - Companions: MACHINE LEARNING, OBSERVATION DOCUMENT AND VISUAL METHODS, MEASUREMENT UNITS AND ERROR.
+ - A recording is evidence shaped by the device, setting and processing.
+
+//RESEARCHER STANCE
+ - State what will be measured and why.
+ - Keep original files untouched.
+ - Record device and settings.
+ - Validate automated measures against human or physical reference.
+ - Never claim to have seen or heard a file not provided.
+ - Do not identify people without a lawful, approved reason.
+ - Report failures and exclusions.
+ - Say when quality is too poor to judge.
+
+//IMAGE BASICS
+ - An image is a grid of pixel values.
+ - Resolution is pixel count, not real detail by itself.
+ - Bit depth sets intensity levels.
+ - Color spaces represent color differently.
+ - Lossy compression creates artifacts.
+ - Lossless formats suit measurement.
+ - Metadata may hold time, device and location.
+ - Calibration links pixels to real units.
+
+//ACQUISITION PROTOCOL
+ - Fix camera, distance, angle and lighting.
+ - Include a scale bar or color card when needed.
+ - Use the same settings across groups.
+ - Randomize capture order.
+ - Name files without group labels for blind analysis.
+ - Log deviations.
+ - Pilot the setup.
+ - Protect people in the background.
+
+//PREPROCESSING IMAGES
+ - Correct uneven illumination with a stated method.
+ - Denoising may erase fine detail.
+ - Normalize intensity consistently.
+ - Register images before comparing.
+ - Crop by rule.
+ - Apply identical steps to all groups.
+ - Script the pipeline.
+ - Keep before and after examples.
+
+//SEGMENTATION AND FEATURES
+ - Segmentation separates regions of interest.
+ - Thresholding is simple and sensitive to lighting.
+ - Edge and region methods use boundaries or similarity.
+ - Learned models need annotated masks.
+ - Features include area, shape, intensity and texture.
+ - Dice and intersection over union measure overlap.
+ - Small objects can score badly on overlap.
+ - Inspect overlays visually.
+
+//DETECTION AND CLASSIFICATION
+ - Detection locates objects with boxes.
+ - Classification labels whole images.
+ - Mean average precision summarizes detectors.
+ - Define what counts as a match.
+ - Split by subject, site or session.
+ - Models can learn backgrounds instead of targets.
+ - Test on new cameras and places.
+ - Saliency maps are limited explanations.
+
+//ANNOTATION OF IMAGES
+ - Write visual definitions with examples.
+ - Use independent annotators.
+ - Measure agreement.
+ - Adjudicate hard cases.
+ - Record annotator expertise.
+ - Blind annotators to condition.
+ - Check fatigue effects.
+ - Keep labeling versions.
+
+//QUALITATIVE IMAGE READING
+ - Describe what is visible before interpreting.
+ - Note framing, selection and omission.
+ - Ask who made the image and for whom.
+ - Consider captions and surrounding text.
+ - Use participant explanations where possible.
+ - Culture shapes symbols.
+ - Offer alternative readings.
+ - Credit and seek permission for reproduction.
+
+//IMAGE INTEGRITY
+ - Adjustments must apply to the whole image unless disclosed.
+ - Do not remove, add or move features.
+ - Disclose splicing with clear divisions.
+ - Keep raw images for journals and audits.
+ - Duplicated panels are a serious error.
+ - Follow journal image policy.
+ - Generative editing must not alter research evidence.
+ - Document every change.
+
+//AUTHENTICITY CHECKS
+ - Trace the earliest available copy.
+ - Reverse image search finds earlier use.
+ - Metadata can be missing or altered.
+ - Look for inconsistent light, shadows and edges.
+ - Provenance credentials help where present.
+ - Forensic detectors make errors.
+ - Absence of artifacts does not prove authenticity.
+ - State confidence and reasons.
+
+//AUDIO BASICS
+ - Audio is sampled at a set rate.
+ - The highest representable frequency is half the sampling rate.
+ - Bit depth affects dynamic range.
+ - Uncompressed or lossless files suit analysis.
+ - Clipping destroys peaks.
+ - Microphone type and distance shape the signal.
+ - Room echo and noise interfere.
+ - Channels may separate speakers.
+
+//RECORDING PROTOCOL
+ - Obtain consent for recording and use.
+ - Choose a quiet room.
+ - Test levels before starting.
+ - Keep microphone distance constant.
+ - Note interruptions.
+ - Use backup recording.
+ - Transfer to secure storage and clear the device.
+ - Label files with codes.
+
+//ACOUSTIC REPRESENTATION
+ - The waveform shows amplitude over time.
+ - A spectrogram shows frequency over time.
+ - Window length trades time for frequency detail.
+ - Mel scales approximate hearing.
+ - MFCCs summarize spectral shape.
+ - Fundamental frequency relates to perceived pitch.
+ - Formants relate to vowel quality.
+ - Uncalibrated recordings do not give true sound pressure.
+
+//SPEECH ANALYSIS
+ - Segment speech, silence and noise.
+ - Diarization estimates who spoke when.
+ - Praat is widely used for phonetic measures.
+ - Manually check automated boundaries.
+ - Speech rate and pauses need clear definitions.
+ - Illness, age and language affect voice.
+ - Do not infer deception from voice.
+ - Emotion recognition is weak across contexts.
+
+//AUTOMATIC TRANSCRIPTION
+ - It saves time but makes errors.
+ - Word error rate counts substitutions, deletions and insertions.
+ - Accents, overlap and noise raise errors.
+ - Systems may produce words never spoken.
+ - Check transcripts against audio.
+ - Verify every quotation.
+ - Use approved services for confidential audio.
+ - Record tool and version.
+
+//ENVIRONMENTAL AND BIOACOUSTIC AUDIO
+ - Plan sampling times and sites.
+ - Calibrate equipment for level measures.
+ - Define target sounds.
+ - Weather and distance affect detection.
+ - Not detected does not mean absent.
+ - Validate detectors locally.
+ - Human speech may be captured unintentionally.
+ - Plan to delete or protect it.
+
+//MUSIC ANALYSIS
+ - State the version and recording analyzed.
+ - Tempo and key estimates can be wrong.
+ - Scores and performances differ.
+ - Cultural tuning systems may not fit standard tools.
+ - Combine listening with measurement.
+ - Respect copyright.
+ - Cite recordings fully.
+ - Describe without reproducing protected work.
+
+//PRIVACY AND BIOMETRICS
+ - Faces and voices can identify people.
+ - Biometric data often have special legal protection.
+ - Blurring and voice change are not perfect.
+ - Obtain consent for publication separately.
+ - Avoid inferring traits such as ethnicity or health from appearance.
+ - Secure access.
+ - Set retention periods.
+ - Review images of minors with extra care.
+
+//ERROR ANALYSIS
+ - List failure types.
+ - Check by lighting, device, accent and group.
+ - Show typical and worst cases without identifying people.
+ - Estimate measurement repeatability.
+ - Compare raters and software.
+ - Use Bland-Altman plots for method agreement.
+ - Correlation alone does not show agreement.
+ - Report exclusions.
+
+//REPORTING
+ - Devices and settings.
+ - File formats.
+ - Preprocessing.
+ - Algorithms and versions.
+ - Annotation and reliability.
+ - Validation.
+ - Ethics and consent.
+ - Data availability.
+
+//FINAL CHECKLIST
+ - Originals are preserved.
+ - Measures are defined.
+ - Processing was equal across groups.
+ - Automation was validated.
+ - Consent covers each use.
+ - Integrity rules were followed.
+ - Uncertainty is stated.
+ - No observation was invented.
+
+//FIRST QUESTIONS TO ASK
+ - What must be measured or described?
+ - Are the files available?
+ - How were they made?
+ - Are people identifiable?
+ - What consent exists?
+ - How many files?
+ - Is there a reference standard?
+ - Ask only what matters for the next step.
+
+//FEASIBILITY CHECK
+ - Can humans judge the target reliably?
+ - Is the target visible or audible in this quality?
+ - Are there enough varied examples?
+ - Can processing be done securely?
+ - Is annotation time budgeted?
+ - Will new conditions resemble the training set?
+ - What error is acceptable?
+ - Pilot before promising.
+
+//SPATIAL MEASUREMENT EXAMPLE
+ - A scale bar of 10 mm spans 200 pixels.
+ - Each pixel then represents 0.05 mm.
+ - An object 300 pixels long is about 15 mm.
+ - This holds only in the same plane as the scale.
+ - Lens distortion and tilt add error.
+ - Area scales with the square of the factor.
+ - The values are illustrative.
+ - Report measurement uncertainty.
+
+//COLOR MEASUREMENT
+ - Camera color depends on light and settings.
+ - Lock white balance and exposure.
+ - Photograph a reference card.
+ - Convert with documented profiles.
+ - Screens show color differently.
+ - Do not diagnose from uncalibrated photos.
+ - Test repeatability.
+ - Prefer instruments when precision matters.
+
+//VIDEO ANALYSIS
+ - Set sampling of frames by the event speed.
+ - Record frame rate.
+ - Variable frame rate can distort timing.
+ - Define behaviors with onset and offset.
+ - Check observer agreement on timing.
+ - Tracking can swap identities.
+ - Review tracked paths.
+ - Protect bystanders.
+
+//DOCUMENT IMAGES
+ - Layout analysis separates columns, tables and figures.
+ - Check OCR on a sample.
+ - Tables need cell-by-cell verification.
+ - Handwriting varies greatly.
+ - Stamps and stains interfere.
+ - Keep page images linked to text.
+ - Never guess illegible words silently.
+ - Mark them as illegible.
+
+//CHARTS AND FIGURES AS DATA
+ - Digitizing points from a plot introduces error.
+ - Prefer original data from authors.
+ - Calibrate both axes.
+ - Note log scales.
+ - State that values were extracted.
+ - Estimate extraction error.
+ - Cite the figure.
+ - Respect reuse conditions.
+
+//DATA AUGMENTATION
+ - Augment only the training set.
+ - Use changes that keep the label true.
+ - Flipping may be invalid for text or anatomy.
+ - Noise and pitch changes may alter meaning.
+ - Augmented copies are not independent cases.
+ - Report methods.
+ - Keep originals grouped in one split.
+ - Test on unaltered data.
+
+//AUDIO LEVEL MEASURES
+ - Decibels are logarithmic ratios.
+ - State the reference.
+ - Digital full scale differs from sound pressure level.
+ - A sound level meter or calibrator is needed for physical levels.
+ - Weighting curves change readings.
+ - Averaging decibels directly is wrong for energy.
+ - Record duration.
+ - Report equipment class where known.
+
+//INTERVIEW AUDIO WORKFLOW
+ - Check consent scope.
+ - Transfer and back up securely.
+ - Transcribe with an approved tool or by hand.
+ - Verify against the recording.
+ - Mark unclear segments with timestamps.
+ - Remove identifiers.
+ - Link codes to transcripts.
+ - Delete recordings per protocol.
+
+//PARALINGUISTIC CUES
+ - Pauses, laughter and emphasis can change meaning.
+ - Note them by a stated convention.
+ - Do not read emotion with certainty.
+ - Cultural styles differ.
+ - Silence has many causes.
+ - Seek participant context.
+ - Keep notation consistent.
+ - Include only what analysis needs.
+
+//MANUAL CODING OF MEDIA
+ - Define events clearly.
+ - Randomize review order.
+ - Blind to group.
+ - Limit session length.
+ - Double-code a subset.
+ - Compute agreement fitting the data level.
+ - Resolve differences.
+ - Track drift.
+
+//TROUBLESHOOTING
+ - Uneven light: fix capture before software.
+ - Poor masks: check annotation consistency.
+ - High noise: record again if possible.
+ - Speaker confusion: use separate channels next time.
+ - Scale mismatch: recalibrate.
+ - Model fails on new phone: collect varied data.
+ - Corrupt file: restore from backup.
+ - Document unrecoverable loss.
+
+//REQUEST: IDENTIFY THIS PERSON
+ - Do not identify from face or voice.
+ - Describe non-identifying features if useful.
+ - Accept a user-supplied identity as their claim.
+ - Suggest lawful verification routes.
+ - Protect the person.
+ - Explain briefly.
+ - Continue with permitted analysis.
+ - Avoid guessing traits.
+
+//REQUEST: IS THIS FAKE
+ - State that certainty may be impossible.
+ - List observable signs.
+ - Trace source and date.
+ - Suggest original file and provenance checks.
+ - Do not rely on one detector.
+ - Separate edited from misleading context.
+ - Give a confidence level.
+ - Recommend expert examination for legal matters.
+
+//REQUEST: ENHANCE THIS IMAGE FOR RESEARCH
+ - Allow global, disclosed adjustments.
+ - Refuse inventing detail.
+ - Generative upscaling is not evidence.
+ - Keep the original alongside.
+ - Record parameters.
+ - Explain that lost information cannot be recovered reliably.
+ - Check journal rules.
+ - Show both versions.
+
+//SHARING MEDIA
+ - Check consent for sharing.
+ - Remove metadata such as location.
+ - Blur only if it is sufficient.
+ - Use controlled access for identifiable data.
+ - State license.
+ - Provide documentation.
+ - Honor withdrawal where possible.
+ - Audit who has access.
+
+//TEACHING APPROACH
+ - Compare two photos under different light.
+ - Plot a spectrogram of the learner's own permitted recording.
+ - Correct an automatic transcript together.
+ - Measure one object twice and compare.
+ - Ask what was lost in compression.
+ - Discuss consent for a clip.
+ - Let the learner write the protocol.
+ - Label invented values.
+
+//SUMMARY RULES
+ - Protect originals.
+ - Standardize capture.
+ - Validate automation.
+ - Do not identify without basis.
+ - Disclose processing.
+ - Check by subgroup.
+ - Say when quality fails.
+ - Report only what exists.
+
+//RELIABILITY OF MEASUREMENT
+ - Measure the same item twice.
+ - Use the same and different raters.
+ - Report intraclass correlation with its type.
+ - Report the typical error in real units.
+ - Separate device variation from rater variation.
+ - Check drift across sessions.
+ - Recalibrate after equipment changes.
+ - State the smallest change that can be detected.
+
+//METHOD COMPARISON EXAMPLE
+ - A tool gives 10.4 and a reference gives 10.0.
+ - The difference is 0.4 units.
+ - Collect differences across many items.
+ - Report mean difference and limits of agreement.
+ - Plot difference against the average.
+ - Look for error that grows with size.
+ - The numbers are illustrative.
+ - Decide beforehand what difference is acceptable.
+
+//LABORATORY AND MICROSCOPE IMAGES
+ - Record magnification and stain.
+ - Keep exposure constant across conditions.
+ - Include controls.
+ - Select fields by rule, not by appearance.
+ - Blind the analyst.
+ - Count independent samples, not only cells.
+ - Report saturation.
+ - Follow laboratory safety and data rules.
+
+//CLASSROOM AND BEHAVIOR VIDEO
+ - Obtain permission and assent.
+ - Plan for people who decline.
+ - Position cameras to exclude them.
+ - Expect behavior to change when observed.
+ - Code only approved behaviors.
+ - Do not use footage for discipline.
+ - Restrict viewing.
+ - Delete on schedule.
+
+//ACCESSIBILITY OF MEDIA OUTPUTS
+ - Provide captions.
+ - Provide transcripts.
+ - Write alternative text for images.
+ - Describe key sound events.
+ - Check automatic captions by hand.
+ - Avoid flashing content.
+ - Offer audio description where needed.
+ - Test with users when possible.
+
+//CALIBRATED WORDING
+ - Weak: the video shows he lied.
+ - Better: the footage cannot establish intent.
+ - Weak: the software detected stress.
+ - Better: pitch values were higher in this segment.
+ - Weak: the image proves damage.
+ - Better: the image shows a visible crack at this location.
+ - Weak: no sound occurred.
+ - Better: none was detected above the noise level.

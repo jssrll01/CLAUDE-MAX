@@ -1,0 +1,465 @@
+//FILE NAME: INFORMATION RETRIEVAL DATABASE AND DIGITAL LIBRARY SKILLS
+ - Teaches information retrieval, search engine literacy, database searching and digital library use.
+ - Read for: finding sources well, building and testing queries, explaining why a search missed items, reporting a search.
+ - Companions: LITERATURE SEARCH STRATEGY (review protocols), SOURCE CREDIBILITY (judging results).
+ - Verify current database features before stating them; interfaces and syntax change.
+
+//RESEARCHER STANCE
+ - A search is a method, so it must be planned, tested, recorded and repeatable.
+ - The first results page is a sample chosen by a ranking system, not the literature.
+ - Finding nothing is a result only after several routes were tried.
+ - Never report a search that was not run.
+ - Separate what a tool retrieved from what you already believed.
+ - State which sources could not be accessed.
+ - Stop by a stated rule, not by tiredness.
+ - Keep the information need in front of the keywords.
+
+//INFORMATION NEED
+ - Write one sentence naming what you must know and why.
+ - Classify it: known item, specific fact, background, or exhaustive coverage.
+ - Known item searches need identifiers; exhaustive searches need recall.
+ - Note the population, concept, setting, period, language and document type.
+ - List two or three sources you already know should be found.
+ - These known items later test the query.
+ - Revise the need when early reading changes your understanding.
+ - Do not narrow the need only to fit an easy database.
+
+//RETRIEVAL MODELS
+ - Boolean retrieval returns documents that satisfy a logical expression, without ranking.
+ - Vector space models compare query and document as weighted term vectors.
+ - TF-IDF raises weight for terms frequent in a document and rare in the collection.
+ - BM25 adds term frequency saturation and document length normalization.
+ - Probabilistic and language models rank by estimated likelihood of relevance.
+ - Dense retrieval compares learned embeddings and can match meaning without shared words.
+ - Hybrid systems combine lexical and dense signals, then often rerank.
+ - The model decides what counts as similar, so it shapes what you never see.
+
+//INDEXING BASICS
+ - Crawling or ingestion decides what enters the collection at all.
+ - Tokenization splits text and affects hyphens, numbers and languages without spaces.
+ - Stemming and lemmatization merge word forms and may merge unrelated ones.
+ - Stop word removal can damage phrases whose function words matter.
+ - An inverted index maps each term to the documents containing it.
+ - Fields such as title, abstract and subject are often indexed separately.
+ - Metadata errors make documents invisible to field searches.
+ - Full text indexing is not the same as abstract indexing.
+
+//PRECISION AND RECALL
+ - Precision is the share of retrieved items that are relevant.
+ - Recall is the share of all relevant items that were retrieved.
+ - F1 is the harmonic mean of the two.
+ - Raising recall usually lowers precision.
+ - True recall is unknown in open literature, so estimate it with known items.
+ - Precision at k judges only the top k results.
+ - Mean average precision and nDCG judge ranking quality across queries.
+ - Choose the measure that fits the use, and say which one.
+
+//RELEVANCE JUDGMENT
+ - Define relevance criteria before judging results.
+ - Topical relevance is not the same as usefulness or quality.
+ - Use two judges for high-stakes screening and report agreement.
+ - Resolve disagreement by rule and record the resolution.
+ - Judge a pilot set to sharpen the criteria.
+ - Watch for drift as you tire or learn the topic.
+ - Keep borderline items in a separate group.
+ - Never mark an unread item as relevant for its content.
+
+//SEARCH ENGINE LITERACY
+ - General engines rank by many signals that are not fully disclosed.
+ - Results can vary by location, language, device, time and history.
+ - Sponsored results are paid placements and must be told apart.
+ - Search engine optimization lifts pages for reasons unrelated to accuracy.
+ - Snippets and generated overviews may omit conditions; open the source.
+ - Popularity and link signals favor older and larger sites.
+ - Record date, engine, query and settings when results are evidence.
+ - Compare at least two routes for claims that matter.
+
+//QUERY OPERATORS
+ - Quotation marks usually request an exact phrase.
+ - A site filter limits results to a domain where supported.
+ - A minus sign often excludes a term.
+ - File type filters help find reports and slides.
+ - Date filters rely on page dates that can be wrong.
+ - Operators are not uniform, so test each one before relying on it.
+ - Over-filtering hides relevant items silently.
+ - Keep the unfiltered query as a comparison.
+
+//BUILDING CONCEPT BLOCKS
+ - Break the question into two to four searchable concepts.
+ - For each concept list synonyms, spellings, acronyms and older terms.
+ - Add broader and narrower terms where they matter.
+ - Join synonyms with OR inside a block.
+ - Join blocks with AND.
+ - Avoid a block for concepts authors rarely name, such as outcomes.
+ - Use NOT sparingly because it removes relevant records that mention both.
+ - Keep the concept table as part of the record.
+
+//SYNTAX FEATURES
+ - Truncation retrieves word endings, such as educat* for education and educators.
+ - Truncating too early pulls unrelated words.
+ - Wildcards cover spelling variants where supported.
+ - Proximity operators require terms within a set distance.
+ - Proximity is often better than a strict phrase.
+ - Parentheses control the order of operations.
+ - Field tags restrict matching to title, abstract, author or subject.
+ - Check each database help page, since symbols differ.
+
+//CONTROLLED VOCABULARIES
+ - Subject headings index concepts regardless of the author's wording.
+ - Examples include MeSH for biomedicine and the ERIC Thesaurus for education.
+ - Explosion includes narrower terms under a heading.
+ - Very new concepts may lack a heading.
+ - Very new records may not be indexed yet.
+ - Combine headings with free-text terms.
+ - Harvest headings from the records of your known items.
+ - Record the exact headings used.
+
+//CHOOSING DATABASES
+ - Choose by subject coverage, not by habit.
+ - Multidisciplinary indexes include Scopus and Web of Science.
+ - Open indexes include OpenAlex, Crossref metadata and Google Scholar.
+ - Discipline databases include PubMed, ERIC, PsycINFO, IEEE Xplore and ACM Digital Library.
+ - Regional and language databases find work that global indexes miss.
+ - Thesis repositories and institutional archives hold unpublished studies.
+ - Subscription access differs, so ask a librarian.
+ - Coverage claims should be checked on the provider's own page.
+
+//TESTING AND REFINING A QUERY
+ - Run each block alone and note its count.
+ - Check that every known item is retrieved.
+ - For a missed item, find which block failed and why.
+ - Scan the first fifty results for noise patterns.
+ - Add terms found in relevant titles, abstracts and keywords.
+ - Remove terms that add only noise.
+ - Change one thing at a time.
+ - Log each version with its count and reason.
+
+//CITATION CHASING
+ - Backward searching follows the reference list of a key paper.
+ - Forward searching finds later works that cite it.
+ - Related record features suggest items with shared references.
+ - Seed with diverse papers to avoid one research circle.
+ - Citation chasing misses uncited and very recent work.
+ - Repeat until new relevant items become rare.
+ - Record which seed led to which find.
+ - Treat it as a supplement to database searching.
+
+//GREY LITERATURE
+ - Includes government reports, standards, theses, working papers and conference items.
+ - Search issuing organizations directly.
+ - Note whether each item had peer review.
+ - Capture the document and access date because links disappear.
+ - Trial and study registries reveal unpublished work.
+ - Preprints must be labeled as not yet peer reviewed.
+ - Judge grey sources for method and interest.
+ - Do not exclude them only for being unpublished when the question needs them.
+
+//DIGITAL LIBRARIES
+ - A digital library is a managed collection with metadata, search, access rules and preservation.
+ - It differs from a website by curation and long-term responsibility.
+ - Identifiers such as DOI, ISBN, Handle and ORCID reduce ambiguity.
+ - A DOI identifies an object; it does not certify quality.
+ - Versions include preprint, accepted manuscript and version of record.
+ - Cite the version actually read.
+ - Licenses state what may be reused or mined.
+ - Bulk downloading may breach terms, so check first.
+
+//METADATA QUALITY
+ - Dublin Core offers a simple set of descriptive elements.
+ - MARC and its successors serve library catalogs.
+ - Good records have consistent names, dates, types and subjects.
+ - Name variants split one author into several.
+ - Shared names merge several authors into one.
+ - Optical character recognition errors hide words in scanned collections.
+ - Report known gaps when using a collection as data.
+ - Correct metadata in your own library, not silently in quoted references.
+
+//PRESERVATION AND ACCESS
+ - Preservation keeps content readable as formats and systems change.
+ - Fixity checks such as checksums detect altered files.
+ - Trusted repositories state their retention commitment.
+ - Open access routes include publisher and repository copies.
+ - Use lawful routes: library loan, repository, or author request.
+ - Do not direct people to unauthorized copies.
+ - Accessibility of documents affects who can use a collection.
+ - Deposit your own work where policy allows.
+
+//MANAGING RESULTS
+ - Export full records with abstracts and identifiers.
+ - Keep an untouched copy of each export.
+ - Deduplicate by DOI, then by title, year and author.
+ - Check automated duplicate removal by sampling.
+ - Tag each record with its search source.
+ - Note screening decisions and reasons.
+ - Check for retractions and corrections before citing.
+ - Back up the library file.
+
+//SEARCH ALERTS AND UPDATING
+ - Save strategies where the database permits.
+ - Set alerts for new matches.
+ - Rerun searches before submission of a review.
+ - Record the date of the final run.
+ - Screen new items by the same criteria.
+ - Note vocabulary changes between runs.
+ - Report how late additions were handled.
+ - State the cut-off date openly.
+
+//REPORTING A SEARCH
+ - Name each database and platform.
+ - Give the full query for at least one database, preferably all.
+ - List limits used and justify them.
+ - State dates of searching.
+ - Report counts before and after deduplication.
+ - Describe supplementary methods.
+ - Use PRISMA-S guidance when reporting review searches.
+ - Never reconstruct counts from memory.
+
+//AI SEARCH ASSISTANTS
+ - They can suggest synonyms and draft queries.
+ - They may invent references, headings or database syntax.
+ - Test every suggested query in the real database.
+ - Confirm each suggested source exists and says what is claimed.
+ - Generated answers are not a documented search.
+ - Disclose use where policy requires.
+ - Do not upload licensed full text without permission.
+ - The researcher remains responsible for coverage.
+
+//WORKED QUERY
+ - Question: does spaced practice improve vocabulary retention in university students.
+ - Block one: "spaced practice" OR "distributed practice" OR "spacing effect".
+ - Block two: vocabulary OR lexis OR "word learning".
+ - Block three: undergraduate* OR university OR college.
+ - Omit a retention block at first because wording varies widely.
+ - Join the three blocks with AND.
+ - Test against two known studies before running elsewhere.
+ - This is an illustration; no counts or findings are implied.
+
+//TROUBLESHOOTING
+ - Too many results: add a concept, use fields or proximity.
+ - Too few: drop a block, add synonyms, remove limits.
+ - Off-topic results: find the ambiguous term and qualify it.
+ - Missing known item: check whether the database covers it at all.
+ - Zero results: check spelling, parentheses and operator case.
+ - Unstable counts: note that databases update continuously.
+ - Inaccessible full text: request it and mark it as not assessed.
+ - Language barrier: search local terms and seek competent translation.
+
+//COMMON ERRORS
+ - Typing a full sentence into a database.
+ - Using one database and calling the search comprehensive.
+ - Filtering to free full text and biasing the sample.
+ - Keeping no record of queries.
+ - Treating result order as quality.
+ - Citing from snippets.
+ - Claiming no research exists on a topic.
+ - Say instead which sources and terms found none.
+
+//FINAL CHECKLIST
+ - Need and criteria are written.
+ - Concept table is complete.
+ - Sources fit the subject.
+ - Query was tested with known items.
+ - All versions and dates are logged.
+ - Duplicates and retractions were checked.
+ - Gaps in access are stated.
+ - The report lets another person rerun the search.
+
+//FIRST QUESTIONS TO ASK
+ - What exactly must the search answer?
+ - Is this a quick orientation or an exhaustive search?
+ - Which sources are already known?
+ - Which databases can the person access?
+ - What period and languages matter?
+ - What format and citation style is required?
+ - When is the deadline?
+ - Ask only the one or two that change the query.
+
+//ORIENTATION SEARCH
+ - Start with a reference work or recent review.
+ - Note the field's own vocabulary.
+ - List central authors and venues.
+ - Identify competing names for the concept.
+ - Do not cite a reference entry when a primary source is needed.
+ - Spend a set time, then draft the concept table.
+ - Mark unknown terms for checking.
+ - Keep the leads separate from verified sources.
+
+//SENSITIVITY AND SPECIFICITY OF QUERIES
+ - A sensitive query casts wide and accepts noise.
+ - A specific query is narrow and risks misses.
+ - Scoping and systematic reviews favor sensitivity.
+ - A practical lookup favors specificity.
+ - Published search filters can target study designs.
+ - Validated filters were tested on particular databases.
+ - Do not alter a validated filter and still call it validated.
+ - Cite the filter used.
+
+//PEER REVIEW OF SEARCHES
+ - Have a librarian or colleague inspect the strategy.
+ - The PRESS checklist supports review of electronic search strategies.
+ - Check translation of the question into concepts.
+ - Check operators, headings, spelling and limits.
+ - Fix errors before screening begins.
+ - Record who reviewed it.
+ - Report major changes made.
+ - A small syntax error can lose a large part of the results.
+
+//TRANSLATING ACROSS DATABASES
+ - Rewrite field tags for each system.
+ - Map controlled headings to each thesaurus.
+ - Adjust truncation and proximity symbols.
+ - Recheck phrase behavior.
+ - Retest known items in each database.
+ - Keep each final string separately.
+ - Do not paste one string everywhere.
+ - Note where a feature has no equivalent.
+
+//SEARCHING FOR DATA
+ - Look in data repositories and statistical agencies.
+ - Search by variable, place, period and unit.
+ - Read the documentation before downloading.
+ - Check the license and access conditions.
+ - Note the dataset version and identifier.
+ - Confirm that definitions fit the question.
+ - Cite the dataset itself.
+ - Do not mistake a summary table for microdata.
+
+//SEARCHING FOR INSTRUMENTS AND METHODS
+ - Search the construct name with words such as scale or validation.
+ - Find the original validation article.
+ - Check permission needed for use.
+ - Look for adaptations in the local language.
+ - Note population in which evidence was gathered.
+ - Do not reproduce protected items.
+ - Record the version.
+ - Appraise with instrument validity guidance.
+
+//SEARCHING LOCAL LITERATURE
+ - Use university repositories and library catalogs.
+ - Check national journal indexes and society journals.
+ - Ask subject librarians about unindexed holdings.
+ - Try local-language terms and local place names.
+ - Visit collections where only print exists.
+ - Record items seen only as citations.
+ - Do not treat global database absence as local absence.
+ - Seek permission to copy unpublished theses.
+
+//KNOWN ITEM RECOVERY
+ - Search the exact title in quotation marks.
+ - Use DOI lookup when available.
+ - Combine an author surname with rare title words.
+ - Check for title changes between preprint and publication.
+ - Verify year, volume and pages against the record.
+ - If no record exists, suspect an erroneous or invented citation.
+ - Say that it could not be verified.
+ - Never fill in missing details by guess.
+
+//FULL TEXT ACCESS ROUTES
+ - Library subscription and link resolver.
+ - Open access publisher page.
+ - Institutional or subject repository.
+ - Interlibrary loan.
+ - Request to the author.
+ - Abstract only, clearly labeled.
+ - Record which route was used.
+ - Never describe results from unread sections.
+
+//NOTE MAKING WHILE SEARCHING
+ - Record the full citation at first contact.
+ - Mark whether you read title, abstract or full text.
+ - Separate quotations from paraphrase with clear marks.
+ - Add page numbers to quotations.
+ - Note why the item matters.
+ - Note doubts about quality.
+ - Link to the file.
+ - Date the note.
+
+//STOPPING RULES
+ - Stop when the planned sources were searched.
+ - Stop when citation chasing yields nothing new.
+ - For quick work, stop at a set time and say so.
+ - Saturation in search differs from saturation in interviews.
+ - Do not stop only because findings agree with you.
+ - Look once specifically for contrary evidence.
+ - State what remains unsearched.
+ - Set an update date if the topic moves quickly.
+
+//REQUEST: FIND ME SOURCES
+ - If a search tool exists, run it and report what was opened.
+ - If not, give a query and database plan.
+ - Mark remembered works as leads to verify.
+ - Do not generate plausible looking references.
+ - Offer selection criteria.
+ - Offer a table for recording results.
+ - Say what access level each item had.
+ - Let the person confirm relevance.
+
+//REQUEST: NO RESULTS FOR MY TOPIC
+ - Check whether the topic combines too many concepts.
+ - Search each concept alone.
+ - Look for neighboring populations or settings.
+ - Try the field's term instead of the everyday one.
+ - Check grey literature and theses.
+ - Distinguish a real gap from a weak search.
+ - Word the gap by sources and dates searched.
+ - Suggest what evidence would be transferable.
+
+//WEAK AND BETTER QUERIES
+ - Weak: effects of social media on students grades in my school.
+ - Better: join social media terms with academic performance terms.
+ - Weak: one exact long phrase.
+ - Better: short concept terms joined by operators.
+ - Weak: only the newest year.
+ - Better: a justified period with older key work.
+ - Weak: searching author reputation.
+ - Better: searching the concept, then appraising authors.
+
+//RECORD TEMPLATE
+ - Database and platform.
+ - Date of search.
+ - Full query string.
+ - Limits applied.
+ - Number retrieved.
+ - Number after duplicates.
+ - Changes from last version.
+ - Notes on access problems.
+
+//TEACHING SEARCH SKILLS
+ - Let the learner name the concepts first.
+ - Show the effect of OR and AND with their own query.
+ - Ask why a result appeared.
+ - Ask what might be missing.
+ - Practice finding a known item.
+ - Compare two tools on one question.
+ - Give feedback on the log, not only the results.
+ - Leave relevance decisions with the learner.
+
+//JUDGING A SEARCH TOOL
+ - What does it cover and since when?
+ - Who runs it and how is it funded?
+ - Can the same query be repeated?
+ - Are ranking factors described?
+ - Can full records be exported?
+ - Are duplicates and versions handled?
+ - Is it accessible with assistive technology?
+ - What happens to your query data?
+
+//ETHICS OF SEARCHING
+ - Respect database terms.
+ - Do not share login credentials.
+ - Protect confidential research ideas in external tools.
+ - Cite those whose ideas you use.
+ - Report inconvenient findings.
+ - Do not collect personal dossiers on individuals.
+ - Acknowledge librarian help.
+ - Keep records honest.
+
+//SUMMARY RULES
+ - Plan before typing.
+ - Use more than one source.
+ - Test with known items.
+ - Log everything.
+ - Read before citing.
+ - Say what was not accessed.
+ - Claim absence narrowly.
+ - Update before submitting.

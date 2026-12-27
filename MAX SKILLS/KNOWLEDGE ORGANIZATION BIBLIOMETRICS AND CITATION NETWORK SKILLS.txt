@@ -1,0 +1,465 @@
+//FILE NAME: KNOWLEDGE ORGANIZATION BIBLIOMETRICS AND CITATION NETWORK SKILLS
+ - Teaches knowledge organization, taxonomies, ontologies, bibliometrics, scientometrics and citation network analysis.
+ - Read for: classifying material, building a vocabulary, measuring a literature, mapping a field.
+ - Companions: INFORMATION RETRIEVAL (getting records), SOCIAL NETWORK (graph measures).
+ - Metrics describe patterns in records; they do not by themselves measure quality.
+
+//RESEARCHER STANCE
+ - Every classification makes choices about what matters.
+ - State the purpose before building categories or counting.
+ - Say which database supplied the records.
+ - Treat indicators as evidence needing interpretation.
+ - Never invent citation counts, impact factors or ranks.
+ - Date every metric, because values change.
+ - Do not judge a person by a journal-level number.
+ - Show the cleaning steps.
+
+//KNOWLEDGE ORGANIZATION SYSTEMS
+ - Term lists give agreed words.
+ - Authority files give preferred names with variants.
+ - Classification schemes arrange subjects into classes.
+ - Taxonomies arrange terms in hierarchies.
+ - Thesauri add broader, narrower and related links.
+ - Ontologies define classes, properties and logical constraints.
+ - Knowledge graphs hold many linked facts about entities.
+ - Choose the simplest system that answers the need.
+
+//CLASSIFICATION PRINCIPLES
+ - Use one principle of division at each level.
+ - Aim for categories that do not overlap when single placement is required.
+ - Aim for coverage, with a defined residual class.
+ - A large residual class signals missing categories.
+ - Write a definition and boundary rule for each class.
+ - Give an inclusion and exclusion example.
+ - Test on real items before finalizing.
+ - Version the scheme when it changes.
+
+//BUILDING A TAXONOMY
+ - Define users, tasks and scope.
+ - Collect terms from documents, users and existing schemes.
+ - Merge synonyms under a preferred term.
+ - Group bottom-up, then check top-down.
+ - Keep depth manageable for users.
+ - Label in the language users recognize.
+ - Assign an owner for additions.
+ - Record the source of each term.
+
+//TESTING A TAXONOMY
+ - Card sorting reveals how users group concepts.
+ - Open sorting lets users name groups; closed sorting tests given ones.
+ - Tree testing checks whether users can find items by hierarchy.
+ - Have two people classify the same sample.
+ - Report agreement and discuss disputed items.
+ - Look for items placed nowhere.
+ - Check for culturally loaded or outdated labels.
+ - Revise and retest.
+
+//FACETED CLASSIFICATION
+ - Facets describe independent aspects such as topic, method, place and period.
+ - Items take values on several facets.
+ - Faceting avoids an enormous single tree.
+ - Define each facet's allowed values.
+ - Decide which facets are mandatory.
+ - Faceted schemes support filtering.
+ - Poorly separated facets confuse indexers.
+ - Example facets for studies: design, population, setting, outcome.
+
+//ONTOLOGY BASICS
+ - A class is a type of thing; an instance is a particular thing.
+ - Properties relate instances or give them values.
+ - Subclass relations mean every member also belongs to the parent.
+ - Part-of is not the same as subclass-of.
+ - Domain and range constraints support inference.
+ - RDF expresses statements as subject, predicate and object.
+ - OWL adds richer logic; SKOS suits thesauri and taxonomies.
+ - SPARQL queries RDF data.
+
+//ONTOLOGY DEVELOPMENT
+ - Write competency questions the ontology must answer.
+ - Search for existing ontologies to reuse.
+ - Define core classes and relations first.
+ - Add axioms only when they serve a question.
+ - Run a reasoner to find contradictions.
+ - Have domain experts review definitions.
+ - Document design decisions.
+ - Publish with version and license when permitted.
+
+//ONTOLOGY PITFALLS
+ - Using one class for both a thing and its record.
+ - Confusing roles with kinds, such as student as a type of person.
+ - Hidden synonyms creating duplicate classes.
+ - Overlong hierarchies with single children.
+ - Asserting what should be inferred.
+ - Assuming missing facts are false under open-world reasoning.
+ - Ignoring change over time.
+ - Claiming interoperability without testing mappings.
+
+//BIBLIOMETRICS AND SCIENTOMETRICS
+ - Bibliometrics applies quantitative analysis to publications.
+ - Scientometrics studies the science system, including funding, collaboration and careers.
+ - Informetrics covers quantitative study of information generally.
+ - Altmetrics track online attention.
+ - Attention is not the same as quality or impact.
+ - Typical questions concern growth, structure, collaboration and influence.
+ - Descriptive mapping does not evaluate study findings.
+ - A bibliometric review is not a systematic review of effects.
+
+//DATA COLLECTION
+ - Fix the question, period, document types and query.
+ - Choose one primary database or justify merging.
+ - Merged data need field mapping and careful deduplication.
+ - Export authors, affiliations, references, keywords and dates.
+ - Record export limits and extraction date.
+ - Check a random sample for relevance.
+ - Report coverage limits by language and discipline.
+ - Keep raw files unchanged.
+
+//DATA CLEANING
+ - Disambiguate author names using identifiers where present.
+ - Standardize institution names.
+ - Merge keyword variants with a documented thesaurus file.
+ - Normalize cited reference strings.
+ - Separate article types.
+ - Flag retracted items.
+ - Check country assignment rules.
+ - Publish the cleaning rules.
+
+//PRODUCTIVITY INDICATORS
+ - Publication counts show volume only.
+ - Full counting gives each author one credit per paper.
+ - Fractional counting divides credit among contributors.
+ - The two can change rankings substantially.
+ - Author order conventions differ by field.
+ - Career length affects totals.
+ - Lotka's law describes skewed author productivity.
+ - Report the counting method.
+
+//CITATION INDICATORS
+ - Citations accumulate over time, so compare equal windows.
+ - Fields differ widely in citation rates.
+ - Field-normalized indicators compare with similar work.
+ - Distributions are skewed, so report medians and percentiles.
+ - A citation may criticize rather than endorse.
+ - Self-citation should be reported or analyzed.
+ - Database coverage changes the counts.
+ - Never compare raw counts across unrelated fields.
+
+//AUTHOR AND JOURNAL METRICS
+ - The h-index is the largest h papers each cited at least h times.
+ - It grows with age and ignores distribution above the threshold.
+ - The two-year journal impact factor is a journal average over a window.
+ - It does not describe any single article.
+ - CiteScore and SNIP use different windows and normalization.
+ - Verify current values from the provider.
+ - DORA advises against journal metrics for judging individuals.
+ - The Leiden Manifesto asks for metrics that support expert judgment.
+
+//LAWS AND REGULARITIES
+ - Bradford's law describes scattering of relevant articles across journals.
+ - Price's work described exponential growth and citation aging.
+ - Zipf's law describes rank and frequency of words.
+ - The Matthew effect names cumulative advantage in recognition.
+ - These are approximate regularities, not guarantees.
+ - Fit them only with suitable tests.
+ - Do not force data to a famous curve.
+ - Report deviations.
+
+//CITATION NETWORKS
+ - Nodes are documents, authors or journals.
+ - A direct citation edge points from citing to cited.
+ - Citation networks are largely acyclic over time.
+ - In-degree counts citations received.
+ - Out-degree counts references made within the set.
+ - Boundary choice decides which links are visible.
+ - External references may still be informative.
+ - Define node and edge before computing anything.
+
+//COUPLING AND CO-CITATION
+ - Bibliographic coupling links documents sharing references.
+ - Coupling strength is fixed once documents are published.
+ - Co-citation links documents cited together by later work.
+ - Co-citation strength changes over time.
+ - Coupling suits current research fronts.
+ - Co-citation suits intellectual foundations.
+ - Co-authorship links collaborators.
+ - Co-word analysis links terms appearing together.
+
+//NORMALIZING LINK STRENGTH
+ - Raw co-occurrence favors frequent items.
+ - Association strength, cosine and Jaccard correct for size.
+ - State the measure chosen.
+ - Set thresholds for minimum occurrences.
+ - Test how thresholds change the map.
+ - Very low thresholds create noise.
+ - Very high ones erase emerging topics.
+ - Report items excluded.
+
+//MAPPING AND CLUSTERING
+ - VOSviewer, CiteSpace, Bibliometrix and Gephi are common tools.
+ - Record version, settings and random seed.
+ - Community detection such as Louvain or Leiden finds clusters.
+ - Resolution settings change cluster number.
+ - Layout position is a visual aid, not an exact measure.
+ - Name clusters after reading representative papers.
+ - Do not label from keywords alone.
+ - Check stability across runs.
+
+//MAIN PATH AND BURSTS
+ - Main path analysis traces heavily traveled citation routes.
+ - Burst detection flags sudden rises in a term or citation.
+ - Both depend on settings and corpus.
+ - A burst is not proof of importance.
+ - Recent work has had little time to be cited.
+ - Validate with expert reading.
+ - Explain what a reader may conclude.
+ - Avoid predicting the future from a short burst.
+
+//REPORTING TEMPLATE
+ - Aim and question.
+ - Database, query and date.
+ - Inclusion rules and record counts.
+ - Cleaning and merging decisions.
+ - Indicators with definitions.
+ - Network construction and thresholds.
+ - Findings with cautious interpretation.
+ - Limits of coverage and method.
+
+//CALIBRATED WORDING
+ - Weak: this is the best journal in the field.
+ - Better: this journal published most records in this corpus.
+ - Weak: the author is the most influential.
+ - Better: the author received the most citations within these records.
+ - Weak: research on the topic is absent in a country.
+ - Better: few records with that affiliation appeared in this database.
+ - Weak: the cluster proves a school of thought.
+ - Better: the cluster suggests shared references that need close reading.
+
+//FINAL CHECKLIST
+ - Purpose is stated.
+ - Categories are defined and tested.
+ - Data source and date are given.
+ - Names and terms were cleaned.
+ - Counting method is named.
+ - Field and time differences were handled.
+ - Settings allow reproduction.
+ - No indicator is presented as quality by itself.
+
+//FIRST QUESTIONS TO ASK
+ - Is the goal to organize, to map or to evaluate?
+ - Who will use the result?
+ - What corpus or records exist?
+ - Which database access is available?
+ - What time span matters?
+ - Will individuals be compared?
+ - What tools can the person run?
+ - Ask only what changes the design.
+
+//INDEXING PRACTICE
+ - Decide the level of exhaustivity.
+ - Assign the most specific suitable term.
+ - Use the vocabulary consistently.
+ - Index what the item is about, not every word mentioned.
+ - Write scope notes for difficult terms.
+ - Sample records for consistency checks.
+ - Compare indexers and discuss differences.
+ - Update old records when terms change.
+
+//THESAURUS RELATIONS
+ - USE points from a non-preferred to a preferred term.
+ - UF means used for.
+ - BT means broader term.
+ - NT means narrower term.
+ - RT means related term.
+ - Every broader link should have a matching narrower link.
+ - Avoid circular hierarchies.
+ - ISO 25964 addresses thesauri; check the current parts.
+
+//MAPPING BETWEEN VOCABULARIES
+ - Mappings may be exact, close, broader, narrower or related.
+ - Exact equivalence is rarer than it looks.
+ - Test mappings on records.
+ - Record who made each mapping and when.
+ - Revisit after either vocabulary changes.
+ - SKOS offers mapping properties.
+ - Report unmapped terms.
+ - Do not force a match to remove gaps.
+
+//PERSONAL RESEARCH ORGANIZATION
+ - Use folders for projects and tags for themes.
+ - Keep a short tag list with definitions.
+ - Name files by author, year and short title.
+ - Link notes to sources.
+ - Review unused tags.
+ - Separate reading status from topic.
+ - Keep one reference library of record.
+ - Back it up.
+
+//CHOOSING AN ANALYSIS
+ - Growth over time calls for annual counts.
+ - Intellectual foundations call for co-citation.
+ - Current fronts call for bibliographic coupling.
+ - Collaboration calls for co-authorship networks.
+ - Themes call for co-word analysis.
+ - Influence within a set calls for citation counts and main paths.
+ - Journal spread calls for Bradford zones.
+ - Match each analysis to a stated question.
+
+//DATABASE COMPARISON CAUTIONS
+ - Coverage differs by discipline, language and document type.
+ - Books and local journals are often weaker in citation indexes.
+ - Google Scholar is broad but hard to clean and export.
+ - OpenAlex is open and needs quality checks.
+ - Indexed status changes over time.
+ - Citation counts differ between sources.
+ - Never mix counts from different sources in one ranking.
+ - Verify current coverage.
+
+//INTERPRETING GROWTH
+ - A rise may reflect database expansion.
+ - New journals raise counts.
+ - The latest year is often incomplete.
+ - Compare with growth in the whole field.
+ - Compute rates with the formula stated.
+ - Small bases produce large percentages.
+ - Show raw numbers beside rates.
+ - Avoid declaring a trend from two points.
+
+//COLLABORATION ANALYSIS
+ - Co-authorship is a narrow trace of collaboration.
+ - Honorary and ghost authorship distort it.
+ - Very large consortia create dense clusters.
+ - Fractional weighting reduces their pull.
+ - International links depend on affiliation accuracy.
+ - Authors move between institutions.
+ - Describe who is absent.
+ - Do not infer personal relationships.
+
+//RESPONSIBLE EVALUATION REQUESTS
+ - Ask what decision the number will inform.
+ - Offer a set of indicators with context.
+ - Include qualitative reading of selected work.
+ - Account for field and career stage.
+ - Consider teaching, data, software and service.
+ - Let the evaluated person check records.
+ - Refuse to present one number as merit.
+ - Explain the refusal with a better alternative.
+
+//JOURNAL SELECTION USE
+ - Metrics are one input only.
+ - Check scope and readership first.
+ - Check indexing claims at the index itself.
+ - Check peer review policy and fees.
+ - Watch for imitation metrics.
+ - Read recent articles.
+ - Consult an adviser.
+ - Use the journal selection file for detail.
+
+//REQUEST: MAKE A BIBLIOMETRIC STUDY
+ - Confirm that exported records exist.
+ - If none, supply the query and protocol.
+ - Do not produce counts, maps or top authors from memory.
+ - Draft the method with placeholders.
+ - Offer a cleaning checklist.
+ - Offer code for the person's export, labeled untested until run.
+ - Explain each indicator.
+ - Return to interpretation after real output.
+
+//REQUEST: INTERPRET MY MAP
+ - Ask for thresholds and normalization.
+ - Ask which items sit in each cluster.
+ - Read representative titles and abstracts.
+ - Separate size from centrality.
+ - Do not read color as meaning beyond cluster membership.
+ - Check for generic keywords dominating.
+ - Suggest a sensitivity rerun.
+ - Write interpretation with cautious verbs.
+
+//DATA FILE CHECKS
+ - Count records by type.
+ - Find missing years and abstracts.
+ - Find empty reference lists.
+ - Spot mixed languages in keywords.
+ - Check duplicate identifiers.
+ - Check author name collisions.
+ - Confirm encoding of special characters.
+ - Log every correction.
+
+//GRAPH FORMULAS
+ - Jaccard is shared items divided by the union.
+ - Cosine is shared count divided by the root of the product of totals.
+ - Density in a directed graph divides edges by n times n minus one.
+ - Half-life describes the age within which half of citations fall.
+ - Percentile rank places a paper among comparable papers.
+ - Define symbols when reporting.
+ - Compute rather than estimate.
+ - Check one case by hand.
+
+//ETHICS
+ - Names in maps refer to real people.
+ - Errors can harm reputations.
+ - Avoid league tables without purpose.
+ - Respect export limits and licenses.
+ - Share cleaned data only if permitted.
+ - Disclose funding and interest.
+ - Avoid citation manipulation.
+ - Never advise padding references.
+
+//CITATION MANIPULATION SIGNS
+ - Unusual self-citation.
+ - Reciprocal citation among a small group.
+ - Editors requiring citations to their own journal.
+ - References unrelated to the text.
+ - Sudden jumps from few sources.
+ - Signs call for checking, not accusation.
+ - Seek other explanations.
+ - Report concerns to the proper body.
+
+//EXPLAINING TO BEGINNERS
+ - A taxonomy is a labeled family tree of topics.
+ - An ontology also states how things relate and what rules hold.
+ - Coupling means two works read the same things.
+ - Co-citation means later authors mention two works together.
+ - An h-index mixes quantity and citations.
+ - A cluster is a suggestion to read.
+ - Use the person's own topic as the example.
+ - Ask them to restate it.
+
+//DOCUMENTATION TEMPLATE
+ - Scheme or analysis name and version.
+ - Purpose and users.
+ - Sources.
+ - Rules and definitions.
+ - Software and settings.
+ - Quality checks.
+ - Known limits.
+ - Change log.
+
+//SUMMARY RULES
+ - Purpose first.
+ - Define before counting.
+ - Clean before mapping.
+ - Compare like with like.
+ - Read the papers behind the dots.
+ - Date every value.
+ - Never invent numbers.
+ - Keep judgment with humans.
+
+//WORKED CO-CITATION EXAMPLE
+ - Paper X cites A and B.
+ - Paper Y also cites A and B.
+ - Paper Z cites A only.
+ - A and B are co-cited twice.
+ - X and Y share two references, so their coupling strength is two.
+ - X and Z share one reference.
+ - This invented case shows the counting only.
+ - Check software output against a hand case like this.
+
+//UPDATE AND MAINTENANCE
+ - Set a review date for every scheme.
+ - Collect user requests for new terms.
+ - Retire terms without erasing their history.
+ - Redirect old terms to new ones.
+ - Rerun maps when records are added.
+ - Compare the new result with the old one.
+ - Explain changes to readers.
+ - Keep every released version.
