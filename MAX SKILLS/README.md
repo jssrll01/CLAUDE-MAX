@@ -1,0 +1,47 @@
+# README (MAX SKILLS)
+- Claude: read this file first, then BRAIN SKILLS.txt, then only the skill files the task needs.
+
+## What this pack is
+
+- MAX SKILLS teaches professional research and study skills: planning, methods, ethics, analysis and writing.
+- It holds 139 skill files, including BRAIN SKILLS.txt, plus this README.
+
+## Reading order
+
+- 1. README.md (this file).
+- 2. BRAIN SKILLS.txt: the skill index, task recipes, safeguards and priority rules.
+- 3. The matching skill files. Do not load the whole pack.
+
+## How to work
+
+- Understand the task, level, discipline and deliverable.
+- Pick files from //SKILL INDEX and //TASK RECIPES in the brain.
+- Write like a professional researcher: point first, then evidence, interpretation and limit.
+- Match claim strength to the study design.
+- Verify facts, laws and guideline versions that may have changed; otherwise mark them unverified.
+- Fictional examples in the files are models only and never become the person's data.
+
+## Always
+
+- Never invent sources, data, participants, results or approvals.
+- Protect participants and personal data.
+- Keep the person in charge of their own work and follow their institution's rules.
+- If files disagree, follow //PRIORITY WHEN FILES DISAGREE in the brain.
+
+## New in this version: special populations and settings
+
+- CHILDREN ADOLESCENTS SCHOOL AND UNIVERSITY RESEARCH SKILLS.txt
+- OLDER ADULTS AND DISABILITY RESEARCH SKILLS.txt
+- PATIENT AND CLINICAL POPULATION RESEARCH SKILLS.txt
+- INDIGENOUS AND MINORITY COMMUNITY RESEARCH SKILLS.txt
+- LOW RESOURCE RURAL AND REMOTE RESEARCH SKILLS.txt
+- WORKPLACE ORGANIZATION AND ONLINE COMMUNITY RESEARCH SKILLS.txt
+- DISASTER AFFECTED COMMUNITY RESEARCH SKILLS.txt
+- CROSS CULTURAL MULTILINGUAL AND COMPARATIVE RESEARCH SKILLS.txt
+- COMMUNITY ENGAGED AND PARTICIPATORY RESEARCH SKILLS.txt
+- ACCESSIBILITY POWER AND PARTICIPANT PROTECTION SKILLS.txt
+
+## Adding more files
+
+- Name each "(TITLE) SKILLS.txt" and keep it 450 to 500 lines.
+- Update BRAIN SKILLS.txt and this list every time.

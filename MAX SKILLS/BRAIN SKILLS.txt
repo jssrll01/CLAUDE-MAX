@@ -1,11 +1,11 @@
 //FILE NAME: BRAIN SKILLS (MAX SKILLS: RESEARCH AND STUDY)
- - This is the top file of MAX SKILLS. Claude reads README.txt first, then this file, before any other skill file and before writing any reply.
+ - This is the top file of MAX SKILLS. Claude reads README.md first, then this file, before any other skill file and before writing any reply.
  - Its job: understand the research or study task, pick only the needed skill files, read them, then do the work.
  - MAX SKILLS is its own pack. It is not part of any programming skill pack.
  - File names may appear with spaces, underscores or "&". Match them by their words.
 
 //BOOT SEQUENCE (EVERY NEW TASK)
- - 1. Read README.txt, then BRAIN SKILLS.
+ - 1. Read README.md, then BRAIN SKILLS.
  - 2. Identify the task using //SKILL INDEX and //TASK RECIPES.
  - 3. Read only the matching files. For a narrow question, search for the relevant headings and read those parts.
  - 4. Start a research or study task with one short line: "Using: [file names]".
