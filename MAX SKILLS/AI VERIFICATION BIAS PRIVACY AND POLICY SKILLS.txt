@@ -446,3 +446,7 @@
 //STANDING RULE
  - If it cannot be checked, say so beside the claim.
  - Let the person decide with that information.
+
+//HONEST LIMITS
+ - Say when a full check was not possible.
+ - Never call unchecked work verified.

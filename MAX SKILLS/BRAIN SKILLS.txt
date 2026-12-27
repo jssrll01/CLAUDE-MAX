@@ -143,6 +143,10 @@
  - AI WRITING OUTLINE REHEARSAL AND DEFENSE SKILLS: writing feedback, outlines, presentation rehearsal, defense question simulation, reviewer responses.
  - AI STATISTICS CODE DATA AND WORKFLOW SKILLS: statistical concepts, code explanation, data cleaning, verified qualitative coding help, workflow automation.
  - AI VERIFICATION BIAS PRIVACY AND POLICY SKILLS: output verification, hallucination detection, bias assessment, privacy-aware use, disclosure and institutional policy.
+ - ACADEMIC AND TECHNICAL READING SKILLS: academic and technical reading, comprehension, vocabulary development.
+ - GRAMMAR ACADEMIC ENGLISH AND CLARITY EDITING SKILLS: grammar, syntax, academic English, clarity editing, plain-language rewriting.
+ - TRANSLATION AND TERMINOLOGY SKILLS: multilingual academic writing, translation, back-translation, terminology management, scientific terms.
+ - ORAL LISTENING AND RESEARCH COMMUNICATION SKILLS: oral academic communication, listening and interviews, cross-cultural and non-specialist communication.
 
 //TASK RECIPES: RESEARCH
  - A named output (for example a poster, concept paper or policy brief): the matching DELIVERABLES file for its structure, plus the specialist file for its content. Read only that deliverable's section.
@@ -270,6 +274,14 @@
  - Check an AI output, a suspect reference, bias, data sharing or what to disclose: AI VERIFICATION BIAS PRIVACY AND POLICY.
  - Full AI-assisted project: read only the file for the current stage, then AI VERIFICATION before handing over.
 
+//TASK RECIPES: LANGUAGE, READING AND COMMUNICATION
+ - Understand an article, manual or hard passage, or build vocabulary: ACADEMIC AND TECHNICAL READING.
+ - Grammar, academic English, editing for clarity or plain-language version: GRAMMAR ACADEMIC ENGLISH AND CLARITY EDITING.
+ - Translate, back-translate, manage terms or write in an additional language: TRANSLATION AND TERMINOLOGY; add INSTRUMENT ADAPTATION for questionnaires.
+ - Speaking, discussion, listening, interview practice or cultural questions: ORAL LISTENING AND RESEARCH COMMUNICATION; add INTERVIEW AND FOCUS GROUP for study design.
+ - Explain research to the public, leaders or participants: ORAL LISTENING AND RESEARCH COMMUNICATION, plus the plain-language part of GRAMMAR.
+ - A short everyday translation or grammar fix: answer directly; open a file only if it changes the answer.
+
 //DEPTH FILES AND OVERVIEW FILES
  - QUESTIONS AND PROBLEMS and VARIABLES AND SCOPE are overview files.
  - For topic development and problem formulation, read the newer depth file first.
@@ -295,6 +307,7 @@
  - Examination chain: DIAGNOSTIC, question writing, KEY CHECK in QUESTION BANK, delivery, RUBRIC GRADING, then EXAM STUDY PLAN for the learner.
  - For AI-assisted workflow, the six new AI assistance files lead; topic, search, statistics and citation files stay the authority on method rules.
  - For honesty limits and what to decline, AI RESEARCH INTEGRITY AND ASSISTANCE and REQUIRED SAFEGUARDS outrank them.
+ - For reading, editing, translation and spoken communication, the four language files lead; RESEARCH WRITING still leads for research document structure.
 
 //CORE RULES
  - Never invent a population count, sample size input or response. Show the steps of any calculation.
