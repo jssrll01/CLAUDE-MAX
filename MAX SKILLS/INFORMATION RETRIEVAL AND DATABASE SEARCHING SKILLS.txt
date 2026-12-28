@@ -1,0 +1,465 @@
+//FILE NAME: INFORMATION RETRIEVAL AND DATABASE SEARCHING SKILLS
+ - Covers information retrieval, search engine literacy and database searching.
+ - Goal: find evidence systematically, know what the search could miss, and report it so others can repeat it.
+ - For review search planning, LITERATURE SEARCH STRATEGY SKILLS leads; this file explains how retrieval works.
+
+//WHEN TO USE
+ - A person cannot find sources or gets too many.
+ - A search must be documented or audited.
+ - A study evaluates a search or recommender system.
+ - A claim rests on "I searched and found nothing".
+ - A learner asks how search engines or databases work.
+
+//CORE STANCE
+ - A search result is a sample shaped by the system, not the literature itself.
+ - Ranking is not a judgment of truth or quality.
+ - Absence of results is not evidence of absence.
+ - Record what was run, where and when.
+ - Choose the tool from the information need.
+
+//PROFESSIONAL ROUTINE
+ - State the need as an answerable question.
+ - List concepts, then terms for each concept.
+ - Pick sources that index the field.
+ - Run, inspect, revise and log.
+ - Stop by a stated rule and report it.
+
+//TYPES OF NEED
+ - Known item: one particular work.
+ - Fact: one verifiable value or event.
+ - Exploratory: learn the shape of a topic.
+ - Exhaustive: find all eligible studies.
+ - Current awareness: follow new items.
+
+//QUESTION FRAMEWORKS
+ - PICO: population, intervention, comparison, outcome.
+ - PEO: population, exposure, outcome.
+ - PCC: population, concept, context, common in scoping reviews.
+ - SPIDER: often used for qualitative questions.
+ - A framework is an aid; do not force a poor fit.
+
+//THE RETRIEVAL PIPELINE
+ - Collection: what has been gathered.
+ - Indexing: how text becomes searchable terms.
+ - Query processing: how input is interpreted.
+ - Matching and ranking: what is returned and in what order.
+ - Presentation: what the reader actually notices.
+
+//TOKENIZATION AND NORMALIZATION
+ - Text is split into tokens before indexing.
+ - Case folding and accent handling affect matches.
+ - Stemming cuts words to a stem and can overmatch.
+ - Lemmatization maps words to dictionary forms.
+ - Languages without spaces need word segmentation.
+
+//INVERTED INDEX
+ - It maps each term to the documents that contain it.
+ - It makes large searches fast.
+ - Positions allow phrase and proximity search.
+ - Fields allow title or author limits.
+ - What is not indexed cannot be retrieved.
+
+//BOOLEAN MODEL
+ - AND narrows, OR broadens, NOT excludes.
+ - NOT can remove relevant records that mention both.
+ - Use parentheses to fix the order of operations.
+ - Exact and repeatable, with no ranking of its own.
+ - It remains the base of systematic searching.
+
+//VECTOR SPACE MODEL
+ - Documents and queries become weighted term vectors.
+ - Similarity is often the cosine of the angle.
+ - Partial matches can rank highly.
+ - Term independence is a simplification.
+
+//TERM WEIGHTING
+ - Term frequency raises weight for repeated terms.
+ - Inverse document frequency raises rare terms.
+ - TF-IDF combines both ideas.
+ - BM25 adds saturation and length normalization.
+ - BM25 is a strong standard baseline.
+
+//SEMANTIC RETRIEVAL
+ - Embeddings place similar meanings near each other.
+ - It can find synonyms the user did not type.
+ - It can also return plausible but off-target items.
+ - Results may change when the model changes.
+ - Hybrid search combines lexical and dense scores.
+
+//RANKING SIGNALS
+ - Text match, link structure and freshness.
+ - Location, language and device settings.
+ - Past behavior may personalize results.
+ - Commercial placement may appear beside organic results.
+ - The exact weights of web engines are not public.
+
+//PRECISION AND RECALL
+ - Precision: share of retrieved items that are relevant.
+ - Recall: share of relevant items that were retrieved.
+ - Raising one often lowers the other.
+ - F1 is their harmonic mean.
+ - Reviews favor recall; quick answers favor precision.
+
+//WORKED PRECISION AND RECALL
+ - A search returns 200 records, 30 relevant.
+ - Suppose 50 relevant records exist in the database.
+ - Precision is 30 of 200, or 15 percent.
+ - Recall is 30 of 50, or 60 percent.
+ - The total relevant count is usually only estimated.
+
+//RANKED EVALUATION
+ - Precision at k judges the first k results.
+ - Average precision rewards early relevant items.
+ - nDCG handles graded relevance and position.
+ - Mean reciprocal rank suits one-answer tasks.
+ - Report which metric and cutoff, and why.
+
+//TEST COLLECTIONS
+ - Documents, topics and relevance judgments.
+ - Pooling judges the top items from several systems.
+ - Unjudged items bias comparisons with new methods.
+ - Assessors disagree; report agreement.
+
+//RELEVANCE
+ - Topical relevance is about subject.
+ - Cognitive relevance is about what the reader still needs.
+ - Situational relevance is about the task.
+ - Relevance is not quality, truth or credibility.
+
+//SEARCH ENGINE LITERACY
+ - Know that engines index only part of the web.
+ - The deep web includes databases behind forms or logins.
+ - Snippets can cut away qualifications.
+ - Result counts are rough estimates.
+ - Do not treat result counts as prevalence data.
+
+//AI ANSWERS IN SEARCH
+ - Generated summaries can be wrong or misattribute.
+ - Open the cited page and confirm the claim.
+ - Trace numbers to the original producer.
+ - Never cite the summary as the study.
+
+//FILTER AND FRAMING EFFECTS
+ - Query wording steers results.
+ - Compare neutral wording with loaded wording.
+ - Search for the opposite claim on purpose.
+ - Note personalization when results differ between people.
+
+//LATERAL READING
+ - Leave the page to check who is behind it.
+ - Look for independent coverage of the source.
+ - Find the funder and purpose.
+ - A polished design proves nothing.
+
+//CHOOSING DATABASES
+ - Subject databases add depth and controlled terms.
+ - Multidisciplinary indexes add breadth.
+ - Preprint servers add speed without peer review.
+ - Registries show planned and unpublished studies.
+ - Regional indexes reduce language and location gaps.
+
+//EXAMPLES OF SOURCES
+ - Health: MEDLINE via PubMed, Embase, CINAHL.
+ - Education and psychology: ERIC and APA PsycInfo.
+ - Engineering and computing: IEEE Xplore, ACM Digital Library.
+ - Broad indexes: Scopus and Web of Science.
+ - Check current coverage and access before relying on any.
+
+//CONCEPT TABLE
+ - Give each concept one column.
+ - Add synonyms, spellings and abbreviations.
+ - Include older and regional terms.
+ - Join within a column with OR.
+ - Join columns with AND.
+
+//CONTROLLED VOCABULARY
+ - MeSH and Emtree are thesauri with hierarchies.
+ - Exploding a term includes narrower terms.
+ - Recent records may not yet be indexed.
+ - Combine subject headings with free-text words.
+ - Headings differ between databases, so translate them.
+
+//FIELD SEARCHING
+ - Title and abstract fields raise precision.
+ - Full-text search raises recall and noise.
+ - Author names need variants.
+ - Affiliation fields are inconsistent.
+
+//TRUNCATION AND WILDCARDS
+ - Truncation catches word endings.
+ - Wildcards catch spelling variants.
+ - Symbols differ by platform.
+ - Short stems retrieve unrelated words.
+ - Read the platform help before using them.
+
+//PHRASE AND PROXIMITY
+ - Quotation marks often force a phrase.
+ - Proximity operators allow words within a set distance.
+ - Syntax differs by platform.
+ - A strict phrase can miss natural wording.
+
+//LIMITS AND FILTERS
+ - Date, language and type limits must be justified.
+ - An English-only limit can bias findings.
+ - Automatic age or design filters depend on indexing.
+ - Validated search filters beat improvised ones.
+
+//WORKED STRING
+ - Concept one: (teenager* OR adolescen*).
+ - Concept two: ("sleep quality" OR insomnia).
+ - Concept three: ("phone use" OR "screen time").
+ - Join the three with AND.
+ - This is generic syntax; adapt it to each platform.
+
+//TESTING A STRATEGY
+ - Collect a few known relevant articles first.
+ - Check that the search retrieves them.
+ - If one is missed, find out which term failed.
+ - Ask a librarian or peer to review the string.
+ - PRESS is a guideline for peer review of search strategies.
+
+//CITATION CHASING
+ - Backward chasing reads the reference list.
+ - Forward chasing finds later citing works.
+ - It finds work that uses different words.
+ - It inherits the citation habits of the field.
+
+//GREY LITERATURE
+ - Theses, reports, policy papers and conference items.
+ - Search organization sites and repositories.
+ - Appraise each, since review varies.
+ - Save copies with access dates.
+
+//MANAGING RESULTS
+ - Export with full fields.
+ - Remove duplicates and record the count.
+ - Keep the original export untouched.
+ - Use a reference manager, then verify its metadata.
+
+//SEARCH LOG FIELDS
+ - Database and platform.
+ - Exact string as run.
+ - Date of search.
+ - Limits applied.
+ - Number of records returned.
+
+//REPORTING
+ - PRISMA-S guides reporting of review searches.
+ - Give full strategies in an appendix.
+ - State deduplication method.
+ - State update searches and dates.
+ - Never report a search that was not run.
+
+//STOPPING RULES
+ - Systematic: run the whole preplanned strategy.
+ - Exploratory: stop when new items add no new ideas.
+ - Time-limited: state the limit as a limitation.
+ - Never stop because early results agree with a view.
+
+//TROUBLESHOOTING TOO MANY
+ - Add a concept only if it is essential.
+ - Move to title, abstract or heading fields.
+ - Use more specific terms.
+ - Check for an OR that should be inside brackets.
+
+//TROUBLESHOOTING TOO FEW
+ - Remove the weakest concept.
+ - Add synonyms and broader headings.
+ - Drop restrictive limits.
+ - Check spelling and syntax.
+ - Try another database.
+
+//EVALUATING A SEARCH SYSTEM STUDY
+ - Define users, tasks and collection.
+ - Use a fair baseline.
+ - Tune all systems with equal care.
+ - Test differences across topics, with intervals.
+ - Report failures by query type.
+
+//COMMON ERRORS
+ - Using one database for an exhaustive claim.
+ - Pasting a whole sentence into a database.
+ - Copying syntax between platforms unchanged.
+ - Citing from an abstract as if the article was read.
+ - Reporting keywords instead of the full strategy.
+
+//PROFESSIONAL WRITING
+ - Name databases, dates and limits plainly.
+ - Write "no eligible study was located in these sources".
+ - Avoid "there are no studies".
+ - State what was not searched.
+ - Separate the search method from the findings.
+
+//WEAK AND STRONG
+ - Weak: "I searched online for related studies."
+ - Strong: names three databases, dates, strings and limits.
+ - Weak: "Results prove the topic is new."
+ - Strong: "The searches located no study of this group."
+
+//MODEL SENTENCE
+ - "Searches were run in [databases] on [date]."
+ - "Full strategies appear in [appendix]."
+ - "[n] records remained after deduplication."
+ - Placeholders are filled only from real logs.
+
+//HONESTY LIMITS
+ - Claude cannot search a paywalled database without access.
+ - Say which searches were actually run.
+ - Never invent record counts.
+ - Mark unverified references clearly.
+
+//TEACHING MOVES
+ - Have the learner build the concept table.
+ - Run a narrow and a broad string and compare.
+ - Ask why one relevant item was missed.
+ - Let the learner choose the stopping rule and defend it.
+
+//FINAL CHECK
+ - The question and concepts are stated.
+ - Sources fit the field.
+ - Strings are logged exactly.
+ - Limits are justified.
+ - Claims about gaps match what was searched.
+
+//QUERY LOG ANALYSIS
+ - Logs show what people typed and clicked.
+ - Clicks are biased by position.
+ - A click is not proof of relevance.
+ - Logs are personal data and can identify people.
+ - Report aggregation and filtering rules.
+
+//CLICK BIAS
+ - Top results get seen more.
+ - Users trust the engine's order.
+ - Interleaving compares two rankers more fairly than raw clicks.
+ - Randomization tests carry user impact and need review.
+
+//RELEVANCE FEEDBACK
+ - The user marks useful items and the query adapts.
+ - Pseudo feedback assumes top items are relevant.
+ - That assumption can drift the topic.
+ - Inspect added terms before using them.
+
+//QUERY EXPANSION
+ - Add synonyms from a thesaurus or from results.
+ - It helps recall.
+ - Ambiguous words can pull in other fields.
+ - Test each added term by what it brings.
+
+//MULTILINGUAL RETRIEVAL
+ - Search in the languages the evidence is written in.
+ - Ask a speaker to check terms.
+ - Machine translation can miss technical usage.
+ - State languages searched and languages screened.
+
+//NAME SEARCHING
+ - Try initials, full names and former names.
+ - Transliteration creates several spellings.
+ - Use identifiers when available.
+ - Confirm affiliation and topic before merging records.
+
+//NUMERICAL AND DATA SEARCHING
+ - Search data repositories as well as articles.
+ - Look for the data producer first.
+ - Read the variable definitions.
+ - Check the release version and date.
+
+//FINDING STANDARDS AND LAW
+ - Use the issuing body's official site.
+ - Check whether a newer version replaced it.
+ - Jurisdiction matters.
+ - Quote version numbers exactly.
+
+//PREDATORY AND LOW QUALITY HITS
+ - Search engines mix strong and weak venues.
+ - Check peer review claims and publisher identity.
+ - Indexing in a list is one signal, not proof.
+ - Appraise the article itself.
+
+//RETRACTION CHECKS
+ - Check key sources for retraction or correction.
+ - Publisher pages and Retraction Watch data help.
+ - Copies elsewhere may lack the notice.
+ - Recheck before submission.
+
+//ACCESS ROUTES
+ - Use library subscriptions and interlibrary loan.
+ - Look for legal open versions in repositories.
+ - Email the author.
+ - Do not use routes that breach license or law.
+
+//VERSIONS OF A WORK
+ - Preprint, accepted manuscript and version of record can differ.
+ - Cite the version actually read.
+ - Check for changed results.
+ - Link related records.
+
+//ALERTS AND UPDATING
+ - Save the strategy and set alerts.
+ - Rerun before submission.
+ - Screen new items by the same criteria.
+ - Report the update date.
+
+//SCREENING HANDOFF
+ - Retrieval ends where eligibility begins.
+ - Keep counts for each stage.
+ - A flow diagram shows losses.
+ - Read SOURCE SCREENING AND ORGANIZATION SKILLS next.
+
+//WORKED DEDUPLICATION COUNT
+ - Database A gives 420 records.
+ - Database B gives 310 records.
+ - The total is 730.
+ - If 160 are duplicates, 570 remain.
+ - Check the arithmetic in every flow report.
+
+//AUDITING SEARCH RESULTS
+ - Choose queries by a stated rule.
+ - Capture results with time and location.
+ - Use clean profiles to limit personalization.
+ - Code result types with a codebook.
+ - Repeat over several days.
+
+//CONFIRMATION SEARCHING
+ - People search for what they expect.
+ - Write the evidence that would change your view.
+ - Search for that evidence.
+ - Report what was found against the claim.
+
+//SCENARIO STUDENT WITH NO RESULTS
+ - Ask for the topic and current string.
+ - Separate place, group and concept.
+ - Search the concept without the narrow place first.
+ - Then describe the local gap honestly.
+ - Do not invent local studies.
+
+//SCENARIO REQUEST FOR TEN REFERENCES
+ - Search if a tool exists.
+ - Return only works that were located.
+ - State what was read for each.
+ - If fewer than ten fit, say so.
+
+//SCENARIO CONTRADICTORY WEB CLAIMS
+ - Find the primary source of each.
+ - Compare dates and definitions.
+ - Note who measured and how.
+ - Report the disagreement if it remains.
+
+//READING RESULT LISTS
+ - Scan titles for new terms.
+ - Open abstracts before judging.
+ - Note authors who recur.
+ - Add useful terms to the concept table.
+
+//SEARCH QUALITY RUBRIC
+ - Coverage of concepts.
+ - Coverage of sources.
+ - Correct syntax.
+ - Complete log.
+ - Honest statement of limits.
+
+//CURRENCY
+ - State the last search date.
+ - Fast fields go stale within months.
+ - Older work may still be central.
+ - Do not filter by recency without reason.

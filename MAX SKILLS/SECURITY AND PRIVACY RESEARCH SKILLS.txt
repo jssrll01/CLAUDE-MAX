@@ -1,0 +1,457 @@
+//FILE NAME: SECURITY AND PRIVACY RESEARCH SKILLS
+ - Covers security research and privacy research as defensive, authorized study.
+ - Goal: study protection of systems and people with permission, minimal harm and honest reporting.
+ - Project data handling rules live in RESEARCH PRIVACY AND DATA PROTECTION SKILLS; this file covers security and privacy as research topics.
+
+//WHEN TO USE
+ - A study assesses security or privacy of a system.
+ - A survey studies security behavior.
+ - A capstone needs a threat model.
+ - A privacy impact assessment is needed.
+ - Data release or anonymization is evaluated.
+
+//CORE STANCE
+ - Authorization comes first, in writing.
+ - Protect people and systems over publication.
+ - Use test environments where possible.
+ - Collect the minimum.
+ - Never claim something is secure in absolute terms.
+
+//BOUNDARIES
+ - Claude helps with defense, assessment design and reporting.
+ - It does not write malware or working exploits.
+ - It does not help access systems or data without permission.
+ - Public source does not mean permission to attack.
+
+//SECURITY PROPERTIES
+ - Confidentiality.
+ - Integrity.
+ - Availability.
+ - Also authentication, authorization and accountability.
+
+//RISK TERMS
+ - Asset: what has value.
+ - Threat: what could cause harm.
+ - Vulnerability: a weakness.
+ - Risk: likelihood and impact together.
+ - Control: a safeguard.
+
+//THREAT MODELING
+ - Draw data flows.
+ - Mark trust boundaries.
+ - List threats per part.
+ - Choose controls.
+ - Record accepted risks.
+
+//STRIDE
+ - Spoofing and tampering.
+ - Repudiation and information disclosure.
+ - Denial of service and elevation of privilege.
+ - It is a checklist, not a proof of completeness.
+
+//ADVERSARY ASSUMPTIONS
+ - State capability, access and aim.
+ - Results hold only under them.
+ - Avoid an all-powerful or trivial adversary without reason.
+
+//RISK RATING
+ - Define scales first.
+ - Use evidence for likelihood.
+ - Ordinal scores should not be treated as precise numbers.
+
+//STANDARDS AND FRAMEWORKS
+ - NIST Cybersecurity Framework 2.0.
+ - ISO IEC 27001 for management systems.
+ - OWASP guidance for web applications.
+ - CVE identifiers and CVSS severity scores.
+ - Check current versions.
+
+//CVSS CAUTION
+ - It scores severity, not your organization's risk.
+ - Context changes priority.
+ - Cite version and vector.
+
+//AUTHORIZATION DOCUMENT
+ - Owner's written approval.
+ - Scope and exclusions.
+ - Dates and methods.
+ - Contacts and stop rules.
+ - Data handling.
+
+//ASSESSMENT TYPES
+ - Configuration review.
+ - Vulnerability assessment.
+ - Penetration test by qualified, authorized testers.
+ - Code review.
+ - Policy and process audit.
+
+//LAB DESIGN
+ - Isolated virtual machines.
+ - No route to real networks for risky work.
+ - Snapshots.
+ - Intentionally vulnerable training systems.
+
+//SECURITY CONTROLS TO STUDY
+ - Multi-factor authentication.
+ - Least privilege.
+ - Patching.
+ - Backups with restore tests.
+ - Logging.
+
+//CRYPTOGRAPHY CAUTIONS
+ - Use vetted libraries.
+ - Do not design your own algorithms.
+ - Encryption at rest and in transit address different risks.
+ - Key management decides real safety.
+
+//PASSWORD STORAGE
+ - Never store plain text.
+ - Use a slow salted password hashing method.
+ - Follow current authoritative guidance.
+
+//HUMAN FACTORS
+ - Security depends on usable design.
+ - Study why people bypass controls.
+ - Avoid blaming users.
+
+//PHISHING STUDIES
+ - Need organizational authorization and ethics review.
+ - Do not collect real passwords.
+ - Debrief.
+ - Do not shame individuals.
+ - Report at group level.
+
+//SECURITY SURVEYS
+ - Self-reported behavior differs from actual behavior.
+ - Avoid leading "correct answer" items.
+ - Protect admissions of rule breaking.
+
+//INCIDENT DATA
+ - Reported incidents are a fraction of all.
+ - Definitions differ.
+ - Vendor statistics may serve marketing.
+ - Check method.
+
+//EVALUATING A DETECTOR
+ - Report true and false positive rates.
+ - Base rates matter greatly.
+ - Old datasets may not reflect current attacks.
+
+//WORKED FALSE ALARMS
+ - 1,000,000 events, 100 malicious.
+ - Detection 99 percent finds 99.
+ - A 1 percent false positive rate flags about 9,999 benign.
+ - Precision is about 1 percent.
+
+//PRIVACY DEFINED
+ - It concerns appropriate collection, use and flow of information.
+ - It is wider than secrecy.
+ - Context sets expectations.
+
+//PERSONAL DATA
+ - Information relating to an identifiable person.
+ - Identification can be indirect.
+ - Legal definitions vary by jurisdiction.
+
+//PRIVACY PRINCIPLES
+ - Lawful and fair basis.
+ - Purpose limitation.
+ - Minimization.
+ - Accuracy.
+ - Storage limits, security and accountability.
+
+//PRIVACY BY DESIGN
+ - Build protection in from the start.
+ - Choose protective defaults.
+ - Review at each change.
+
+//PRIVACY IMPACT ASSESSMENT
+ - Describe processing.
+ - Check necessity.
+ - Identify risks to people.
+ - Plan measures.
+ - Record sign-off.
+
+//DATA FLOW MAP
+ - Source.
+ - Storage.
+ - Access.
+ - Sharing.
+ - Deletion.
+
+//PSEUDONYMIZATION
+ - Replace identifiers with codes.
+ - A key can reverse it.
+ - The data usually remain personal data.
+
+//ANONYMIZATION
+ - It aims to make identification not reasonably likely.
+ - It is hard to guarantee.
+ - Outside data can re-identify.
+ - Reassess over time.
+
+//QUASI IDENTIFIERS
+ - Birth date, place and sex together can single people out.
+ - Rare traits identify.
+ - Free text leaks identity.
+
+//K ANONYMITY
+ - Each record matches at least k-1 others on quasi-identifiers.
+ - It does not stop disclosure when the group shares a sensitive value.
+ - l-diversity and t-closeness address parts of this.
+
+//DIFFERENTIAL PRIVACY
+ - Adds calibrated noise to limit what one record changes.
+ - Epsilon sets the trade between privacy and accuracy.
+ - Repeated queries spend budget.
+ - Smaller epsilon means stronger protection.
+
+//SYNTHETIC DATA
+ - Generated to resemble real data.
+ - It can still leak.
+ - It can lose relationships.
+ - Test both.
+
+//OTHER PROTECTIONS
+ - Access controlled enclaves.
+ - Aggregation with minimum cell size.
+ - Secure computation methods.
+ - Data use agreements.
+
+//RE IDENTIFICATION STUDIES
+ - High risk.
+ - Need approval.
+ - Do not publish identities.
+ - Report to the data holder.
+
+//PRIVACY POLICY ANALYSIS
+ - A policy states claims, not practice.
+ - Code the content.
+ - Test behavior only with permission.
+
+//CONSENT DESIGN
+ - Plain language.
+ - Specific choices.
+ - Easy withdrawal.
+ - Study whether people understood.
+
+//APP AND DEVICE PRIVACY
+ - Observe your own test accounts.
+ - Permissions requested differ from data sent.
+ - Respect law and terms.
+
+//ETHICS FRAMEWORK
+ - The Menlo Report applies respect, beneficence, justice and respect for law to information technology research.
+ - Consider people not directly studied.
+
+//LEAKED DATA
+ - Availability does not make use ethical.
+ - Seek review before touching it.
+ - Do not spread it.
+
+//VULNERABILITY DISCLOSURE
+ - Report privately to the owner or a coordinator.
+ - Allow time to fix.
+ - Follow program rules.
+ - Publish without details that enable harm.
+
+//INCIDENT DURING RESEARCH
+ - Stop.
+ - Contain.
+ - Notify the owner and ethics office.
+ - Follow legal duties.
+
+//EVIDENCE HANDLING
+ - Record time and source.
+ - Hash files.
+ - Limit access.
+ - Do not alter originals.
+
+//REPORT STRUCTURE
+ - Authorization and scope.
+ - Method.
+ - Findings with severity.
+ - Fixes.
+ - Limits and untested areas.
+
+//FINDING FORMAT
+ - Weakness.
+ - Affected part.
+ - Evidence with sensitive values removed.
+ - Impact.
+ - Remedy.
+
+//PROFESSIONAL WRITING
+ - Say "no issue found in the tests run".
+ - Separate confirmed from possible.
+ - Avoid alarmist words.
+
+//WEAK AND STRONG
+ - Weak: "The system is 100 percent secure."
+ - Strong: "The listed controls passed the listed checks on this date."
+ - Weak: "Data are anonymous because names were removed."
+ - Strong: names remaining risks and measures.
+
+//MODEL SENTENCE
+ - "Testing was authorized by [role] on [date]."
+ - "Out of scope: [items]."
+ - Never invent authorization.
+
+//SCENARIO TEST MY SCHOOL WEBSITE
+ - Ask for written permission.
+ - Without it, offer a checklist and a lab exercise.
+
+//SCENARIO CAPSTONE SECURITY
+ - Threat model the own system.
+ - Review authentication and storage.
+ - Test on the own copy.
+
+//SCENARIO RELEASE A DATASET
+ - List quasi-identifiers.
+ - Check small groups.
+ - Consider controlled access.
+
+//SCENARIO FOUND A FLAW
+ - Do not explore further.
+ - Notify privately.
+ - Keep minimal notes.
+
+//TEACHING MOVES
+ - Draw a data flow.
+ - Find quasi-identifiers in a made-up table.
+ - Compute the false alarm example.
+ - Rewrite an absolute claim.
+
+//FINAL CHECK
+ - Permission exists.
+ - Scope was respected.
+ - People are protected.
+ - No harmful detail is released.
+ - Limits are stated.
+
+//SUPPLY CHAIN
+ - Libraries and services add risk.
+ - Keep an inventory.
+ - Update with testing.
+
+//LOG PRIVACY
+ - Logs can hold secrets and personal data.
+ - Mask them.
+ - Set retention.
+
+//CHILDREN AND VULNERABLE USERS
+ - Stronger protections apply.
+ - Check parental permission rules.
+ - Avoid profiling.
+
+//CROSS BORDER DATA
+ - Transfer rules differ.
+ - Check before using a cloud service.
+
+//DEFENSE IN DEPTH
+ - Use several independent layers.
+ - One failure should not expose all.
+ - Test that layers really are independent.
+
+//ACCESS CONTROL MODELS
+ - Role based control assigns by role.
+ - Attribute based control uses conditions.
+ - Review unused rights.
+
+//NETWORK SEGMENTATION
+ - Separate systems by sensitivity.
+ - It limits spread.
+ - Document allowed flows.
+
+//BACKUP EVALUATION
+ - A backup is proven only by restoring.
+ - Keep an offline or protected copy.
+ - Measure time and data lost.
+
+//PATCH MANAGEMENT STUDY
+ - Keep an asset list.
+ - Measure time to patch.
+ - Prioritize flaws known to be exploited.
+
+//AWARENESS TRAINING EVALUATION
+ - Measure behavior, not only quiz scores.
+ - Use a comparison group where possible.
+ - Check again later.
+
+//SECURE DEVELOPMENT
+ - Define security requirements early.
+ - Review code and dependencies.
+ - Never store secrets in source control.
+
+//INPUT HANDLING DEFENSE
+ - Validate input.
+ - Use parameterized database queries.
+ - Encode output for its context.
+
+//AUTHENTICATION STUDIES
+ - Weigh security, usability and accessibility.
+ - Test recovery paths, which are often weak.
+
+//MONITORING AND LOGGING
+ - Log security events.
+ - Protect logs from change.
+ - Define who reviews them.
+
+//INCIDENT RESPONSE PLAN
+ - Prepare.
+ - Detect and analyze.
+ - Contain, remove and recover.
+ - Review lessons without blame.
+
+//ATTACK KNOWLEDGE BASES
+ - MITRE ATT and CK catalogs observed adversary behavior.
+ - Use it to check defensive coverage.
+
+//NEW TECHNOLOGY CLAIMS
+ - Language model tools add risks such as prompt injection and data leakage.
+ - Limit permissions and review outputs.
+ - Test only authorized systems.
+
+//PRIVACY SURVEY SCALES
+ - Stated concern often differs from behavior.
+ - Use validated scales.
+ - Do not call the gap irrational without evidence.
+
+//MEASURING PRIVACY UTILITY TRADE
+ - Define the analysis that must still work.
+ - Measure its error after protection.
+ - Measure re-identification risk separately.
+
+//SMALL COUNT SUPPRESSION
+ - Hide cells below a set minimum.
+ - Totals can allow back-calculation.
+ - Apply secondary suppression.
+
+//WORKED K CHECK
+ - A table has one record that is the only 19 year old from one village.
+ - Its k is 1.
+ - Generalize age or place, or restrict access.
+
+//DATA DESTRUCTION
+ - Deleting a file may leave copies.
+ - Cover backups and cloud sync.
+ - Record what was done.
+
+//ETHICS SUBMISSION FOR SECURITY
+ - State authorization and risks.
+ - Describe stop rules.
+ - Explain disclosure plans.
+
+//SCENARIO FRIEND ACCOUNT
+ - Access to another person's account is not permitted research.
+ - Suggest official recovery or support.
+
+//SCENARIO MONITORING SOFTWARE
+ - Covert tracking of a person raises serious harm and legal issues.
+ - Decline to help deploy it covertly.
+ - Offer open, lawful safety options.
+
+//SCENARIO BREACH STATISTICS
+ - Trace to the source.
+ - Check definitions and year.
+ - Label vendor estimates.

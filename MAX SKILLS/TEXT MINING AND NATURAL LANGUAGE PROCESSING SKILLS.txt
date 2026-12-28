@@ -1,0 +1,453 @@
+//FILE NAME: TEXT MINING AND NATURAL LANGUAGE PROCESSING SKILLS
+ - Covers text mining, natural language processing, topic modeling and sentiment analysis with its limits.
+ - Goal: turn text into evidence with validated methods and honest statements about error.
+ - For human thematic analysis, the qualitative analysis files lead.
+
+//WHEN TO USE
+ - There is more text than can be read closely.
+ - Open survey answers, documents or posts need analysis.
+ - Someone asks for topic modeling or sentiment analysis.
+ - A classifier must be built or judged.
+ - A claim rests on automated text results.
+
+//CORE STANCE
+ - Language depends on context that models may miss.
+ - Every preprocessing choice changes results.
+ - Validate on the data at hand.
+ - Read samples of the text.
+ - Never present model output as participant meaning without checking.
+
+//TEXT MINING STEPS
+ - Define the question and unit.
+ - Collect and document the corpus.
+ - Clean and preprocess.
+ - Represent the text.
+ - Analyze, validate and report.
+
+//NLP TASKS
+ - Classification assigns labels.
+ - Named entity recognition finds names.
+ - Parsing finds grammatical structure.
+ - Similarity compares meaning or form.
+ - Summarization and translation generate text.
+
+//CORPUS AUDIT
+ - Count documents and words.
+ - Check length spread.
+ - Find duplicates and templates.
+ - Check dates, languages and sources.
+
+//CLEANING
+ - Remove markup and boilerplate.
+ - Keep the raw copy.
+ - Fix encoding errors.
+ - Log every rule.
+ - Do not remove content that answers the question.
+
+//PREPROCESSING CHOICES
+ - Lowercasing.
+ - Punctuation and numbers.
+ - Stop word removal.
+ - Stemming or lemmatization.
+ - Each can erase meaning, such as negation.
+
+//STOP WORDS
+ - Standard lists may remove "not" and "no".
+ - Function words matter for style analysis.
+ - Build a list suited to the task.
+ - Report it.
+
+//TOKENS AND NGRAMS
+ - Unigrams are single tokens.
+ - Bigrams keep phrases such as "not good".
+ - More n-grams add sparsity.
+ - Subword tokens are used by many language models.
+
+//BAG OF WORDS
+ - It counts words and ignores order.
+ - It is simple and transparent.
+ - It loses negation scope and sarcasm.
+ - It is a useful baseline.
+
+//EMBEDDINGS
+ - Words or documents become vectors.
+ - Nearby vectors suggest similar use.
+ - Contextual embeddings vary by sentence.
+ - They can carry social bias from training text.
+
+//FREQUENCY AND KEYNESS
+ - Raw counts depend on text length.
+ - Use rates per thousand words.
+ - Keyness compares with a reference corpus.
+ - Check dispersion so one document does not drive it.
+
+//COLLOCATION
+ - Words that occur together more than expected.
+ - Different measures favor rare or common pairs.
+ - Read concordance lines.
+ - Report window size.
+
+//DICTIONARY METHODS
+ - Count words from fixed lists.
+ - They are transparent.
+ - Words change meaning by domain.
+ - Validate the list on your corpus.
+
+//SUPERVISED CLASSIFICATION
+ - Humans label examples.
+ - A model learns from them.
+ - Test on unseen data.
+ - Label quality limits model quality.
+
+//ANNOTATION GUIDE
+ - Define labels and edge cases.
+ - Allow an unclear label.
+ - Measure agreement before training.
+ - Revise the guide and relabel.
+
+//DATA SPLITS
+ - Keep training, validation and test sets apart.
+ - Split by author or source if leakage is possible.
+ - Time splits suit forecasting.
+ - Look at the test set once.
+
+//CLASSIFIER METRICS
+ - Precision, recall and F1 per class.
+ - Accuracy misleads when classes are unbalanced.
+ - Show a confusion matrix.
+ - Give uncertainty intervals.
+
+//WORKED CONFUSION COUNT
+ - 100 test posts, 10 truly abusive.
+ - A model flagging none scores 90 percent accuracy.
+ - Its recall for abuse is zero.
+ - Per-class metrics expose this.
+
+//PRETRAINED AND LARGE MODELS
+ - They can classify with few or no examples.
+ - Performance varies by task and language.
+ - Record model, version, date and prompt.
+ - Fluent output can be wrong.
+ - Test stability across runs and prompts.
+
+//TOPIC MODELING IDEA
+ - It finds groups of words that co-occur.
+ - Documents can mix topics.
+ - The model does not name topics.
+ - Topics are not automatically themes.
+
+//LDA
+ - A probabilistic model with a chosen number of topics.
+ - Priors affect how mixed documents are.
+ - Results vary with initialization.
+ - Short texts are difficult.
+
+//OTHER TOPIC METHODS
+ - Structural topic models relate topics to covariates.
+ - Non-negative matrix factorization is an alternative.
+ - Embedding-based methods such as BERTopic cluster documents.
+ - Compare where possible.
+
+//CHOOSING TOPIC NUMBER
+ - Try several values.
+ - Use coherence and held-out fit as guides.
+ - Human interpretability matters.
+ - Do not claim one true number.
+
+//LABELING TOPICS
+ - Read top words and top documents.
+ - Have two people label independently.
+ - Mark junk topics.
+ - Report representative examples safely.
+
+//TOPIC STABILITY
+ - Rerun with other seeds.
+ - Vary preprocessing.
+ - Track which topics persist.
+ - Report unstable ones as such.
+
+//TOPIC PREVALENCE
+ - It estimates share of text, not share of people.
+ - Long documents weigh more in word counts.
+ - One prolific author can dominate.
+ - Aggregate at the right level.
+
+//SENTIMENT ANALYSIS
+ - It estimates positive or negative tone.
+ - Some systems estimate emotions.
+ - Stance toward a target is a different task.
+ - Tone is not the writer's true feeling.
+
+//SENTIMENT LIMITS
+ - Sarcasm and irony invert meaning.
+ - Negation and contrast confuse word counts.
+ - Domain words shift polarity.
+ - Code switching and dialect raise errors.
+ - Emoji use differs by group.
+
+//MIXED AND TARGETED OPINION
+ - One sentence may praise one thing and fault another.
+ - Aspect-based analysis separates targets.
+ - A single score hides the conflict.
+ - Keep a mixed category.
+
+//NEUTRAL AND FACTUAL TEXT
+ - A report of a disaster may read negative.
+ - That is not an opinion.
+ - Separate subjectivity from polarity.
+
+//VALIDATING SENTIMENT
+ - Label a random sample by hand.
+ - Compare per class.
+ - Check errors by group and topic.
+ - Report if agreement among humans is low.
+
+//BIAS AND FAIRNESS
+ - Error rates may differ by dialect or group.
+ - Toxicity models can flag identity words.
+ - Audit subgroups.
+ - Do not use such scores to judge individuals.
+
+//MULTILINGUAL TEXT
+ - Detect language per segment.
+ - Translation can change tone.
+ - Validate in each language.
+ - Involve fluent reviewers.
+
+//PRIVACY IN TEXT
+ - Free text holds names and details.
+ - Automated redaction misses cases.
+ - Review manually for sensitive data.
+ - Get permission before external processing.
+
+//MEMORIZATION AND LEAKAGE
+ - Models can reproduce training text.
+ - Sharing a trained model may expose data.
+ - Check rules before release.
+
+//REPORTING
+ - Corpus source and size.
+ - Preprocessing.
+ - Model and settings.
+ - Validation results.
+ - Error examples and limits.
+
+//PROFESSIONAL WRITING
+ - Say "classified as negative", not "felt negative".
+ - Give the measure and its error.
+ - Separate topics from interpretations.
+ - Note who is not in the text.
+
+//WEAK AND STRONG
+ - Weak: "AI found that students are unhappy."
+ - Strong: "[n] of [n] comments were classified negative by a validated method."
+ - Weak: "Five themes emerged from LDA."
+ - Strong: "The model produced topics that the researchers labeled."
+
+//MODEL SENTENCE
+ - "On [n] hand-labeled items, F1 for [class] was [value]."
+ - "Results were checked across [n] seeds."
+ - Placeholders stay until real results exist.
+
+//SCENARIO SENTIMENT OF FIFTY ANSWERS
+ - Fifty answers can be read by hand.
+ - Suggest human coding.
+ - Use automation only as a second view.
+
+//SCENARIO TOPIC MODEL REQUEST
+ - Ask size, language and question.
+ - Warn about short texts.
+ - Provide code if wanted.
+ - Do not report topics before running it.
+
+//SCENARIO NO CODE TOOL
+ - Explain the plan.
+ - Do not invent counts or scores.
+ - Give steps the person can run.
+
+//SCENARIO MIXED DIALECT DATA
+ - Build a local labeled sample.
+ - Check errors by language.
+ - Report weak areas.
+
+//TEACHING MOVES
+ - Find three sentences that fool a word list.
+ - Label ten items with a partner.
+ - Change the stop word list and compare.
+ - Name a topic then read its documents.
+
+//INFORMATION EXTRACTION
+ - Pull entities, dates and relations into tables.
+ - Check a sample against sources.
+ - Missed items bias counts.
+ - Keep links to the source sentence.
+
+//CLUSTERING DOCUMENTS
+ - Group without labels.
+ - Choice of distance matters.
+ - Algorithms always return groups.
+ - Read members before naming.
+
+//READABILITY MEASURES
+ - Formulas use word and sentence length.
+ - They do not measure true understanding.
+ - Test with readers.
+
+//SUMMARIES BY MODELS
+ - They may omit or add claims.
+ - Compare with the source.
+ - Keep quotations from the original only.
+ - Disclose assistance where required.
+
+//COMBINING WITH QUALITATIVE WORK
+ - Use models to locate passages.
+ - Humans interpret them.
+ - Record both contributions.
+ - Check passages the model ignored.
+
+//REPRODUCIBILITY
+ - Save code, versions and seeds.
+ - Hosted models can change or retire.
+ - Archive outputs.
+ - Share data only where permitted.
+
+//FINAL CHECK
+ - Unit and corpus are defined.
+ - Choices are logged.
+ - Validation was run or marked as not run.
+ - Limits are stated.
+ - People are protected.
+
+//TF IDF IN MINING
+ - It highlights words distinctive to a document.
+ - It depends on the whole corpus.
+ - It does not measure importance to readers.
+ - Recompute when the corpus changes.
+
+//NEGATION HANDLING
+ - Mark words after a negator or use context models.
+ - Test with sentences such as "not at all helpful".
+ - Scope can cross clauses.
+ - Report remaining errors.
+
+//SARCASM CHECK
+ - Compare tone with the event described.
+ - Look at the thread when permitted.
+ - Keep an unclear label.
+ - Do not force certainty.
+
+//ENTITY RECOGNITION ERRORS
+ - Local names are often missed.
+ - One name can refer to many people.
+ - Evaluate on your own sample.
+ - Report precision and recall.
+
+//STANCE DETECTION
+ - It asks whether text supports, opposes or is neutral to a target.
+ - A negative tone can still support.
+ - Define the target exactly.
+ - Label examples per target.
+
+//EMOTION CLASSIFICATION
+ - Category sets are contested.
+ - Humans often disagree.
+ - Text is not a direct reading of emotion.
+ - Use cautious wording.
+
+//KEYWORD EXTRACTION
+ - Frequency and graph methods suggest key terms.
+ - Results favor repeated phrases.
+ - Check against expert choices.
+
+//TEXT DEDUPLICATION
+ - Exact matching misses small edits.
+ - Shingling and similarity find near copies.
+ - Set and test a threshold.
+ - Keep counts of removals.
+
+//PROMPT BASED CODING
+ - Write definitions as you would for a human coder.
+ - Freeze the prompt before testing.
+ - Test on items not used to write it.
+ - Log refusals and invalid outputs.
+
+//HUMAN REVIEW PLAN
+ - Choose random items and low-confidence items.
+ - Review rare classes more.
+ - Track corrections.
+ - Report estimated error from the random set only.
+
+//CONFIDENCE SCORES
+ - A score is not always a probability.
+ - Check calibration.
+ - Set review thresholds from data.
+
+//DOMAIN SHIFT
+ - A model trained on reviews may fail on clinic notes.
+ - Test before use.
+ - Adapt with local labels.
+ - Do not quote vendor accuracy as yours.
+
+//DOCUMENT LENGTH
+ - Long texts may be cut off by models.
+ - Split by meaningful sections.
+ - State how scores were combined.
+
+//LEGAL AND TERMS CHECK
+ - Text mining permission differs by jurisdiction and license.
+ - Read database terms.
+ - Ask a librarian.
+ - Store copies only as allowed.
+
+//QUOTING FROM A CORPUS
+ - Verify each quote against the raw text.
+ - Protect identities.
+ - Never compose a typical quote and present it as real.
+
+//ERROR EXAMPLES TABLE
+ - Show the type of error.
+ - Give a paraphrased or permitted example.
+ - State the likely cause.
+ - Say what it does to conclusions.
+
+//TOPIC REPORT TABLE
+ - Label.
+ - Top words.
+ - Share of documents.
+ - Coder notes.
+
+//SCENARIO COURSE FEEDBACK
+ - Remove names of students and staff.
+ - Code a sample by hand.
+ - Report themes by course only when groups are large enough.
+
+//SCENARIO NEWS FRAMING
+ - Define frames from theory.
+ - Annotate a sample.
+ - Train or prompt, then validate.
+ - Read the errors.
+
+//SCENARIO POSITIVE SCORE DISPUTE
+ - Show the sentences.
+ - Check the rules that fired.
+ - Correct the measure rather than defend it.
+
+//BASELINE RULE
+ - Compare with a majority class guess.
+ - Then a word-count model.
+ - Use a complex model only if it adds value.
+
+//ENVIRONMENT AND COST
+ - Large models cost money and energy.
+ - Use the smallest adequate method.
+ - Estimate run size before starting.
+
+//ARCHIVING RESULTS
+ - Store labels with item identifiers.
+ - Keep the codebook beside them.
+ - Date the run.
+
+//INTERPRETING SMALL DIFFERENCES
+ - A few points of sentiment may be noise.
+ - Give intervals.
+ - Check the texts behind the change.

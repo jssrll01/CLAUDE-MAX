@@ -1,0 +1,473 @@
+//FILE NAME: DIGITAL LIBRARIES AND KNOWLEDGE ORGANIZATION SKILLS
+ - Covers digital libraries, metadata, knowledge organization, taxonomies and ontologies.
+ - Goal: describe, classify and preserve information so it can be found, trusted and reused.
+ - For file naming inside one project, RESEARCH COORDINATION RECORDS AND DOCUMENT CONTROL SKILLS also applies.
+
+//WHEN TO USE
+ - A study designs or evaluates a repository or collection.
+ - A project needs a classification scheme or vocabulary.
+ - Metadata must be created, mapped or cleaned.
+ - A thesis concerns library or information science.
+ - Data must be made findable and reusable.
+
+//CORE STANCE
+ - Every classification reflects choices and viewpoints.
+ - Organize for the users and tasks, not for elegance.
+ - Use an existing standard before inventing one.
+ - Document each decision.
+ - Preservation is active work, not storage.
+
+//DIGITAL LIBRARY DEFINED
+ - A managed collection with services, not just files.
+ - It has selection rules and description.
+ - It supports search, access and rights control.
+ - It plans for long-term preservation.
+ - It serves a defined community.
+
+//KINDS OF COLLECTIONS
+ - Institutional repositories hold an organization's output.
+ - Subject repositories serve a discipline.
+ - Digital archives keep records and their context.
+ - Data repositories hold datasets and documentation.
+ - Aggregators harvest metadata from many providers.
+
+//COLLECTION POLICY
+ - State scope and audience.
+ - State selection and removal criteria.
+ - State accepted formats.
+ - State rights and privacy rules.
+ - Review the policy on a schedule.
+
+//METADATA TYPES
+ - Descriptive: title, creator, subject.
+ - Structural: how parts fit together.
+ - Administrative: management and technical facts.
+ - Rights: who may do what.
+ - Preservation: history of actions on the object.
+
+//COMMON STANDARDS
+ - Dublin Core offers a simple core element set.
+ - MARC is long used in library catalogs.
+ - MODS is a richer XML description schema.
+ - METS packages digital object metadata.
+ - PREMIS records preservation metadata.
+
+//ARCHIVAL DESCRIPTION
+ - Provenance keeps records by their creator.
+ - Original order preserves meaning.
+ - Description moves from the whole to the parts.
+ - Finding aids guide users.
+ - Do not reorganize records without recording it.
+
+//METADATA QUALITY
+ - Completeness of required fields.
+ - Accuracy against the object.
+ - Consistency of formats and names.
+ - Timeliness of updates.
+ - Measure these on a sample and report error rates.
+
+//CROSSWALKS
+ - A crosswalk maps one schema to another.
+ - Mappings are often many to one.
+ - Note every loss of meaning.
+ - Test on real records before bulk conversion.
+
+//PERSISTENT IDENTIFIERS
+ - DOI identifies objects and resolves to them.
+ - ORCID iD identifies researchers.
+ - ROR identifies research organizations.
+ - Identifiers reduce name ambiguity.
+ - A DOI does not prove quality or peer review.
+
+//INTEROPERABILITY
+ - OAI-PMH supports metadata harvesting.
+ - IIIF supports sharing images across systems.
+ - APIs give programmatic access.
+ - Shared vocabularies allow combined search.
+
+//DIGITIZATION
+ - Plan selection, rights and handling first.
+ - Keep an uncompressed or lossless master.
+ - Derive smaller access copies.
+ - Record equipment and settings.
+ - OCR output needs quality checks.
+
+//OCR QUALITY
+ - Character and word error rates measure accuracy.
+ - Old fonts and damage raise errors.
+ - Errors distort text mining later.
+ - Sample and correct, and report the rate.
+
+//DIGITAL PRESERVATION
+ - Keep several copies in separate places.
+ - Check fixity with checksums.
+ - Plan format migration or emulation.
+ - Record every action.
+ - The OAIS reference model frames archive functions.
+
+//FAIR PRINCIPLES
+ - Findable: identifiers and rich metadata.
+ - Accessible: retrievable by a clear protocol.
+ - Interoperable: shared formats and vocabularies.
+ - Reusable: license and provenance.
+ - FAIR does not require everything to be open.
+
+//CARE PRINCIPLES
+ - Collective benefit.
+ - Authority to control.
+ - Responsibility.
+ - Ethics.
+ - They complement FAIR for Indigenous data.
+
+//ACCESS AND RIGHTS
+ - Check copyright status item by item.
+ - Licenses state permitted reuse.
+ - Sensitive records may need restricted access.
+ - Plan takedown requests.
+ - Never assume online means free to reuse.
+
+//KNOWLEDGE ORGANIZATION
+ - It studies how knowledge is described and arranged.
+ - Tools range from term lists to ontologies.
+ - Added structure gives more power and costs more work.
+ - Choose the lightest tool that meets the task.
+
+//TERM LISTS
+ - A controlled list fixes allowed values.
+ - A glossary defines terms.
+ - An authority file fixes preferred names.
+ - A synonym ring links equivalent terms.
+
+//THESAURUS
+ - It records preferred and non-preferred terms.
+ - It links broader and narrower terms.
+ - It links related terms.
+ - Scope notes explain use.
+ - ISO 25964 addresses thesauri and interoperability.
+
+//CLASSIFICATION SCHEMES
+ - Dewey Decimal and Library of Congress are library examples.
+ - They place items in ordered classes.
+ - Old schemes can carry dated assumptions.
+ - Local adaptations must be recorded.
+
+//FACETED CLASSIFICATION
+ - Describe items on independent dimensions.
+ - Facets might be topic, method, place and period.
+ - Users combine facets while searching.
+ - It grows more gracefully than one deep tree.
+
+//TAXONOMY DESIGN
+ - Define purpose and users.
+ - Gather terms from content and users.
+ - Group and name categories.
+ - Test with real items.
+ - Plan who maintains it.
+
+//TAXONOMY RULES
+ - Use one principle of division at each level.
+ - Keep sibling categories distinct.
+ - Cover the whole domain or add a stated residual class.
+ - Avoid very deep or very wide levels.
+ - Watch the size of the "other" class.
+
+//CARD SORTING
+ - Open sorting lets users name groups.
+ - Closed sorting tests given groups.
+ - Analyze co-placement of cards.
+ - Report sample and agreement.
+
+//TREE TESTING
+ - Users find items using labels only.
+ - Record success and path taken.
+ - Wrong first choices show weak labels.
+ - Retest after changes.
+
+//ONTOLOGY DEFINED
+ - A formal description of classes, properties and relations.
+ - It states constraints a machine can reason over.
+ - It differs from a taxonomy by richer relations.
+ - It is a model of a domain, not the domain.
+
+//ONTOLOGY ELEMENTS
+ - Classes: kinds of things.
+ - Individuals: particular things.
+ - Object properties: relations between individuals.
+ - Data properties: values.
+ - Axioms: statements assumed true.
+
+//SEMANTIC WEB STANDARDS
+ - RDF expresses subject, predicate, object triples.
+ - RDF Schema adds classes and hierarchies.
+ - OWL adds expressive logic.
+ - SKOS represents thesauri and taxonomies.
+ - SPARQL queries RDF data.
+
+//OPEN AND CLOSED WORLD
+ - OWL assumes unstated facts are unknown.
+ - Databases often assume unstated means false.
+ - This surprises new users.
+ - SHACL validates data against shapes.
+
+//BUILDING AN ONTOLOGY
+ - Write competency questions it must answer.
+ - Reuse established ontologies.
+ - Define classes before properties.
+ - Run a reasoner for contradictions.
+ - Get domain experts to review.
+
+//WORKED MINI MODEL
+ - Classes: Study, Method, Participant.
+ - Relation: Study uses Method.
+ - Relation: Study enrolls Participant.
+ - Competency question: which studies used interviews?
+ - If the model cannot answer it, revise.
+
+//KNOWLEDGE GRAPHS
+ - Entities linked by typed relations.
+ - Sources and dates should be attached to claims.
+ - Extraction errors propagate.
+ - Entity resolution merges duplicates and can wrongly merge people.
+
+//EVALUATING A SCHEME
+ - Coverage of real items.
+ - Consistency between indexers.
+ - Retrieval success by users.
+ - Ease of maintenance.
+
+//INDEXING AGREEMENT
+ - Have two people index the same sample.
+ - Compute a suitable agreement measure.
+ - Discuss disagreements to improve rules.
+ - Do not report only the best round.
+
+//BIAS IN ORGANIZATION
+ - Category names can stigmatize.
+ - Some groups or knowledge may lack a place.
+ - Consult affected communities.
+ - Record changes to terms over time.
+
+//EVALUATING A DIGITAL LIBRARY
+ - Usability and accessibility.
+ - Retrieval effectiveness.
+ - Metadata quality.
+ - Usage, read with caution.
+ - Preservation readiness.
+
+//USAGE STATISTICS
+ - Downloads include bots unless filtered.
+ - COUNTER is a standard for usage reporting.
+ - Use is not learning or impact.
+ - Compare only like services.
+
+//DATA DOCUMENTATION
+ - A README explains files and variables.
+ - A data dictionary defines each field.
+ - State units, codes and missing values.
+ - Include license and citation text.
+
+//PROFESSIONAL WRITING
+ - Define each organizing term once.
+ - Name the standard and version used.
+ - Explain why categories were chosen.
+ - Report what the scheme cannot represent.
+ - Show one worked record.
+
+//WEAK AND STRONG
+ - Weak: "Files were organized properly."
+ - Strong: names the schema, fields and quality check.
+ - Weak: "We built an ontology" for a flat list.
+ - Strong: calls it a controlled list.
+
+//MODEL SENTENCE
+ - "Records were described using [schema]."
+ - "Two indexers coded [n] items independently."
+ - "Disagreements were resolved by [rule]."
+ - Fill placeholders only with real values.
+
+//COMMON ERRORS
+ - Inventing a schema when a standard fits.
+ - Mixing topic and format in one level.
+ - Ignoring rights until publication.
+ - Treating backup as preservation.
+ - Citing a repository copy without its version.
+
+//TEACHING MOVES
+ - Sort ten items two ways and compare.
+ - Find an item that fits two classes.
+ - Write one competency question.
+ - Discuss what a category name implies.
+
+//ETHICS
+ - Personal data in collections needs protection.
+ - Cultural materials may have access protocols.
+ - Description can expose sensitive identities.
+ - Get permissions before digitizing restricted material.
+
+//FINAL CHECK
+ - Users and purpose are stated.
+ - A standard is named or its absence explained.
+ - Rights are checked.
+ - Quality was measured or listed as unmeasured.
+ - Maintenance has an owner.
+
+//AUTHORITY CONTROL
+ - One preferred form stands for each person, body or subject.
+ - Variants point to the preferred form.
+ - It stops one entity from splitting into many.
+ - Record the evidence for each merge.
+
+//SUBJECT INDEXING STEPS
+ - Examine the item.
+ - Identify its main concepts.
+ - Translate them into vocabulary terms.
+ - Check specificity and number of terms.
+ - Review for consistency.
+
+//SPECIFICITY AND EXHAUSTIVITY
+ - Specificity is how precise terms are.
+ - Exhaustivity is how many aspects are indexed.
+ - More terms raise recall and may lower precision.
+ - State the indexing policy.
+
+//AUTOMATED INDEXING
+ - Software can suggest terms.
+ - Evaluate against human judgments.
+ - Rare topics are often missed.
+ - Keep human review for sensitive categories.
+
+//USER VOCABULARY
+ - Users may not use official terms.
+ - Collect search words from logs or interviews.
+ - Add them as entry terms.
+ - Test whether users now succeed.
+
+//INFORMATION ARCHITECTURE
+ - Organization groups content.
+ - Labeling names the groups.
+ - Navigation moves between them.
+ - Search complements browsing.
+
+//INFORMATION BEHAVIOR
+ - People seek, avoid, encounter and share information.
+ - Effort and trust shape choices.
+ - Study real tasks, not only stated habits.
+ - Interviews and observation explain logs.
+
+//INFORMATION LITERACY
+ - Recognize a need.
+ - Find and evaluate information.
+ - Use it ethically.
+ - Reflect on the process.
+
+//FILE FORMATS
+ - Prefer documented, widely supported formats.
+ - CSV for simple tables.
+ - PDF/A for archival documents.
+ - TIFF is common for image masters.
+ - Record the format of every file.
+
+//CHECKSUMS
+ - A checksum is a short value computed from a file.
+ - A changed file gives a different value.
+ - SHA-256 is a common choice.
+ - Store values apart from files and verify regularly.
+
+//VERSIONING
+ - Never silently replace a published object.
+ - Give new versions identifiers or numbers.
+ - Keep a change note.
+ - Cite the version used.
+
+//MIGRATION PLANNING
+ - List formats at risk.
+ - Test conversion on samples.
+ - Compare content and metadata afterwards.
+ - Keep originals.
+
+//REPOSITORY TRUST
+ - Look for a clear preservation policy.
+ - CoreTrustSeal is one certification.
+ - Check funding and exit plans.
+ - Check deposit terms.
+
+//SELF ARCHIVING
+ - Publisher policies differ by version.
+ - Embargoes may apply.
+ - Check the policy before uploading.
+ - Choose a license deliberately.
+
+//ACCESSIBLE COLLECTIONS
+ - Give alternative text for images.
+ - Provide tagged documents.
+ - Offer transcripts and captions.
+ - Test with keyboard and screen reader.
+
+//MULTILINGUAL VOCABULARIES
+ - Terms rarely map one to one.
+ - Mark partial equivalence.
+ - Involve speakers and subject experts.
+ - Keep the source term visible.
+
+//MAPPING BETWEEN VOCABULARIES
+ - Exact, close, broader, narrower and related matches differ.
+ - SKOS provides mapping relations for them.
+ - Automated matches need checking.
+ - Report unmapped terms.
+
+//LINKED DATA PRACTICE
+ - Use stable URIs for things.
+ - Return useful data at those addresses.
+ - Link to other datasets.
+ - Record who asserted each link and when.
+
+//UNCERTAIN DESCRIPTION
+ - Dates and creators may be unknown.
+ - Mark estimates as estimates.
+ - Cite the basis.
+ - Do not fill blanks with guesses.
+
+//WORKED METADATA RECORD
+ - Title: [exact title from the item].
+ - Creator: [name from the source].
+ - Date: [date, or marked estimate].
+ - Rights: [verified status].
+ - Identifier: [assigned value].
+
+//SCENARIO MESSY FOLDER
+ - List what exists before moving anything.
+ - Keep the original copy.
+ - Propose a small facet set.
+ - Pilot on twenty files.
+ - Then apply and document.
+
+//SCENARIO THESIS ON A LIBRARY SYSTEM
+ - Define the user group.
+ - Choose tasks and measures.
+ - Combine usability tests with interviews.
+ - Report limits of one site.
+
+//SCENARIO CHOOSING A VOCABULARY
+ - Check subject coverage with sample items.
+ - Check maintenance and license.
+ - Count items that have no term.
+ - Decide on local additions and document them.
+
+//GOVERNANCE
+ - Name who approves new terms.
+ - Set a review cycle.
+ - Keep a change log.
+ - Deprecate terms instead of deleting them.
+
+//MIGRATING OLD RECORDS
+ - Profile the fields first.
+ - Find blank and odd values.
+ - Convert a sample.
+ - Check counts before and after.
+ - Keep a rollback copy.
+
+//ERROR REPORTING
+ - Give users a way to report wrong records.
+ - Track reports and fixes.
+ - Correct the source, not only the display.
+ - Note major corrections.

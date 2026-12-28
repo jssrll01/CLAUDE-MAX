@@ -1,0 +1,457 @@
+//FILE NAME: WEB CONTENT ARCHIVAL AND DIGITAL TRACE RESEARCH SKILLS
+ - Covers web content analysis, web archival research and digital trace analysis.
+ - Goal: study online material and records of behavior with sound sampling, preserved evidence and protected people.
+ - For general content analysis read THEMATIC FRAMEWORK AND CONTENT ANALYSIS SKILLS; for online ethics read SPECIALIZED RESEARCH ETHICS SKILLS.
+
+//WHEN TO USE
+ - A study analyzes websites, posts or comments.
+ - A claim depends on a page that changed or vanished.
+ - Logs, sensors or platform records are the data.
+ - A person wants to collect data from a platform.
+ - A method chapter needs digital collection rules.
+
+//CORE STANCE
+ - Online data show what was recorded, not everything people did.
+ - Public visibility does not equal consent.
+ - Pages change, so preserve what you analyze.
+ - Follow law, terms and ethics review.
+ - Collect the minimum needed.
+
+//UNITS OF ANALYSIS
+ - Site, page, post, comment, account or session.
+ - Define the unit before sampling.
+ - Define how threads and reposts count.
+ - Keep links between units if the question needs context.
+
+//WEB CONTENT ANALYSIS STEPS
+ - State the question.
+ - Define population and period.
+ - Sample by a stated rule.
+ - Build and test a codebook.
+ - Code, check agreement and report.
+
+//WEB POPULATIONS
+ - No complete list of web pages exists.
+ - Search results are a ranked, shifting sample.
+ - Hyperlink crawls favor well-linked sites.
+ - Name the frame you actually used.
+
+//SAMPLING OVER TIME
+ - Constructed weeks sample days across a period.
+ - Events can dominate short windows.
+ - Record the time of capture.
+ - Random moments reduce timing bias.
+
+//MANIFEST AND LATENT CONTENT
+ - Manifest content is what is plainly present.
+ - Latent content needs interpretation.
+ - Latent codes need clearer rules.
+ - Report agreement for both.
+
+//MULTIMODAL PAGES
+ - Text, images, video and layout carry meaning together.
+ - Decide which modes are coded.
+ - Coding text only can mislead.
+ - Keep screenshots for context.
+
+//CODEBOOK FOR WEB DATA
+ - Define each code with inclusion and exclusion rules.
+ - Give examples that are paraphrased or permitted.
+ - Add rules for emoji, links and quotes.
+ - Pilot on a separate sample.
+
+//AGREEMENT
+ - Use two or more coders on a shared sample.
+ - Choose a chance-corrected statistic such as Krippendorff alpha.
+ - Report per category.
+ - Retrain and recode when rules change.
+
+//AUTOMATED CONTENT CODING
+ - Dictionaries and classifiers scale up coding.
+ - Validate against human labels from your own data.
+ - Errors may differ across groups.
+ - Report accuracy per class.
+
+//DIGITAL TRACE DATA
+ - Records left by use of devices and services.
+ - Examples are clicks, logs, transactions and location pings.
+ - They are often collected for another purpose.
+ - Meaning must be validated.
+
+//STRENGTHS OF TRACES
+ - Behavior is recorded as it happens.
+ - Scale and time detail can be high.
+ - Recall error is avoided.
+ - Some rare events become visible.
+
+//LIMITS OF TRACES
+ - Accounts are not the same as people.
+ - Shared and multiple devices blur identity.
+ - Bots add false activity.
+ - Platform design shapes behavior.
+ - Motives are not recorded.
+
+//CONSTRUCT VALIDITY
+ - A like is not proof of agreement.
+ - Screen time is not proof of attention.
+ - State what the trace stands for.
+ - Check it against another measure.
+
+//ERROR FRAMEWORK
+ - Coverage: who uses the platform.
+ - Sampling: which records are provided.
+ - Measurement: what the field really captures.
+ - Processing: filtering and joining errors.
+
+//ALGORITHMIC CONFOUNDING
+ - Recommendations influence what users do.
+ - Behavior then reflects the system as well as preference.
+ - Interface changes break time series.
+ - Keep a change log.
+
+//DATA ACCESS ROUTES
+ - Official APIs.
+ - Researcher access programs.
+ - Data donation by users with consent.
+ - Licensed data from providers.
+ - Permitted web collection.
+
+//DATA DONATION
+ - Users request their own data and choose to share it.
+ - Process locally where possible to remove excess.
+ - Explain what is taken.
+ - Consent covers the donor, not every contact in the files.
+
+//API CAUTIONS
+ - Access rules and prices change.
+ - Rate limits shape samples.
+ - Results may not be complete or random.
+ - Record endpoint, query and date.
+
+//SCRAPING CAUTIONS
+ - Check terms, law and ethics approval first.
+ - Respect robots rules and rate limits.
+ - Do not bypass logins or blocks.
+ - Do not collect private areas.
+ - Seek legal advice when unsure.
+
+//MINIMIZATION
+ - Keep only fields the question needs.
+ - Replace account names with codes.
+ - Store the key separately.
+ - Delete raw data on schedule.
+
+//QUOTING ONLINE POSTS
+ - Exact quotes can be searched and traced.
+ - Paraphrase or ask permission when risk exists.
+ - Do not show handles without good reason.
+ - Public figures acting publicly are a different case.
+
+//VULNERABLE COMMUNITIES
+ - Health or support forums carry expectations of privacy.
+ - Ask moderators where suitable.
+ - Avoid exposing a group to harassment.
+ - Weigh benefit against harm.
+
+//WEB ARCHIVES
+ - The Internet Archive Wayback Machine stores many captures.
+ - National libraries keep some web collections.
+ - Coverage is uneven.
+ - A missing capture does not prove a page never existed.
+
+//READING A CAPTURE
+ - Note the capture date and time.
+ - Images or scripts may come from different dates.
+ - Dynamic content may not replay.
+ - The archived view may differ from what users saw.
+
+//CITING ARCHIVED PAGES
+ - Give the original address.
+ - Give the archive address and capture date.
+ - Give your access date if required.
+ - Follow the chosen style guide.
+
+//CREATING A CAPTURE
+ - Archive pages you analyze when permitted.
+ - WARC is a standard web archive format.
+ - Keep checksums.
+ - Screenshots help but lose structure.
+
+//CHANGE ANALYSIS
+ - Compare captures at chosen dates.
+ - Separate content edits from design changes.
+ - Unknown edits may fall between captures.
+ - Say "first observed in this capture".
+
+//DATING CLAIMS
+ - A capture shows existence by that time.
+ - It does not show the creation date.
+ - A page date stamp can be edited.
+ - Seek independent evidence.
+
+//DELETED CONTENT
+ - Consider why it was removed.
+ - Republishing personal material can harm.
+ - Check legal and ethical limits.
+ - Report only what the question needs.
+
+//AUTHENTICITY
+ - Screenshots can be fabricated.
+ - Seek the source or an archive.
+ - Check account history where lawful.
+ - State when a capture cannot be verified.
+
+//BOTS AND COORDINATION
+ - Signals include timing and repeated text.
+ - No single signal proves automation.
+ - Classifiers make errors.
+ - Avoid labeling individuals as bots publicly without strong evidence.
+
+//DUPLICATES AND REPOSTS
+ - Decide whether copies count.
+ - Report both totals if it matters.
+ - Near duplicates need a similarity rule.
+ - One viral post can dominate.
+
+//MISSINGNESS
+ - Deleted and private items disappear.
+ - Collect early if timing matters.
+ - Missing items are rarely random.
+ - State the likely direction of bias.
+
+//TIME ZONES AND STAMPS
+ - Store a single reference zone.
+ - Record local zone if behavior timing matters.
+ - Check daylight changes.
+ - Some stamps show upload, not creation.
+
+//SESSION DEFINITIONS
+ - A session is often split by inactivity gaps.
+ - The gap length is a choice.
+ - Test another value.
+ - Report it.
+
+//LINKING TRACES WITH SURVEYS
+ - It adds attitudes to behavior.
+ - It needs explicit consent.
+ - Linked data raise identification risk.
+ - Report who declined to link.
+
+//INFERENCE LIMITS
+ - Platform users are not the public.
+ - Trending topics reflect the system.
+ - Correlation in logs is not cause.
+ - Generalize only to the observed space.
+
+//EXPERIMENTS ONLINE
+ - Platform tests affect real people.
+ - Require ethics review and safeguards.
+ - Consider consent and debriefing.
+ - Never deceive or manipulate without approval.
+
+//REPRODUCIBILITY
+ - Share code and query lists.
+ - Share identifiers only if terms and ethics allow.
+ - Document what cannot be shared.
+ - Keep a dated data statement.
+
+//DATA MANAGEMENT
+ - Encrypt sensitive files.
+ - Limit access.
+ - Log processing steps.
+ - Plan breach response.
+
+//METHOD SECTION CONTENTS
+ - Source and access route.
+ - Query and dates.
+ - Inclusion and exclusion rules.
+ - Cleaning and coding.
+ - Ethics decision and data protection.
+
+//PROFESSIONAL WRITING
+ - Write "posts collected", not "public opinion".
+ - Name the platform and window.
+ - Report counts at each filtering step.
+ - State what deletion may have changed.
+
+//WEAK AND STRONG
+ - Weak: "People online hate the policy."
+ - Strong: "Negative codes were common in the sampled posts."
+ - Weak: "The site never said this."
+ - Strong: "No capture examined contains this text."
+
+//MODEL SENTENCE
+ - "Pages were captured between [date] and [date]."
+ - "The frame was [description]."
+ - "[n] items were excluded because [reason]."
+ - Use real values only.
+
+//SCENARIO VANISHED WEBPAGE
+ - Search archives for the address.
+ - Compare captures near the date.
+ - Cite the capture found.
+ - If none exists, say the claim is unverified.
+
+//SCENARIO COMMENT STUDY
+ - Define pages and period.
+ - Get ethics guidance.
+ - Strip names.
+ - Code a pilot set.
+ - Paraphrase examples.
+
+//SCENARIO PRIVATE GROUP REQUEST
+ - Do not collect without permission.
+ - Contact administrators openly.
+ - Seek member consent as required.
+ - Offer a public-data or interview design instead.
+
+//SCENARIO SCRAPE REQUEST
+ - Ask about terms, approval and fields.
+ - Suggest an official route first.
+ - Help with code only for permitted collection.
+ - Include rate limits and minimization.
+
+//SCENARIO LOG DATA FROM A SCHOOL
+ - Confirm authority to share.
+ - Remove direct identifiers.
+ - Do not profile individual pupils.
+ - Aggregate results.
+
+//TEACHING MOVES
+ - Capture one page twice and compare.
+ - Ask what a click could mean.
+ - Code ten items with a partner.
+ - List who is missing from a platform.
+
+//SEARCHING WITHIN ARCHIVES
+ - Start with the known address.
+ - Try variants with and without paths.
+ - Check old domain names.
+ - Note robots or takedown exclusions.
+
+//HYPERLINK ANALYSIS
+ - Links show connection, not endorsement.
+ - Navigation links inflate counts.
+ - Define which link types count.
+ - Read sample pages behind links.
+
+//LANGUAGE AND PLACE
+ - Location fields are often missing or false.
+ - Language is not the same as country.
+ - Automatic detection errs on short text.
+ - Report the method.
+
+//VALIDATING WITH PEOPLE
+ - Interviews can explain trace patterns.
+ - A diary can check timing.
+ - Small validation samples still help.
+ - Report disagreement between sources.
+
+//FILE PROVENANCE
+ - Keep raw captures read-only.
+ - Name files with source and date.
+ - Record the tool and version.
+ - Trace each result to its file.
+
+//ETHICS SUBMISSION NOTES
+ - Describe the data and visibility.
+ - Describe risks of tracing quotes.
+ - Explain storage and deletion.
+ - State the contact route for concerns.
+
+//FINAL CHECK
+ - The frame and dates are named.
+ - Evidence is preserved.
+ - Terms and approval are addressed.
+ - Individuals are protected.
+ - Claims stay within the observed data.
+
+//CRAWL DESIGN
+ - Set seeds, depth and scope rules.
+ - Record what was excluded.
+ - Calendars and filters can create endless links.
+ - Test on a small crawl first.
+
+//CAPTURE COMPLETENESS
+ - Check missing images and files.
+ - Note login or consent walls.
+ - Count failed requests.
+ - State what could not be captured.
+
+//CONTENT MODERATION EFFECTS
+ - Removed posts change the visible record.
+ - Rules differ by platform and period.
+ - Absence may reflect enforcement.
+ - Say when this cannot be known.
+
+//SEARCH INTEREST DATA
+ - Trend tools give scaled, sampled values.
+ - A value is relative, not a count.
+ - Terms are ambiguous.
+ - Save the download date and settings.
+
+//SENSOR AND MOBILE TRACES
+ - Devices differ in accuracy.
+ - Operating systems limit background collection.
+ - Gaps may mean the phone was off.
+ - Explain permissions to participants.
+
+//PASSIVE COLLECTION CONSENT
+ - Say exactly what is recorded.
+ - Allow pause and withdrawal.
+ - Avoid message content unless essential.
+ - Show participants a sample of the data.
+
+//TRACE FEATURE BUILDING
+ - Define each derived measure.
+ - Record thresholds.
+ - Check odd values such as day-long sessions.
+ - Test sensitivity to the rules.
+
+//SCENARIO LINK ROT IN A THESIS
+ - List every web citation.
+ - Check each one.
+ - Replace with stable or archived versions where proper.
+ - Verify that the content still supports the claim.
+
+//SCENARIO VIRAL RUMOR STUDY
+ - Set a start and end rule.
+ - Trace earliest located instances, not the origin.
+ - Avoid amplifying the falsehood.
+ - Protect ordinary users.
+
+//CLEANING LOG DATA
+ - Remove test accounts by a stated rule.
+ - Handle duplicate events.
+ - Flag clock errors.
+ - Keep the raw log unchanged.
+
+//DENOMINATORS
+ - A count of posts needs a base.
+ - Active users and total posts may change.
+ - Report rates where possible.
+ - State when no base is available.
+
+//PLATFORM COMPARISONS
+ - Features and norms differ.
+ - A share on one is not a share on another.
+ - Use parallel codes with care.
+ - Do not pool without reason.
+
+//RESEARCHER SAFETY
+ - Hostile spaces can harm researchers.
+ - Plan breaks and support.
+ - Avoid exposing personal accounts.
+ - Agree on escalation for threats.
+
+//INCIDENTAL FINDINGS
+ - Data may reveal danger or crime.
+ - Decide the response before collecting.
+ - Follow the approved protocol.
+ - Seek guidance rather than acting alone.
+
+//PILOT BEFORE SCALE
+ - Collect a small sample.
+ - Read it.
+ - Check fields and errors.
+ - Revise the plan, then collect.

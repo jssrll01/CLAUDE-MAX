@@ -1,465 +1,456 @@
 //FILE NAME: GEOSPATIAL ANALYSIS GIS AND REMOTE SENSING SKILLS
- - Teaches geospatial analysis, geographic information systems and remote sensing.
- - Read for: mapping data, spatial statistics, satellite imagery, location privacy.
- - Companions: RESEARCH VISUALIZATION, IMAGE AND AUDIO ANALYSIS, RESEARCH PRIVACY.
- - A persuasive map can still be wrong.
+ - Covers geospatial analysis, geographic information systems and remote sensing.
+ - Goal: analyze location and imagery with correct coordinates, scale and accuracy, without exposing people.
+ - For units and uncertainty also read MEASUREMENT UNITS AND ERROR ANALYSIS SKILLS.
 
-//RESEARCHER STANCE
- - Ask whether location matters to the question.
- - Record the source, date, scale and accuracy of every layer.
- - Check coordinate systems before overlaying.
- - Treat boundaries as human choices.
- - Never invent coordinates or field checks.
- - Protect people and sensitive sites.
- - Show uncertainty.
- - Compare with ground knowledge.
+//WHEN TO USE
+ - A question involves where, how far or how clustered.
+ - A study needs a map.
+ - Satellite or aerial imagery is data.
+ - Location data about people are collected.
+ - A learner uses GIS software.
 
-//DATA MODELS
- - Vector data use points, lines and polygons.
- - Raster data use grids of cells.
- - Attributes describe features.
- - Topology records adjacency and connection.
- - Cell size limits detail.
- - Converting between models loses information.
- - GeoPackage and GeoTIFF are common formats.
- - Shapefiles limit field names and size.
+//CORE STANCE
+ - Every map is a selection.
+ - Coordinates without a reference system are ambiguous.
+ - Scale changes what patterns appear.
+ - Check accuracy before interpreting.
+ - Location can identify people.
 
-//COORDINATE SYSTEMS
- - Latitude and longitude are angles, not metres.
- - A datum defines the earth model reference.
- - Projections flatten the earth and distort something.
- - Equal-area projections suit area comparison.
- - Conformal projections preserve local shape.
- - Use a suitable local system for distance.
- - Assigning a system differs from reprojecting.
- - State the system used, such as its EPSG code.
+//GEOSPATIAL DATA
+ - Data tied to positions on Earth.
+ - Attributes describe each feature.
+ - Time may be included.
+ - Metadata state source and accuracy.
 
-//DATA QUALITY
- - Positional accuracy concerns location error.
- - Attribute accuracy concerns values.
- - Completeness concerns missing features.
- - Currency concerns age.
- - Volunteered data vary in coverage.
- - Geocoding can place addresses at street or town centres.
- - Keep the match quality field.
- - Test a sample against another source.
+//VECTOR MODEL
+ - Points for single locations.
+ - Lines for roads and rivers.
+ - Polygons for areas.
+ - Topology records adjacency and connectivity.
 
-//CORE OPERATIONS
- - Buffering selects areas within a distance.
- - Overlay combines layers.
- - Spatial joins attach attributes by location.
- - Dissolve merges features by value.
- - Clipping limits extent.
- - Distance may be straight-line or along networks.
- - Zonal statistics summarize rasters within areas.
- - Log each operation.
+//RASTER MODEL
+ - A grid of cells with values.
+ - Cell size sets the detail.
+ - Imagery and elevation are common.
+ - Categorical and continuous rasters need different handling.
 
-//ACCESSIBILITY AND NETWORKS
- - Straight-line distance ignores roads and water.
- - Network analysis uses travel paths.
- - Travel time depends on mode and hour.
- - Nearest facility is not always the used one.
- - Capacity and cost also shape access.
- - Two-step catchment methods consider supply and demand.
- - Check network gaps.
- - Describe results as modeled access.
+//GEOGRAPHIC COORDINATES
+ - Latitude and longitude are angles.
+ - They refer to a datum.
+ - WGS 84 is widely used by satellite positioning.
+ - Degrees are not a fixed ground distance.
 
-//TERRAIN ANALYSIS
- - Elevation models give height grids.
- - Slope and aspect derive from them.
- - Viewsheds estimate visibility.
- - Watershed delineation follows flow.
- - Surface models include buildings and trees.
- - Terrain models represent bare ground.
- - Resolution changes slope values.
- - State vertical accuracy.
+//PROJECTIONS
+ - They flatten the curved Earth.
+ - Every projection distorts something.
+ - Choose to preserve area, shape or distance as needed.
+ - UTM suits many local measurements.
+ - Web Mercator inflates areas far from the equator.
 
-//AGGREGATION PROBLEMS
- - Results can change with area size.
- - Results can change with where boundaries fall.
- - This is the modifiable areal unit problem.
- - Area patterns need not hold for individuals.
- - That error is the ecological fallacy.
- - Boundaries change over time.
- - Edge effects ignore neighbors outside the study area.
- - Test other units where possible.
-
-//SPATIAL DEPENDENCE
- - Near things are often more alike.
- - This violates independence in ordinary tests.
- - Moran's I measures global autocorrelation.
- - Local indicators find clusters and outliers.
- - Neighbor definitions change results.
- - Spatial lag and error models handle dependence.
- - Many local tests need correction.
- - Examine residual maps.
-
-//POINT PATTERNS AND HOT SPOTS
- - Compare with the population at risk.
- - A crowded place naturally has more events.
- - Kernel density depends on bandwidth.
- - Ripley's K examines clustering across distances.
- - Getis-Ord statistics identify local concentrations.
- - Reporting differences create false hot spots.
- - Show the parameters.
- - Do not label neighborhoods carelessly.
-
-//INTERPOLATION
- - Interpolation estimates between samples.
- - Inverse distance weighting is simple.
- - Kriging uses a variogram and gives error estimates.
- - Sparse samples give weak surfaces.
- - Do not extrapolate far beyond points.
- - Barriers may break continuity.
- - Cross-validate.
- - Map the uncertainty too.
-
-//CARTOGRAPHY
- - Choose a map type that fits the data.
- - Choropleths should show rates or ratios, not raw counts.
- - Proportional symbols suit counts.
- - Classification method changes the story.
- - Use color safe for color vision differences.
- - Include legend, scale, source and date.
- - Avoid clutter.
- - Provide a table or text alternative.
-
-//REMOTE SENSING BASICS
- - Sensors record energy reflected or emitted.
- - Passive sensors mostly use sunlight or heat.
- - Active sensors such as radar and lidar send signals.
- - Spatial resolution is ground detail.
- - Spectral resolution is band detail.
- - Temporal resolution is revisit frequency.
- - Radiometric resolution is intensity levels.
- - Improving one often costs another.
-
-//COMMON SOURCES
- - Landsat offers a long record at about 30 m for multispectral bands.
- - Sentinel-2 offers optical bands as fine as 10 m.
- - Sentinel-1 provides radar that sees through most cloud.
- - MODIS gives frequent coarse coverage.
- - Commercial imagery is finer and licensed.
- - Drones need flight permission.
- - Verify current mission status and terms.
- - Cite the product and processing level.
-
-//PREPROCESSING IMAGERY
- - Radiometric calibration converts raw numbers.
- - Atmospheric correction estimates surface reflectance.
- - Geometric correction aligns images.
- - Cloud and shadow masking removes obstruction.
- - Seasonal matching aids comparison.
- - Radar needs speckle handling and terrain correction.
- - Keep originals.
- - Record every step.
-
-//INDICES AND CLASSIFICATION
- - NDVI contrasts near-infrared and red reflectance.
- - It relates to vegetation but saturates in dense canopy.
- - Water and built-up indices also exist.
- - Supervised classification needs labeled samples.
- - Unsupervised methods produce clusters to interpret.
- - Mixed pixels contain several covers.
- - Object-based methods group neighboring pixels.
- - Train and test areas should be spatially separated.
-
-//ACCURACY ASSESSMENT
- - Collect independent reference data.
- - Sample each class.
- - Build an error matrix.
- - Report producer's and user's accuracy.
- - Weight area estimates correctly.
- - Give intervals.
- - Kappa alone is not enough.
- - Never report ground truthing that did not happen.
-
-//CHANGE DETECTION
- - Compare consistent dates and sensors.
- - Misalignment creates false change.
- - Season and tide can mimic change.
- - Post-classification errors compound.
- - Time series reveal trends and breaks.
- - Set a minimum mapping unit.
- - Verify major changes.
- - State change area uncertainty.
-
-//LOCATION PRIVACY AND HARM
- - Home and work points identify people.
- - Removing names is not enough.
- - Aggregate or mask coordinates.
- - Masking changes analysis, so test it.
- - Protect endangered species and cultural sites.
- - Respect Indigenous data rights.
- - Check restrictions on imaging areas.
- - Obtain consent for tracking.
-
-//WORKED DESIGN
- - Question: which villages are far from a health facility.
- - Layers: village points, facilities, roads and elevation.
- - Check dates and coordinate systems.
- - Compute network travel time by stated modes.
- - Validate some routes with local people.
- - Map times with a clear legend.
- - Report missing roads and seasonal flooding.
- - No values exist until real data are processed.
-
-//REPORTING
- - Data sources and licenses.
- - Coordinate system.
- - Processing steps and software.
- - Parameters.
- - Validation and accuracy.
- - Aggregation choices.
- - Maps with metadata.
- - Limits.
-
-//FINAL CHECKLIST
- - Projection fits the measurement.
- - Layers share time and space sensibly.
- - Rates use the right denominator.
- - Spatial dependence was checked.
- - Accuracy was assessed.
- - Privacy is protected.
- - Claims match the resolution.
- - Workflow is reproducible.
-
-//FIRST QUESTIONS TO ASK
- - What spatial question must be answered?
- - Which area and period?
- - What data are on hand?
- - What accuracy is needed?
- - Are there personal locations?
- - Which software is available?
- - Who will read the map?
- - Ask only the decisive ones.
-
-//SOFTWARE
- - QGIS is free desktop GIS.
- - ArcGIS is a commercial suite.
- - PostGIS adds spatial functions to PostgreSQL.
- - GeoPandas supports vector work in Python.
- - R offers sf and terra packages.
- - Google Earth Engine processes large imagery collections under its terms.
- - Record versions.
- - Choose what the team can maintain.
+//COORDINATE ERRORS
+ - Swapped latitude and longitude.
+ - Mixed datums.
+ - Assigning a system instead of reprojecting.
+ - Always map points to check.
 
 //DATA SOURCES
  - National mapping and statistics agencies.
- - OpenStreetMap, with attribution and quality checks.
- - Census boundaries of the matching year.
- - Elevation products from public missions.
- - Population grids with stated methods.
- - Weather and hazard agencies.
- - Local government offices.
- - Verify license and date for each.
+ - OpenStreetMap, contributed by volunteers.
+ - Satellite archives.
+ - Field surveys.
+ - Check license, date and completeness.
 
-//FIELD DATA COLLECTION
- - Record datum and device accuracy.
- - Phone positions can err by many metres.
- - Wait for a stable fix.
- - Use controlled forms.
- - Photograph only with permission.
- - Back up daily.
- - Check points on a map before leaving.
- - Never fill missing points from guesses.
+//FIELD COLLECTION
+ - Record device accuracy.
+ - Note datum and time.
+ - Take repeated readings where needed.
+ - Phone positions can be poor near buildings and trees.
 
-//GEOCODING PRACTICE
- - Standardize addresses.
- - Keep the original text.
- - Record service and date.
- - Review low-quality matches.
- - Informal settlements often lack addresses.
- - Do not upload sensitive addresses to outside services without approval.
- - Report unmatched share.
- - Check whether unmatched cases differ.
+//GEOCODING
+ - It turns addresses into coordinates.
+ - Some matches fall to a town center.
+ - Report match rate and precision.
+ - Review low-confidence matches.
 
-//JOINING ATTRIBUTES
- - Use stable area codes rather than names.
- - Check duplicate place names.
- - Verify row counts before and after.
- - Inspect unmatched features.
- - Align boundary year with statistics year.
- - Keep zeros separate from no data.
- - Document the join.
- - Map missing values distinctly.
+//DATA CLEANING
+ - Fix invalid geometries.
+ - Remove duplicates.
+ - Check overlaps and gaps.
+ - Keep originals.
 
-//RATES AND SMALL NUMBERS
+//SPATIAL JOINS
+ - Attach attributes by location.
+ - Define how boundary cases are assigned.
+ - Check row counts afterwards.
+
+//BUFFERS
+ - Zones within a set distance.
+ - Straight distance differs from travel distance.
+ - Justify the radius.
+ - Test another.
+
+//OVERLAY
+ - Combine layers by geometry.
+ - Errors accumulate.
+ - Slivers appear from mismatched boundaries.
+
+//NETWORK ANALYSIS
+ - Routes follow roads or paths.
+ - Travel time depends on mode and season.
+ - Missing footpaths bias access estimates.
+
+//ACCESS MEASURES
+ - Nearest facility distance.
+ - Count within a time threshold.
+ - Capacity and demand methods.
+ - Nearness does not guarantee use or affordability.
+
+//INTERPOLATION
+ - It estimates values between samples.
+ - Inverse distance weighting is simple.
+ - Kriging models spatial correlation and gives variance.
+ - Do not extrapolate far from data.
+
+//DENSITY SURFACES
+ - Kernel density smooths point patterns.
+ - Bandwidth strongly affects the map.
+ - Compare with population at risk.
+
+//SPATIAL AUTOCORRELATION
+ - Near things tend to be more alike.
+ - Moran's I summarizes it.
+ - Local indicators find clusters.
+ - Ignoring it gives overconfident tests.
+
+//NEIGHBOR DEFINITIONS
+ - Shared borders or distance rules.
+ - The choice changes results.
+ - Report the weights matrix.
+
+//SPATIAL REGRESSION
+ - Lag models include neighbors' outcomes.
+ - Error models handle correlated residuals.
+ - Check residual maps first.
+
+//MODIFIABLE AREAL UNIT PROBLEM
+ - Results change with boundaries and aggregation level.
+ - Test another level if possible.
+ - State the unit.
+
+//ECOLOGICAL FALLACY
+ - Area relationships need not hold for individuals.
+ - Do not say a person has the area's trait.
+
+//EDGE EFFECTS
+ - Features outside the study boundary still matter.
+ - Collect a surrounding margin.
+
+//RATES AND COUNTS
+ - Counts often mirror population.
+ - Map rates with a stated denominator.
  - Small populations give unstable rates.
- - Show counts and denominators.
- - Consider smoothing with explanation.
- - Funnel plots help judge variation.
- - Suppress tiny counts for privacy.
- - Do not rank areas on noise.
- - Pool years with caution.
- - Add intervals.
+ - Show uncertainty or smooth with care.
 
-//SITE SUITABILITY ANALYSIS
- - Define criteria with stakeholders.
- - Separate exclusions from preferences.
- - Rescale layers to common units.
- - Weight transparently.
- - Test weight changes.
- - Ground-check top sites.
- - Note social factors missing from layers.
- - Present options, not one verdict.
+//CLASSIFYING MAP VALUES
+ - Equal intervals, quantiles and natural breaks differ.
+ - The choice can change the story.
+ - State the method.
 
-//SPATIAL REGRESSION CAUTIONS
- - Start with a non-spatial model.
- - Examine residual autocorrelation.
- - Justify the neighbor matrix.
- - Geographically weighted regression explores varying relations.
- - Its local estimates can be unstable.
- - Random splits overstate accuracy for nearby points.
- - Use spatial blocks in validation.
- - Avoid causal claims from overlap.
+//MAP DESIGN
+ - Title, legend, scale and source.
+ - Color suited to the data type.
+ - Color-blind safe palettes.
+ - Mark missing data clearly.
 
-//HAZARD MAPPING
- - Hazard, exposure and vulnerability differ.
- - Risk combines them.
- - Historical maps may miss new conditions.
- - Resolution limits household judgments.
- - Do not present a research map as an official warning.
- - Cite authoritative agencies.
- - State update date.
- - Communicate action guidance carefully.
+//REMOTE SENSING DEFINED
+ - Measuring from a distance, often from satellites or aircraft.
+ - Passive sensors record reflected or emitted energy.
+ - Active sensors such as radar and lidar send signals.
 
-//TIME SERIES IMAGERY PRACTICE
- - Choose a consistent product.
- - Mask clouds.
- - Composite over windows.
- - Note sensor differences across decades.
- - Plot the number of valid observations.
- - Separate seasonal cycle from trend.
- - Validate breaks.
- - Explain gaps.
+//RESOLUTIONS
+ - Spatial: ground detail.
+ - Spectral: number and width of bands.
+ - Temporal: revisit frequency.
+ - Radiometric: sensitivity levels.
 
-//RADAR NOTES
- - Radar works by returned microwave signal.
- - Surface roughness and moisture affect it.
- - Smooth water often appears dark.
- - Shadows and layover occur in mountains.
- - Flood mapping in cities and vegetation is difficult.
- - Compare before and after images.
- - Validate with reports and photos.
- - State polarization used.
+//COMMON MISSIONS
+ - Landsat offers a long record at about 30 meters for many bands.
+ - Sentinel-2 offers about 10 meters for several bands.
+ - Sentinel-1 provides radar.
+ - Check current product details from the provider.
 
-//AREA ESTIMATION EXAMPLE
- - Count of classified pixels is a biased area estimate when errors exist.
- - A pixel of 10 m by 10 m covers 100 square metres.
- - So 5000 pixels cover 500000 square metres, or 50 hectares.
- - This is the mapped area only.
- - Adjust with the accuracy sample.
- - Give an interval.
- - The counts here are illustrative.
- - Use real output in reports.
+//PREPROCESSING
+ - Radiometric and atmospheric correction.
+ - Geometric alignment.
+ - Cloud and shadow masking.
+ - Use consistent processing levels.
 
-//COMMON ERRORS
- - Mixing latitude and longitude order.
- - Measuring area in degrees.
- - Using raw counts in shaded maps.
- - Comparing images from different seasons.
- - Ignoring outside facilities near the boundary.
- - Publishing exact home points.
- - Omitting attribution.
- - Claiming field verification without visits.
+//VEGETATION INDEX
+ - NDVI is (NIR minus red) divided by (NIR plus red).
+ - It ranges from -1 to 1.
+ - It suggests greenness.
+ - It does not identify species or yield alone.
 
-//REQUEST: MAKE A MAP
- - Ask for data or name sources to obtain.
- - Do not draw invented values as real.
- - Provide workflow steps.
- - Offer a schematic marked as such.
- - Write scripts labeled unrun unless executed.
- - Include legend and source fields.
- - Check projection.
- - Explain limits.
+//WORKED NDVI
+ - NIR reflectance 0.50.
+ - Red reflectance 0.10.
+ - Difference 0.40 and sum 0.60.
+ - NDVI is about 0.67.
 
-//REQUEST: WHAT IS IN THIS IMAGE
- - Confirm an image is available.
- - Describe visible features cautiously.
- - Ask date, sensor and location.
- - Separate observation from inference.
- - Do not identify sensitive targets or people.
- - State that verification is needed.
- - Suggest reference data.
- - Give confidence.
+//IMAGE CLASSIFICATION
+ - Supervised uses labeled samples.
+ - Unsupervised groups pixels.
+ - Object-based methods classify segments.
+ - Mixed pixels cause error.
 
-//COMMUNITY MAPPING
- - Let residents define features.
- - Agree who owns the data.
- - Some places should not be published.
- - Return maps to the community.
- - Use local names.
- - Record disagreement over boundaries.
- - Train local collectors.
- - Credit contributors.
+//TRAINING AND REFERENCE DATA
+ - Sample each class.
+ - Separate training from accuracy data.
+ - Match dates to the imagery.
+ - Beware spatially close test points.
 
-//METADATA TEMPLATE
- - Title and creator.
- - Date of data.
- - Coordinate system.
- - Resolution or scale.
- - Method.
- - Accuracy.
- - License.
- - Restrictions.
+//ACCURACY ASSESSMENT
+ - Use a probability sample of reference points.
+ - Build a confusion matrix.
+ - Report overall, user's and producer's accuracy.
+ - Estimate area with uncertainty.
 
-//TEACHING APPROACH
- - Overlay two layers with a deliberate mismatch and fix it.
- - Compare two classification schemes on one dataset.
- - Ask which map misleads.
- - Change area units and compare.
- - Trace one point from source to map.
- - Discuss privacy of a home location.
- - Let the learner write the caption.
- - Keep examples labeled fictional.
+//WORKED ACCURACY
+ - 90 of 100 pixels mapped as water are water: user's accuracy 90 percent.
+ - Of 120 true water pixels, 90 were mapped: producer's accuracy 75 percent.
 
-//SUMMARY RULES
- - Know the source.
- - Check the system.
- - Use rates wisely.
- - Test other boundaries.
- - Validate classifications.
- - Protect locations.
- - Show uncertainty.
- - Invent nothing.
+//CHANGE DETECTION
+ - Compare equivalent seasons.
+ - Separate real change from clouds, sensor and alignment.
+ - Validate detected changes.
+ - Dates of change are bounded by image dates.
 
-//DISTANCE EXAMPLE
- - A straight-line distance of 2 kilometres may be a 5 kilometre road trip.
- - At 4 kilometres per hour, walking 5 kilometres takes 75 minutes.
- - Slope and weather can lengthen it.
- - State the assumed speed.
- - These values are illustrative.
- - Check routes with residents.
- - Report a range.
- - Do not call modeled time observed time.
+//RADAR AND CLOUDS
+ - Radar sees through many clouds.
+ - It has speckle and terrain effects.
+ - Interpretation needs care.
 
-//MAP REVIEW QUESTIONS
- - What is the denominator?
- - Which boundary year is used?
- - How were classes chosen?
- - Where are data missing?
- - Could a reader identify a household?
- - Does the color order match the values?
- - Is the source visible?
- - What would a different unit show?
+//ELEVATION DATA
+ - Surface models include roofs and canopy.
+ - Terrain models show bare ground.
+ - State vertical accuracy.
+ - Small flood differences may be within error.
 
-//REPRODUCIBLE SPATIAL WORK
- - Script processing steps.
- - Keep input layers unchanged.
- - Store coordinate system choices in code.
- - Record tool versions.
- - Name outputs by date and method.
- - Save the project file.
- - Provide a data dictionary.
- - Test the script from a clean folder.
+//DRONES
+ - Need permission under local aviation and privacy rules.
+ - Plan overlap and ground control.
+ - Avoid capturing people without basis.
 
-//LIMITS WORDING
- - Weak: the forest was destroyed.
- - Better: the classified forest area declined between the two dates.
- - Weak: poor areas have more floods.
- - Better: mapped flood extent overlapped more with lower-income units.
- - Weak: residents cannot reach care.
- - Better: modeled travel time exceeded the stated limit.
- - Weak: the map is accurate.
- - Better: give the assessed accuracy and date.
+//GROUND TRUTH
+ - Visit or use independent higher-quality data.
+ - Record date and method.
+ - Local people know the place.
+
+//SOFTWARE
+ - QGIS is open source.
+ - ArcGIS is commercial.
+ - R and Python have spatial libraries.
+ - Cloud platforms process large archives.
+ - Record versions.
+
+//REPRODUCIBILITY
+ - Script the workflow.
+ - List layers, dates and projections.
+ - Share permitted data.
+
+//LOCATION PRIVACY
+ - Home points identify people.
+ - Aggregate or jitter with a stated method.
+ - Masking changes analysis.
+ - Restrict exact coordinates.
+
+//SENSITIVE PLACES
+ - Protected species and sacred sites may need hidden locations.
+ - Follow community and legal rules.
+
+//HAZARD AND HEALTH MAPS
+ - A risk map can stigmatize areas.
+ - State uncertainty.
+ - Do not present a student map as an official warning.
+
+//REPORTING
+ - Study area.
+ - Data sources and dates.
+ - Reference system.
+ - Methods and parameters.
+ - Accuracy and limits.
+
+//PROFESSIONAL WRITING
+ - Say "clustered in this data", then test it.
+ - Give distances with units.
+ - Name the resolution.
+ - Separate pattern from cause.
+
+//WEAK AND STRONG
+ - Weak: "The map proves poor areas get sick."
+ - Strong: "Higher rates coincided with lower income at the district level."
+ - Weak: "Forest disappeared."
+ - Strong: "Mapped forest area declined between the two image dates."
+
+//MODEL SENTENCE
+ - "Layers were projected to [system]."
+ - "Overall accuracy was [value] from [n] points."
+ - Fill only measured values.
+
+//SCENARIO CLINIC ACCESS
+ - Get facility and population data.
+ - Choose travel measure.
+ - Check roads with local knowledge.
+ - Report limits.
+
+//SCENARIO FLOOD MAP REQUEST
+ - Explain data needs.
+ - Warn about elevation error.
+ - Refer to official hazard agencies.
+
+//SCENARIO DOT MAP OF CASES
+ - Do not show homes.
+ - Aggregate to areas with enough cases.
+ - Check ethics approval.
+
+//SCENARIO NO GIS SKILL
+ - Start with a small point layer.
+ - Check the projection.
+ - Make one clear map.
+
+//TEACHING MOVES
+ - Compare two projections.
+ - Change class breaks.
+ - Aggregate to two levels.
+ - Find a geocoding error.
+
+//FINAL CHECK
+ - Systems and units are correct.
+ - Dates match.
+ - Accuracy is stated.
+ - Privacy is protected.
+ - Claims match the scale.
+
+//POINT PATTERN ANALYSIS
+ - Nearest neighbor and K functions test clustering.
+ - Compare with a suitable random pattern.
+ - Population is rarely uniform.
+
+//SPACE TIME ANALYSIS
+ - Clusters can move.
+ - Use consistent time bins.
+ - Many looks raise false alarms.
+
+//MULTI CRITERIA SITE SELECTION
+ - Combine weighted layers.
+ - Weights are value judgments.
+ - Involve stakeholders.
+ - Test other weights.
+
+//SAMPLING IN SPACE
+ - Random, systematic and stratified points differ.
+ - Accessibility bias is common along roads.
+ - Report unreachable sites.
+
+//DATA CURRENCY
+ - Roads and boundaries change.
+ - Match boundary year to census year.
+ - Record the version.
+
+//POSITIONAL AND ATTRIBUTE ERROR
+ - Position may be right while the label is wrong.
+ - Check both.
+ - Propagate important error into conclusions.
+
+//FILE FORMATS
+ - GeoPackage is a single-file open standard.
+ - Shapefiles use several files and short field names.
+ - GeoTIFF stores georeferenced rasters.
+ - GeoJSON suits web exchange.
+
+//RESAMPLING
+ - Nearest neighbor keeps class values.
+ - Bilinear suits continuous data.
+ - Resampling does not add detail.
+
+//DISTANCE CHOICES
+ - Straight line distance is simple.
+ - Geodesic distance follows the ellipsoid.
+ - Network distance follows routes.
+ - Name which was used.
+
+//AREA CALCULATION
+ - Use an equal-area system or geodesic method.
+ - Do not compute area in degrees.
+ - Report units.
+
+//HOTSPOT ANALYSIS
+ - Getis-Ord statistics find high and low clusters.
+ - Many tests need caution.
+ - Compare with population.
+
+//GEOGRAPHICALLY WEIGHTED REGRESSION
+ - Coefficients vary over space.
+ - It is sensitive to bandwidth.
+ - Treat maps of coefficients as exploratory.
+
+//PARTICIPATORY MAPPING
+ - Residents mark places and meanings.
+ - Agree on ownership and sharing.
+ - Return results.
+ - Sensitive sites may stay private.
+
+//MOBILITY DATA
+ - Phone data cover some people more than others.
+ - Stops and home are inferred.
+ - Require a lawful basis and aggregation.
+
+//TEMPORAL COMPOSITES
+ - Combine dates to reduce cloud.
+ - A composite mixes times.
+ - State the rule.
+
+//THERMAL AND NIGHT LIGHT DATA
+ - Surface temperature differs from air temperature.
+ - Night lights are a rough proxy for activity.
+ - Validate proxies.
+
+//WATER AND BUILT INDICES
+ - Other band ratios highlight water or built surfaces.
+ - Thresholds vary by scene.
+ - Check against reference points.
+
+//CARTOGRAPHIC UNCERTAINTY
+ - Show confidence by hatching or a second map.
+ - Do not hide low-quality areas.
+
+//STATIC AND WEB MAPS
+ - Web maps let users zoom past accuracy.
+ - Set sensible limits.
+ - Provide a text summary.
+
+//SCENARIO SURVEY LOCATIONS
+ - Collect only the precision needed.
+ - Separate from names.
+ - Aggregate before publishing.
+
+//SCENARIO MISMATCHED LAYERS
+ - Check each reference system.
+ - Reproject to one.
+ - Inspect known landmarks.
+
+//SCENARIO TREE COUNT FROM IMAGERY
+ - Check resolution against crown size.
+ - Hand count sample plots.
+ - Report error.
+
+//ATTRIBUTE TABLE CHECKS
+ - Check types and codes.
+ - Keep identifiers as text to preserve leading zeros.
+ - Verify join keys.
+
+//PEER CHECK
+ - Ask a second person to open the project.
+ - Confirm layers load.
+ - Confirm the main figure reproduces.

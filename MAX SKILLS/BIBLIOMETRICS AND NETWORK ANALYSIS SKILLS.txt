@@ -1,0 +1,463 @@
+//FILE NAME: BIBLIOMETRICS AND NETWORK ANALYSIS SKILLS
+ - Covers bibliometrics, scientometrics, citation network analysis and social network analysis.
+ - Goal: measure publications and relationships honestly, and never confuse a count with quality.
+ - For graph theory proofs and algorithms, read DISCRETE MATHEMATICS AND GRAPH THEORY SKILLS.
+
+//WHEN TO USE
+ - A study maps a research field.
+ - Someone asks about impact factors or h-index.
+ - A network of people, papers or groups is analyzed.
+ - A review needs a bibliometric component.
+ - An evaluation proposes metrics.
+
+//CORE STANCE
+ - Metrics describe activity and attention, not merit.
+ - Coverage of the database shapes every result.
+ - Compare only like with like.
+ - Metrics support expert judgment and do not replace it.
+ - Ethical use matters when people are ranked.
+
+//BIBLIOMETRICS AND SCIENTOMETRICS
+ - Bibliometrics quantifies publications and citations.
+ - Scientometrics studies science as a system.
+ - Informetrics covers information quantities broadly.
+ - Altmetrics tracks online attention.
+
+//RESPONSIBLE METRICS
+ - DORA advises against journal metrics to judge individuals.
+ - The Leiden Manifesto gives ten principles for metric use.
+ - Make data and methods open to checking.
+ - Account for field differences.
+ - Review indicators for unwanted incentives.
+
+//DATA SOURCES
+ - Web of Science and Scopus are curated subscription indexes.
+ - OpenAlex is an open catalog.
+ - Crossref holds DOI metadata deposited by publishers.
+ - Google Scholar is broad but opaque.
+ - Counts differ between sources for the same work.
+
+//COVERAGE BIAS
+ - Books and local journals are often underrepresented.
+ - Non-English work may be missed.
+ - Humanities and social sciences can look weaker.
+ - State coverage limits with every comparison.
+
+//DATA CLEANING
+ - Merge author name variants carefully.
+ - Separate different people with the same name.
+ - Unify institution names.
+ - Remove duplicate records.
+ - Log every merge rule.
+
+//PUBLICATION COUNTS
+ - Full counting gives each coauthor one paper.
+ - Fractional counting divides credit.
+ - The choice changes rankings.
+ - Counts reward splitting studies.
+
+//CITATION COUNTS
+ - Citations accumulate over time.
+ - Fields differ greatly in citation habits.
+ - Reviews are often cited more than primary studies.
+ - Negative citations still count.
+ - Distributions are highly skewed.
+
+//JOURNAL IMPACT FACTOR
+ - It is a two-year average citation ratio for a journal.
+ - A few papers can drive the average.
+ - It does not describe any single article.
+ - It should not rank individual researchers.
+
+//H-INDEX
+ - A researcher has h papers with at least h citations each.
+ - It grows with career length.
+ - It differs by field and database.
+ - It ignores author position and contribution.
+
+//WORKED H-INDEX
+ - Citations: 25, 8, 5, 3, 3, 1.
+ - Three papers have at least 3 citations.
+ - A fourth has only 3, which is below 4.
+ - So h equals 3.
+ - The paper with 25 barely affects the value.
+
+//NORMALIZED INDICATORS
+ - Compare with the average for field, year and type.
+ - A value of 1 means about average.
+ - Small sets give unstable averages.
+ - Percentile indicators resist outliers better.
+
+//COLLABORATION MEASURES
+ - Coauthorship counts joint publications.
+ - International share needs clean affiliations.
+ - Coauthorship misses unlisted contributors.
+ - CRediT describes contributor roles.
+
+//CO-CITATION
+ - Two works cited together by later papers.
+ - It reveals intellectual bases.
+ - It favors older work.
+ - Set a minimum citation threshold and report it.
+
+//BIBLIOGRAPHIC COUPLING
+ - Two works share references.
+ - It suits recent literature.
+ - Strength is fixed once published.
+ - Long reference lists inflate links.
+
+//CO-WORD ANALYSIS
+ - Terms appearing together suggest themes.
+ - Author keywords are inconsistent.
+ - Clean synonyms first.
+ - Read representative papers before naming clusters.
+
+//MAPPING TOOLS
+ - VOSviewer and CiteSpace are common mapping tools.
+ - The bibliometrix package works in R.
+ - Gephi visualizes networks.
+ - Report versions and settings.
+ - Layout distance is approximate.
+
+//TREND ANALYSIS
+ - Indexes grow over time, which inflates counts.
+ - Use shares as well as raw numbers.
+ - The latest year is often incomplete.
+ - Do not forecast from a short series.
+
+//NETWORK BASICS
+ - Nodes are units; edges are ties.
+ - Edges may be directed or undirected.
+ - Edges may carry weights.
+ - Define both before collecting anything.
+
+//BOUNDARY SPECIFICATION
+ - Decide who or what is inside the network.
+ - Rules may follow membership, events or names given.
+ - Missing nodes distort measures.
+ - Justify the boundary in writing.
+
+//NETWORK DATA COLLECTION
+ - Name generators ask who a person turns to.
+ - Rosters list all members.
+ - Records give observed ties.
+ - Surveys name third parties who did not consent.
+
+//EGO AND WHOLE NETWORKS
+ - Ego networks surround one actor.
+ - Whole networks cover a bounded set.
+ - Each answers different questions.
+ - Sampling rules differ.
+
+//DENSITY
+ - Share of possible ties that exist.
+ - Undirected maximum is n(n-1)/2.
+ - Large networks are usually sparse.
+ - Do not compare densities across very different sizes.
+
+//DEGREE
+ - Number of ties of a node.
+ - In-degree and out-degree apply to directed ties.
+ - High degree means many links, not leadership.
+
+//BETWEENNESS
+ - How often a node lies on shortest paths.
+ - It suggests brokerage.
+ - It is sensitive to missing edges.
+ - It assumes flow follows shortest paths.
+
+//CLOSENESS AND EIGENVECTOR
+ - Closeness reflects short distances to others.
+ - Disconnected graphs need an adjusted form.
+ - Eigenvector centrality rewards well-connected neighbors.
+ - PageRank is a related measure for directed graphs.
+
+//WORKED STAR NETWORK
+ - One hub links to four others.
+ - Possible ties among five nodes are 10.
+ - Actual ties are 4, so density is 0.40.
+ - The hub has degree 4.
+ - Every path between two leaves passes through the hub.
+
+//PATHS AND CLUSTERING
+ - Path length counts steps between nodes.
+ - Diameter is the longest shortest path.
+ - Clustering measures closed triads.
+ - Small-world networks combine clustering with short paths.
+
+//COMMUNITY DETECTION
+ - Louvain and Leiden optimize partition quality.
+ - Results depend on resolution and random seed.
+ - Run repeatedly and check stability.
+ - A cluster is not proof of a real group.
+
+//NETWORK INFERENCE
+ - Ties are not independent observations.
+ - Ordinary tests can mislead.
+ - Permutation methods such as QAP suit dyadic data.
+ - ERGMs model tie formation.
+ - SAOMs model change across waves.
+
+//INFLUENCE AND SELECTION
+ - Similar friends may influence each other.
+ - Or similar people may become friends.
+ - Shared settings can cause both.
+ - Cross-sectional data cannot separate these.
+
+//VISUALIZATION
+ - Label key nodes only.
+ - Explain what size and color mean.
+ - Avoid unreadable hairballs.
+ - Filter by a stated threshold.
+ - Give numbers beside pictures.
+
+//ROBUSTNESS
+ - Remove some edges and recompute.
+ - Try another tie threshold.
+ - Compare with a random baseline.
+ - Report which findings survive.
+
+//PRIVACY IN NETWORKS
+ - Position alone can reveal identity.
+ - Removing names is often not enough.
+ - Do not publish maps of small teams with identifiable nodes.
+ - Get ethics review before collecting ties.
+
+//RANKING PEOPLE
+ - Do not decide jobs from network or citation scores alone.
+ - Give people a chance to correct their data.
+ - Report uncertainty.
+ - Watch for effects on newer and part-time researchers.
+
+//BIBLIOMETRIC STUDY STRUCTURE
+ - Question and scope.
+ - Source, query and date.
+ - Cleaning rules.
+ - Indicators and software.
+ - Limitations and interpretation by reading.
+
+//QUESTIONS THAT FIT
+ - How has output on a topic changed?
+ - Which works form its base?
+ - How are teams connected?
+ - Metrics cannot answer whether findings are correct.
+
+//PROFESSIONAL WRITING
+ - Say "was cited more often", not "is better".
+ - Name the database and retrieval date.
+ - Define each indicator once.
+ - Separate description from explanation.
+ - Interpret clusters with examples.
+
+//WEAK AND STRONG
+ - Weak: "This author is the most influential."
+ - Strong: "This author had the highest degree in this dataset."
+ - Weak: "The field is booming."
+ - Strong: "Indexed records rose from [a] to [b]."
+
+//MODEL SENTENCE
+ - "Records were retrieved from [source] on [date]."
+ - "Links represent [definition] with a threshold of [value]."
+ - "Results reflect the coverage of [source]."
+ - Never fill these with invented figures.
+
+//COMMON ERRORS
+ - Mixing citation counts from different sources.
+ - Ignoring name ambiguity.
+ - Reading a pretty map as a finding.
+ - Comparing raw counts across fields.
+ - Treating centrality as a personality trait.
+
+//TEACHING MOVES
+ - Compute h by hand once.
+ - Draw a five-node network and count ties.
+ - Ask what a missing person would change.
+ - Compare two databases for one author.
+
+//FINAL CHECK
+ - Units and ties are defined.
+ - Cleaning is documented.
+ - Indicators fit the question.
+ - Coverage limits are stated.
+ - No person is judged by one number.
+
+//OTHER AUTHOR INDICES
+ - The g-index gives more weight to highly cited papers.
+ - The i10-index counts papers with at least ten citations.
+ - The m-quotient divides h by career years.
+ - Each keeps the limits of citation counting.
+
+//SELF CITATION
+ - Some self citation is normal.
+ - Excessive self citation can inflate indicators.
+ - State whether it was excluded.
+ - Do not accuse anyone from a count alone.
+
+//CITATION MANIPULATION
+ - Coercive citation and citation rings exist.
+ - Unusual patterns warrant inquiry.
+ - Patterns are not proof of misconduct.
+ - Report carefully and seek explanation.
+
+//CITATION CONTEXT
+ - A citation may support, dispute or merely mention.
+ - Reading the citing sentence shows which.
+ - Automated classification has errors.
+ - Sample and check by hand.
+
+//CITATION WINDOWS
+ - Fixed windows compare papers of different ages fairly.
+ - Short windows disadvantage slow fields.
+ - State the window.
+
+//ALTMETRICS
+ - Counts include news, policy and social media mentions.
+ - Attention can come from controversy.
+ - Bots can inflate numbers.
+ - Sources and coverage change over time.
+
+//FIELD DELINEATION
+ - Define a field by journals, keywords or citations.
+ - Each gives a different set.
+ - Check a sample for irrelevant records.
+ - Report the estimated noise.
+
+//LOTKA BRADFORD ZIPF
+ - Lotka describes skewed author productivity.
+ - Bradford describes scattering of articles across journals.
+ - Zipf describes word rank and frequency.
+ - These are regularities, not strict laws.
+
+//SCIENCE POLICY USE
+ - Indicators can guide questions about funding and capacity.
+ - Targets change behavior.
+ - Goodhart's law warns that targeted measures degrade.
+ - Pair numbers with peer judgment.
+
+//TWO MODE NETWORKS
+ - They link two kinds of nodes, such as people and events.
+ - Projecting to one mode loses information.
+ - Large events create many artificial ties.
+ - Weighting can reduce this.
+
+//SIGNED NETWORKS
+ - Ties may be positive or negative.
+ - Do not merge them into one measure.
+ - Balance theory studies triads of signs.
+
+//TEMPORAL NETWORKS
+ - Ties have times and order.
+ - Merging all times can create impossible paths.
+ - Choose window size and test another.
+
+//HOMOPHILY
+ - Similar nodes tie more often than chance.
+ - Compare with group sizes as a baseline.
+ - Opportunity structure can explain it.
+
+//STRONG AND WEAK TIES
+ - Granovetter argued weak ties carry novel information.
+ - Strength needs a stated measure.
+ - Frequency of contact is only one.
+
+//STRUCTURAL HOLES
+ - Burt described advantage from bridging unconnected others.
+ - Constraint measures lack of such holes.
+ - Advantage depends on context.
+
+//COMPONENTS
+ - A component is a connected piece.
+ - Report isolates and the largest component.
+ - Many measures apply only within components.
+
+//MODULARITY
+ - It compares within-group ties with a null expectation.
+ - It can miss small communities.
+ - High values do not prove meaningful groups.
+
+//MISSING DATA IN NETWORKS
+ - Nonresponse removes outgoing ties.
+ - Imputation by reciprocation assumes symmetry.
+ - State response rate.
+ - Test sensitivity.
+
+//NAME DISAMBIGUATION STEPS
+ - Start with identifiers.
+ - Compare affiliation, coauthors and topic.
+ - Mark uncertain matches.
+ - Check a sample manually and report error.
+
+//WORKED FRACTIONAL COUNT
+ - A paper has four authors.
+ - Full counting gives each 1.
+ - Equal fractional counting gives each 0.25.
+ - The fractions add to one paper.
+
+//WORKED DENSITY
+ - A directed network has 10 nodes.
+ - Possible arcs are 90.
+ - If 18 exist, density is 0.20.
+ - Self ties are excluded here.
+
+//NORMALIZING CO-OCCURRENCE
+ - Raw counts favor frequent items.
+ - Association strength and cosine adjust for size.
+ - The choice changes clusters.
+ - Report it.
+
+//CLUSTER LABELING
+ - Read top documents in each cluster.
+ - Check top terms.
+ - Have a second reader label independently.
+ - Keep a residual cluster if needed.
+
+//SCENARIO IMPACT FACTOR REQUEST
+ - Give the current value only from a checked source.
+ - Explain what it can and cannot show.
+ - Suggest reading journal scope and review process.
+
+//SCENARIO CLASS FRIENDSHIP MAP
+ - Raise consent and risk for isolated pupils.
+ - Do not display names.
+ - Use group level results.
+ - Require school and ethics approval.
+
+//SCENARIO HIRING BY H-INDEX
+ - Explain field and career effects.
+ - Propose reading selected work.
+ - Include contributions beyond papers.
+
+//REPRODUCIBILITY
+ - Save the raw export if the license allows.
+ - Share code and parameters.
+ - Fix random seeds.
+ - Record database retrieval date.
+
+//RECIPROCITY AND TRANSITIVITY
+ - Reciprocity is the share of ties returned.
+ - Transitivity concerns whether friends of friends connect.
+ - Both depend on how ties were asked.
+ - Compare with a suitable baseline.
+
+//MAIN PATH ANALYSIS
+ - It traces a heavily used route through a citation network.
+ - It depends on the weighting method.
+ - Read the works on the path.
+ - It is one view of a field's history.
+
+//SLEEPING BEAUTIES
+ - Some papers are cited late after long neglect.
+ - Short windows miss them.
+ - Do not judge recent work as unimportant.
+
+//SCENARIO CLUSTER DISAGREEMENT
+ - Two algorithms give different groups.
+ - Report both and what stays stable.
+ - Return to the documents.
+ - Avoid choosing the one that fits a preference.
+
+//CHECKING A BIBLIOMETRIC CLAIM
+ - Find the database and date.
+ - Check the counting method.
+ - Check the comparison group.
+ - Rerun if access allows.

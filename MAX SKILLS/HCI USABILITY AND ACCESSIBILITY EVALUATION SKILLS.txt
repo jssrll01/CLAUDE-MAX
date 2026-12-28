@@ -1,0 +1,454 @@
+//FILE NAME: HCI USABILITY AND ACCESSIBILITY EVALUATION SKILLS
+ - Covers human-computer interaction studies, usability testing and accessibility evaluation.
+ - Goal: learn how real people use systems, measure it properly and turn findings into fixes.
+ - For interviews and surveys read the data collection files; for disability research ethics read OLDER ADULTS AND DISABILITY RESEARCH SKILLS.
+
+//WHEN TO USE
+ - A system, app or site is evaluated.
+ - A capstone needs user testing.
+ - Accessibility must be checked.
+ - Two designs are compared.
+ - A learner plans an HCI study.
+
+//CORE STANCE
+ - Test the design, not the participant.
+ - Observe behavior and also ask.
+ - Automated checks find only part of the problems.
+ - Include people with disabilities.
+ - A small test finds problems but does not estimate rates well.
+
+//USABILITY DEFINED
+ - ISO 9241-11 frames it as effectiveness, efficiency and satisfaction.
+ - It applies to specified users, goals and context.
+ - A system is not usable in the abstract.
+
+//USER EXPERIENCE
+ - It includes perceptions and emotions around use.
+ - It is broader than task success.
+ - Measure what the question needs.
+
+//HUMAN CENTERED DESIGN
+ - Understand context of use.
+ - State requirements.
+ - Produce designs.
+ - Evaluate and iterate.
+
+//FORMATIVE AND SUMMATIVE
+ - Formative testing finds problems to fix.
+ - Summative testing measures performance.
+ - Sample sizes and reporting differ.
+
+//STUDY QUESTIONS
+ - Can users complete key tasks?
+ - Where do they fail?
+ - Which design is faster or less error prone?
+ - Do not ask "is it good?"
+
+//PARTICIPANTS
+ - Recruit people like real users.
+ - Screen on relevant experience.
+ - Classmates may not represent users.
+ - Report characteristics.
+
+//SAMPLE SIZE
+ - About five users is a popular rule for one round and one group.
+ - It rests on assumed problem detection rates.
+ - It is not enough for precise measures or rare problems.
+ - More groups need more people.
+
+//PROBLEM DISCOVERY FORMULA
+ - Chance of seeing a problem at least once is 1 minus (1 minus p) to the power n.
+ - With p 0.31 and n 5 it is about 0.84.
+ - With p 0.10 and n 5 it is about 0.41.
+
+//TASK WRITING
+ - Give a realistic goal.
+ - Avoid words used on the buttons.
+ - State a clear end point.
+ - Order or randomize tasks.
+
+//TEST PROTOCOL
+ - Welcome and consent.
+ - Explain that the system is being tested.
+ - Run tasks.
+ - Debrief.
+ - Record with permission.
+
+//MODERATION
+ - Stay neutral.
+ - Do not teach during tasks.
+ - Define when to help.
+ - Probe after the task.
+
+//THINK ALOUD
+ - Participants say what they are thinking.
+ - It reveals confusion.
+ - It can slow performance.
+ - Avoid it when timing precisely, or use a retrospective form.
+
+//REMOTE TESTING
+ - Moderated sessions allow questions.
+ - Unmoderated sessions scale.
+ - Devices and distractions vary.
+ - Check task completion data for gaming.
+
+//EFFECTIVENESS MEASURES
+ - Task success.
+ - Partial success with defined rules.
+ - Errors.
+ - Assists needed.
+
+//EFFICIENCY MEASURES
+ - Time on task.
+ - Steps or clicks.
+ - Times are skewed; consider medians or geometric means.
+ - Say how failures were treated.
+
+//SUS
+ - The System Usability Scale has 10 items rated 1 to 5.
+ - Odd items score response minus 1.
+ - Even items score 5 minus response.
+ - Sum and multiply by 2.5 for 0 to 100.
+
+//SUS CAUTIONS
+ - The score is not a percentage.
+ - An average near 68 is often cited as a benchmark.
+ - It does not say what to fix.
+ - Translations need checking.
+
+//WORKED SUS
+ - Odd items each rated 4 give 3 each, total 15.
+ - Even items each rated 2 give 3 each, total 15.
+ - Sum 30 times 2.5 is 75.
+
+//OTHER SCALES
+ - UEQ covers experience qualities.
+ - NASA-TLX measures workload.
+ - SEQ is a single ease question after a task.
+ - Use validated wording and check license.
+
+//SEVERITY RATING
+ - Consider frequency, impact and persistence.
+ - Use two raters.
+ - Define levels before rating.
+
+//FINDING FORMAT
+ - Problem.
+ - Evidence.
+ - Severity.
+ - Likely cause.
+ - Suggested fix.
+
+//HEURISTIC EVALUATION
+ - Experts check against principles.
+ - Nielsen's ten heuristics are widely used.
+ - Use several evaluators.
+ - It does not replace user testing.
+
+//NIELSEN HEURISTICS
+ - Visibility of system status and match with the real world.
+ - User control, consistency and error prevention.
+ - Recognition over recall, flexibility and minimal design.
+ - Error recovery and help.
+
+//COGNITIVE WALKTHROUGH
+ - Step through a task as a new user.
+ - Ask whether the next action is evident.
+ - Ask whether feedback is understood.
+
+//COMPARING DESIGNS
+ - Within-subjects uses the same people and needs counterbalancing.
+ - Between-subjects avoids carryover but needs more people.
+ - Predefine the main measure.
+
+//A B TESTING
+ - Random assignment in live use.
+ - Plan sample size and duration.
+ - Do not stop at the first significant look.
+ - Watch harm measures.
+
+//FIELD AND DIARY STUDIES
+ - Observe use in context.
+ - Diaries capture use over time.
+ - Contextual inquiry combines watching and asking.
+
+//PROTOTYPES
+ - Paper shows flow.
+ - Clickable mockups show layout.
+ - Working builds show performance.
+ - Say which was tested.
+
+//ACCESSIBILITY DEFINED
+ - People with disabilities can perceive, understand, navigate and interact.
+ - It helps many other users.
+ - It is a design and legal matter.
+
+//WCAG
+ - The Web Content Accessibility Guidelines are a W3C standard.
+ - Version 2.2 was published as a Recommendation in 2023.
+ - Levels are A, AA and AAA.
+ - Check the current version and the law that applies.
+
+//POUR PRINCIPLES
+ - Perceivable.
+ - Operable.
+ - Understandable.
+ - Robust.
+
+//TEXT ALTERNATIVES
+ - Informative images need equivalent text.
+ - Decorative images should be ignored by screen readers.
+ - Charts need the data or a summary.
+
+//CONTRAST
+ - WCAG AA asks 4.5 to 1 for normal text.
+ - Large text needs 3 to 1.
+ - Do not use color alone to carry meaning.
+
+//KEYBOARD ACCESS
+ - Every function should work by keyboard.
+ - Focus must be visible.
+ - No keyboard trap.
+ - Order must make sense.
+
+//STRUCTURE AND FORMS
+ - Use real headings and lists.
+ - Label every field.
+ - Describe errors in text.
+ - Announce status changes.
+
+//MEDIA
+ - Captions for video.
+ - Transcripts for audio.
+ - Audio description where needed.
+ - Avoid harmful flashing.
+
+//TARGETS AND ZOOM
+ - Controls need adequate size and spacing.
+ - Content should reflow when enlarged.
+ - Test at high zoom.
+
+//AUTOMATED CHECKERS
+ - Tools such as axe and WAVE find some issues.
+ - A clean report is not conformance.
+ - Follow with manual checks.
+
+//SCREEN READER TESTING
+ - NVDA and VoiceOver are common.
+ - Test headings, links, forms and dialogs.
+ - Experienced users find what novices miss.
+
+//CONFORMANCE REPORTING
+ - State version, level, pages tested and date.
+ - List failures with criteria.
+ - Do not claim full conformance from a sample.
+
+//INCLUSIVE TESTING
+ - Offer accessible consent and venue.
+ - Allow their own assistive technology.
+ - Budget more time.
+ - Pay fairly.
+
+//ETHICS
+ - Informed consent.
+ - Right to stop.
+ - Protect recordings.
+ - Avoid making users feel at fault.
+
+//ANALYSIS
+ - Count problems per participant.
+ - Group similar ones.
+ - Give intervals for success rates.
+ - Small samples give wide intervals.
+
+//MIXING DATA
+ - Numbers show size.
+ - Comments and observation show why.
+ - Report contradictions.
+
+//REPORTING
+ - Purpose and version tested.
+ - Participants.
+ - Tasks.
+ - Measures.
+ - Findings and limits.
+
+//PROFESSIONAL WRITING
+ - Say "4 of 6 participants" instead of only 67 percent.
+ - Describe behavior before interpreting it.
+ - Tie each recommendation to evidence.
+
+//WEAK AND STRONG
+ - Weak: "Users found it very easy."
+ - Strong: "5 of 6 completed checkout without help."
+ - Weak: "The site is accessible."
+ - Strong: "No failures were found in the listed checks on the listed pages."
+
+//MODEL SENTENCE
+ - "Participants completed [n] tasks on version [x]."
+ - "Severity was rated by [n] evaluators."
+ - Never create quotes or scores.
+
+//SCENARIO CAPSTONE APP
+ - Define three key tasks.
+ - Test a few real users.
+ - Collect success, time and SUS.
+ - Fix and retest.
+
+//SCENARIO NO DISABLED PARTICIPANTS
+ - State it as a limit.
+ - Run manual checks.
+ - Do not simulate disability as a substitute.
+
+//SCENARIO FAKE USER RESULTS REQUEST
+ - Decline to invent them.
+ - Offer a protocol and blank data sheet.
+
+//SCENARIO SCREENSHOT REVIEW
+ - Comment on visible issues.
+ - Say what cannot be judged from an image.
+
+//ITERATION LOG
+ - Version.
+ - Problem.
+ - Change.
+ - Retest result.
+
+//TEACHING MOVES
+ - Watch a classmate do one task silently.
+ - Navigate a page by keyboard only.
+ - Score SUS by hand.
+ - Rewrite a leading task.
+
+//FINAL CHECK
+ - Users and tasks are defined.
+ - Measures fit.
+ - Accessibility was checked manually.
+ - Results are real.
+ - Fixes are traceable.
+
+//SATISFACTION VERSUS PERFORMANCE
+ - People may like a slow design.
+ - Report both.
+ - Do not average unlike measures.
+
+//COGNITIVE ACCESSIBILITY
+ - Plain language.
+ - Consistent navigation.
+ - No needless memory demands.
+ - Enough time.
+
+//LOCALIZATION
+ - Test language and formats.
+ - Meaning of icons differs.
+ - Text expands in translation.
+
+//LEARNABILITY AND MEMORABILITY
+ - Repeat tasks over sessions.
+ - Plot performance.
+ - A first session cannot show retention.
+
+//CONTEXT OF USE
+ - Record who, what tasks, which devices and where.
+ - Lab findings may not hold in noisy places.
+ - Recreate key conditions.
+
+//MENTAL MODELS
+ - Users expect systems to work in certain ways.
+ - Mismatches cause errors.
+ - Ask what they expected to happen.
+
+//AFFORDANCES AND FEEDBACK
+ - Controls should suggest their use.
+ - Actions need visible results.
+ - Delays need progress signals.
+
+//ERROR ANALYSIS
+ - Slips happen when the right aim is carried out wrongly.
+ - Mistakes come from a wrong aim or belief.
+ - Design fixes differ.
+
+//FITTS LAW
+ - Pointing time grows with distance and shrinks with target size.
+ - It supports larger, closer targets.
+ - Fit parameters come from your own data.
+
+//HICK HYMAN LAW
+ - Choice time grows with the number of equally likely options.
+ - It does not apply simply to searching long lists.
+
+//EYE TRACKING
+ - It records where and when eyes fixate.
+ - Looking does not prove understanding.
+ - Calibrate and report data loss.
+
+//PHYSIOLOGICAL MEASURES
+ - Heart rate and skin response suggest arousal.
+ - They do not identify a specific feeling.
+ - Need controlled baselines.
+
+//COUNTERBALANCING
+ - With two designs, half start with each.
+ - A Latin square handles more conditions.
+ - Check for order effects.
+
+//INTERVALS FOR SUCCESS RATES
+ - With small samples use adjusted Wald or Wilson intervals.
+ - 5 of 5 does not mean every user succeeds.
+ - Show the interval.
+
+//WORKED SMALL SAMPLE
+ - 4 of 5 succeed, or 80 percent.
+ - A 95 percent Wilson interval is roughly 38 to 96 percent.
+ - Claims must stay broad.
+
+//PILOT TEST
+ - Run one or two trial sessions.
+ - Fix unclear tasks and broken builds.
+ - Do not mix pilot data with results.
+
+//NOTE TAKING
+ - Use a sheet per task.
+ - Separate observation from interpretation.
+ - Time stamp key events.
+
+//PRIORITIZING FIXES
+ - Fix blockers first.
+ - Weigh effort against impact.
+ - Recheck that fixes add no new problems.
+
+//AI INTERFACE STUDIES
+ - Outputs vary between runs.
+ - Study trust, overreliance and error recovery.
+ - Record model version.
+ - Show how users verify answers.
+
+//TRUST CALIBRATION
+ - Good design helps users rely when warranted.
+ - Measure acceptance of wrong advice as well as right.
+
+//CHILD AND OLDER USERS
+ - Adapt tasks and session length.
+ - Obtain proper consent and assent.
+ - Do not stereotype ability.
+
+//MOBILE TESTING
+ - Use real devices.
+ - Test one-handed use, poor networks and interruptions.
+ - Check orientation changes.
+
+//SESSION SCRIPT LINE
+ - "We are testing the design, not you."
+ - "You may stop at any time."
+ - "Please say what you expect to happen."
+
+//SCENARIO TWO DESIGNS
+ - State the main measure.
+ - Counterbalance.
+ - Report the difference with an interval.
+ - Add comments to explain it.
+
+//SCENARIO ALL PRAISE
+ - Check for leading questions and friends as testers.
+ - Look at behavior.
+ - Recruit less familiar users.

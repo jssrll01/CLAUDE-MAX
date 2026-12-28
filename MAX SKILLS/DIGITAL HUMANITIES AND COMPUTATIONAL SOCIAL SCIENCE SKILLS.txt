@@ -1,0 +1,452 @@
+//FILE NAME: DIGITAL HUMANITIES AND COMPUTATIONAL SOCIAL SCIENCE SKILLS
+ - Covers digital humanities and computational social science.
+ - Goal: join computation with disciplinary judgment so that results can be interpreted, checked and defended.
+ - For text methods read TEXT MINING AND NATURAL LANGUAGE PROCESSING SKILLS; for agent models read SIMULATION AND COMPUTATIONAL MODELING SKILLS.
+
+//WHEN TO USE
+ - A humanities question uses digital sources or tools.
+ - A social science question uses large or behavioral data.
+ - A thesis needs a computational design.
+ - A team joins subject experts and programmers.
+ - A person asks whether computation suits their question.
+
+//CORE STANCE
+ - The question leads; the tool follows.
+ - Data are constructed through choices.
+ - Counting does not replace interpretation.
+ - Validation is required, not optional.
+ - Credit all kinds of labor.
+
+//DIGITAL HUMANITIES DEFINED
+ - It uses and studies digital methods in humanities inquiry.
+ - It includes editions, archives, mapping and text analysis.
+ - It also asks critical questions about technology.
+ - It is a range of practices, not one method.
+
+//COMPUTATIONAL SOCIAL SCIENCE DEFINED
+ - It studies social questions with computation.
+ - Methods include text analysis, networks, simulation and experiments.
+ - It uses both found and designed data.
+ - Social theory guides measurement.
+
+//CLOSE AND DISTANT READING
+ - Close reading attends to passages in detail.
+ - Distant reading seeks patterns across many works.
+ - Move between the two.
+ - Check surprising patterns in the texts.
+
+//CORPUS BUILDING
+ - State what the corpus represents.
+ - List inclusion rules.
+ - Record editions and sources.
+ - Note what survived or was digitized.
+ - Balance genres and periods where needed.
+
+//ARCHIVAL SILENCES
+ - Records reflect who had power to write and keep.
+ - Digitization adds further selection.
+ - Absence can be a finding to discuss.
+ - Do not treat the corpus as the whole past.
+
+//SCHOLARLY EDITIONS
+ - State the base text.
+ - Record variants and editorial changes.
+ - Separate transcription from interpretation.
+ - Publish the editorial principles.
+
+//TEXT ENCODING
+ - TEI offers guidelines for encoding texts in XML.
+ - Encoding records structure and interpretation.
+ - Use the smallest tag set that serves.
+ - Validate files against a schema.
+
+//TRANSCRIPTION RULES
+ - Decide on spelling and abbreviations.
+ - Mark uncertain readings.
+ - Mark gaps and damage.
+ - Never silently correct a source.
+
+//HANDWRITTEN SOURCES
+ - Handwritten text recognition can assist.
+ - Accuracy varies by hand and language.
+ - Train or test on your own material.
+ - Verify quotations against the image.
+
+//STYLOMETRY
+ - It compares style features such as common words.
+ - It can inform authorship questions.
+ - Genre, period and editing confound it.
+ - Report candidates as more or less similar, not proven.
+
+//TEXT REUSE
+ - Alignment finds shared passages.
+ - Stock phrases create false matches.
+ - Read each important case.
+ - Direction of borrowing needs dating evidence.
+
+//HISTORICAL MAPPING
+ - Old boundaries and names change.
+ - Record the date of each place.
+ - Uncertain locations need marking.
+ - A precise point can suggest false certainty.
+
+//TIMELINES AND VISUALS
+ - Visuals are arguments.
+ - Show gaps and uncertainty.
+ - Explain encodings.
+ - Offer a text alternative.
+
+//PROJECT SUSTAINABILITY
+ - Interactive sites can break.
+ - Plan static copies and data export.
+ - Use open formats.
+ - Set an end-of-project plan.
+
+//THEORY IN COMPUTATIONAL STUDIES
+ - Define the construct before choosing data.
+ - State the expected mechanism.
+ - Prefer tests that could fail.
+ - Large samples do not supply theory.
+
+//FOUND AND DESIGNED DATA
+ - Found data exist for other purposes.
+ - Designed data are collected for the question.
+ - Combining them can cover weaknesses.
+ - State which is which.
+
+//BIG DATA CAUTIONS
+ - Very large samples make tiny effects significant.
+ - Bias does not shrink with more records.
+ - Report effect sizes.
+ - Check coverage against the target population.
+
+//PREREGISTRATION
+ - Plan measures and tests before looking.
+ - Label exploratory findings.
+ - Pipelines offer many choices.
+ - Report the choices tried.
+
+//VALIDATION OF MEASURES
+ - Compare with human judgment.
+ - Check known cases.
+ - Check that unrelated measures stay unrelated.
+ - Revalidate when data source changes.
+
+//MANY ANALYSTS PROBLEM
+ - Different reasonable pipelines can give different answers.
+ - Run a specification or multiverse analysis.
+ - Report the range.
+ - Do not choose by the preferred result.
+
+//CAUSAL DESIGNS
+ - Randomized experiments when ethical.
+ - Natural experiments use outside variation.
+ - Difference-in-differences needs comparable trends.
+ - Regression discontinuity needs a cutoff rule.
+ - State each assumption.
+
+//ONLINE EXPERIMENTS
+ - Check randomization and attrition.
+ - Detect duplicate and automated participants.
+ - Pay fairly.
+ - Obtain approval and consent.
+
+//CROWD ANNOTATION
+ - Give clear instructions and examples.
+ - Use several labels per item.
+ - Keep disagreement when it is meaningful.
+ - Pay fairly and protect workers from harmful content.
+
+//AI ASSISTED ANNOTATION
+ - Language models can draft labels.
+ - Validate on human-labeled data.
+ - Record model name, version and prompt.
+ - Outputs may vary between runs.
+ - Do not send restricted data without authority.
+
+//REPRODUCIBLE PIPELINE
+ - Scripts instead of hand edits.
+ - Version control.
+ - Recorded environment.
+ - Fixed seeds where possible.
+ - A README that runs from raw to result.
+
+//CODE QUALITY
+ - Test small functions.
+ - Check joins and row counts.
+ - Name variables clearly.
+ - Have another person review.
+
+//INTERDISCIPLINARY WORK
+ - Agree on terms early.
+ - Agree on authorship and data rights.
+ - Subject experts review outputs.
+ - Technical staff join interpretation.
+
+//AUTHORSHIP AND CREDIT
+ - Editors, coders, annotators and archivists contribute.
+ - Use contributor roles.
+ - Cite datasets and software.
+ - Acknowledge communities.
+
+//ETHICS OF HISTORICAL DATA
+ - The dead may have living descendants.
+ - Records can name victims or patients.
+ - Follow access conditions.
+ - Ask whether publishing detail is needed.
+
+//INDIGENOUS AND COMMUNITY MATERIAL
+ - Cultural protocols may restrict access.
+ - Seek community authority.
+ - Do not assume digitizing is welcome.
+ - Apply CARE principles.
+
+//SCALE CLAIMS
+ - State the number of items and their source.
+ - State what fraction of the population it is, if known.
+ - Avoid "throughout history".
+ - Limit claims to the corpus.
+
+//INTERPRETING PATTERNS
+ - Offer rival explanations.
+ - Check changes in data supply.
+ - Read examples from extremes and the middle.
+ - Invite expert challenge.
+
+//NEGATIVE RESULTS
+ - A method may fail on the material.
+ - Report why.
+ - This helps others.
+ - Do not force a pattern.
+
+//PROJECT PROPOSAL PARTS
+ - Question and contribution.
+ - Sources and rights.
+ - Methods and validation.
+ - Team, schedule and preservation.
+
+//METHOD WRITING
+ - Explain each step in plain words.
+ - Give settings in an appendix.
+ - Justify choices by the question.
+ - Mention what was done by hand.
+
+//PROFESSIONAL WRITING
+ - Write "the model groups these texts", not "the data speak".
+ - Define technical terms for subject readers.
+ - Define subject terms for technical readers.
+ - Keep claims measured.
+
+//WEAK AND STRONG
+ - Weak: "The computer proved the author."
+ - Strong: "The test placed the text nearer to [author] than to the others compared."
+ - Weak: "Society became angrier."
+ - Strong: "The anger measure rose in this corpus."
+
+//MODEL SENTENCE
+ - "The corpus contains [n] items from [source]."
+ - "The measure was compared with [n] human labels."
+ - "The result held in [n] of [n] specifications."
+ - Fill only from real runs.
+
+//SCENARIO FIFTY NOVELS
+ - Check editions and permissions.
+ - Define the question.
+ - Read several novels closely.
+ - Then count features and verify outliers.
+
+//SCENARIO ONE LAPTOP PROJECT
+ - Choose a modest corpus.
+ - Use simple transparent methods.
+ - Validate a sample by hand.
+ - Plan export of results.
+
+//SCENARIO NO PROGRAMMING SKILL
+ - Start with a spreadsheet and ready tools.
+ - Learn one scripting step at a time.
+ - Keep the person able to explain each result.
+
+//SCENARIO CONFLICT WITH EXPERT READING
+ - Check OCR and cleaning.
+ - Check the measure on the disputed passages.
+ - Treat the expert view as evidence.
+ - Report the disagreement if it stays.
+
+//TOOL CHOICE
+ - Ready tools suit exploration.
+ - Scripts suit repeatable work.
+ - Check license and data handling.
+ - Record versions.
+
+//MINIMUM DOCUMENTATION
+ - Source list.
+ - Decision log.
+ - Codebook.
+ - Scripts.
+ - Known problems.
+
+//MIXED METHODS LINK
+ - Computation can select cases for close study.
+ - Qualitative work can suggest measures.
+ - Plan where the strands connect.
+ - Report integration openly.
+
+//BASELINES
+ - Try a simple count before a complex model.
+ - If both agree, prefer the clearer one.
+ - If they differ, find out why.
+ - Report the comparison.
+
+//LANGUAGE COVERAGE
+ - Many tools are built mainly for English.
+ - Older and regional forms raise errors.
+ - Test on your own language.
+ - Consider local expertise.
+
+//TEACHING MOVES
+ - Compare reading one poem with counting many.
+ - Ask what the corpus leaves out.
+ - Label twenty items and compare.
+ - Change one setting and observe.
+
+//FINAL CHECK
+ - Question and theory are clear.
+ - Corpus limits are stated.
+ - Measures are validated.
+ - The pipeline is reproducible.
+ - Interpretation returns to the sources.
+
+//METADATA AS EVIDENCE
+ - Dates, places and genres drive comparisons.
+ - Errors in them create false trends.
+ - Check a random sample.
+ - Report corrections.
+
+//OCR AND RESULTS
+ - Poor scans change word counts.
+ - Quality may vary by decade.
+ - Compare measures with quality scores.
+ - Exclude or correct by a stated rule.
+
+//CONCEPT DRIFT
+ - Word meanings shift over time.
+ - A modern list can misread older text.
+ - Check concordance lines per period.
+ - Use period experts.
+
+//NETWORKS FROM TEXTS
+ - Define what makes a tie.
+ - Co-mention is not a relationship.
+ - Name resolution is hard.
+ - Verify key links in the source.
+
+//SOCIAL SIMULATION LINK
+ - Models test whether a mechanism could produce a pattern.
+ - They do not show that it did.
+ - Calibrate with care.
+ - Read the simulation skill file.
+
+//SURVEY AND TRACE COMBINATION
+ - Surveys supply attitudes and demographics.
+ - Traces supply behavior.
+ - Linking requires consent.
+ - Compare disagreements openly.
+
+//REWEIGHTING
+ - Weights can align a sample with known totals.
+ - They cannot fix unmeasured differences.
+ - Show weighted and unweighted results.
+
+//SHARING CORPORA
+ - Check copyright and database terms.
+ - Share derived features where allowed.
+ - Give a script to rebuild the corpus.
+ - State restrictions.
+
+//PUBLIC HUMANITIES
+ - Write for community readers.
+ - Invite corrections.
+ - Explain uncertainty plainly.
+ - Credit contributors.
+
+//DIGITAL EXHIBITS
+ - Set a clear argument.
+ - Link each claim to an item.
+ - Provide alternative text.
+ - Show rights for each object.
+
+//ORAL HISTORY MATERIAL
+ - Consent covers stated uses.
+ - Transcripts need speaker review where agreed.
+ - Computational reuse may need new consent.
+
+//ERROR ANALYSIS BY CASE
+ - Read the items the method got wrong.
+ - Group the causes.
+ - Decide whether errors bias the answer.
+ - Report the pattern.
+
+//WORKED RATE
+ - A word appears 30 times in 60,000 words.
+ - The rate is 0.5 per thousand.
+ - In another period 40 times in 200,000 words is 0.2.
+ - Raw counts would mislead.
+
+//SENSITIVITY PLAN
+ - List each arbitrary choice.
+ - Vary one at a time first.
+ - Then vary important pairs.
+ - Summarize what changes.
+
+//PEER REVIEW OF DIGITAL WORK
+ - Reviewers need access to the method.
+ - Provide a demo or sample.
+ - Describe the labor behind data.
+ - State what can be checked.
+
+//COMMON ERRORS
+ - Choosing a tool before a question.
+ - Treating a pretty graph as proof.
+ - Ignoring who is missing.
+ - Hiding manual corrections.
+
+//SCENARIO NEWSPAPER STUDY
+ - Check which titles were digitized.
+ - Count pages per year.
+ - Use rates.
+ - Read sampled articles.
+
+//SCENARIO LETTERS PROJECT
+ - Settle rights and privacy.
+ - Define encoding rules.
+ - Pilot on ten letters.
+ - Then scale.
+
+//SCENARIO SOCIAL MEDIA AND ELECTIONS
+ - State that users are not voters.
+ - Define accounts and period.
+ - Avoid predicting opinion from volume.
+ - Protect individuals.
+
+//SCENARIO STUDENT PROPOSAL
+ - Narrow to one corpus and one measure.
+ - Add a validation step.
+ - Set a realistic schedule.
+
+//ASKING GOOD FOLLOW UP
+ - What would count against the reading?
+ - Who made these records?
+ - What was excluded?
+ - Can a reader trace one result?
+
+//HANDOFF CHECK
+ - Another person can run the pipeline.
+ - Data locations are named.
+ - Permissions are recorded.
+ - Open problems are listed.
+
+//INTERPRETATION SECTION
+ - State the pattern.
+ - Give an example from the source.
+ - Offer alternatives.
+ - State the limit.

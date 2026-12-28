@@ -1,0 +1,451 @@
+//FILE NAME: SOFTWARE EVALUATION PERFORMANCE AND ALGORITHMIC AUDITING SKILLS
+ - Covers software evaluation, system performance testing and algorithmic auditing.
+ - Goal: test systems against stated criteria with repeatable evidence, and examine automated decisions for error and unfairness.
+ - For user testing read HCI USABILITY AND ACCESSIBILITY EVALUATION SKILLS; for model metrics read MACHINE LEARNING AND PREDICTIVE ANALYTICS SKILLS.
+
+//WHEN TO USE
+ - A thesis evaluates a developed system.
+ - Software products must be compared.
+ - Speed or capacity is claimed.
+ - An automated system affects people.
+ - A rating instrument for software is being built.
+
+//CORE STANCE
+ - State criteria before testing.
+ - A test shows presence of faults, not their absence.
+ - Report the environment.
+ - Measure distributions, not one run.
+ - Audits need authority and care.
+
+//EVALUATION PLAN
+ - Purpose and decision.
+ - Stakeholders.
+ - Criteria and measures.
+ - Methods.
+ - Acceptance levels set in advance.
+
+//ISO IEC 25010
+ - A product quality model used in many studies.
+ - Characteristics include functional suitability, performance efficiency and compatibility.
+ - Also reliability, security, maintainability and more.
+ - The 2023 edition revised names; cite the edition used.
+
+//USING A QUALITY MODEL
+ - Select characteristics that matter.
+ - Define measurable indicators.
+ - Choose suitable evaluators.
+ - Do not claim certification from a questionnaire.
+
+//RATING INSTRUMENTS
+ - Perceived quality is not measured quality.
+ - IT experts and end users judge different things.
+ - Validate items.
+ - Report distributions.
+
+//FUNCTIONAL TESTING
+ - Trace each requirement to tests.
+ - Include normal, boundary and invalid inputs.
+ - Record expected and actual results.
+
+//TEST LEVELS
+ - Unit tests check parts.
+ - Integration tests check joins.
+ - System tests check the whole.
+ - Acceptance tests check user needs.
+
+//TEST CASE FIELDS
+ - Identifier.
+ - Precondition.
+ - Steps and data.
+ - Expected result.
+ - Actual result and status.
+
+//COVERAGE
+ - Line and branch coverage show what ran.
+ - High coverage does not prove correctness.
+ - Requirement coverage matters too.
+
+//STATIC CHECKS
+ - Code review.
+ - Linters and type checkers.
+ - Dependency checks.
+ - Findings need triage.
+
+//RELIABILITY MEASURES
+ - Failure rate.
+ - Mean time between failures.
+ - Recovery time.
+ - Define what counts as failure.
+
+//AVAILABILITY
+ - Uptime divided by total time.
+ - 99.9 percent over 30 days allows about 43 minutes down.
+ - State how it was measured.
+
+//MAINTAINABILITY
+ - Complexity measures give hints.
+ - Time to make a change is direct evidence.
+ - Documentation and tests help.
+
+//PORTABILITY AND COMPATIBILITY
+ - List devices, systems and browsers tested.
+ - Untested platforms are unknown.
+
+//COMPARING PRODUCTS
+ - Same tasks, data and hardware.
+ - Disclose configuration.
+ - Include cost and license.
+ - Avoid weights chosen after results.
+
+//WEIGHTED SCORING
+ - Set criteria and weights first.
+ - Scores are judgments.
+ - Test other weights.
+ - Show raw scores.
+
+//PERFORMANCE TEST TYPES
+ - Load: expected demand.
+ - Stress: beyond capacity.
+ - Spike: sudden jumps.
+ - Soak: long duration.
+ - Scalability: change with resources or data.
+
+//PERFORMANCE MEASURES
+ - Latency or response time.
+ - Throughput.
+ - Error rate.
+ - CPU, memory, disk and network use.
+
+//PERCENTILES
+ - The median shows typical time.
+ - The 95th and 99th show the slow tail.
+ - Means hide outliers.
+ - Do not average percentiles across runs.
+
+//WORKLOAD MODEL
+ - Define user actions and mix.
+ - Include think time.
+ - Use realistic data volumes.
+ - State arrival pattern.
+
+//TEST ENVIRONMENT
+ - Hardware, software versions and network.
+ - Separate load generator from the system.
+ - Stop unrelated processes.
+ - Keep it close to production or state the gap.
+
+//WARM UP AND REPEATS
+ - Caches and compilers change early timings.
+ - Discard a stated warm up.
+ - Repeat runs.
+ - Report variation.
+
+//COORDINATED OMISSION
+ - Waiting for a reply before sending more can hide delays.
+ - Use a load tool that keeps the intended rate.
+
+//LITTLE'S LAW
+ - Average items in system equal arrival rate times average time.
+ - With 50 requests per second and 0.2 seconds, about 10 are in flight.
+ - It assumes a stable system.
+
+//BOTTLENECK ANALYSIS
+ - Watch resources while testing.
+ - Profile the code.
+ - Change one thing at a time.
+ - Retest.
+
+//BENCHMARKS
+ - They measure a specific workload.
+ - Vendor figures may use ideal settings.
+ - Run your own task where possible.
+
+//SAFE TESTING
+ - Get permission before loading any system.
+ - Never stress a third-party service without written authority.
+ - Use test data.
+ - Set stop conditions.
+
+//ALGORITHMIC AUDIT DEFINED
+ - A systematic check of an automated system's behavior and effects.
+ - It may be internal, external or cooperative.
+ - It covers data, model, process and impact.
+
+//AUDIT SCOPE
+ - Which system and version.
+ - Which decisions.
+ - Which harms and groups.
+ - Which period.
+ - What access.
+
+//ACCESS LEVELS
+ - Black box sees inputs and outputs.
+ - Gray box has partial information.
+ - White box sees data and code.
+ - Claims depend on access.
+
+//AUDIT DESIGNS
+ - Code and data review.
+ - Outcome analysis of records.
+ - Matched or paired input testing.
+ - User reports.
+ - Surveys and interviews about use.
+
+//PAIRED TESTING
+ - Change one attribute and hold others fixed.
+ - Run many pairs.
+ - Outputs may vary by chance, so repeat.
+ - Proxies may remain.
+
+//FAIRNESS MEASURES
+ - Selection rate by group.
+ - False positive and negative rates.
+ - Calibration by group.
+ - They cannot all be met at once in general.
+
+//WORKED SELECTION RATES
+ - Group A: 60 of 100 selected.
+ - Group B: 30 of 100 selected.
+ - Ratio is 0.50.
+ - This signals a gap to examine, not proof of its cause or illegality.
+
+//INTERSECTIONS
+ - A system can look fair by each attribute and fail for a combination.
+ - Small cells need caution.
+
+//SENSITIVE ATTRIBUTES
+ - Testing may need them.
+ - Obtain lawfully with safeguards.
+ - Do not guess them for named people.
+
+//CONTEXT AND PROCESS
+ - Who can override?
+ - How are complaints handled?
+ - Is the output advisory or automatic?
+ - Effects depend on use.
+
+//AUDITING LANGUAGE MODELS
+ - Define tasks and harms.
+ - Sample prompts by a plan.
+ - Run repeatedly.
+ - Record model and date.
+ - Use human rating with a rubric.
+
+//AUDIT ETHICS AND LAW
+ - Terms may restrict testing.
+ - Fake accounts raise legal and ethical issues.
+ - Seek review and legal advice.
+ - Protect any real people in outputs.
+
+//AUDIT REPORT
+ - Scope and access.
+ - Methods.
+ - Results with uncertainty.
+ - Limits.
+ - Recommendations and responses.
+
+//INDEPENDENCE
+ - State who paid.
+ - State conflicts.
+ - State what the owner could edit.
+
+//RE AUDIT
+ - Systems change.
+ - Date every finding.
+ - Set a trigger for retesting.
+
+//RESPONSIBLE DISCLOSURE
+ - Tell the owner about serious problems.
+ - Protect affected people.
+ - Agree a timeline.
+
+//REPRODUCIBILITY
+ - Scripts and data generators.
+ - Versions.
+ - Raw results kept.
+
+//PROFESSIONAL WRITING
+ - Say "passed [n] of [n] test cases".
+ - Name the version.
+ - Give percentiles with load.
+ - Do not say "bug free" or "unbiased".
+
+//WEAK AND STRONG
+ - Weak: "The system is fast and secure."
+ - Strong: gives load, percentile and checks performed.
+ - Weak: "The AI is racist."
+ - Strong: "Error rates differed between the tested groups under these conditions."
+
+//MODEL SENTENCE
+ - "Version [x] was tested on [environment]."
+ - "At [n] concurrent users, the 95th percentile was [value]."
+ - Use real outputs only.
+
+//SCENARIO THESIS SYSTEM EVALUATION
+ - Map objectives to criteria.
+ - Combine tests with expert and user ratings.
+ - Report them separately.
+
+//SCENARIO MADE UP TEST RESULTS
+ - Do not produce them.
+ - Provide templates and scripts.
+
+//SCENARIO ONLINE EXAM PROCTORING
+ - Check error by group and disability.
+ - Check appeal routes.
+ - Require authority.
+
+//SCENARIO SLOW SYSTEM
+ - Reproduce it.
+ - Measure.
+ - Find the bottleneck before rewriting.
+
+//TEACHING MOVES
+ - Write tests for one requirement.
+ - Compare mean and 95th percentile.
+ - Run a paired input test on a toy rule.
+ - List what an audit could not see.
+
+//FINAL CHECK
+ - Criteria were set first.
+ - Environment is recorded.
+ - Permission exists.
+ - Results are repeatable.
+ - Claims match access.
+
+//DEFECT LOG
+ - Description.
+ - Steps to reproduce.
+ - Severity.
+ - Status and retest.
+
+//REGRESSION TESTING
+ - Rerun tests after changes.
+ - Automate stable cases.
+ - Investigate flaky tests.
+
+//ACCEPTANCE CRITERIA
+ - Make them measurable.
+ - Agree with the client.
+ - Do not move them after failure.
+
+//DATA QUALITY IN AUDITS
+ - Records may omit rejected applicants.
+ - Labels may carry past bias.
+ - State what is missing.
+
+//REQUIREMENT QUALITY
+ - Each should be clear and testable.
+ - "Fast" is not testable.
+ - State load, measure and limit.
+
+//TRACEABILITY MATRIX
+ - Objective.
+ - Requirement.
+ - Test case.
+ - Result.
+ - Gaps show at once.
+
+//BOUNDARY VALUE TESTING
+ - Test at, just below and just above limits.
+ - Faults often sit at edges.
+
+//EQUIVALENCE CLASSES
+ - Group inputs expected to behave alike.
+ - Test representatives of valid and invalid classes.
+
+//TEST DATA
+ - Use synthetic or approved data.
+ - Do not copy live personal records.
+ - Keep it repeatable.
+
+//EXPERT EVALUATORS
+ - State their qualifications.
+ - Give them the same build and tasks.
+ - Disclose links with the developer.
+
+//EVALUATOR SCORES
+ - Show item results and spread.
+ - Verbal interpretation bands must be defined in advance.
+ - A mean rating is not a performance measure.
+
+//SCALABILITY CURVE
+ - Increase load in steps.
+ - Hold each step.
+ - Record latency, errors and resources.
+ - Note where behavior bends.
+
+//WORKED PERCENTILE
+ - Response times in seconds: nine are 0.2 and one is 5.0.
+ - The mean is 0.68.
+ - The median is 0.2.
+ - Neither alone describes the experience.
+
+//CACHING EFFECTS
+ - Cold and warm results differ.
+ - Report both when users meet both.
+
+//DATABASE GROWTH
+ - Test with future data volumes.
+ - Small test tables hide slow queries.
+
+//RECOVERY TESTING
+ - Stop a component in a test environment.
+ - Measure detection and restore time.
+ - Check data integrity.
+
+//USAGE RECORD AUDIT
+ - Compare decisions with outcomes where known.
+ - Outcomes may exist only for accepted cases.
+ - Say how that limits error rates.
+
+//DOCUMENT AUDIT
+ - Check stated purpose and limits.
+ - Compare documents with observed behavior.
+ - Note undocumented changes.
+
+//COUNTERFACTUAL CHECK
+ - Ask whether a changed attribute alters output.
+ - Changing only a name may also change other signals.
+
+//UNCERTAINTY IN AUDITS
+ - Give counts and intervals.
+ - Small groups need caution.
+ - Multiple comparisons raise false alarms.
+
+//STAKEHOLDERS
+ - Include those subject to decisions.
+ - Ask what errors cost them.
+ - Return findings in plain words.
+
+//REMEDY TESTING
+ - A fix can shift harm elsewhere.
+ - Retest all groups and overall performance.
+
+//VENDOR CLAIMS
+ - Ask for data, version and method.
+ - Mark untested claims as claimed.
+
+//SCENARIO APPROVAL PRESSURE
+ - The client wants a pass.
+ - Report the failed criteria.
+ - Offer a fix and retest plan.
+
+//SCENARIO NO ACCESS TO CODE
+ - Use black box tests.
+ - State that internal causes are unknown.
+
+//SCENARIO SMALL CAPSTONE LOAD
+ - Test the expected class or office size.
+ - Report the hardware.
+ - Do not extrapolate to thousands.
+
+//SIGN OFF RECORD
+ - Who reviewed the results.
+ - Which version was accepted.
+ - Which known faults remain.
+
+//LIMITS PARAGRAPH
+ - Name untested features.
+ - Name untested loads and platforms.
+ - State when retesting is needed.

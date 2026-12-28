@@ -1,0 +1,452 @@
+//FILE NAME: SIMULATION AND COMPUTATIONAL MODELING SKILLS
+ - Covers simulation and computational modeling as research methods.
+ - Goal: build models with stated assumptions, verify and validate them, and report what they can and cannot show.
+ - For the modeling cycle read MATHEMATICAL MODELING SKILLS; for numerics read NUMERICAL AND COMPUTATIONAL METHODS SKILLS.
+
+//WHEN TO USE
+ - Experiments are impossible, costly or unsafe.
+ - A system has interacting parts.
+ - Uncertainty must be propagated.
+ - A design is compared before building.
+ - A study uses simulation to test a statistical method.
+
+//CORE STANCE
+ - A model is a simplification built for a purpose.
+ - Output follows from assumptions.
+ - Simulated data are never observed data.
+ - Validation is relative to a use.
+ - Report uncertainty.
+
+//PURPOSE FIRST
+ - Explain a mechanism.
+ - Predict.
+ - Compare options.
+ - Explore possibilities.
+ - Train people.
+ - Each needs different evidence.
+
+//CONCEPTUAL MODEL
+ - List entities and relations.
+ - State inputs and outputs.
+ - State boundaries.
+ - Record assumptions and reasons.
+
+//MODEL TYPES
+ - Deterministic gives one result for given inputs.
+ - Stochastic includes randomness.
+ - Static ignores time.
+ - Dynamic evolves.
+ - Continuous or discrete describes change.
+
+//MONTE CARLO
+ - Sample inputs from distributions.
+ - Run many times.
+ - Summarize outputs.
+ - Error shrinks roughly with the square root of runs.
+
+//WORKED MONTE CARLO ERROR
+ - A proportion near 0.5 with 10,000 runs has standard error 0.005.
+ - Quadrupling runs halves it.
+ - This error is separate from model error.
+
+//RANDOM NUMBERS
+ - Software generators are pseudo-random.
+ - Seeds make runs repeatable.
+ - Record generator and seed.
+ - Report results over many seeds.
+
+//INPUT DISTRIBUTIONS
+ - Fit from data where possible.
+ - Use expert elicitation with a protocol.
+ - Keep dependence between inputs.
+ - State choices with no evidence.
+
+//DISCRETE EVENT SIMULATION
+ - State changes at events.
+ - Suits queues and services.
+ - Needs arrival and service data.
+ - Discard warm-up if studying steady state.
+
+//QUEUE CHECK
+ - Arrival rate near capacity causes long waits.
+ - Utilization is arrival rate divided by total service rate.
+ - At or above 1 a stable queue is not expected.
+ - Compare simple cases with theory.
+
+//AGENT BASED MODELS
+ - Agents follow rules and interact.
+ - Patterns can emerge.
+ - Many parameters make fitting hard.
+ - ODD is a protocol for describing them.
+
+//SYSTEM DYNAMICS
+ - Stocks accumulate.
+ - Flows change them.
+ - Feedback loops and delays drive behavior.
+ - Draw the loop before equations.
+
+//COMPARTMENT MODELS
+ - Populations move between states.
+ - SIR uses susceptible, infected and removed.
+ - Homogeneous mixing is a strong assumption.
+
+//CELLULAR AUTOMATA
+ - Cells on a grid update by neighbor rules.
+ - Useful for spatial spread.
+ - Grid and update order matter.
+
+//MICROSIMULATION
+ - Simulates individual records.
+ - Often used for policy questions.
+ - Quality depends on the base data.
+
+//PHYSICS BASED SIMULATION
+ - Solves governing equations on a mesh.
+ - Refine the mesh and check convergence.
+ - Boundary conditions matter.
+
+//TIME STEPS
+ - Large steps cause error or instability.
+ - Halve the step and compare.
+ - Report the method.
+
+//CONSERVATION CHECKS
+ - Mass, people or money should not appear from nowhere.
+ - Test totals each step.
+
+//VERIFICATION
+ - Did we build the model correctly?
+ - Unit test parts.
+ - Check extreme inputs.
+ - Trace individual cases.
+ - Compare with analytic solutions.
+
+//VALIDATION
+ - Is it adequate for the intended use?
+ - Compare with independent data.
+ - Use expert face validity.
+ - Test patterns not used in fitting.
+
+//CALIBRATION
+ - Adjust parameters to match data.
+ - Keep separate validation data.
+ - Many parameter sets may fit equally.
+ - Report that range.
+
+//SENSITIVITY ANALYSIS
+ - Which inputs drive outputs?
+ - One-at-a-time misses interactions.
+ - Global methods such as Sobol indices include them.
+
+//UNCERTAINTY SOURCES
+ - Parameter.
+ - Structure.
+ - Initial conditions.
+ - Randomness.
+ - Numerical error.
+
+//SCENARIOS
+ - Named sets of assumptions.
+ - They are not forecasts unless stated.
+ - Include a baseline.
+ - Avoid only favorable cases.
+
+//EXPERIMENTAL DESIGN FOR RUNS
+ - Vary factors systematically.
+ - Latin hypercube sampling covers ranges efficiently.
+ - Plan replications.
+
+//COMPARING POLICIES
+ - Use common random numbers to reduce noise.
+ - Report differences with intervals.
+ - Check robustness across assumptions.
+
+//SIMULATION STUDIES OF METHODS
+ - State aims, data generating mechanisms, estimands, methods and performance measures.
+ - Report bias, coverage and error.
+ - Report Monte Carlo uncertainty.
+
+//SURROGATE MODELS
+ - A fast approximation of a slow model.
+ - Validate it.
+ - Do not extrapolate beyond training runs.
+
+//DIGITAL TWIN CLAIMS
+ - It implies ongoing data linkage with a real system.
+ - A static model is not a twin.
+ - Use the term carefully.
+
+//SOFTWARE CHOICES
+ - General languages give control.
+ - Tools such as NetLogo suit agent models.
+ - Spreadsheets suit small Monte Carlo work.
+ - Record versions.
+
+//CODE PRACTICE
+ - Separate parameters from code.
+ - Version control.
+ - Tests.
+ - Readable outputs.
+
+//PERFORMANCE
+ - Profile before optimizing.
+ - Parallel runs need independent random streams.
+
+//DOCUMENTATION
+ - Purpose.
+ - Assumptions.
+ - Parameters with sources.
+ - Tests done.
+ - Known limits.
+
+//EXTREME CONDITION TESTS
+ - Zero arrivals should give empty queues.
+ - No transmission should give no new cases.
+ - Failures reveal bugs.
+
+//EMERGENCE CLAIMS
+ - Check the pattern across seeds.
+ - Remove rules to see what produces it.
+ - Sufficient is not necessary.
+
+//ETHICS
+ - Policy models affect people.
+ - State whose values set the outcome measure.
+ - Do not present results as certain.
+
+//COMMUNICATION
+ - Show ranges and fan charts.
+ - Explain assumptions in plain words.
+ - Say what would change the conclusion.
+
+//PROFESSIONAL WRITING
+ - Say "in the model".
+ - Use conditional wording.
+ - Separate inputs from findings.
+ - Do not call output data collected.
+
+//WEAK AND STRONG
+ - Weak: "The new layout will cut waiting by half."
+ - Strong: "Under the stated arrivals, simulated mean wait was lower."
+ - Weak: "The model is validated."
+ - Strong: names the comparison and the use.
+
+//MODEL SENTENCE
+ - "Each scenario was run [n] times with recorded seeds."
+ - "Results were most sensitive to [input]."
+ - Fill from real runs.
+
+//SCENARIO CLINIC QUEUE
+ - Collect arrival and service times.
+ - Build the current system first.
+ - Match it to observed waits.
+ - Then test changes.
+
+//SCENARIO EPIDEMIC PROJECT
+ - State assumptions.
+ - Do not present as public health advice.
+ - Show sensitivity to contact rate.
+
+//SCENARIO NO DATA
+ - Label the model exploratory.
+ - Use ranges.
+ - Make no forecasts.
+
+//SCENARIO RESULTS REQUEST WITHOUT RUNNING
+ - Give the design and code.
+ - Do not report numbers until executed.
+
+//TEACHING MOVES
+ - Simulate coin tosses and compare with theory.
+ - Change one rule in an agent model.
+ - Halve the time step.
+ - Break the model on purpose.
+
+//FINAL CHECK
+ - Purpose is stated.
+ - Verification was done.
+ - Validation fits the use.
+ - Sensitivity is reported.
+ - Wording stays conditional.
+
+//RUN LENGTH
+ - Short runs may show transients.
+ - Plot the output over time.
+ - Justify the stopping point.
+
+//INITIAL CONDITIONS
+ - They can dominate early results.
+ - Vary them.
+ - Report dependence.
+
+//OUTPUT ANALYSIS
+ - Replications, not time points in one run, give independent estimates.
+ - Report distributions, not only means.
+
+//STRUCTURAL ALTERNATIVES
+ - Build a second plausible structure.
+ - Compare conclusions.
+ - Disagreement is informative.
+
+//STAKEHOLDER REVIEW
+ - Show the flow to people who work in the system.
+ - Record corrections.
+ - Keep the model understandable.
+
+//REUSING MODELS
+ - Check the original purpose.
+ - Revalidate for the new setting.
+ - Credit authors and follow the license.
+
+//ARCHIVING
+ - Keep code, parameters and outputs together.
+ - Date the release.
+ - Provide a small test case.
+
+//BOOTSTRAP AND PERMUTATION
+ - Resampling approximates uncertainty from data.
+ - It assumes the sample represents the source.
+ - It differs from simulating a mechanism.
+
+//POWER BY SIMULATION
+ - Specify effect, variation and design.
+ - Generate many datasets.
+ - Count how often the planned test detects it.
+ - Label every generated dataset as simulated.
+
+//WORKED POWER COUNT
+ - 1,000 simulated studies are run.
+ - The test rejects in 780.
+ - Estimated power is 0.78.
+ - The result holds only for the assumed effect.
+
+//FITTING STOCHASTIC MODELS
+ - Exact likelihood may be unavailable.
+ - Approximate Bayesian computation compares summaries.
+ - Choice of summaries matters.
+
+//IDENTIFIABILITY
+ - Some parameters cannot be separated by the data.
+ - Show correlations or profiles.
+ - Fix values only with a source.
+
+//STIFF SYSTEMS
+ - Very different time scales stress solvers.
+ - Use suitable methods.
+ - Check tolerances.
+
+//FLOATING POINT
+ - Rounding accumulates.
+ - Do not test equality exactly.
+ - Compare within tolerance.
+
+//UPDATE ORDER
+ - Synchronous and random order can differ.
+ - State it.
+ - Test sensitivity.
+
+//NETWORK STRUCTURE IN MODELS
+ - Who meets whom shapes spread.
+ - Random mixing and clustered networks differ.
+
+//BEHAVIOR RULES
+ - Base them on theory or observation.
+ - Avoid rules chosen only to fit.
+ - Document alternatives.
+
+//HISTORY MATCHING
+ - Rule out parameter regions that cannot fit observations.
+ - Keep the plausible set.
+
+//FACE VALIDITY LIMITS
+ - Experts may accept a familiar but wrong model.
+ - Add quantitative tests.
+
+//BACKTESTING
+ - Use only data available at the earlier date.
+ - Compare with simple baselines.
+
+//SERIOUS GAMES AND TRAINING SIMULATORS
+ - Fidelity should match learning aims.
+ - Evaluate transfer to real tasks.
+ - Enjoyment is not learning.
+
+//COST OF COMPLEXITY
+ - Each added part needs data and tests.
+ - Prefer the simplest adequate model.
+
+//REPORTING STANDARDS
+ - ODD helps describe agent models.
+ - STRESS guides reporting of simulation studies in operations research and management.
+ - Follow field guidance.
+
+//SCENARIO INVENTORY MODEL
+ - Use past demand.
+ - Test stockout and holding costs.
+ - Vary lead time.
+
+//SCENARIO EVACUATION MODEL
+ - Behavior assumptions dominate.
+ - Do not certify building safety.
+ - Involve qualified engineers.
+
+//SCENARIO SURPRISING OUTPUT
+ - Trace one run.
+ - Check units and signs.
+ - Then interpret.
+
+//SCENARIO COMPARING METHODS
+ - Vary sample size and violations.
+ - Include cases where the favored method fails.
+
+//RESULT TABLE
+ - Scenario.
+ - Mean outcome.
+ - Interval.
+ - Difference from baseline.
+ - Runs.
+
+//ASSUMPTION TABLE
+ - Assumption.
+ - Source or reason.
+ - Effect if wrong.
+
+//CHANGE CONTROL
+ - Record each model change.
+ - Rerun tests after changes.
+ - Do not mix results from versions.
+
+//LIMITS PARAGRAPH
+ - Name omitted processes.
+ - Name weakest inputs.
+ - State the range of valid use.
+
+//HANDOFF
+ - Provide one command to reproduce a key figure.
+ - State run time and requirements.
+
+//PARAMETER TABLE
+ - Name and meaning.
+ - Value or range.
+ - Unit.
+ - Source.
+
+//PILOT RUNS
+ - Run a few replications first.
+ - Check output spread.
+ - Use it to choose the run count.
+
+//INDEPENDENT CHECK
+ - Ask another person to read the logic.
+ - Reimplement a key part if stakes are high.
+ - Compare outputs.
+
+//DECISION USE
+ - Say what decision the model informs.
+ - Say what it must not decide.
+ - Name who remains responsible.
+
+//FAILED VALIDATION
+ - Report the mismatch.
+ - Revise the structure with reasons.
+ - Test again on data not used for the fix.
